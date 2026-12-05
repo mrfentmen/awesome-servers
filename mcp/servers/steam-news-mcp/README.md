@@ -1,13 +1,12 @@
 # steam-news-mcp
 
-MCP server for Steam news and patch notes. Keyless: it reads the public Steam news API.
+MCP server for Steam news. Keyless, ungated: it reads the public Steam Web API news endpoint.
 
 ## Tools
 
 | Tool | What it returns |
 | --- | --- |
-| `get_news` | Latest posts for one app, with links, and the text when asked |
-| `get_news_for_apps` | The newest post for several apps at once |
+| `get_news` | Latest Steam news posts for one game, with dates and links |
 
 ## Run
 

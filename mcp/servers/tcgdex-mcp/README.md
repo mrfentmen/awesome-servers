@@ -1,34 +1,24 @@
-# TCGdex
+# tcgdex-mcp
 
-Pokemon trading card data from TCGdex - search cards by name, full card details with attacks, and set browsing, keyless.
+MCP server for TCGdex. Keyless, ungated: it reads the public api.tcgdex.net endpoints.
 
-Keyless — no signup, no API key, no environment variables.
+## Tools
 
-## Install
+| Tool | What it returns |
+| --- | --- |
+| `list_sets` | Trading card sets, filtered by name |
+| `get_set` | One set with its first cards |
+| `get_card` | One card: set, rarity, category, HP and image |
+
+## Run
 
 ```bash
 npx -y @mrfentmen/tcgdex-mcp
 ```
 
-Or add it to your MCP client:
+## Build and test
 
-```json
-{
-  "mcpServers": {
-    "tcgdex-mcp": { "command": "npx", "args": ["-y", "@mrfentmen/tcgdex-mcp"] }
-  }
-}
+```bash
+npm install
+npm test
 ```
-
-## Tools
-
-| Tool | What it does |
-|---|---|
-| `search_cards` | Search Pokemon cards by name across every set TCGdex indexes. |
-| `card_detail` | Everything TCGdex holds for one card: set, rarity, hp, types, weaknesses, retreat, attacks and card text. |
-| `set_cards` | List the cards in one set, oldest to newest in the set's own numbering. |
-| `list_sets` | Browse the TCGdex set catalogue with card counts, newest sets first. |
-
-## Data source
-
-TCGdex open Pokemon card database (api.tcgdex.net), English data.

@@ -1,33 +1,24 @@
-# PokéAPI MCP
+# pokeapi-mcp
 
-Pokémon species data: types, stats, abilities and sprites. Keyless — no signup, no API key, no environment variables.
+MCP server for PokéAPI. Keyless, ungated: it reads the public PokéAPI.
 
-## Install
+## Tools
+
+| Tool | What it returns |
+| --- | --- |
+| `get_pokemon` | Types, abilities, base stats and sprite for one Pokémon |
+| `get_move` | Type, power, accuracy and effect for one move |
+| `get_ability` | Generation and effect for one ability |
+
+## Run
 
 ```bash
 npx -y @mrfentmen/pokeapi-mcp
 ```
 
-Or add it to your MCP client:
+## Build and test
 
-```json
-{
-  "mcpServers": {
-    "pokeapi-mcp": { "command": "npx", "args": ["-y", "@mrfentmen/pokeapi-mcp"] }
-  }
-}
+```bash
+npm install
+npm test
 ```
-
-## Tools
-
-| Tool | What it does |
-|---|---|
-| `get_pokemon` | Data for one Pokémon |
-
-## Notes
-
-Names are lowercase, e.g. pikachu. The API also covers moves, abilities, items and evolution chains.
-
-## Licence
-
-MIT

@@ -1,7 +1,7 @@
 {
   "name": "@mrfentmen/tcgdex-mcp",
-  "version": "1.0.1",
-  "description": "Pokemon trading card data from TCGdex - search cards by name, full card details with attacks, and set browsing, keyless.",
+  "version": "1.0.0",
+  "description": "TCGdex MCP: trading card sets and cards. Keyless and ungated.",
   "type": "module",
   "mcpName": "io.github.mrfentmen/tcgdex-mcp",
   "repository": {
@@ -13,20 +13,21 @@
   },
   "main": "./dist/index.js",
   "files": [
-    "dist"
+    "dist",
+    "server.json",
+    "README.md"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "start": "node dist/index.js"
+    "start": "node dist/index.js",
+    "test": "npm run build && node --test tests/tools.test.mjs"
   },
   "keywords": [
     "mcp",
-    "pokemon",
     "tcg",
-    "cards",
-    "gaming",
-    "collection",
-    "keyless"
+    "trading-cards",
+    "tcgdex",
+    "gaming"
   ],
   "license": "MIT",
   "dependencies": {
@@ -36,8 +37,5 @@
   "devDependencies": {
     "@types/node": "^22.0.0",
     "typescript": "^5.6.0"
-  },
-  "engines": {
-    "node": ">=20"
   }
 }

@@ -1,7 +1,7 @@
 {
   "name": "@mrfentmen/steam-news-mcp",
   "version": "1.0.0",
-  "description": "Steam News MCP: patch notes and announcements for any Steam game. Keyless.",
+  "description": "Steam news MCP: latest update posts for one game. Keyless and ungated.",
   "type": "module",
   "mcpName": "io.github.mrfentmen/steam-news-mcp",
   "repository": {
@@ -26,8 +26,8 @@
     "mcp",
     "steam",
     "news",
-    "patch-notes",
-    "video-games"
+    "updates",
+    "gaming"
   ],
   "license": "MIT",
   "dependencies": {

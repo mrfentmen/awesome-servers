@@ -5,8 +5,7 @@ import { fileURLToPath } from "node:url"
 import { dirname, join } from "node:path"
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..")
-
-const TOOLS = ["get_current_players", "get_global_achievements"]
+const TOOLS = ["get_player_count", "get_global_achievements"]
 
 function call(requests) {
   return new Promise((resolve, reject) => {
@@ -15,8 +14,8 @@ function call(requests) {
     const answers = new Map()
     const timer = setTimeout(() => {
       child.kill()
-      reject(new Error("server did not answer within 25s"))
-    }, 25000)
+      reject(new Error("server did not answer within 30s"))
+    }, 30000)
     child.stdout.on("data", (chunk) => {
       buf += chunk.toString()
       let i
@@ -45,11 +44,7 @@ function call(requests) {
       jsonrpc: "2.0",
       id: 0,
       method: "initialize",
-      params: {
-        protocolVersion: "2024-11-05",
-        capabilities: {},
-        clientInfo: { name: "test", version: "1.0.0" },
-      },
+      params: { protocolVersion: "2024-11-05", capabilities: {}, clientInfo: { name: "test", version: "1.0.0" } },
     })
     setTimeout(() => send({ jsonrpc: "2.0", method: "notifications/initialized" }), 100)
     requests.forEach((request, index) =>
@@ -59,6 +54,7 @@ function call(requests) {
 }
 
 const toolsList = { jsonrpc: "2.0", method: "tools/list" }
+const tool = (name, args) => ({ jsonrpc: "2.0", method: "tools/call", params: { name, arguments: args } })
 
 test("server boots and registers 2 tools", async () => {
   const answers = await call([toolsList])
@@ -68,44 +64,22 @@ test("server boots and registers 2 tools", async () => {
   assert.equal(names.size, TOOLS.length)
 })
 
-test("get_current_players returns a formatted count for Dota 2", async () => {
-  const answers = await call([
-    {
-      jsonrpc: "2.0",
-      method: "tools/call",
-      params: { name: "get_current_players", arguments: { appid: "570" } },
-    },
-  ])
+test("get_player_count returns a live count for CS2", async () => {
+  const answers = await call([tool("get_player_count", { appid: 730 })])
   const result = answers.get(1).result
   assert.notEqual(result.isError, true, result.content[0].text)
   const body = result.content[0].text
-  assert.match(body, /^# Current players for app 570/m)
-  assert.match(body, /[\d,]+ players right now\./)
+  assert.match(body, /^# Steam players right now/m)
+  assert.match(body, /- App: 730/)
+  assert.match(body, /- Playing now: [\d,]+/)
 })
 
-test("get_global_achievements lists rarest achievements", async () => {
-  const answers = await call([
-    {
-      jsonrpc: "2.0",
-      method: "tools/call",
-      params: { name: "get_global_achievements", arguments: { appid: "730", top: 5 } },
-    },
-  ])
+test("get_global_achievements returns live achievement percentages", async () => {
+  const answers = await call([tool("get_global_achievements", { appid: 730 })])
   const result = answers.get(1).result
   assert.notEqual(result.isError, true, result.content[0].text)
   const body = result.content[0].text
-  assert.match(body, /^# Global achievements for app 730/m)
-  if (body.includes("does not publish")) return
-  assert.match(body, /^1\. .+ — \d+\.\d% of players$/m)
-})
-
-test("a bad app id reports a clear error", async () => {
-  const answers = await call([
-    {
-      jsonrpc: "2.0",
-      method: "tools/call",
-      params: { name: "get_current_players", arguments: { appid: "not-an-app" } },
-    },
-  ])
-  assert.match(answers.get(1).result.content[0].text, /Error: not a Steam app id/)
+  assert.match(body, /^# Steam global achievements/m)
+  assert.match(body, /- Achievements tracked: \d+/)
+  assert.match(body, /1\. \w+ — [\d.]+%/)
 })

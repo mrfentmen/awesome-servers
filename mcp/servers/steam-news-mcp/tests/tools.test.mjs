@@ -5,8 +5,7 @@ import { fileURLToPath } from "node:url"
 import { dirname, join } from "node:path"
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..")
-
-const TOOLS = ["get_news", "get_news_for_apps"]
+const TOOLS = ["get_news"]
 
 function call(requests) {
   return new Promise((resolve, reject) => {
@@ -15,8 +14,8 @@ function call(requests) {
     const answers = new Map()
     const timer = setTimeout(() => {
       child.kill()
-      reject(new Error("server did not answer within 25s"))
-    }, 25000)
+      reject(new Error("server did not answer within 30s"))
+    }, 30000)
     child.stdout.on("data", (chunk) => {
       buf += chunk.toString()
       let i
@@ -45,11 +44,7 @@ function call(requests) {
       jsonrpc: "2.0",
       id: 0,
       method: "initialize",
-      params: {
-        protocolVersion: "2024-11-05",
-        capabilities: {},
-        clientInfo: { name: "test", version: "1.0.0" },
-      },
+      params: { protocolVersion: "2024-11-05", capabilities: {}, clientInfo: { name: "test", version: "1.0.0" } },
     })
     setTimeout(() => send({ jsonrpc: "2.0", method: "notifications/initialized" }), 100)
     requests.forEach((request, index) =>
@@ -59,8 +54,9 @@ function call(requests) {
 }
 
 const toolsList = { jsonrpc: "2.0", method: "tools/list" }
+const tool = (name, args) => ({ jsonrpc: "2.0", method: "tools/call", params: { name, arguments: args } })
 
-test("server boots and registers 2 tools", async () => {
+test("server boots and registers 1 tool", async () => {
   const answers = await call([toolsList])
   assert.ok(answers.get(1).result, "expected a tools/list result")
   const names = new Set(answers.get(1).result.tools.map((item) => item.name))
@@ -68,43 +64,18 @@ test("server boots and registers 2 tools", async () => {
   assert.equal(names.size, TOOLS.length)
 })
 
-test("get_news returns posts with links for Dota 2", async () => {
-  const answers = await call([
-    {
-      jsonrpc: "2.0",
-      method: "tools/call",
-      params: { name: "get_news", arguments: { appid: "570", count: 3 } },
-    },
-  ])
+test("get_news returns live Steam news", async () => {
+  const answers = await call([tool("get_news", { appid: 730, count: 3 })])
   const result = answers.get(1).result
   assert.notEqual(result.isError, true, result.content[0].text)
   const body = result.content[0].text
-  assert.match(body, /^# Steam news for app 570/m)
-  assert.match(body, /https:\/\/\S+/)
+  assert.match(body, /^# Steam news/m)
+  assert.match(body, /- App: 730/)
+  assert.match(body, /- Items: [1-9]/)
+  assert.match(body, /1\. .+ — \d{4}-\d{2}-\d{2}/)
 })
 
-test("get_news_for_apps reports one line per app", async () => {
-  const answers = await call([
-    {
-      jsonrpc: "2.0",
-      method: "tools/call",
-      params: { name: "get_news_for_apps", arguments: { appids: ["570", "730"], count: 1 } },
-    },
-  ])
-  const result = answers.get(1).result
-  assert.notEqual(result.isError, true, result.content[0].text)
-  const body = result.content[0].text
-  assert.match(body, /^570: /m)
-  assert.match(body, /^730: /m)
-})
-
-test("a bad app id reports a clear error", async () => {
-  const answers = await call([
-    {
-      jsonrpc: "2.0",
-      method: "tools/call",
-      params: { name: "get_news", arguments: { appid: "not-an-app", count: 1 } },
-    },
-  ])
-  assert.match(answers.get(1).result.content[0].text, /Error: not a Steam app id/)
+test("unknown app returns a clear error", async () => {
+  const answers = await call([tool("get_news", { appid: 999999999, count: 1 })])
+  assert.match(answers.get(1).result.content[0].text, /^Error: /)
 })

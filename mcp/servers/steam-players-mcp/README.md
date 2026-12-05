@@ -1,15 +1,13 @@
 # steam-players-mcp
 
-MCP server for Steam player stats. Keyless: it reads the public Steam Web API stats endpoints.
+MCP server for live Steam player counts and achievement stats. Keyless, ungated: it reads the public Steam Web API endpoints that need no key.
 
 ## Tools
 
 | Tool | What it returns |
 | --- | --- |
-| `get_current_players` | How many people are playing a game right now |
-| `get_global_achievements` | Global achievement unlock rates, rarest first |
-
-Borderlands and some other games do not publish global achievements; the tool says so.
+| `get_player_count` | Players in a Steam game right now |
+| `get_global_achievements` | Most unlocked achievements with percentages |
 
 ## Run
 

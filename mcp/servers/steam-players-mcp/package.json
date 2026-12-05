@@ -1,7 +1,7 @@
 {
   "name": "@mrfentmen/steam-players-mcp",
   "version": "1.0.0",
-  "description": "Steam players MCP: live player counts and global achievements. Keyless.",
+  "description": "Steam MCP: live player counts and global achievement stats. Keyless and ungated.",
   "type": "module",
   "mcpName": "io.github.mrfentmen/steam-players-mcp",
   "repository": {
@@ -27,8 +27,7 @@
     "steam",
     "players",
     "achievements",
-    "stats",
-    "video-games"
+    "gaming"
   ],
   "license": "MIT",
   "dependencies": {

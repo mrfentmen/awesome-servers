@@ -1,7 +1,7 @@
 {
   "name": "@mrfentmen/pokeapi-mcp",
   "version": "1.0.0",
-  "description": "Pok\u00e9API: Pok\u00e9mon types, stats, abilities, height and weight - keyless.",
+  "description": "PokéAPI MCP: Pokémon, move and ability lookups. Keyless and ungated.",
   "type": "module",
   "mcpName": "io.github.mrfentmen/pokeapi-mcp",
   "repository": {
@@ -13,21 +13,21 @@
   },
   "main": "./dist/index.js",
   "files": [
-    "dist"
+    "dist",
+    "server.json",
+    "README.md"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "start": "node dist/index.js",
-    "test": "node tests/smoke.mjs"
+    "test": "npm run build && node --test tests/tools.test.mjs"
   },
   "keywords": [
     "mcp",
-    "pokeapi",
     "pokemon",
-    "games",
-    "api",
-    "fun",
-    "keyless"
+    "pokeapi",
+    "gaming",
+    "pokedex"
   ],
   "license": "MIT",
   "dependencies": {
@@ -37,8 +37,5 @@
   "devDependencies": {
     "@types/node": "^22.0.0",
     "typescript": "^5.6.0"
-  },
-  "engines": {
-    "node": ">=20"
   }
 }

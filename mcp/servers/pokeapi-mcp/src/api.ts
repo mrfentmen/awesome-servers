@@ -1,65 +1,108 @@
-/**
- * PokéAPI — Pokémon species data: types, stats, abilities and sprites. Keyless: no signup, no API key, no environment variables.
- *
- * Verified live against pokeapi.co.
- */
 const API = "https://pokeapi.co/api/v2"
 
-export class PokeApiError extends Error {}
+export class PokeError extends Error {}
 
-type Row = Record<string, unknown>
-
-const val = (v: unknown): string => {
-  if (typeof v === "string") return v
-  if (typeof v === "number") return Number.isFinite(v) ? String(v) : ""
-  if (Array.isArray(v)) return v.length > 0 ? val(v[0]) : ""
-  if (v && typeof v === "object") {
-    const o = v as Row
-    if ("en" in o) return val(o.en)
-    const first = Object.values(o)[0]
-    return first === undefined ? "" : val(first)
-  }
-  return ""
+interface Named {
+  name?: string
 }
 
-const at = (o: unknown, path: string): unknown =>
-  path === "" ? o : path.split(".").reduce<unknown>((acc, k) => (acc && typeof acc === "object" ? (acc as Row)[k] : undefined), o)
+interface TextEntry {
+  short_effect?: string
+  language?: Named
+}
 
-const rows = (v: unknown): Row[] => (Array.isArray(v) ? (v as Row[]) : [])
+interface RawPokemon {
+  id?: number
+  name?: string
+  height?: number
+  weight?: number
+  types?: { slot?: number; type?: Named }[]
+  abilities?: { is_hidden?: boolean; ability?: Named }[]
+  stats?: { base_stat?: number; stat?: Named }[]
+  sprites?: { front_default?: string | null }
+}
 
-async function get<T>(url: string, init?: RequestInit, timeoutMs = 25000): Promise<T> {
-  const ctrl = new AbortController()
-  const timer = setTimeout(() => ctrl.abort(), timeoutMs)
+interface RawMove {
+  name?: string
+  type?: Named
+  power?: number | null
+  accuracy?: number | null
+  pp?: number | null
+  damage_class?: Named
+  effect_entries?: TextEntry[]
+}
+
+interface RawAbility {
+  name?: string
+  generation?: Named
+  effect_entries?: TextEntry[]
+}
+
+async function get<T>(url: string): Promise<T> {
   try {
-    const res = await fetch(url, {
-      ...init,
-      signal: ctrl.signal,
-      headers: { "user-agent": "pokeapi-mcp", accept: "application/json", ...(init?.headers ?? {}) },
-    })
-    if (!res.ok) throw new PokeApiError(`PokéAPI returned HTTP ${res.status}`)
-    return (await res.json()) as T
-  } catch (e) {
-    if (e instanceof PokeApiError) throw e
-    if ((e as Error).name === "AbortError") throw new PokeApiError("PokéAPI request timed out")
-    throw new PokeApiError(`PokéAPI request failed: ${(e as Error).message}`)
-  } finally {
-    clearTimeout(timer)
+    const response = await fetch(url, { signal: AbortSignal.timeout(20000) })
+    if (response.status === 404) throw new PokeError(`PokeAPI has no entry for ${url.slice(API.length)}`)
+    if (!response.ok) throw new PokeError(`PokeAPI answered ${response.status}`)
+    return (await response.json()) as T
+  } catch (error) {
+    if (error instanceof PokeError) throw error
+    throw new PokeError(`PokeAPI unreachable: ${error instanceof Error ? error.message : String(error)}`)
   }
 }
 
+function english(entries: TextEntry[] | undefined): string {
+  const entry = (entries ?? []).find((item) => item.language?.name === "english")
+  return entry?.short_effect?.replace(/\s+/g, " ").trim() ?? ""
+}
 
-export async function getPokemon(name: string): Promise<string> {
-  const key = name.trim().toLowerCase()
-  if (key === "") throw new PokeApiError("name must not be empty")
-  const body = await get<unknown>(`${API}/pokemon/${encodeURIComponent(key)}`)
-  const types = rows(at(body, "types")).map((t) => val(at(t, "type.name"))).filter((t) => t !== "")
-  const abilities = rows(at(body, "abilities")).map((a) => val(at(a, "ability.name"))).filter((a) => a !== "")
+function title(name: string | undefined): string {
+  if (!name) return "unknown"
+  return name
+    .split("-")
+    .map((part) => (part.length > 0 ? part[0].toUpperCase() + part.slice(1) : part))
+    .join(" ")
+}
+
+export async function pokemon(name: string): Promise<string> {
+  const json = await get<RawPokemon>(`${API}/pokemon/${encodeURIComponent(name.trim().toLowerCase())}`)
+  const types = (json.types ?? []).map((item) => item.type?.name ?? "").filter(Boolean)
+  const abilities = (json.abilities ?? []).map(
+    (item) => `${title(item.ability?.name)}${item.is_hidden ? " (hidden)" : ""}`,
+  )
+  const stats = (json.stats ?? []).map((item) => `${title(item.stat?.name)} ${item.base_stat ?? "?"}`)
   return [
-    `${val(at(body, "name"))} (#${val(at(body, "id"))})`,
+    `# ${title(json.name)}`,
     "",
-    `Types: ${types.join(", ")}`,
-    `Height: ${val(at(body, "height"))} dm`,
-    `Weight: ${val(at(body, "weight"))} hg`,
-    `Abilities: ${abilities.join(", ")}`,
+    `- National dex: #${json.id ?? "?"}`,
+    `- Type: ${types.join(", ") || "unknown"}`,
+    `- Abilities: ${abilities.join(", ") || "unknown"}`,
+    `- Height: ${json.height ? (json.height / 10).toFixed(1) + " m" : "unknown"}`,
+    `- Weight: ${json.weight ? (json.weight / 10).toFixed(1) + " kg" : "unknown"}`,
+    `- Base stats: ${stats.join(", ") || "unknown"}`,
+    `- Sprite: ${json.sprites?.front_default ?? "none"}`,
+  ].join("\n")
+}
+
+export async function move(name: string): Promise<string> {
+  const json = await get<RawMove>(`${API}/move/${encodeURIComponent(name.trim().toLowerCase())}`)
+  return [
+    `# ${title(json.name)}`,
+    "",
+    `- Type: ${title(json.type?.name)}`,
+    `- Damage class: ${title(json.damage_class?.name)}`,
+    `- Power: ${json.power ?? "varies"}`,
+    `- Accuracy: ${json.accuracy ?? "always hits"}`,
+    `- PP: ${json.pp ?? "?"}`,
+    `- Effect: ${english(json.effect_entries) || "no effect text"}`,
+  ].join("\n")
+}
+
+export async function ability(name: string): Promise<string> {
+  const json = await get<RawAbility>(`${API}/ability/${encodeURIComponent(name.trim().toLowerCase())}`)
+  return [
+    `# ${title(json.name)}`,
+    "",
+    `- Introduced: ${title(json.generation?.name)}`,
+    `- Effect: ${english(json.effect_entries) || "no effect text"}`,
   ].join("\n")
 }
