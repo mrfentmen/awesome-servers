@@ -21,7 +21,10 @@ while read -r s; do
   d="servers/$s"
   NAME=$(python3 -c "import json; print(json.load(open('$d/package.json'))['name'])")
   VER=$(python3 -c "import json; print(json.load(open('$d/package.json'))['version'])")
-  REGNAME="io.github.mrfentmen/$s"
+  # The registry name lives in server.json, not in the directory name. Using the
+  # slug made a differently-named server (opendota-api-mcp) report already-live
+  # and skip publishing while its real entry never existed.
+  REGNAME=$(python3 -c "import json; print(json.load(open('$d/server.json'))['name'])")
   REGVER=$(curl -s -m 15 "https://registry.modelcontextprotocol.io/v0/servers?search=$s" | python3 -c "
 import json,sys
 try:
