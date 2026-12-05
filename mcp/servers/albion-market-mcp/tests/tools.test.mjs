@@ -75,5 +75,6 @@ test("get_albion_prices returns Caerleon prices for T4_BAG", async () => {
   assert.notEqual(result.isError, true, result.content[0].text)
   const body = result.content[0].text
   assert.match(body, /^# Albion prices for T4_BAG/m)
-  assert.match(body, /Caerleon — quality \d — sell \d+ — buy \d+/)
+  // Cities often have no buy orders, so "buy none" is a normal answer.
+  assert.match(body, /Caerleon — quality \d — sell \d+ — buy (none|\d+)/)
 })

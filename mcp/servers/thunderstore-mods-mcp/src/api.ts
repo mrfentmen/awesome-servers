@@ -5,7 +5,6 @@ export class ThunderstoreError extends Error {}
 interface RawVersion {
   version_number?: string
   downloads?: number
-  date_created?: string
 }
 
 interface RawPackage {
@@ -14,7 +13,9 @@ interface RawPackage {
   full_name?: string
   description?: string
   package_url?: string
-  versions?: RawVersion[]
+  total_downloads?: number
+  // The experimental API nests the newest version, it has no versions array.
+  latest?: RawVersion
 }
 
 export interface ModPackage {
@@ -42,14 +43,14 @@ export async function mod(namespace: string, name: string): Promise<ModPackage> 
     if (error instanceof ThunderstoreError) throw error
     throw new ThunderstoreError(`Thunderstore unreachable: ${error instanceof Error ? error.message : String(error)}`)
   }
-  const versions = json.versions ?? []
-  const latest = versions[0]
+  const latest = json.latest
   if (!latest?.version_number) throw new ThunderstoreError(`Thunderstore has no versions for ${ns}/${pkg}`)
   return {
     name: json.full_name ?? `${ns}-${pkg}`,
     owner: json.namespace ?? ns,
     version: latest.version_number,
-    downloads: String(latest.downloads ?? versions[0]?.downloads ?? 0),
+    // total_downloads comes back as -1 in this API; the version has the real count.
+    downloads: String(latest.downloads ?? (typeof json.total_downloads === "number" && json.total_downloads > 0 ? json.total_downloads : 0)),
     url: json.package_url ?? `https://thunderstore.io/package/${ns}/${pkg}/`,
     description: (json.description ?? "").replace(/\s+/g, " ").trim(),
   }

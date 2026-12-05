@@ -57,11 +57,13 @@ export async function skin(who: string): Promise<Skin> {
   } catch {
     throw new MinecraftSkinError("Mojang sent unreadable skin textures")
   }
+  // Mojang still hands the skin URL back over http.
+  const secure = (url: string | undefined) => (url ? url.replace(/^http:/, "https:") : "")
   return {
     uuid: session.id,
     name: session.name ?? name,
-    skin: decoded.textures?.SKIN?.url ?? "no skin",
-    cape: decoded.textures?.CAPE?.url ?? "no cape",
+    skin: secure(decoded.textures?.SKIN?.url) || "no skin",
+    cape: secure(decoded.textures?.CAPE?.url) || "no cape",
   }
 }
 
