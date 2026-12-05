@@ -1,0 +1,41 @@
+{
+  "name": "@mrfentmen/mtg-scryfall-mcp",
+  "version": "1.0.0",
+  "description": "Magic: The Gathering card search MCP on Scryfall. Keyless.",
+  "type": "module",
+  "mcpName": "io.github.mrfentmen/mtg-scryfall-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrfentmen/awesome-servers.git"
+  },
+  "bin": {
+    "mtg-scryfall-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "server.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/index.js",
+    "test": "npm run build && node --test tests/tools.test.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "magic-the-gathering",
+    "mtg",
+    "scryfall",
+    "cards"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
