@@ -13,7 +13,8 @@ while read -r s; do
   # ship code nobody can maintain. Report it instead of publishing.
   [ -d "servers/$s/src" ] || { echo "SKIP:$s:needs-source"; continue; }
   N=$((N + 1))
-  if [ $((N % 40)) -eq 1 ]; then
+  # The registry login only works with an Actions OIDC token, so skip it outside CI.
+  if [ -n "${ACTIONS_ID_TOKEN_REQUEST_TOKEN:-}" ] && [ $((N % 40)) -eq 1 ]; then
     echo "--- (re)login to registry ---"
     $PUB login github-oidc || { echo "LOGIN-FAIL"; exit 1; }
   fi
