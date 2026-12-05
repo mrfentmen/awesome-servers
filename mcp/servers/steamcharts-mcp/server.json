@@ -3,7 +3,7 @@
   "name": "io.github.mrfentmen/steamcharts-mcp",
   "description": "SteamCharts MCP: live and historical concurrent player counts for any Steam game. Keyless.",
   "repository": {
-    "url": "https://github.com/mrfentmen/awesome-servers/tree/main/mcp/servers/steamcharts-mcp",
+    "url": "https://github.com/mrfentmen/awesome-servers",
     "source": "github"
   },
   "version": "1.0.1",

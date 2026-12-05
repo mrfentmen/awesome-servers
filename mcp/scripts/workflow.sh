@@ -49,8 +49,8 @@ json.dump({
     "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
     "name": f"io.github.mrfentmen/{slug}",
     "description": f"{slug}: describe what this reads and what it answers.",
-    "repository": {"url": f"https://github.com/mrfentmen/awesome-servers/tree/main/mcp/servers/{slug}",
-                   "source": "github"},
+    # The registry rejects a repository URL with a tree/ subpath, so point at the repo root.
+    "repository": {"url": "https://github.com/mrfentmen/awesome-servers", "source": "github"},
     "version": "1.0.0",
     "packages": [{"registryType": "npm", "identifier": f"@mrfentmen/{slug}",
                   "version": "1.0.0", "transport": {"type": "stdio"}}],

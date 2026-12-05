@@ -3,7 +3,7 @@
   "name": "io.github.mrfentmen/pcgamingwiki-mcp",
   "description": "PCGamingWiki MCP: game fixes, save locations, configuration and requirements. Keyless.",
   "repository": {
-    "url": "https://github.com/mrfentmen/awesome-servers/tree/main/mcp/servers/pcgamingwiki-mcp",
+    "url": "https://github.com/mrfentmen/awesome-servers",
     "source": "github"
   },
   "version": "1.0.1",
