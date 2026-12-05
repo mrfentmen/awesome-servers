@@ -36,9 +36,9 @@ except Exception:
     print('')
 " 2>/dev/null)
   if [ -n "$REGVER" ] && [ "$(printf '%s\n%s' "$REGVER" "$VER" | sort -V | tail -1)" = "$REGVER" ]; then echo "OK:$s:already-live"; continue; fi
-  ENC=$(python3 -c "import urllib.parse,sys; print(urllib.parse.quote(sys.argv[1], safe=''))" "$NAME")
-  HAVE=$(curl -s -m 15 "https://registry.npmjs.org/$ENC" | python3 -c "import json,sys; print(' '.join(json.load(sys.stdin).get('versions',{}).keys()))" 2>/dev/null)
-  if ! echo " $HAVE " | grep -q " $VER "; then
+  # npm view handles scoped names; a hand-built registry URL has to encode the leading @
+  # and a %40 path answers 404, which made every scoped package look unpublished.
+  if ! npm view "$NAME@$VER" version >/dev/null 2>&1; then
     ( cd "$d" && npm install --no-audit --no-fund >/dev/null 2>&1; ./node_modules/.bin/tsc -p tsconfig.json >/dev/null 2>&1 ) || { echo "FAIL:$s:build"; continue; }
     if ! ( cd "$d" && npm publish --access public 2>&1 | grep -qE "^\+\s" ); then echo "FAIL:$s:npm"; continue; fi
   fi

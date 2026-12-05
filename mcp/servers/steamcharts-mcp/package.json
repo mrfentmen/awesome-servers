@@ -1,6 +1,6 @@
 {
   "name": "@mrfentmen/steamcharts-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "SteamCharts MCP: live and historical concurrent player counts for any Steam game. Keyless.",
   "type": "module",
   "mcpName": "io.github.mrfentmen/steamcharts-mcp",

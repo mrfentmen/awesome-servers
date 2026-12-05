@@ -1,6 +1,6 @@
 {
   "name": "@mrfentmen/pcgamingwiki-mcp",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "PCGamingWiki MCP: game fixes, save locations, configuration and requirements. Keyless.",
   "type": "module",
   "mcpName": "io.github.mrfentmen/pcgamingwiki-mcp",
