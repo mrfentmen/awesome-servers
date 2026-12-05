@@ -9,6 +9,9 @@ FAILED=0
 while read -r s; do
   [ -z "$s" ] && continue
   [ -d "servers/$s" ] || { echo "SKIP:$s:no-dir"; continue; }
+  # A recovered dist/ without src/ can never be rebuilt, so publishing it would
+  # ship code nobody can maintain. Report it instead of publishing.
+  [ -d "servers/$s/src" ] || { echo "SKIP:$s:needs-source"; continue; }
   N=$((N + 1))
   if [ $((N % 40)) -eq 1 ]; then
     echo "--- (re)login to registry ---"
