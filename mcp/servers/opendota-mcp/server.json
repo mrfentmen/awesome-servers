@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.mrfentmen/opendota-mcp",
-  "description": "OpenDota: Dota 2 hero stats, roles and win rates from public and pro games - keyless.",
+  "name": "io.github.mrfentmen/opendota-api-mcp",
+  "description": "OpenDota MCP: Dota 2 heroes and roles. Keyless.",
   "repository": {
     "url": "https://github.com/mrfentmen/awesome-servers",
     "source": "github"
@@ -10,7 +10,7 @@
   "packages": [
     {
       "registryType": "npm",
-      "identifier": "@mrfentmen/opendota-mcp",
+      "identifier": "@mrfentmen/opendota-api-mcp",
       "version": "1.0.0",
       "transport": {
         "type": "stdio"

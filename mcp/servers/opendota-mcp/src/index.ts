@@ -9,7 +9,7 @@ async function main(): Promise<void> {
   console.error("opendota-mcp running on stdio")
 }
 
-main().catch((err: unknown) => {
-  console.error("Fatal error:", err)
+main().catch((error: unknown) => {
+  console.error("Fatal error:", error)
   process.exit(1)
 })
