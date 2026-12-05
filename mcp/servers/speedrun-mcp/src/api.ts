@@ -1,211 +1,188 @@
-/**
- * speedrun.com API v1 client — keyless.
- * Docs: https://github.com/speedruncomorg/api
- *
- * Notable endpoint shapes:
- *   GET /games?name=...          → { data: [ { id, names, abbreviation, ... } ] }
- *   GET /games/{id}/categories   → { data: [ { id, name, type, ... } ] }
- *   GET /games/{id}/records      → { data: [ { category, runs: [ { place, run } ] } ] }
- *   GET /leaderboards/{g}/category/{c}?top=N
- *   GET /users/{id}              → { data: { id, names, weblink, ... } }
- *
- * Times come back as ISO-8601 durations ("PT1H02M03S"); we format them
- * as H:MM:SS(.mmm).
- */
-const BASE = "https://www.speedrun.com/api/v1"
+const API = "https://www.speedrun.com/api/v1"
+
+const H = {
+  "User-Agent": "mrfentmen-speedrun-mcp/1.0 (+https://github.com/mrfentmen/awesome-servers)",
+  Accept: "application/json",
+}
 
 export class SpeedrunError extends Error {}
 
-async function getJson<T>(path: string): Promise<T> {
-  const res = await fetch(`${BASE}${path}`, {
-    headers: { Accept: "application/json", "User-Agent": "speedrun-mcp/1.0" },
-  })
-  if (res.status === 429) {
-    throw new SpeedrunError("speedrun.com rate limit (100 req / 10 min) — wait a bit and retry.")
-  }
-  if (!res.ok) throw new SpeedrunError(`speedrun.com API error ${res.status} for ${path}`)
-  return (await res.json()) as T
+interface RawNames {
+  international?: string
+  twitch?: string
+  japanese?: string
 }
 
-// ---------------------------------------------------------------------------
-// Types
-// ---------------------------------------------------------------------------
+interface RawGame {
+  id?: string
+  names?: RawNames
+  abbreviation?: string
+  released?: string
+  weblink?: string
+}
 
-export interface SpeedrunGame {
+interface RawCategory {
+  id?: string
+  name?: string
+  type?: string
+  weblink?: string
+}
+
+interface RawRun {
+  place?: number
+  weblink?: string
+  date?: string
+  times?: { primary_t?: number }
+  players?: { id?: string; rel?: string; name?: string }[]
+}
+
+interface RawList<T> {
+  data?: T[]
+}
+
+interface RawOne<T> {
+  data?: T
+}
+
+async function get<T>(url: URL): Promise<T> {
+  try {
+    const response = await fetch(url, { headers: H, signal: AbortSignal.timeout(20000) })
+    if (!response.ok) throw new SpeedrunError(`Speedrun.com answered ${response.status}`)
+    return (await response.json()) as T
+  } catch (error) {
+    if (error instanceof SpeedrunError) throw error
+    throw new SpeedrunError(`Speedrun.com unreachable: ${error instanceof Error ? error.message : String(error)}`)
+  }
+}
+
+function nameOf(names: RawNames | undefined): string {
+  return names?.international ?? names?.twitch ?? names?.japanese ?? "unnamed"
+}
+
+function toGame(raw: RawGame): Game {
+  if (!raw.id) throw new SpeedrunError("Speedrun.com returned a game with no id")
+  return {
+    id: raw.id,
+    name: nameOf(raw.names),
+    abbreviation: raw.abbreviation ?? "",
+    released: raw.released ?? "",
+    url: raw.weblink ?? `https://www.speedrun.com/${raw.id}`,
+  }
+}
+
+export interface Game {
   id: string
   name: string
   abbreviation: string
-  weblink: string
-  released?: number
-  platformNames: string[]
+  released: string
+  url: string
 }
 
 export interface Category {
   id: string
   name: string
   type: string
-  rules?: string
-  players?: { value: number }
+  url: string
 }
 
-export interface RecordEntry {
+export interface Run {
   place: number
   player: string
   time: string
-  date?: string
-  video?: string
-  link: string
+  date: string
+  url: string
 }
 
-export interface RecordCategory {
-  category: string
-  type: string
-  records: RecordEntry[]
+function clock(seconds: number | undefined): string {
+  if (typeof seconds !== "number") return "unknown"
+  const total = Math.round(seconds)
+  const hours = Math.floor(total / 3600)
+  const minutes = Math.floor((total % 3600) / 60)
+  const secs = total % 60
+  if (hours > 0) return `${hours}:${String(minutes).padStart(2, "0")}:${String(secs).padStart(2, "0")}`
+  return `${minutes}:${String(secs).padStart(2, "0")}`
 }
 
-// ---------------------------------------------------------------------------
-// Endpoints
-// ---------------------------------------------------------------------------
+export async function searchGames(term: string, limit: number): Promise<Game[]> {
+  const url = new URL(`${API}/games`)
+  url.searchParams.set("name", term)
+  url.searchParams.set("max", String(limit))
+  const json = await get<RawList<RawGame>>(url)
+  const games = (json.data ?? []).map(toGame)
+  if (games.length === 0) throw new SpeedrunError(`Speedrun.com has no game named "${term}"`)
+  return games
+}
 
-export async function searchGames(query: string): Promise<SpeedrunGame[]> {
-  const data = await getJson<{ data: any[] }>(
-    `/games?name=${encodeURIComponent(query)}&max=6&embed=platforms`
-  )
-  return (data.data ?? []).map((g) => {
-    const plats: any[] = Array.isArray(g.platforms) ? g.platforms : g.platforms?.data ?? []
+export function formatGames(term: string, games: Game[]): string {
+  const lines = games.map((game, index) => {
+    return `${index + 1}. ${game.name} (${game.id})${game.released ? ` — released ${game.released}` : ""} — ${game.url}`
+  })
+  return `# Speedrun games: ${term}\n\n${lines.join("\n")}`
+}
+
+async function gameById(id: string): Promise<Game> {
+  const url = new URL(`${API}/games/${encodeURIComponent(id)}`)
+  const json = await get<RawOne<RawGame>>(url)
+  if (!json.data) throw new SpeedrunError(`Speedrun.com has no game ${id}`)
+  return toGame(json.data)
+}
+
+export async function game(id: string): Promise<{ game: Game; categories: Category[] }> {
+  const [found, categories] = await Promise.all([gameById(id), categoriesOf(id)])
+  return { game: found, categories }
+}
+
+async function categoriesOf(id: string): Promise<Category[]> {
+  const url = new URL(`${API}/games/${encodeURIComponent(id)}/categories`)
+  const json = await get<RawList<RawCategory>>(url)
+  return (json.data ?? [])
+    .filter((category) => category.id && category.name)
+    .map((category) => ({
+      id: category.id as string,
+      name: category.name as string,
+      type: category.type ?? "unknown",
+      url: category.weblink ?? "",
+    }))
+}
+
+export function formatGame(item: Game, categories: Category[]): string {
+  const list =
+    categories.length > 0
+      ? categories.map((category) => `${category.name} (${category.id})`).join(", ")
+      : "none published"
+  return [
+    `# ${item.name} (${item.id})`,
+    "",
+    `- Abbreviation: ${item.abbreviation || "unknown"}`,
+    `- Released: ${item.released || "unknown"}`,
+    `- Categories: ${list}`,
+    `- ${item.url}`,
+  ].join("\n")
+}
+
+export async function leaderboard(gameId: string, categoryId: string, top: number): Promise<Run[]> {
+  const url = new URL(`${API}/leaderboards/${encodeURIComponent(gameId)}/category/${encodeURIComponent(categoryId)}`)
+  url.searchParams.set("top", String(top))
+  url.searchParams.set("embed", "players")
+  const json = await get<RawOne<{ runs?: (RawRun & { run?: RawRun })[] }>>(url)
+  const runs = json.data?.runs
+  if (!Array.isArray(runs)) throw new SpeedrunError(`Speedrun.com has no leaderboard for ${gameId} / ${categoryId}`)
+  return runs.map((entry) => {
+    const run = entry.run ?? entry
+    const player = run.players?.[0]
     return {
-      id: g.id,
-      name: g.names?.international ?? "?",
-      abbreviation: g.abbreviation ?? "",
-      weblink: g.weblink ?? "",
-      released: g.released,
-      platformNames: plats.map((p: any) => p.name ?? "?"),
+      place: entry.place ?? 0,
+      player: player?.name ?? player?.id ?? "unknown",
+      time: clock(run.times?.primary_t),
+      date: run.date?.slice(0, 10) ?? "",
+      url: run.weblink ?? "",
     }
   })
 }
 
-export async function getCategories(gameId: string): Promise<Category[]> {
-  const data = await getJson<{ data: any[] }>(`/games/${gameId}/categories`)
-  return (data.data ?? []).map((c) => ({
-    id: c.id,
-    name: c.name ?? "?",
-    type: c.type ?? "per-game",
-    rules: c.rules,
-    players: c.players,
-  }))
-}
-
-export async function getLeaderboard(
-  gameId: string,
-  categoryId: string,
-  top: number
-): Promise<{ game: string; category: string; entries: RecordEntry[] } | null> {
-  const data = await getJson<{ data: any }>(
-    `/leaderboards/${gameId}/category/${categoryId}?top=${top}&embed=players`
-  )
-  const d = data?.data
-  if (!d) return null
-  const players = d.players?.data ?? []
-  const runs = (d.runs ?? []).slice(0, top)
-  const entries = runs.map((r: any) => {
-    const run = r.run ?? {}
-    const playerRefs: string[] = (run.players ?? [])
-      .map((p: any) => p.id ?? p.uri ?? p.name ?? "?")
-      .map((idOrUri: string) => {
-        const found = players.find((pl: any) => pl.id === idOrUri || pl.uri === idOrUri)
-        return found?.names?.international ?? idOrUri.split("/").pop() ?? idOrUri
-      })
-    return {
-      place: r.place,
-      player: playerRefs.join(" & ") || "?",
-      time: fmtDuration(run.times?.primary),
-      date: run.submitted ? run.submitted.slice(0, 10) : undefined,
-      video: run.videos?.links?.[0]?.uri,
-      link: run.weblink ?? "",
-    }
+export function formatLeaderboard(gameId: string, categoryId: string, runs: Run[]): string {
+  const lines = runs.map((run) => {
+    return `${run.place}. ${run.player} — ${run.time}${run.date ? ` — ${run.date}` : ""} — ${run.url}`
   })
-  return { game: d.game ?? gameId, category: d.category ?? categoryId, entries }
-}
-
-export async function getWorldRecords(gameId: string): Promise<RecordCategory[]> {
-  const data = await getJson<{ data: any[] }>(`/games/${gameId}/records?embed=category`)
-  const out: RecordCategory[] = []
-  for (const rc of data.data ?? []) {
-    const catName =
-      rc.category?.data?.name ?? (typeof rc.category === "string" ? rc.category : "?")
-    const runs = (rc.runs ?? [])
-      .map((r: any) => ({
-        place: r.place,
-        player: fmtPlayers(r.run?.players ?? []),
-        time: fmtDuration(r.run?.times?.primary),
-        date: r.run?.submitted ? r.run.submitted.slice(0, 10) : undefined,
-        video: r.run?.videos?.links?.[0]?.uri,
-        link: r.run?.weblink ?? "",
-      }))
-    out.push({ category: catName, type: rc.type ?? "per-game", records: runs })
-  }
-  return out
-}
-
-export async function getRunner(userId: string): Promise<any> {
-  const data = await getJson<{ data: any }>(`/users/${encodeURIComponent(userId)}`)
-  const u = data?.data
-  if (!u) return null
-  return {
-    id: u.id,
-    name: u.names?.international ?? userId,
-    weblink: u.weblink,
-    location: u.location?.country?.names?.international,
-    signup: u.signup ? u.signup.slice(0, 10) : undefined,
-    runCount: u.runCount,
-  }
-}
-
-// ---------------------------------------------------------------------------
-// Formatting
-// ---------------------------------------------------------------------------
-
-/** ISO-8601 duration ("PT1H02M03.456S") → "1:02:03.456" */
-export function fmtDuration(iso?: string): string {
-  if (!iso) return "?"
-  const m = iso.match(/^P(?:(\d+)D)?T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+(?:\.\d+)?)S)?$/)
-  if (!m) return iso
-  const [, d, h, mi, s] = m
-  const parts: string[] = []
-  if (d) parts.push(`${d}d`)
-  if (h) parts.push(String(h).padStart(2, "0"))
-  if (mi) parts.push(String(mi).padStart(2, "0"))
-  if (s) {
-    const [int, frac] = s.split(".")
-    parts.push(`${int.padStart(2, "0")}${frac ? `.${frac}` : ""}`)
-  }
-  while (parts.length < 3) parts.unshift("00")
-  return parts.join(":")
-}
-
-function fmtPlayers(players: any[]): string {
-  return players
-    .map((p: any) => p.name ?? p.id ?? "?")
-    .join(" & ")
-}
-
-export function formatGame(g: SpeedrunGame, index: number): string {
-  return `${index + 1}. ${g.name} (${g.abbreviation}) [${g.id}]\n   released ${g.released ?? "?"}${
-    g.platformNames.length ? ` · ${g.platformNames.join(", ")}` : ""
-  }\n   ${g.weblink}`
-}
-
-export function formatRecordCategory(rc: RecordCategory): string {
-  return (
-    `${rc.category}${rc.type === "full-game" ? "" : ` (${rc.type})`}:\n` +
-    rc.records
-      .slice(0, 3)
-      .map(
-        (r) =>
-          `  ${r.place}. ${r.player} — ${r.time}${r.date ? ` (${r.date})` : ""}${
-            r.video ? `\n     ${r.video}` : ""
-          }`
-      )
-      .join("\n")
-  )
+  return `# Leaderboard ${gameId} / ${categoryId}\n\n${lines.join("\n")}`
 }

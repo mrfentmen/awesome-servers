@@ -1,17 +1,17 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.mrfentmen/speedrun-mcp",
-  "description": "MCP server for speedrun.com, world records, category leaderboards, runner profiles.",
+  "description": "Speedrun.com MCP: games, categories and leaderboards. Keyless.",
   "repository": {
     "url": "https://github.com/mrfentmen/awesome-servers",
     "source": "github"
   },
-  "version": "1.0.1",
+  "version": "1.0.0",
   "packages": [
     {
       "registryType": "npm",
-      "identifier": "speedrun-mcp",
-      "version": "1.0.1",
+      "identifier": "@mrfentmen/speedrun-mcp",
+      "version": "1.0.0",
       "transport": {
         "type": "stdio"
       }
