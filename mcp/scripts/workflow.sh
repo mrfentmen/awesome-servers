@@ -80,14 +80,7 @@ check() {
 
 shipped() {
   local slug=$1
-  local name version encoded have
-  name=$(pkg_field "$SERVERS/$slug" name)
-  version=$(pkg_field "$SERVERS/$slug" version)
-  encoded=$(python3 -c "import urllib.parse,sys; print(urllib.parse.quote(sys.argv[1], safe=''))" "$name")
-  have=$(curl -s -m 20 "https://registry.npmjs.org/$encoded" \
-    | python3 -c "import json,sys; print(' '.join(json.load(sys.stdin).get('versions',{}).keys()))" 2>/dev/null)
-  case " $have " in *" $version "*) return 0 ;; esac
-  return 1
+  npm view "$(pkg_field "$SERVERS/$slug" name)@$(pkg_field "$SERVERS/$slug" version)" version >/dev/null 2>&1
 }
 
 ship() {
@@ -99,24 +92,28 @@ ship() {
   done
   check "${list[@]}" || die "checks failed; nothing published"
 
+  local failed=0
   for slug in "${list[@]}"; do
-    if shipped "$slug"; then echo "SKIP:$slug:already-live"; continue; fi
+    if shipped "$slug"; then echo "SKIP:$slug:npm-already-live"; continue; fi
     local ver
     ver=$(pkg_field "$SERVERS/$slug" version)
-    ( cd "$SERVERS/$slug" && npm publish --access public --no-audit --no-fund 2>&1 | grep -qE '^\+ ' ) \
-      || { echo "FAIL:$slug:npm"; continue; }
-    echo "OK:$slug:npm@$ver"
-    if ( cd "$SERVERS/$slug" && $PUB publish 2>&1 | grep -qiE 'successfully published|duplicate version' ); then
-      echo "OK:$slug:registry"
-    elif ( cd "$SERVERS/$slug" && $PUB login github-oidc >/dev/null 2>&1 \
-           && $PUB publish 2>&1 | grep -qiE 'successfully published|duplicate version' ); then
-      echo "OK:$slug:registry:after-login"
+    local out
+    out=$( cd "$SERVERS/$slug" && npm publish --access public --no-audit --no-fund 2>&1 )
+    if shipped "$slug"; then
+      echo "OK:$slug:npm@$ver"
+    elif echo "$out" | grep -qiE 'previously staged|2fa|otp'; then
+      # npm stages a new package when the token cannot satisfy 2FA. It is not live until
+      # someone approves it on npmjs.com, so say that instead of claiming success.
+      echo "STAGED:$slug:npm@$ver:needs-2fa-approval-on-npm"; failed=1
     else
-      echo "FAIL:$slug:registry"
+      echo "FAIL:$slug:npm:$(echo "$out" | grep -iE '^npm error' | head -2 | tr '\n' ' ')"; failed=1
     fi
+    # The registry only accepts an OIDC token minted inside Actions, so registration runs in
+    # .github/workflows/publish.yml on the push below. A local token is always expired.
   done
 
   git add -- "${list[@]/#/mcp/servers/}" mcp/scripts/workflow.sh 2>/dev/null
+  [ "$failed" -eq 1 ] && echo "WARN: some npm publishes failed; committing source anyway"
   if [ -n "$(git diff --cached --name-only)" ]; then
     local body
     body=$(printf -- "- %s\n" "${list[@]}")
@@ -147,5 +144,15 @@ case "$cmd" in
   check) [ $# -gt 0 ] || die "usage: workflow.sh check <slug...>"; check "$@" ;;
   ship) ship "$@" ;;
   delete) delete "$@" ;;
-  *) sed -n '2,9p' "$0"; exit 1 ;;
+  wait) [ $# -gt 0 ] || die "usage: workflow.sh wait <slug...>";
+    for slug in "$@"; do
+      ok=0
+      for attempt in $(seq 1 40); do
+        if curl -s -m 15 "https://registry.modelcontextprotocol.io/v0/servers?search=$slug" \
+          | grep -q "io.github.mrfentmen/$slug"; then ok=1; break; fi
+        sleep 15
+      done
+      [ "$ok" -eq 1 ] && echo "OK:$slug:registry" || echo "FAIL:$slug:registry-not-yet"
+    done ;;
+  *) sed -n '2,10p' "$0"; exit 1 ;;
 esac
