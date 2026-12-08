@@ -13798,5 +13798,205 @@
  "music-lesson-finder-mcp": {
   "package": "@mrfentmen/music-lesson-finder-mcp",
   "version": "1.0.0"
+ },
+ "music-mix-balance-check-mcp": {
+  "package": "@mrfentmen/music-mix-balance-check-mcp",
+  "version": "1.0.0"
+ },
+ "music-mix-balance-index-mcp": {
+  "package": "@mrfentmen/music-mix-balance-index-mcp",
+  "version": "1.0.0"
+ },
+ "music-mix-balance-match-mcp": {
+  "package": "@mrfentmen/music-mix-balance-match-mcp",
+  "version": "1.0.0"
+ },
+ "music-mix-balance-sim-mcp": {
+  "package": "@mrfentmen/music-mix-balance-sim-mcp",
+  "version": "1.0.0"
+ },
+ "music-pedal-chain-cost-mcp": {
+  "package": "@mrfentmen/music-pedal-chain-cost-mcp",
+  "version": "1.0.0"
+ },
+ "music-pedal-chain-index-mcp": {
+  "package": "@mrfentmen/music-pedal-chain-index-mcp",
+  "version": "1.0.0"
+ },
+ "music-pedal-chain-plan-mcp": {
+  "package": "@mrfentmen/music-pedal-chain-plan-mcp",
+  "version": "1.0.0"
+ },
+ "music-sample-clearance-check-mcp": {
+  "package": "@mrfentmen/music-sample-clearance-check-mcp",
+  "version": "1.0.0"
+ },
+ "music-sample-clearance-cost-mcp": {
+  "package": "@mrfentmen/music-sample-clearance-cost-mcp",
+  "version": "1.0.0"
+ },
+ "music-sample-clearance-index-mcp": {
+  "package": "@mrfentmen/music-sample-clearance-index-mcp",
+  "version": "1.0.0"
+ },
+ "music-sample-clearance-match-mcp": {
+  "package": "@mrfentmen/music-sample-clearance-match-mcp",
+  "version": "1.0.0"
+ },
+ "music-sample-clearance-plan-mcp": {
+  "package": "@mrfentmen/music-sample-clearance-plan-mcp",
+  "version": "1.0.0"
+ },
+ "music-setlist-pacing-check-mcp": {
+  "package": "@mrfentmen/music-setlist-pacing-check-mcp",
+  "version": "1.0.0"
+ },
+ "music-setlist-pacing-cost-mcp": {
+  "package": "@mrfentmen/music-setlist-pacing-cost-mcp",
+  "version": "1.0.0"
+ },
+ "music-setlist-pacing-index-mcp": {
+  "package": "@mrfentmen/music-setlist-pacing-index-mcp",
+  "version": "1.0.0"
+ },
+ "music-setlist-pacing-match-mcp": {
+  "package": "@mrfentmen/music-setlist-pacing-match-mcp",
+  "version": "1.0.0"
+ },
+ "music-setlist-pacing-sim-mcp": {
+  "package": "@mrfentmen/music-setlist-pacing-sim-mcp",
+  "version": "1.0.0"
+ },
+ "music-studio-audit-mcp": {
+  "package": "@mrfentmen/music-studio-audit-mcp",
+  "version": "1.0.0"
+ },
+ "music-studio-checklist-mcp": {
+  "package": "@mrfentmen/music-studio-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "music-vinyl-care-cost-mcp": {
+  "package": "@mrfentmen/music-vinyl-care-cost-mcp",
+  "version": "1.0.0"
+ },
+ "music-vinyl-care-index-mcp": {
+  "package": "@mrfentmen/music-vinyl-care-index-mcp",
+  "version": "1.0.0"
+ },
+ "music-vinyl-care-match-mcp": {
+  "package": "@mrfentmen/music-vinyl-care-match-mcp",
+  "version": "1.0.0"
+ },
+ "music-vinyl-care-plan-mcp": {
+  "package": "@mrfentmen/music-vinyl-care-plan-mcp",
+  "version": "1.0.0"
+ },
+ "music-vinyl-care-sim-mcp": {
+  "package": "@mrfentmen/music-vinyl-care-sim-mcp",
+  "version": "1.0.0"
+ },
+ "musicbrainz-mcp": {
+  "package": "@mrfentmen/musicbrainz-mcp",
+  "version": "1.0.2"
+ },
+ "musicxml-mcp": {
+  "package": "@mrfentmen/musicxml-mcp",
+  "version": "1.0.0"
+ },
+ "mygene-mcp": {
+  "package": "@mrfentmen/mygene-mcp",
+  "version": "1.0.2"
+ },
+ "myghty-mcp": {
+  "package": "@mrfentmen/myghty-mcp",
+  "version": "1.0.0"
+ },
+ "mymemory-mcp": {
+  "package": "@mrfentmen/mymemory-mcp",
+  "version": "1.0.0"
+ },
+ "myvariant-mcp": {
+  "package": "myvariant-mcp",
+  "version": "1.0.2"
+ },
+ "mzidentml-mcp": {
+  "package": "@mrfentmen/mzidentml-mcp",
+  "version": "1.0.0"
+ },
+ "mzxml-mcp": {
+  "package": "@mrfentmen/mzxml-mcp",
+  "version": "1.0.0"
+ },
+ "nager-date-mcp": {
+  "package": "@mrfentmen/nager-date-mcp",
+  "version": "1.0.0"
+ },
+ "nager-mcp": {
+  "package": "nager-mcp",
+  "version": "1.0.5"
+ },
+ "nail-service-audit-mcp": {
+  "package": "@mrfentmen/nail-service-audit-mcp",
+  "version": "1.0.0"
+ },
+ "nail-service-guide-mcp": {
+  "package": "@mrfentmen/nail-service-guide-mcp",
+  "version": "1.0.0"
+ },
+ "nail-shape-picker-mcp": {
+  "package": "@mrfentmen/nail-shape-picker-mcp",
+  "version": "1.0.0"
+ },
+ "nail-trim-safety-mcp": {
+  "package": "@mrfentmen/nail-trim-safety-mcp",
+  "version": "1.0.0"
+ },
+ "namd-mcp": {
+  "package": "@mrfentmen/namd-mcp",
+  "version": "1.0.1"
+ },
+ "name-age-mcp": {
+  "package": "name-age-mcp",
+  "version": "1.0.2"
+ },
+ "name-change-guide-mcp": {
+  "package": "@mrfentmen/name-change-guide-mcp",
+  "version": "1.0.0"
+ },
+ "name-generator-mcp": {
+  "package": "name-generator-mcp",
+  "version": "1.0.2"
+ },
+ "namsor-mcp": {
+  "package": "namsor-mcp",
+  "version": "1.0.0"
+ },
+ "nanoleaf-mcp": {
+  "package": "nanoleaf-mcp",
+  "version": "1.0.1"
+ },
+ "nasa-asteroid-close-check-mcp": {
+  "package": "@mrfentmen/nasa-asteroid-close-check-mcp",
+  "version": "1.0.0"
+ },
+ "nasa-asteroid-close-cost-mcp": {
+  "package": "@mrfentmen/nasa-asteroid-close-cost-mcp",
+  "version": "1.0.0"
+ },
+ "nasa-asteroid-close-plan-mcp": {
+  "package": "@mrfentmen/nasa-asteroid-close-plan-mcp",
+  "version": "1.0.0"
+ },
+ "nasa-asteroid-close-sim-mcp": {
+  "package": "@mrfentmen/nasa-asteroid-close-sim-mcp",
+  "version": "1.0.0"
+ },
+ "nasa-eonet-mcp": {
+  "package": "nasa-eonet-mcp",
+  "version": "1.0.1"
+ },
+ "nasa-epic-mcp": {
+  "package": "nasa-epic-mcp",
+  "version": "1.0.2"
  }
 }
