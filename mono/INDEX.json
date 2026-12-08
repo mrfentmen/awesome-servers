@@ -22198,5 +22198,205 @@
  "trade-in-value-checklist-mcp": {
   "package": "@mrfentmen/trade-in-value-checklist-mcp",
   "version": "1.0.0"
+ },
+ "trade-in-value-compare-mcp": {
+  "package": "@mrfentmen/trade-in-value-compare-mcp",
+  "version": "1.0.0"
+ },
+ "trade-in-value-guide-mcp": {
+  "package": "@mrfentmen/trade-in-value-guide-mcp",
+  "version": "1.0.0"
+ },
+ "trade-in-value-tracker-mcp": {
+  "package": "@mrfentmen/trade-in-value-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "traeger-pellet-guide-mcp": {
+  "package": "@mrfentmen/traeger-pellet-guide-mcp",
+  "version": "1.0.0"
+ },
+ "traffic-stop-safety-tracker-mcp": {
+  "package": "@mrfentmen/traffic-stop-safety-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "traffic-ticket-guide-mcp": {
+  "package": "@mrfentmen/traffic-ticket-guide-mcp",
+  "version": "1.0.0"
+ },
+ "trail-cam-place-guide-mcp": {
+  "package": "@mrfentmen/trail-cam-place-guide-mcp",
+  "version": "1.0.0"
+ },
+ "trail-marker-guide-mcp": {
+  "package": "@mrfentmen/trail-marker-guide-mcp",
+  "version": "1.0.0"
+ },
+ "trail-run-shoe-picker-mcp": {
+  "package": "@mrfentmen/trail-run-shoe-picker-mcp",
+  "version": "1.0.0"
+ },
+ "trail-snack-resupply-mcp": {
+  "package": "@mrfentmen/trail-snack-resupply-mcp",
+  "version": "1.0.0"
+ },
+ "trail-tire-pressure-mcp": {
+  "package": "@mrfentmen/trail-tire-pressure-mcp",
+  "version": "1.0.0"
+ },
+ "trailer-brake-guide-mcp": {
+  "package": "@mrfentmen/trailer-brake-guide-mcp",
+  "version": "1.0.0"
+ },
+ "trailer-wire-guide-mcp": {
+  "package": "@mrfentmen/trailer-wire-guide-mcp",
+  "version": "1.0.0"
+ },
+ "training-track-audit-mcp": {
+  "package": "@mrfentmen/training-track-audit-mcp",
+  "version": "1.0.0"
+ },
+ "training-track-compare-mcp": {
+  "package": "@mrfentmen/training-track-compare-mcp",
+  "version": "1.0.0"
+ },
+ "training-track-guide-mcp": {
+  "package": "@mrfentmen/training-track-guide-mcp",
+  "version": "1.0.0"
+ },
+ "training-track-tracker-mcp": {
+  "package": "@mrfentmen/training-track-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "trakt-mcp": {
+  "package": "trakt-mcp",
+  "version": "1.0.2"
+ },
+ "trampoline-park-guide-mcp": {
+  "package": "@mrfentmen/trampoline-park-guide-mcp",
+  "version": "1.0.0"
+ },
+ "tranco-mcp": {
+  "package": "@mrfentmen/tranco-mcp",
+  "version": "1.0.0"
+ },
+ "trane-ac-picker-mcp": {
+  "package": "@mrfentmen/trane-ac-picker-mcp",
+  "version": "1.0.0"
+ },
+ "transfer-switch-guide-mcp": {
+  "package": "@mrfentmen/transfer-switch-guide-mcp",
+  "version": "1.0.0"
+ },
+ "transit-accessible-station-check-mcp": {
+  "package": "@mrfentmen/transit-accessible-station-check-mcp",
+  "version": "1.0.0"
+ },
+ "transit-accessible-station-match-mcp": {
+  "package": "@mrfentmen/transit-accessible-station-match-mcp",
+  "version": "1.0.0"
+ },
+ "transit-accessible-station-sim-mcp": {
+  "package": "@mrfentmen/transit-accessible-station-sim-mcp",
+  "version": "1.0.0"
+ },
+ "transit-bike-route-check-mcp": {
+  "package": "@mrfentmen/transit-bike-route-check-mcp",
+  "version": "1.0.0"
+ },
+ "transit-bike-route-index-mcp": {
+  "package": "@mrfentmen/transit-bike-route-index-mcp",
+  "version": "1.0.0"
+ },
+ "transit-bike-route-match-mcp": {
+  "package": "@mrfentmen/transit-bike-route-match-mcp",
+  "version": "1.0.0"
+ },
+ "transit-bike-route-plan-mcp": {
+  "package": "@mrfentmen/transit-bike-route-plan-mcp",
+  "version": "1.0.0"
+ },
+ "transit-bus-reliability-cost-mcp": {
+  "package": "@mrfentmen/transit-bus-reliability-cost-mcp",
+  "version": "1.0.0"
+ },
+ "transit-bus-reliability-index-mcp": {
+  "package": "@mrfentmen/transit-bus-reliability-index-mcp",
+  "version": "1.0.0"
+ },
+ "transit-bus-reliability-match-mcp": {
+  "package": "@mrfentmen/transit-bus-reliability-match-mcp",
+  "version": "1.0.0"
+ },
+ "transit-bus-reliability-plan-mcp": {
+  "package": "@mrfentmen/transit-bus-reliability-plan-mcp",
+  "version": "1.0.0"
+ },
+ "transit-micromobility-cost-mcp": {
+  "package": "@mrfentmen/transit-micromobility-cost-mcp",
+  "version": "1.0.0"
+ },
+ "transit-micromobility-match-mcp": {
+  "package": "@mrfentmen/transit-micromobility-match-mcp",
+  "version": "1.0.0"
+ },
+ "transit-micromobility-sim-mcp": {
+  "package": "@mrfentmen/transit-micromobility-sim-mcp",
+  "version": "1.0.0"
+ },
+ "transit-park-and-ride-check-mcp": {
+  "package": "@mrfentmen/transit-park-and-ride-check-mcp",
+  "version": "1.0.0"
+ },
+ "transit-park-and-ride-cost-mcp": {
+  "package": "@mrfentmen/transit-park-and-ride-cost-mcp",
+  "version": "1.0.0"
+ },
+ "transit-park-and-ride-match-mcp": {
+  "package": "@mrfentmen/transit-park-and-ride-match-mcp",
+  "version": "1.0.0"
+ },
+ "transit-park-and-ride-plan-mcp": {
+  "package": "@mrfentmen/transit-park-and-ride-plan-mcp",
+  "version": "1.0.0"
+ },
+ "transit-park-and-ride-sim-mcp": {
+  "package": "@mrfentmen/transit-park-and-ride-sim-mcp",
+  "version": "1.0.0"
+ },
+ "transit-pass-audit-mcp": {
+  "package": "@mrfentmen/transit-pass-audit-mcp",
+  "version": "1.0.0"
+ },
+ "transit-pass-checklist-mcp": {
+  "package": "@mrfentmen/transit-pass-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "translation-mcp": {
+  "package": "translation-mcp",
+  "version": "1.0.2"
+ },
+ "trap-line-guide-mcp": {
+  "package": "@mrfentmen/trap-line-guide-mcp",
+  "version": "1.0.0"
+ },
+ "trash-recycle-checklist-mcp": {
+  "package": "@mrfentmen/trash-recycle-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "trash-recycle-compare-mcp": {
+  "package": "@mrfentmen/trash-recycle-compare-mcp",
+  "version": "1.0.0"
+ },
+ "trash-recycle-tracker-mcp": {
+  "package": "@mrfentmen/trash-recycle-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "trash-recycling-checklist-mcp": {
+  "package": "@mrfentmen/trash-recycling-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "trash-recycling-guide-mcp": {
+  "package": "@mrfentmen/trash-recycling-guide-mcp",
+  "version": "1.0.0"
  }
 }
