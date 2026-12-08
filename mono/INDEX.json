@@ -14998,5 +14998,205 @@
  "openbeautyfacts-mcp": {
   "package": "@mrfentmen/openbeautyfacts-mcp",
   "version": "1.0.2"
+ },
+ "openbrewery-mcp": {
+  "package": "openbrewery-mcp",
+  "version": "1.0.2"
+ },
+ "openbrewerydb-mcp": {
+  "package": "openbrewerydb-mcp",
+  "version": "1.0.1"
+ },
+ "openchargemap-mcp": {
+  "package": "openchargemap-mcp",
+  "version": "1.0.5"
+ },
+ "opencitations-mcp": {
+  "package": "@mrfentmen/opencitations-mcp",
+  "version": "1.0.0"
+ },
+ "opencl-mcp": {
+  "package": "@mrfentmen/opencl-mcp",
+  "version": "1.0.0"
+ },
+ "opendota-api-mcp": {
+  "package": "@mrfentmen/opendota-api-mcp",
+  "version": "1.0.0"
+ },
+ "opendota-mcp": {
+  "package": "@mrfentmen/opendota-mcp",
+  "version": "1.0.0"
+ },
+ "openedge-abl-mcp": {
+  "package": "@mrfentmen/openedge-abl-mcp",
+  "version": "1.0.1"
+ },
+ "openf1-mcp": {
+  "package": "@mrfentmen/openf1-mcp",
+  "version": "1.0.0"
+ },
+ "openfda-api-mcp": {
+  "package": "@mrfentmen/openfda-api-mcp",
+  "version": "1.0.1"
+ },
+ "openfda-mcp": {
+  "package": "@mrfentmen/openfda-mcp",
+  "version": "1.0.0"
+ },
+ "openfoodfacts-mcp": {
+  "package": "@mrfentmen/openfoodfacts-mcp",
+  "version": "1.0.0"
+ },
+ "openioc-mcp": {
+  "package": "@mrfentmen/openioc-mcp",
+  "version": "1.0.0"
+ },
+ "openlibrary-mcp": {
+  "package": "@mrfentmen/openlibrary-mcp",
+  "version": "1.0.5"
+ },
+ "openligadb-mcp": {
+  "package": "@mrfentmen/openligadb-mcp",
+  "version": "1.0.2"
+ },
+ "openligadb-soccer-mcp": {
+  "package": "openligadb-soccer-mcp",
+  "version": "1.0.2"
+ },
+ "openmoji-mcp": {
+  "package": "openmoji-mcp",
+  "version": "1.0.6"
+ },
+ "openocd-config-mcp": {
+  "package": "@mrfentmen/openocd-config-mcp",
+  "version": "1.0.0"
+ },
+ "openpanel-mcp": {
+  "package": "openpanel-mcp",
+  "version": "1.1.2"
+ },
+ "openplaques-mcp": {
+  "package": "openplaques-mcp",
+  "version": "1.0.2"
+ },
+ "openqasm-mcp": {
+  "package": "@mrfentmen/openqasm-mcp",
+  "version": "1.0.0"
+ },
+ "openrc-runscript-mcp": {
+  "package": "@mrfentmen/openrc-runscript-mcp",
+  "version": "1.0.0"
+ },
+ "openrouter-mcp": {
+  "package": "@mrfentmen/openrouter-mcp",
+  "version": "1.1.6"
+ },
+ "openrouteservice-mcp": {
+  "package": "openrouteservice-mcp",
+  "version": "1.1.3"
+ },
+ "openscad-mcp": {
+  "package": "@mrfentmen/openscad-mcp",
+  "version": "1.0.0"
+ },
+ "openscap-mcp": {
+  "package": "@mrfentmen/openscap-mcp",
+  "version": "1.0.0"
+ },
+ "opensearch-mcp": {
+  "package": "@mrfentmen/opensearch-mcp",
+  "version": "1.0.3"
+ },
+ "opensecrets-mcp": {
+  "package": "opensecrets-mcp",
+  "version": "1.0.3"
+ },
+ "opensky-mcp": {
+  "package": "@mrfentmen/opensky-mcp",
+  "version": "1.0.1"
+ },
+ "openstep-property-list-mcp": {
+  "package": "@mrfentmen/openstep-property-list-mcp",
+  "version": "1.0.0"
+ },
+ "opentargets-mcp": {
+  "package": "opentargets-mcp",
+  "version": "1.0.3"
+ },
+ "opentdb-mcp": {
+  "package": "opentdb-mcp",
+  "version": "1.0.5"
+ },
+ "opentype-feature-file-mcp": {
+  "package": "@mrfentmen/opentype-feature-file-mcp",
+  "version": "1.0.0"
+ },
+ "openvas-mcp": {
+  "package": "@mrfentmen/openvas-mcp",
+  "version": "1.0.0"
+ },
+ "openverse-mcp": {
+  "package": "@mrfentmen/openverse-mcp",
+  "version": "1.0.0"
+ },
+ "openwhyd-mcp": {
+  "package": "openwhyd-mcp",
+  "version": "1.0.2"
+ },
+ "opnsense-mcp": {
+  "package": "opnsense-mcp",
+  "version": "1.0.5"
+ },
+ "opsgenie-mcp": {
+  "package": "@mrfentmen/opsgenie-mcp",
+  "version": "1.0.5"
+ },
+ "oracle-reports-mcp": {
+  "package": "@mrfentmen/oracle-reports-mcp",
+  "version": "1.0.1"
+ },
+ "orca-mcp": {
+  "package": "@mrfentmen/orca-mcp",
+  "version": "1.0.1"
+ },
+ "orchards-apple-picking-day-compare-mcp": {
+  "package": "@mrfentmen/orchards-apple-picking-day-compare-mcp",
+  "version": "1.0.0"
+ },
+ "orchards-apple-picking-day-index-mcp": {
+  "package": "@mrfentmen/orchards-apple-picking-day-index-mcp",
+  "version": "1.0.0"
+ },
+ "orchards-berry-season-alert-compare-mcp": {
+  "package": "@mrfentmen/orchards-berry-season-alert-compare-mcp",
+  "version": "1.0.0"
+ },
+ "orchards-berry-season-alert-cost-mcp": {
+  "package": "@mrfentmen/orchards-berry-season-alert-cost-mcp",
+  "version": "1.0.0"
+ },
+ "orchards-berry-season-alert-index-mcp": {
+  "package": "@mrfentmen/orchards-berry-season-alert-index-mcp",
+  "version": "1.0.0"
+ },
+ "orchards-blossom-festival-trip-check-mcp": {
+  "package": "@mrfentmen/orchards-blossom-festival-trip-check-mcp",
+  "version": "1.0.0"
+ },
+ "orchards-blossom-festival-trip-sim-mcp": {
+  "package": "@mrfentmen/orchards-blossom-festival-trip-sim-mcp",
+  "version": "1.0.0"
+ },
+ "orchards-blossom-festival-trip-track-mcp": {
+  "package": "@mrfentmen/orchards-blossom-festival-trip-track-mcp",
+  "version": "1.0.0"
+ },
+ "orchards-cider-mill-visit-compare-mcp": {
+  "package": "@mrfentmen/orchards-cider-mill-visit-compare-mcp",
+  "version": "1.0.0"
+ },
+ "orchards-cider-mill-visit-sim-mcp": {
+  "package": "@mrfentmen/orchards-cider-mill-visit-sim-mcp",
+  "version": "1.0.0"
  }
 }
