@@ -7798,5 +7798,205 @@
  "flux-mcp": {
   "package": "@mrfentmen/flux-mcp",
   "version": "1.0.0"
+ },
+ "fly-tie-starter-mcp": {
+  "package": "@mrfentmen/fly-tie-starter-mcp",
+  "version": "1.0.0"
+ },
+ "fmp-mcp": {
+  "package": "fmp-mcp",
+  "version": "1.1.2"
+ },
+ "foam-roll-routine-mcp": {
+  "package": "@mrfentmen/foam-roll-routine-mcp",
+  "version": "1.0.0"
+ },
+ "focaccia-dimple-timing-mcp": {
+  "package": "@mrfentmen/focaccia-dimple-timing-mcp",
+  "version": "1.0.0"
+ },
+ "folk-mcp": {
+  "package": "folk-mcp",
+  "version": "1.0.6"
+ },
+ "fondant-cover-calc-mcp": {
+  "package": "@mrfentmen/fondant-cover-calc-mcp",
+  "version": "1.0.0"
+ },
+ "fontsource-mcp": {
+  "package": "fontsource-mcp",
+  "version": "1.0.2"
+ },
+ "food-bank-checklist-mcp": {
+  "package": "@mrfentmen/food-bank-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "food-bank-drive-mcp": {
+  "package": "@mrfentmen/food-bank-drive-mcp",
+  "version": "1.0.0"
+ },
+ "food-bank-planner-mcp": {
+  "package": "@mrfentmen/food-bank-planner-mcp",
+  "version": "1.0.0"
+ },
+ "food-cross-contamination-check-mcp": {
+  "package": "@mrfentmen/food-cross-contamination-check-mcp",
+  "version": "1.0.0"
+ },
+ "food-cross-contamination-cost-mcp": {
+  "package": "@mrfentmen/food-cross-contamination-cost-mcp",
+  "version": "1.0.0"
+ },
+ "food-cross-contamination-index-mcp": {
+  "package": "@mrfentmen/food-cross-contamination-index-mcp",
+  "version": "1.0.0"
+ },
+ "food-cross-contamination-match-mcp": {
+  "package": "@mrfentmen/food-cross-contamination-match-mcp",
+  "version": "1.0.0"
+ },
+ "food-grocery-budget-check-mcp": {
+  "package": "@mrfentmen/food-grocery-budget-check-mcp",
+  "version": "1.0.0"
+ },
+ "food-grocery-budget-index-mcp": {
+  "package": "@mrfentmen/food-grocery-budget-index-mcp",
+  "version": "1.0.0"
+ },
+ "food-handler-card-guide-mcp": {
+  "package": "@mrfentmen/food-handler-card-guide-mcp",
+  "version": "1.0.0"
+ },
+ "food-pantry-checklist-mcp": {
+  "package": "@mrfentmen/food-pantry-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "food-pantry-expiry-cost-mcp": {
+  "package": "@mrfentmen/food-pantry-expiry-cost-mcp",
+  "version": "1.0.0"
+ },
+ "food-pantry-expiry-index-mcp": {
+  "package": "@mrfentmen/food-pantry-expiry-index-mcp",
+  "version": "1.0.0"
+ },
+ "food-pantry-expiry-plan-mcp": {
+  "package": "@mrfentmen/food-pantry-expiry-plan-mcp",
+  "version": "1.0.0"
+ },
+ "food-pantry-tracker-mcp": {
+  "package": "@mrfentmen/food-pantry-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "food-recipe-scaling-cost-mcp": {
+  "package": "@mrfentmen/food-recipe-scaling-cost-mcp",
+  "version": "1.0.0"
+ },
+ "food-recipe-scaling-index-mcp": {
+  "package": "@mrfentmen/food-recipe-scaling-index-mcp",
+  "version": "1.0.0"
+ },
+ "food-recipe-scaling-plan-mcp": {
+  "package": "@mrfentmen/food-recipe-scaling-plan-mcp",
+  "version": "1.0.0"
+ },
+ "food-recipe-scaling-sim-mcp": {
+  "package": "@mrfentmen/food-recipe-scaling-sim-mcp",
+  "version": "1.0.0"
+ },
+ "food-restaurant-wait-cost-mcp": {
+  "package": "@mrfentmen/food-restaurant-wait-cost-mcp",
+  "version": "1.0.0"
+ },
+ "food-restaurant-wait-index-mcp": {
+  "package": "@mrfentmen/food-restaurant-wait-index-mcp",
+  "version": "1.0.0"
+ },
+ "food-restaurant-wait-plan-mcp": {
+  "package": "@mrfentmen/food-restaurant-wait-plan-mcp",
+  "version": "1.0.0"
+ },
+ "food-truck-audit-mcp": {
+  "package": "@mrfentmen/food-truck-audit-mcp",
+  "version": "1.0.0"
+ },
+ "food-truck-checklist-mcp": {
+  "package": "@mrfentmen/food-truck-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "food-truck-compare-mcp": {
+  "package": "@mrfentmen/food-truck-compare-mcp",
+  "version": "1.0.0"
+ },
+ "food-truck-finder-mcp": {
+  "package": "@mrfentmen/food-truck-finder-mcp",
+  "version": "1.0.0"
+ },
+ "food-truck-guide-mcp": {
+  "package": "@mrfentmen/food-truck-guide-mcp",
+  "version": "1.0.0"
+ },
+ "food-truck-tracker-mcp": {
+  "package": "@mrfentmen/food-truck-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "food-waste-checklist-mcp": {
+  "package": "@mrfentmen/food-waste-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "food-waste-compare-mcp": {
+  "package": "@mrfentmen/food-waste-compare-mcp",
+  "version": "1.0.0"
+ },
+ "food-waste-tracker-mcp": {
+  "package": "@mrfentmen/food-waste-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "foot-callus-file-guide-mcp": {
+  "package": "@mrfentmen/foot-callus-file-guide-mcp",
+  "version": "1.0.0"
+ },
+ "footballdata-mcp": {
+  "package": "@mrfentmen/footballdata-mcp",
+  "version": "1.0.1"
+ },
+ "ford-service-scheduler-mcp": {
+  "package": "@mrfentmen/ford-service-scheduler-mcp",
+  "version": "1.0.0"
+ },
+ "formbricks-mcp": {
+  "package": "formbricks-mcp",
+  "version": "1.0.1"
+ },
+ "formula-mix-ratio-mcp": {
+  "package": "@mrfentmen/formula-mix-ratio-mcp",
+  "version": "1.0.0"
+ },
+ "forth-mcp": {
+  "package": "@mrfentmen/forth-mcp",
+  "version": "1.0.0"
+ },
+ "fortnite-api-mcp": {
+  "package": "@mrfentmen/fortnite-api-mcp",
+  "version": "1.0.0"
+ },
+ "fortnite-mcp": {
+  "package": "@mrfentmen/fortnite-mcp",
+  "version": "1.0.3"
+ },
+ "fortran-free-form-mcp": {
+  "package": "@mrfentmen/fortran-free-form-mcp",
+  "version": "1.0.0"
+ },
+ "fossil-hunt-guide-mcp": {
+  "package": "@mrfentmen/fossil-hunt-guide-mcp",
+  "version": "1.0.0"
+ },
+ "fourchan-mcp": {
+  "package": "fourchan-mcp",
+  "version": "1.0.2"
+ },
+ "fox-mcp": {
+  "package": "fox-mcp",
+  "version": "1.0.2"
  }
 }
