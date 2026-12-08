@@ -7998,5 +7998,205 @@
  "fox-mcp": {
   "package": "fox-mcp",
   "version": "1.0.2"
+ },
+ "fpml-mcp": {
+  "package": "@mrfentmen/fpml-mcp",
+  "version": "1.0.0"
+ },
+ "fpp-mcp": {
+  "package": "@mrfentmen/fpp-mcp",
+  "version": "1.0.0"
+ },
+ "frankfurter-mcp": {
+  "package": "@mrfentmen/frankfurter-mcp",
+  "version": "1.0.1"
+ },
+ "fred-mcp": {
+  "package": "fred-mcp",
+  "version": "1.1.0"
+ },
+ "freebasic-mcp": {
+  "package": "@mrfentmen/freebasic-mcp",
+  "version": "1.0.0"
+ },
+ "freegeoip-mcp": {
+  "package": "freegeoip-mcp",
+  "version": "1.0.2"
+ },
+ "freeipapi-mcp": {
+  "package": "freeipapi-mcp",
+  "version": "1.0.2"
+ },
+ "freelance-rate-calc-mcp": {
+  "package": "@mrfentmen/freelance-rate-calc-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-client-intake-form-cost-mcp": {
+  "package": "@mrfentmen/freelancing-client-intake-form-cost-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-client-intake-form-index-mcp": {
+  "package": "@mrfentmen/freelancing-client-intake-form-index-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-client-intake-form-match-mcp": {
+  "package": "@mrfentmen/freelancing-client-intake-form-match-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-client-intake-form-plan-mcp": {
+  "package": "@mrfentmen/freelancing-client-intake-form-plan-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-invoice-terms-net-check-mcp": {
+  "package": "@mrfentmen/freelancing-invoice-terms-net-check-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-invoice-terms-net-compare-mcp": {
+  "package": "@mrfentmen/freelancing-invoice-terms-net-compare-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-invoice-terms-net-cost-mcp": {
+  "package": "@mrfentmen/freelancing-invoice-terms-net-cost-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-invoice-terms-net-index-mcp": {
+  "package": "@mrfentmen/freelancing-invoice-terms-net-index-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-invoice-terms-net-match-mcp": {
+  "package": "@mrfentmen/freelancing-invoice-terms-net-match-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-invoice-terms-net-plan-mcp": {
+  "package": "@mrfentmen/freelancing-invoice-terms-net-plan-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-invoice-terms-net-sim-mcp": {
+  "package": "@mrfentmen/freelancing-invoice-terms-net-sim-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-invoice-terms-net-track-mcp": {
+  "package": "@mrfentmen/freelancing-invoice-terms-net-track-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-rate-setting-math-check-mcp": {
+  "package": "@mrfentmen/freelancing-rate-setting-math-check-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-rate-setting-math-compare-mcp": {
+  "package": "@mrfentmen/freelancing-rate-setting-math-compare-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-rate-setting-math-cost-mcp": {
+  "package": "@mrfentmen/freelancing-rate-setting-math-cost-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-rate-setting-math-index-mcp": {
+  "package": "@mrfentmen/freelancing-rate-setting-math-index-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-rate-setting-math-match-mcp": {
+  "package": "@mrfentmen/freelancing-rate-setting-math-match-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-rate-setting-math-plan-mcp": {
+  "package": "@mrfentmen/freelancing-rate-setting-math-plan-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-rate-setting-math-sim-mcp": {
+  "package": "@mrfentmen/freelancing-rate-setting-math-sim-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-rate-setting-math-track-mcp": {
+  "package": "@mrfentmen/freelancing-rate-setting-math-track-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-scope-creep-flag-index-mcp": {
+  "package": "@mrfentmen/freelancing-scope-creep-flag-index-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-scope-creep-flag-match-mcp": {
+  "package": "@mrfentmen/freelancing-scope-creep-flag-match-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-scope-creep-flag-plan-mcp": {
+  "package": "@mrfentmen/freelancing-scope-creep-flag-plan-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-scope-creep-flag-track-mcp": {
+  "package": "@mrfentmen/freelancing-scope-creep-flag-track-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-tax-quarterly-set-check-mcp": {
+  "package": "@mrfentmen/freelancing-tax-quarterly-set-check-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-tax-quarterly-set-compare-mcp": {
+  "package": "@mrfentmen/freelancing-tax-quarterly-set-compare-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-tax-quarterly-set-index-mcp": {
+  "package": "@mrfentmen/freelancing-tax-quarterly-set-index-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-tax-quarterly-set-match-mcp": {
+  "package": "@mrfentmen/freelancing-tax-quarterly-set-match-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-tax-quarterly-set-plan-mcp": {
+  "package": "@mrfentmen/freelancing-tax-quarterly-set-plan-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-tax-quarterly-set-sim-mcp": {
+  "package": "@mrfentmen/freelancing-tax-quarterly-set-sim-mcp",
+  "version": "1.0.0"
+ },
+ "freelancing-tax-quarterly-set-track-mcp": {
+  "package": "@mrfentmen/freelancing-tax-quarterly-set-track-mcp",
+  "version": "1.0.0"
+ },
+ "freemarker-mcp": {
+  "package": "@mrfentmen/freemarker-mcp",
+  "version": "1.0.0"
+ },
+ "freetogame-mcp": {
+  "package": "freetogame-mcp",
+  "version": "1.0.2"
+ },
+ "freeze-dryer-guide-mcp": {
+  "package": "@mrfentmen/freeze-dryer-guide-mcp",
+  "version": "1.0.0"
+ },
+ "freezer-inventory-guide-mcp": {
+  "package": "@mrfentmen/freezer-inventory-guide-mcp",
+  "version": "1.0.0"
+ },
+ "freezer-meal-plan-mcp": {
+  "package": "@mrfentmen/freezer-meal-plan-mcp",
+  "version": "1.0.0"
+ },
+ "frege-mcp": {
+  "package": "@mrfentmen/frege-mcp",
+  "version": "1.0.0"
+ },
+ "freight-load-audit-mcp": {
+  "package": "@mrfentmen/freight-load-audit-mcp",
+  "version": "1.0.0"
+ },
+ "freight-load-checklist-mcp": {
+  "package": "@mrfentmen/freight-load-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "freight-load-compare-mcp": {
+  "package": "@mrfentmen/freight-load-compare-mcp",
+  "version": "1.0.0"
+ },
+ "freight-load-guide-mcp": {
+  "package": "@mrfentmen/freight-load-guide-mcp",
+  "version": "1.0.0"
+ },
+ "french-drain-guide-mcp": {
+  "package": "@mrfentmen/french-drain-guide-mcp",
+  "version": "1.0.0"
  }
 }
