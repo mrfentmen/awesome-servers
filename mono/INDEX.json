@@ -3798,5 +3798,205 @@
  "chronam-mcp": {
   "package": "@mrfentmen/chronam-mcp",
   "version": "1.0.1"
+ },
+ "chuck-mcp": {
+  "package": "@mrfentmen/chuck-mcp",
+  "version": "1.0.0"
+ },
+ "chuck-norris-mcp": {
+  "package": "@mrfentmen/chuck-norris-mcp",
+  "version": "1.0.5"
+ },
+ "chucknorris-mcp": {
+  "package": "@mrfentmen/chucknorris-mcp",
+  "version": "1.0.0"
+ },
+ "ciabatta-fold-schedule-mcp": {
+  "package": "@mrfentmen/ciabatta-fold-schedule-mcp",
+  "version": "1.0.0"
+ },
+ "cif-mcp": {
+  "package": "@mrfentmen/cif-mcp",
+  "version": "1.0.1"
+ },
+ "cigna-provider-finder-mcp": {
+  "package": "@mrfentmen/cigna-provider-finder-mcp",
+  "version": "1.0.0"
+ },
+ "cinco-de-mayo-guide-mcp": {
+  "package": "@mrfentmen/cinco-de-mayo-guide-mcp",
+  "version": "1.0.0"
+ },
+ "cinnamon-roll-proof-mcp": {
+  "package": "@mrfentmen/cinnamon-roll-proof-mcp",
+  "version": "1.0.0"
+ },
+ "circom-mcp": {
+  "package": "@mrfentmen/circom-mcp",
+  "version": "1.0.0"
+ },
+ "circuit-breaker-label-mcp": {
+  "package": "@mrfentmen/circuit-breaker-label-mcp",
+  "version": "1.0.0"
+ },
+ "circuit-inventory-tracker-mcp": {
+  "package": "@mrfentmen/circuit-inventory-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "cirru-mcp": {
+  "package": "@mrfentmen/cirru-mcp",
+  "version": "1.0.0"
+ },
+ "cisa-kev-mcp": {
+  "package": "cisa-kev-mcp",
+  "version": "1.1.0"
+ },
+ "citation-list-guide-mcp": {
+  "package": "@mrfentmen/citation-list-guide-mcp",
+  "version": "1.0.0"
+ },
+ "citi-bike-mcp": {
+  "package": "citi-bike-mcp",
+  "version": "1.0.5"
+ },
+ "citizenship-test-audit-mcp": {
+  "package": "@mrfentmen/citizenship-test-audit-mcp",
+  "version": "1.0.0"
+ },
+ "citizenship-test-compare-mcp": {
+  "package": "@mrfentmen/citizenship-test-compare-mcp",
+  "version": "1.0.0"
+ },
+ "citizenship-test-guide-mcp": {
+  "package": "@mrfentmen/citizenship-test-guide-mcp",
+  "version": "1.0.0"
+ },
+ "citizenship-test-tracker-mcp": {
+  "package": "@mrfentmen/citizenship-test-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "citybikes-mcp": {
+  "package": "citybikes-mcp",
+  "version": "1.0.5"
+ },
+ "civitai-mcp": {
+  "package": "civitai-mcp",
+  "version": "1.0.6"
+ },
+ "claim-intake-audit-mcp": {
+  "package": "@mrfentmen/claim-intake-audit-mcp",
+  "version": "1.0.0"
+ },
+ "claim-intake-checklist-mcp": {
+  "package": "@mrfentmen/claim-intake-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "claim-intake-compare-mcp": {
+  "package": "@mrfentmen/claim-intake-compare-mcp",
+  "version": "1.0.0"
+ },
+ "claim-intake-guide-mcp": {
+  "package": "@mrfentmen/claim-intake-guide-mcp",
+  "version": "1.0.0"
+ },
+ "claim-intake-tracker-mcp": {
+  "package": "@mrfentmen/claim-intake-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "clam-dig-guide-mcp": {
+  "package": "@mrfentmen/clam-dig-guide-mcp",
+  "version": "1.0.0"
+ },
+ "clarion-mcp": {
+  "package": "@mrfentmen/clarion-mcp",
+  "version": "1.0.0"
+ },
+ "clarity-mcp": {
+  "package": "@mrfentmen/clarity-mcp",
+  "version": "1.0.0"
+ },
+ "classic-asp-mcp": {
+  "package": "@mrfentmen/classic-asp-mcp",
+  "version": "1.0.0"
+ },
+ "clay-bar-guide-mcp": {
+  "package": "@mrfentmen/clay-bar-guide-mcp",
+  "version": "1.0.0"
+ },
+ "clean-mcp": {
+  "package": "@mrfentmen/clean-mcp",
+  "version": "1.0.0"
+ },
+ "clerk-mcp": {
+  "package": "clerk-mcp",
+  "version": "1.0.7"
+ },
+ "cleveland-art-mcp": {
+  "package": "@mrfentmen/cleveland-art-mcp",
+  "version": "1.0.1"
+ },
+ "clevelandart-mcp": {
+  "package": "clevelandart-mcp",
+  "version": "1.0.5"
+ },
+ "clever-cloud-mcp": {
+  "package": "clever-cloud-mcp",
+  "version": "1.0.0"
+ },
+ "click-mcp": {
+  "package": "@mrfentmen/click-mcp",
+  "version": "1.0.0"
+ },
+ "client-card-audit-mcp": {
+  "package": "@mrfentmen/client-card-audit-mcp",
+  "version": "1.0.0"
+ },
+ "client-card-checklist-mcp": {
+  "package": "@mrfentmen/client-card-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "client-card-guide-mcp": {
+  "package": "@mrfentmen/client-card-guide-mcp",
+  "version": "1.0.0"
+ },
+ "client-card-tracker-mcp": {
+  "package": "@mrfentmen/client-card-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "climb-belay-guide-mcp": {
+  "package": "@mrfentmen/climb-belay-guide-mcp",
+  "version": "1.0.0"
+ },
+ "climbing-gym-compare-mcp": {
+  "package": "@mrfentmen/climbing-gym-compare-mcp",
+  "version": "1.0.0"
+ },
+ "climbing-gym-guide-mcp": {
+  "package": "@mrfentmen/climbing-gym-guide-mcp",
+  "version": "1.0.0"
+ },
+ "clinical-codes-mcp": {
+  "package": "@mrfentmen/clinical-codes-mcp",
+  "version": "1.0.0"
+ },
+ "clinical-trials-mcp": {
+  "package": "@mrfentmen/clinical-trials-mcp",
+  "version": "1.0.1"
+ },
+ "clinicaltrials-mcp": {
+  "package": "@mrfentmen/clinicaltrials-mcp",
+  "version": "1.1.0"
+ },
+ "clinvar-mcp": {
+  "package": "@mrfentmen/clinvar-mcp",
+  "version": "1.0.1"
+ },
+ "clip-caption-checklist-mcp": {
+  "package": "@mrfentmen/clip-caption-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "clip-timestamp-log-mcp": {
+  "package": "@mrfentmen/clip-timestamp-log-mcp",
+  "version": "1.0.0"
  }
 }
