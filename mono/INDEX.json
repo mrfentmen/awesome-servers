@@ -11998,5 +11998,205 @@
  "libraries-holds-list-queue-cost-mcp": {
   "package": "@mrfentmen/libraries-holds-list-queue-cost-mcp",
   "version": "1.0.0"
+ },
+ "libraries-holds-list-queue-index-mcp": {
+  "package": "@mrfentmen/libraries-holds-list-queue-index-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-holds-list-queue-match-mcp": {
+  "package": "@mrfentmen/libraries-holds-list-queue-match-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-holds-list-queue-sim-mcp": {
+  "package": "@mrfentmen/libraries-holds-list-queue-sim-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-holds-list-queue-track-mcp": {
+  "package": "@mrfentmen/libraries-holds-list-queue-track-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-storytime-weekly-check-mcp": {
+  "package": "@mrfentmen/libraries-storytime-weekly-check-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-storytime-weekly-compare-mcp": {
+  "package": "@mrfentmen/libraries-storytime-weekly-compare-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-storytime-weekly-index-mcp": {
+  "package": "@mrfentmen/libraries-storytime-weekly-index-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-storytime-weekly-match-mcp": {
+  "package": "@mrfentmen/libraries-storytime-weekly-match-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-storytime-weekly-sim-mcp": {
+  "package": "@mrfentmen/libraries-storytime-weekly-sim-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-storytime-weekly-track-mcp": {
+  "package": "@mrfentmen/libraries-storytime-weekly-track-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-summer-reading-log-cost-mcp": {
+  "package": "@mrfentmen/libraries-summer-reading-log-cost-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-summer-reading-log-match-mcp": {
+  "package": "@mrfentmen/libraries-summer-reading-log-match-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-summer-reading-log-plan-mcp": {
+  "package": "@mrfentmen/libraries-summer-reading-log-plan-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-summer-reading-log-sim-mcp": {
+  "package": "@mrfentmen/libraries-summer-reading-log-sim-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-summer-reading-log-track-mcp": {
+  "package": "@mrfentmen/libraries-summer-reading-log-track-mcp",
+  "version": "1.0.0"
+ },
+ "library-card-guide-mcp": {
+  "package": "@mrfentmen/library-card-guide-mcp",
+  "version": "1.0.0"
+ },
+ "library-of-congress-mcp": {
+  "package": "@mrfentmen/library-of-congress-mcp",
+  "version": "1.0.2"
+ },
+ "librivox-mcp": {
+  "package": "librivox-mcp",
+  "version": "1.0.6"
+ },
+ "license-boundary-mcp": {
+  "package": "license-boundary-mcp",
+  "version": "1.0.2"
+ },
+ "license-plate-light-mcp": {
+  "package": "@mrfentmen/license-plate-light-mcp",
+  "version": "1.0.0"
+ },
+ "lichess-mcp": {
+  "package": "@mrfentmen/lichess-mcp",
+  "version": "1.0.3"
+ },
+ "lichess-stats-mcp": {
+  "package": "@mrfentmen/lichess-stats-mcp",
+  "version": "1.0.1"
+ },
+ "lifting-belt-fit-mcp": {
+  "package": "@mrfentmen/lifting-belt-fit-mcp",
+  "version": "1.0.0"
+ },
+ "lifx-mcp": {
+  "package": "lifx-mcp",
+  "version": "1.0.3"
+ },
+ "light-dimmer-install-mcp": {
+  "package": "@mrfentmen/light-dimmer-install-mcp",
+  "version": "1.0.0"
+ },
+ "light-lumen-picker-mcp": {
+  "package": "@mrfentmen/light-lumen-picker-mcp",
+  "version": "1.0.0"
+ },
+ "ligo-mcp": {
+  "package": "ligo-mcp",
+  "version": "1.0.3"
+ },
+ "ligolang-mcp": {
+  "package": "@mrfentmen/ligolang-mcp",
+  "version": "1.0.0"
+ },
+ "lilac-prune-guide-mcp": {
+  "package": "@mrfentmen/lilac-prune-guide-mcp",
+  "version": "1.0.0"
+ },
+ "lilypond-mcp": {
+  "package": "@mrfentmen/lilypond-mcp",
+  "version": "1.0.0"
+ },
+ "limbo-mcp": {
+  "package": "@mrfentmen/limbo-mcp",
+  "version": "1.0.0"
+ },
+ "limousine-rental-guide-mcp": {
+  "package": "@mrfentmen/limousine-rental-guide-mcp",
+  "version": "1.0.0"
+ },
+ "linear-mcp": {
+  "package": "@mrfentmen/linear-mcp",
+  "version": "1.1.6"
+ },
+ "linear-programming-mcp": {
+  "package": "@mrfentmen/linear-programming-mcp",
+  "version": "1.0.0"
+ },
+ "lineup-card-audit-mcp": {
+  "package": "@mrfentmen/lineup-card-audit-mcp",
+  "version": "1.0.0"
+ },
+ "lineup-card-tracker-mcp": {
+  "package": "@mrfentmen/lineup-card-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "lingonberry-pick-guide-mcp": {
+  "package": "@mrfentmen/lingonberry-pick-guide-mcp",
+  "version": "1.0.0"
+ },
+ "link-shortener-mcp": {
+  "package": "link-shortener-mcp",
+  "version": "1.0.2"
+ },
+ "linker-script-mcp": {
+  "package": "@mrfentmen/linker-script-mcp",
+  "version": "1.0.0"
+ },
+ "links-mcp": {
+  "package": "@mrfentmen/links-mcp",
+  "version": "1.0.0"
+ },
+ "linux-kernel-module-mcp": {
+  "package": "@mrfentmen/linux-kernel-module-mcp",
+  "version": "1.0.0"
+ },
+ "lip-balm-recipe-mcp": {
+  "package": "@mrfentmen/lip-balm-recipe-mcp",
+  "version": "1.0.0"
+ },
+ "liquidsoap-mcp": {
+  "package": "@mrfentmen/liquidsoap-mcp",
+  "version": "1.0.0"
+ },
+ "liquipedia-mcp": {
+  "package": "liquipedia-mcp",
+  "version": "1.0.2"
+ },
+ "liquor-shelf-guide-mcp": {
+  "package": "@mrfentmen/liquor-shelf-guide-mcp",
+  "version": "1.0.0"
+ },
+ "listenbrainz-mcp": {
+  "package": "listenbrainz-mcp",
+  "version": "1.0.2"
+ },
+ "listennotes-mcp": {
+  "package": "listennotes-mcp",
+  "version": "1.1.6"
+ },
+ "literal-mcp": {
+  "package": "literal-mcp",
+  "version": "1.0.1"
+ },
+ "literate-agda-mcp": {
+  "package": "@mrfentmen/literate-agda-mcp",
+  "version": "1.0.0"
+ },
+ "literate-coffeescript-mcp": {
+  "package": "@mrfentmen/literate-coffeescript-mcp",
+  "version": "1.0.0"
  }
 }
