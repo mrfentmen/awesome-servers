@@ -17198,5 +17198,205 @@
  "premake-mcp": {
   "package": "@mrfentmen/premake-mcp",
   "version": "1.0.1"
+ },
+ "preschool-finder-mcp": {
+  "package": "@mrfentmen/preschool-finder-mcp",
+  "version": "1.0.0"
+ },
+ "presidents-day-guide-mcp": {
+  "package": "@mrfentmen/presidents-day-guide-mcp",
+  "version": "1.0.0"
+ },
+ "press-release-checklist-mcp": {
+  "package": "@mrfentmen/press-release-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "press-release-guide-mcp": {
+  "package": "@mrfentmen/press-release-guide-mcp",
+  "version": "1.0.0"
+ },
+ "press-release-tracker-mcp": {
+  "package": "@mrfentmen/press-release-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "pressure-canner-guide-mcp": {
+  "package": "@mrfentmen/pressure-canner-guide-mcp",
+  "version": "1.0.0"
+ },
+ "pressure-cooker-timing-guide-mcp": {
+  "package": "@mrfentmen/pressure-cooker-timing-guide-mcp",
+  "version": "1.0.0"
+ },
+ "pretzel-lye-safety-mcp": {
+  "package": "@mrfentmen/pretzel-lye-safety-mcp",
+  "version": "1.0.0"
+ },
+ "pricing-test-audit-mcp": {
+  "package": "@mrfentmen/pricing-test-audit-mcp",
+  "version": "1.0.0"
+ },
+ "pricing-test-checklist-mcp": {
+  "package": "@mrfentmen/pricing-test-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "pride-mcp": {
+  "package": "@mrfentmen/pride-mcp",
+  "version": "1.0.1"
+ },
+ "primes-mcp": {
+  "package": "@mrfentmen/primes-mcp",
+  "version": "1.0.1"
+ },
+ "prior-auth-compare-mcp": {
+  "package": "@mrfentmen/prior-auth-compare-mcp",
+  "version": "1.0.0"
+ },
+ "prior-auth-guide-mcp": {
+  "package": "@mrfentmen/prior-auth-guide-mcp",
+  "version": "1.0.0"
+ },
+ "prism-mcp": {
+  "package": "@mrfentmen/prism-mcp",
+  "version": "1.0.0"
+ },
+ "probate-guide-mcp": {
+  "package": "@mrfentmen/probate-guide-mcp",
+  "version": "1.0.0"
+ },
+ "probe-line-guide-mcp": {
+  "package": "@mrfentmen/probe-line-guide-mcp",
+  "version": "1.0.0"
+ },
+ "proc-mcp": {
+  "package": "@mrfentmen/proc-mcp",
+  "version": "1.0.0"
+ },
+ "processing-mcp": {
+  "package": "@mrfentmen/processing-mcp",
+  "version": "1.0.0"
+ },
+ "procfile-mcp": {
+  "package": "@mrfentmen/procfile-mcp",
+  "version": "1.0.0"
+ },
+ "product-shelf-compare-mcp": {
+  "package": "@mrfentmen/product-shelf-compare-mcp",
+  "version": "1.0.0"
+ },
+ "product-shelf-guide-mcp": {
+  "package": "@mrfentmen/product-shelf-guide-mcp",
+  "version": "1.0.0"
+ },
+ "product-shelf-tracker-mcp": {
+  "package": "@mrfentmen/product-shelf-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "producthunt-mcp": {
+  "package": "producthunt-mcp",
+  "version": "1.1.3"
+ },
+ "promela-mcp": {
+  "package": "@mrfentmen/promela-mcp",
+  "version": "1.0.0"
+ },
+ "promotion-packet-builder-mcp": {
+  "package": "@mrfentmen/promotion-packet-builder-mcp",
+  "version": "1.0.0"
+ },
+ "prompt-test-guide-mcp": {
+  "package": "@mrfentmen/prompt-test-guide-mcp",
+  "version": "1.0.0"
+ },
+ "prompt-test-tracker-mcp": {
+  "package": "@mrfentmen/prompt-test-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "prompt-version-audit-mcp": {
+  "package": "@mrfentmen/prompt-version-audit-mcp",
+  "version": "1.0.0"
+ },
+ "prompt-version-checklist-mcp": {
+  "package": "@mrfentmen/prompt-version-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "prompt-version-tracker-mcp": {
+  "package": "@mrfentmen/prompt-version-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "propeller-spin-mcp": {
+  "package": "@mrfentmen/propeller-spin-mcp",
+  "version": "1.0.0"
+ },
+ "property-tax-appeal-mcp": {
+  "package": "@mrfentmen/property-tax-appeal-mcp",
+  "version": "1.0.0"
+ },
+ "property-tax-guide-mcp": {
+  "package": "@mrfentmen/property-tax-guide-mcp",
+  "version": "1.0.0"
+ },
+ "propublica-nonprofits-mcp": {
+  "package": "@mrfentmen/propublica-nonprofits-mcp",
+  "version": "1.0.0"
+ },
+ "protein-scoop-compare-mcp": {
+  "package": "@mrfentmen/protein-scoop-compare-mcp",
+  "version": "1.0.0"
+ },
+ "proteins-mcp": {
+  "package": "@mrfentmen/proteins-mcp",
+  "version": "1.0.1"
+ },
+ "protondb-mcp": {
+  "package": "@mrfentmen/protondb-mcp",
+  "version": "1.0.0"
+ },
+ "pruning-shear-clean-mcp": {
+  "package": "@mrfentmen/pruning-shear-clean-mcp",
+  "version": "1.0.0"
+ },
+ "prx-mcp": {
+  "package": "prx-mcp",
+  "version": "1.0.3"
+ },
+ "pt-fitness-test-prep-guide-mcp": {
+  "package": "@mrfentmen/pt-fitness-test-prep-guide-mcp",
+  "version": "1.0.0"
+ },
+ "pt-fitness-test-prep-plan-mcp": {
+  "package": "@mrfentmen/pt-fitness-test-prep-plan-mcp",
+  "version": "1.0.0"
+ },
+ "pt-fitness-test-prep-tracker-mcp": {
+  "package": "@mrfentmen/pt-fitness-test-prep-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "pub-dev-mcp": {
+  "package": "@mrfentmen/pub-dev-mcp",
+  "version": "1.0.0"
+ },
+ "pubchem-compound-mcp": {
+  "package": "@mrfentmen/pubchem-compound-mcp",
+  "version": "1.0.2"
+ },
+ "pubchem-mcp": {
+  "package": "@mrfentmen/pubchem-mcp",
+  "version": "1.1.0"
+ },
+ "pubg-mcp": {
+  "package": "pubg-mcp",
+  "version": "1.0.1"
+ },
+ "public-holidays-mcp": {
+  "package": "public-holidays-mcp",
+  "version": "1.0.1"
+ },
+ "public-record-audit-mcp": {
+  "package": "@mrfentmen/public-record-audit-mcp",
+  "version": "1.0.0"
+ },
+ "publicwww-mcp": {
+  "package": "publicwww-mcp",
+  "version": "1.0.5"
  }
 }
