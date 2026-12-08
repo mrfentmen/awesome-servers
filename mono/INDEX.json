@@ -17998,5 +17998,205 @@
  "release-notes-forge-mcp": {
   "package": "release-notes-forge-mcp",
   "version": "1.0.2"
+ },
+ "release-notes-guide-mcp": {
+  "package": "@mrfentmen/release-notes-guide-mcp",
+  "version": "1.0.0"
+ },
+ "remote-macro-setup-mcp": {
+  "package": "@mrfentmen/remote-macro-setup-mcp",
+  "version": "1.0.0"
+ },
+ "remoteok-mcp": {
+  "package": "remoteok-mcp",
+  "version": "1.0.6"
+ },
+ "renderscript-mcp": {
+  "package": "@mrfentmen/renderscript-mcp",
+  "version": "1.0.0"
+ },
+ "renpy-mcp": {
+  "package": "@mrfentmen/renpy-mcp",
+  "version": "1.0.0"
+ },
+ "rent-roll-guide-mcp": {
+  "package": "@mrfentmen/rent-roll-guide-mcp",
+  "version": "1.0.0"
+ },
+ "repo-forensics-mcp": {
+  "package": "repo-forensics-mcp",
+  "version": "1.0.2"
+ },
+ "repology-mcp": {
+  "package": "repology-mcp",
+  "version": "1.0.1"
+ },
+ "rescript-mcp": {
+  "package": "@mrfentmen/rescript-mcp",
+  "version": "1.0.0"
+ },
+ "research-grant-audit-mcp": {
+  "package": "@mrfentmen/research-grant-audit-mcp",
+  "version": "1.0.0"
+ },
+ "research-grant-compare-mcp": {
+  "package": "@mrfentmen/research-grant-compare-mcp",
+  "version": "1.0.0"
+ },
+ "research-grant-tracker-mcp": {
+  "package": "@mrfentmen/research-grant-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "research-mcp": {
+  "package": "@mrfentmen/research-mcp",
+  "version": "1.0.1"
+ },
+ "resend-mcp": {
+  "package": "@mrfentmen/resend-mcp",
+  "version": "1.1.6"
+ },
+ "resin-cure-timer-mcp": {
+  "package": "@mrfentmen/resin-cure-timer-mcp",
+  "version": "1.0.0"
+ },
+ "rest-day-recovery-mcp": {
+  "package": "@mrfentmen/rest-day-recovery-mcp",
+  "version": "1.0.0"
+ },
+ "restaurant-health-compare-mcp": {
+  "package": "@mrfentmen/restaurant-health-compare-mcp",
+  "version": "1.0.0"
+ },
+ "restful-api-dev-mcp": {
+  "package": "restful-api-dev-mcp",
+  "version": "1.0.2"
+ },
+ "resume-bullet-writer-mcp": {
+  "package": "@mrfentmen/resume-bullet-writer-mcp",
+  "version": "1.0.0"
+ },
+ "resume-review-checklist-mcp": {
+  "package": "@mrfentmen/resume-review-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "resume-review-compare-mcp": {
+  "package": "@mrfentmen/resume-review-compare-mcp",
+  "version": "1.0.0"
+ },
+ "resume-review-tracker-mcp": {
+  "package": "@mrfentmen/resume-review-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "resume-screen-audit-mcp": {
+  "package": "@mrfentmen/resume-screen-audit-mcp",
+  "version": "1.0.0"
+ },
+ "resume-screen-compare-mcp": {
+  "package": "@mrfentmen/resume-screen-compare-mcp",
+  "version": "1.0.0"
+ },
+ "resume-screen-guide-mcp": {
+  "package": "@mrfentmen/resume-screen-guide-mcp",
+  "version": "1.0.0"
+ },
+ "resume-screen-tracker-mcp": {
+  "package": "@mrfentmen/resume-screen-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-ats-format-check-compare-mcp": {
+  "package": "@mrfentmen/resumes-ats-format-check-compare-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-ats-format-check-cost-mcp": {
+  "package": "@mrfentmen/resumes-ats-format-check-cost-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-ats-format-check-index-mcp": {
+  "package": "@mrfentmen/resumes-ats-format-check-index-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-ats-format-check-match-mcp": {
+  "package": "@mrfentmen/resumes-ats-format-check-match-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-ats-format-check-plan-mcp": {
+  "package": "@mrfentmen/resumes-ats-format-check-plan-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-ats-format-check-sim-mcp": {
+  "package": "@mrfentmen/resumes-ats-format-check-sim-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-ats-format-check-track-mcp": {
+  "package": "@mrfentmen/resumes-ats-format-check-track-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-bullet-verb-bank-compare-mcp": {
+  "package": "@mrfentmen/resumes-bullet-verb-bank-compare-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-bullet-verb-bank-cost-mcp": {
+  "package": "@mrfentmen/resumes-bullet-verb-bank-cost-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-bullet-verb-bank-index-mcp": {
+  "package": "@mrfentmen/resumes-bullet-verb-bank-index-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-bullet-verb-bank-match-mcp": {
+  "package": "@mrfentmen/resumes-bullet-verb-bank-match-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-bullet-verb-bank-plan-mcp": {
+  "package": "@mrfentmen/resumes-bullet-verb-bank-plan-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-cover-note-draft-check-mcp": {
+  "package": "@mrfentmen/resumes-cover-note-draft-check-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-cover-note-draft-compare-mcp": {
+  "package": "@mrfentmen/resumes-cover-note-draft-compare-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-cover-note-draft-cost-mcp": {
+  "package": "@mrfentmen/resumes-cover-note-draft-cost-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-cover-note-draft-index-mcp": {
+  "package": "@mrfentmen/resumes-cover-note-draft-index-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-cover-note-draft-match-mcp": {
+  "package": "@mrfentmen/resumes-cover-note-draft-match-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-cover-note-draft-sim-mcp": {
+  "package": "@mrfentmen/resumes-cover-note-draft-sim-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-cover-note-draft-track-mcp": {
+  "package": "@mrfentmen/resumes-cover-note-draft-track-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-portfolio-link-audit-check-mcp": {
+  "package": "@mrfentmen/resumes-portfolio-link-audit-check-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-portfolio-link-audit-compare-mcp": {
+  "package": "@mrfentmen/resumes-portfolio-link-audit-compare-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-portfolio-link-audit-cost-mcp": {
+  "package": "@mrfentmen/resumes-portfolio-link-audit-cost-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-portfolio-link-audit-index-mcp": {
+  "package": "@mrfentmen/resumes-portfolio-link-audit-index-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-portfolio-link-audit-plan-mcp": {
+  "package": "@mrfentmen/resumes-portfolio-link-audit-plan-mcp",
+  "version": "1.0.0"
  }
 }
