@@ -3998,5 +3998,205 @@
  "clip-timestamp-log-mcp": {
   "package": "@mrfentmen/clip-timestamp-log-mcp",
   "version": "1.0.0"
+ },
+ "clipper-guard-chart-mcp": {
+  "package": "@mrfentmen/clipper-guard-chart-mcp",
+  "version": "1.0.0"
+ },
+ "clips-mcp": {
+  "package": "@mrfentmen/clips-mcp",
+  "version": "1.0.0"
+ },
+ "clojure-mcp": {
+  "package": "@mrfentmen/clojure-mcp",
+  "version": "1.0.0"
+ },
+ "closet-rod-height-mcp": {
+  "package": "@mrfentmen/closet-rod-height-mcp",
+  "version": "1.0.0"
+ },
+ "closing-cost-split-mcp": {
+  "package": "@mrfentmen/closing-cost-split-mcp",
+  "version": "1.0.0"
+ },
+ "closure-templates-mcp": {
+  "package": "@mrfentmen/closure-templates-mcp",
+  "version": "1.0.0"
+ },
+ "cloud-read-guide-mcp": {
+  "package": "@mrfentmen/cloud-read-guide-mcp",
+  "version": "1.0.0"
+ },
+ "cloudberry-pick-guide-mcp": {
+  "package": "@mrfentmen/cloudberry-pick-guide-mcp",
+  "version": "1.0.0"
+ },
+ "cloudconvert-mcp": {
+  "package": "cloudconvert-mcp",
+  "version": "1.0.0"
+ },
+ "cloudflare-mcp": {
+  "package": "@mrfentmen/cloudflare-mcp",
+  "version": "1.1.4"
+ },
+ "clue-mcp": {
+  "package": "@mrfentmen/clue-mcp",
+  "version": "1.0.0"
+ },
+ "cmake-mcp": {
+  "package": "@mrfentmen/cmake-mcp",
+  "version": "1.0.0"
+ },
+ "cml-mcp": {
+  "package": "@mrfentmen/cml-mcp",
+  "version": "1.0.0"
+ },
+ "cnc-router-guide-mcp": {
+  "package": "@mrfentmen/cnc-router-guide-mcp",
+  "version": "1.0.0"
+ },
+ "cnn-news-digest-mcp": {
+  "package": "@mrfentmen/cnn-news-digest-mcp",
+  "version": "1.0.0"
+ },
+ "co-detector-guide-mcp": {
+  "package": "@mrfentmen/co-detector-guide-mcp",
+  "version": "1.0.0"
+ },
+ "co-op-night-plan-mcp": {
+  "package": "@mrfentmen/co-op-night-plan-mcp",
+  "version": "1.0.0"
+ },
+ "coat-drive-sort-mcp": {
+  "package": "@mrfentmen/coat-drive-sort-mcp",
+  "version": "1.0.0"
+ },
+ "coat-hook-height-mcp": {
+  "package": "@mrfentmen/coat-hook-height-mcp",
+  "version": "1.0.0"
+ },
+ "cocktaildb-mcp": {
+  "package": "cocktaildb-mcp",
+  "version": "1.1.2"
+ },
+ "cocktails-mcp": {
+  "package": "cocktails-mcp",
+  "version": "1.0.5"
+ },
+ "code-review-guide-mcp": {
+  "package": "@mrfentmen/code-review-guide-mcp",
+  "version": "1.0.0"
+ },
+ "code-review-tracker-mcp": {
+  "package": "@mrfentmen/code-review-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "codeberg-mcp": {
+  "package": "@mrfentmen/codeberg-mcp",
+  "version": "1.0.0"
+ },
+ "codeforces-mcp": {
+  "package": "codeforces-mcp",
+  "version": "1.0.5"
+ },
+ "codeowners-mcp": {
+  "package": "@mrfentmen/codeowners-mcp",
+  "version": "1.0.0"
+ },
+ "codepet-mcp": {
+  "package": "codepet-mcp",
+  "version": "1.0.7"
+ },
+ "codeql-mcp": {
+  "package": "@mrfentmen/codeql-mcp",
+  "version": "1.0.0"
+ },
+ "codewars-mcp": {
+  "package": "codewars-mcp",
+  "version": "1.0.4"
+ },
+ "coding-bootcamp-planner-mcp": {
+  "package": "@mrfentmen/coding-bootcamp-planner-mcp",
+  "version": "1.0.0"
+ },
+ "coffee-bean-subscription-compare-mcp": {
+  "package": "@mrfentmen/coffee-bean-subscription-compare-mcp",
+  "version": "1.0.0"
+ },
+ "coffee-bean-subscription-index-mcp": {
+  "package": "@mrfentmen/coffee-bean-subscription-index-mcp",
+  "version": "1.0.0"
+ },
+ "coffee-bean-subscription-match-mcp": {
+  "package": "@mrfentmen/coffee-bean-subscription-match-mcp",
+  "version": "1.0.0"
+ },
+ "coffee-cafe-crawl-cost-mcp": {
+  "package": "@mrfentmen/coffee-cafe-crawl-cost-mcp",
+  "version": "1.0.0"
+ },
+ "coffee-cafe-crawl-match-mcp": {
+  "package": "@mrfentmen/coffee-cafe-crawl-match-mcp",
+  "version": "1.0.0"
+ },
+ "coffee-cold-brew-batch-sim-mcp": {
+  "package": "@mrfentmen/coffee-cold-brew-batch-sim-mcp",
+  "version": "1.0.0"
+ },
+ "coffee-home-espresso-compare-mcp": {
+  "package": "@mrfentmen/coffee-home-espresso-compare-mcp",
+  "version": "1.0.0"
+ },
+ "coffee-home-espresso-index-mcp": {
+  "package": "@mrfentmen/coffee-home-espresso-index-mcp",
+  "version": "1.0.0"
+ },
+ "coffee-home-espresso-plan-mcp": {
+  "package": "@mrfentmen/coffee-home-espresso-plan-mcp",
+  "version": "1.0.0"
+ },
+ "coffee-mcp": {
+  "package": "coffee-mcp",
+  "version": "1.0.5"
+ },
+ "coffee-pour-over-brew-compare-mcp": {
+  "package": "@mrfentmen/coffee-pour-over-brew-compare-mcp",
+  "version": "1.0.0"
+ },
+ "coffee-pour-over-brew-cost-mcp": {
+  "package": "@mrfentmen/coffee-pour-over-brew-cost-mcp",
+  "version": "1.0.0"
+ },
+ "coffee-pour-over-brew-sim-mcp": {
+  "package": "@mrfentmen/coffee-pour-over-brew-sim-mcp",
+  "version": "1.0.0"
+ },
+ "coffeescript-mcp": {
+  "package": "@mrfentmen/coffeescript-mcp",
+  "version": "1.0.0"
+ },
+ "coinbase-mcp": {
+  "package": "@mrfentmen/coinbase-mcp",
+  "version": "1.1.1"
+ },
+ "coingecko-mcp": {
+  "package": "@mrfentmen/coingecko-mcp",
+  "version": "1.1.2"
+ },
+ "coinlore-mcp": {
+  "package": "coinlore-mcp",
+  "version": "1.1.1"
+ },
+ "coinmetrics-mcp": {
+  "package": "coinmetrics-mcp",
+  "version": "1.0.5"
+ },
+ "coinpaprika-mcp": {
+  "package": "@mrfentmen/coinpaprika-mcp",
+  "version": "1.1.0"
+ },
+ "colab-gpu-mcp": {
+  "package": "colab-gpu-mcp",
+  "version": "1.0.0"
  }
 }
