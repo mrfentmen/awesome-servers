@@ -3598,5 +3598,205 @@
  "change-order-guide-mcp": {
   "package": "@mrfentmen/change-order-guide-mcp",
   "version": "1.0.0"
+ },
+ "chapel-mcp": {
+  "package": "@mrfentmen/chapel-mcp",
+  "version": "1.0.0"
+ },
+ "charcoal-vs-gas-guide-mcp": {
+  "package": "@mrfentmen/charcoal-vs-gas-guide-mcp",
+  "version": "1.0.0"
+ },
+ "charity-mcp": {
+  "package": "@mrfentmen/charity-mcp",
+  "version": "1.0.0"
+ },
+ "cheapshark-deals-mcp": {
+  "package": "@mrfentmen/cheapshark-deals-mcp",
+  "version": "1.0.0"
+ },
+ "cheapshark-mcp": {
+  "package": "@mrfentmen/cheapshark-mcp",
+  "version": "1.0.0"
+ },
+ "checkly-mcp": {
+  "package": "checkly-mcp",
+  "version": "1.0.5"
+ },
+ "checkout-com-mcp": {
+  "package": "checkout-com-mcp",
+  "version": "1.0.0"
+ },
+ "checksum-mcp": {
+  "package": "checksum-mcp",
+  "version": "1.0.7"
+ },
+ "cheer-squad-planner-mcp": {
+  "package": "@mrfentmen/cheer-squad-planner-mcp",
+  "version": "1.0.0"
+ },
+ "cheese-making-guide-mcp": {
+  "package": "@mrfentmen/cheese-making-guide-mcp",
+  "version": "1.0.0"
+ },
+ "cheese-pairing-guide-mcp": {
+  "package": "@mrfentmen/cheese-pairing-guide-mcp",
+  "version": "1.0.0"
+ },
+ "cheese-tour-guide-mcp": {
+  "package": "@mrfentmen/cheese-tour-guide-mcp",
+  "version": "1.0.0"
+ },
+ "chembl-mcp": {
+  "package": "@mrfentmen/chembl-mcp",
+  "version": "1.0.1"
+ },
+ "chempirical-mcp": {
+  "package": "chempirical-mcp",
+  "version": "1.0.0"
+ },
+ "chess-com-mcp": {
+  "package": "@mrfentmen/chess-com-mcp",
+  "version": "1.0.0"
+ },
+ "chess-mcp": {
+  "package": "@mrfentmen/chess-mcp",
+  "version": "1.0.5"
+ },
+ "chesscom-mcp": {
+  "package": "@mrfentmen/chesscom-mcp",
+  "version": "1.0.5"
+ },
+ "chestnut-roast-guide-mcp": {
+  "package": "@mrfentmen/chestnut-roast-guide-mcp",
+  "version": "1.0.0"
+ },
+ "chewy-autoship-tracker-mcp": {
+  "package": "@mrfentmen/chewy-autoship-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "chicago-cta-commute-check-mcp": {
+  "package": "@mrfentmen/chicago-cta-commute-check-mcp",
+  "version": "1.0.0"
+ },
+ "chicago-cta-commute-cost-mcp": {
+  "package": "@mrfentmen/chicago-cta-commute-cost-mcp",
+  "version": "1.0.0"
+ },
+ "chicago-cta-commute-match-mcp": {
+  "package": "@mrfentmen/chicago-cta-commute-match-mcp",
+  "version": "1.0.0"
+ },
+ "chicago-cta-commute-track-mcp": {
+  "package": "@mrfentmen/chicago-cta-commute-track-mcp",
+  "version": "1.0.0"
+ },
+ "chicago-deep-dish-tour-cost-mcp": {
+  "package": "@mrfentmen/chicago-deep-dish-tour-cost-mcp",
+  "version": "1.0.0"
+ },
+ "chicago-lakefront-trail-check-mcp": {
+  "package": "@mrfentmen/chicago-lakefront-trail-check-mcp",
+  "version": "1.0.0"
+ },
+ "chicago-lakefront-trail-cost-mcp": {
+  "package": "@mrfentmen/chicago-lakefront-trail-cost-mcp",
+  "version": "1.0.0"
+ },
+ "chicago-lakefront-trail-plan-mcp": {
+  "package": "@mrfentmen/chicago-lakefront-trail-plan-mcp",
+  "version": "1.0.0"
+ },
+ "chicago-mcp": {
+  "package": "@mrfentmen/chicago-mcp",
+  "version": "1.0.0"
+ },
+ "chicago-neighborhood-guide-check-mcp": {
+  "package": "@mrfentmen/chicago-neighborhood-guide-check-mcp",
+  "version": "1.0.0"
+ },
+ "chicago-neighborhood-guide-sim-mcp": {
+  "package": "@mrfentmen/chicago-neighborhood-guide-sim-mcp",
+  "version": "1.0.0"
+ },
+ "chicago-neighborhood-guide-track-mcp": {
+  "package": "@mrfentmen/chicago-neighborhood-guide-track-mcp",
+  "version": "1.0.0"
+ },
+ "chicago-winter-parking-ban-check-mcp": {
+  "package": "@mrfentmen/chicago-winter-parking-ban-check-mcp",
+  "version": "1.0.0"
+ },
+ "chicago-winter-parking-ban-compare-mcp": {
+  "package": "@mrfentmen/chicago-winter-parking-ban-compare-mcp",
+  "version": "1.0.0"
+ },
+ "chicken-feed-guide-mcp": {
+  "package": "@mrfentmen/chicken-feed-guide-mcp",
+  "version": "1.0.0"
+ },
+ "child-custody-guide-mcp": {
+  "package": "@mrfentmen/child-custody-guide-mcp",
+  "version": "1.0.0"
+ },
+ "childcare-waitlist-compare-mcp": {
+  "package": "@mrfentmen/childcare-waitlist-compare-mcp",
+  "version": "1.0.0"
+ },
+ "chimney-sweep-guide-mcp": {
+  "package": "@mrfentmen/chimney-sweep-guide-mcp",
+  "version": "1.0.0"
+ },
+ "chipotle-catering-planner-mcp": {
+  "package": "@mrfentmen/chipotle-catering-planner-mcp",
+  "version": "1.0.0"
+ },
+ "chipotle-rewards-tracker-mcp": {
+  "package": "@mrfentmen/chipotle-rewards-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "chlorine-log-audit-mcp": {
+  "package": "@mrfentmen/chlorine-log-audit-mcp",
+  "version": "1.0.0"
+ },
+ "chlorine-log-checklist-mcp": {
+  "package": "@mrfentmen/chlorine-log-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "chlorine-log-compare-mcp": {
+  "package": "@mrfentmen/chlorine-log-compare-mcp",
+  "version": "1.0.0"
+ },
+ "chlorine-log-tracker-mcp": {
+  "package": "@mrfentmen/chlorine-log-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "chmi-mcp": {
+  "package": "chmi-mcp",
+  "version": "1.0.5"
+ },
+ "chocolate-tour-guide-mcp": {
+  "package": "@mrfentmen/chocolate-tour-guide-mcp",
+  "version": "1.0.0"
+ },
+ "chocolatey-mcp": {
+  "package": "chocolatey-mcp",
+  "version": "1.0.5"
+ },
+ "chord-mcp": {
+  "package": "chord-mcp",
+  "version": "1.0.5"
+ },
+ "christmas-ham-glaze-mcp": {
+  "package": "@mrfentmen/christmas-ham-glaze-mcp",
+  "version": "1.0.0"
+ },
+ "christmas-tree-finder-mcp": {
+  "package": "@mrfentmen/christmas-tree-finder-mcp",
+  "version": "1.0.0"
+ },
+ "chronam-mcp": {
+  "package": "@mrfentmen/chronam-mcp",
+  "version": "1.0.1"
  }
 }
