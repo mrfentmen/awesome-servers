@@ -14798,5 +14798,205 @@
  "odx-mcp": {
   "package": "@mrfentmen/odx-mcp",
   "version": "1.0.0"
+ },
+ "odysee-mcp": {
+  "package": "odysee-mcp",
+  "version": "1.0.3"
+ },
+ "oecd-mcp": {
+  "package": "@mrfentmen/oecd-mcp",
+  "version": "1.1.0"
+ },
+ "oeis-mcp": {
+  "package": "oeis-mcp",
+  "version": "1.0.4"
+ },
+ "ofac-sanctions-mcp": {
+  "package": "@mrfentmen/ofac-sanctions-mcp",
+  "version": "1.0.1"
+ },
+ "offer-letter-compare-mcp": {
+  "package": "@mrfentmen/offer-letter-compare-mcp",
+  "version": "1.0.0"
+ },
+ "offer-letter-guide-mcp": {
+  "package": "@mrfentmen/offer-letter-guide-mcp",
+  "version": "1.0.0"
+ },
+ "offer-letter-tracker-mcp": {
+  "package": "@mrfentmen/offer-letter-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "office-quotes-mcp": {
+  "package": "office-quotes-mcp",
+  "version": "1.0.3"
+ },
+ "ogs-mcp": {
+  "package": "ogs-mcp",
+  "version": "1.0.3"
+ },
+ "ohdear-mcp": {
+  "package": "ohdear-mcp",
+  "version": "1.1.2"
+ },
+ "oil-change-interval-mcp": {
+  "package": "@mrfentmen/oil-change-interval-mcp",
+  "version": "1.0.0"
+ },
+ "oil-change-tracker-mcp": {
+  "package": "@mrfentmen/oil-change-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "okx-mcp": {
+  "package": "@mrfentmen/okx-mcp",
+  "version": "1.0.3"
+ },
+ "olive-cure-guide-mcp": {
+  "package": "@mrfentmen/olive-cure-guide-mcp",
+  "version": "1.0.0"
+ },
+ "ols-mcp": {
+  "package": "@mrfentmen/ols-mcp",
+  "version": "1.0.1"
+ },
+ "omdb-mcp": {
+  "package": "omdb-mcp",
+  "version": "1.1.4"
+ },
+ "omgrofl-mcp": {
+  "package": "@mrfentmen/omgrofl-mcp",
+  "version": "1.0.0"
+ },
+ "omnet-msg-mcp": {
+  "package": "@mrfentmen/omnet-msg-mcp",
+  "version": "1.0.0"
+ },
+ "omnet-ned-mcp": {
+  "package": "@mrfentmen/omnet-ned-mcp",
+  "version": "1.0.0"
+ },
+ "omnet-plus-plus-msg-mcp": {
+  "package": "@mrfentmen/omnet-plus-plus-msg-mcp",
+  "version": "1.0.0"
+ },
+ "omnet-plus-plus-ned-mcp": {
+  "package": "@mrfentmen/omnet-plus-plus-ned-mcp",
+  "version": "1.0.0"
+ },
+ "omop-cdm-mcp": {
+  "package": "@mrfentmen/omop-cdm-mcp",
+  "version": "1.0.0"
+ },
+ "on-this-day-mcp": {
+  "package": "on-this-day-mcp",
+  "version": "1.0.2"
+ },
+ "onboarding-plan-audit-mcp": {
+  "package": "@mrfentmen/onboarding-plan-audit-mcp",
+  "version": "1.0.0"
+ },
+ "onboarding-plan-checklist-mcp": {
+  "package": "@mrfentmen/onboarding-plan-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "onboarding-plan-compare-mcp": {
+  "package": "@mrfentmen/onboarding-plan-compare-mcp",
+  "version": "1.0.0"
+ },
+ "onboarding-plan-guide-mcp": {
+  "package": "@mrfentmen/onboarding-plan-guide-mcp",
+  "version": "1.0.0"
+ },
+ "one-hour-ac-repair-mcp": {
+  "package": "@mrfentmen/one-hour-ac-repair-mcp",
+  "version": "1.0.0"
+ },
+ "onesignal-mcp": {
+  "package": "onesignal-mcp",
+  "version": "1.1.3"
+ },
+ "onion-set-guide-mcp": {
+  "package": "@mrfentmen/onion-set-guide-mcp",
+  "version": "1.0.0"
+ },
+ "onix-mcp": {
+  "package": "@mrfentmen/onix-mcp",
+  "version": "1.0.0"
+ },
+ "ooc-mcp": {
+  "package": "@mrfentmen/ooc-mcp",
+  "version": "1.0.0"
+ },
+ "opa-mcp": {
+  "package": "@mrfentmen/opa-mcp",
+  "version": "1.0.0"
+ },
+ "opal-mcp": {
+  "package": "@mrfentmen/opal-mcp",
+  "version": "1.0.0"
+ },
+ "open-canada-mcp": {
+  "package": "@mrfentmen/open-canada-mcp",
+  "version": "1.0.0"
+ },
+ "open-food-facts-mcp": {
+  "package": "@mrfentmen/open-food-facts-mcp",
+  "version": "1.0.3"
+ },
+ "open-library-mcp": {
+  "package": "open-library-mcp",
+  "version": "1.0.2"
+ },
+ "open-meteo-archive-mcp": {
+  "package": "@mrfentmen/open-meteo-archive-mcp",
+  "version": "1.0.0"
+ },
+ "open-meteo-geocoding-mcp": {
+  "package": "@mrfentmen/open-meteo-geocoding-mcp",
+  "version": "1.0.0"
+ },
+ "open-meteo-marine-mcp": {
+  "package": "@mrfentmen/open-meteo-marine-mcp",
+  "version": "1.0.0"
+ },
+ "open-meteo-mcp": {
+  "package": "@mrfentmen/open-meteo-mcp",
+  "version": "1.1.0"
+ },
+ "open-notify-mcp": {
+  "package": "@mrfentmen/open-notify-mcp",
+  "version": "1.0.0"
+ },
+ "open-policy-agent-mcp": {
+  "package": "@mrfentmen/open-policy-agent-mcp",
+  "version": "1.0.0"
+ },
+ "open-vsx-mcp": {
+  "package": "open-vsx-mcp",
+  "version": "1.0.2"
+ },
+ "open5e-mcp": {
+  "package": "@mrfentmen/open5e-mcp",
+  "version": "1.0.2"
+ },
+ "openadr-mcp": {
+  "package": "@mrfentmen/openadr-mcp",
+  "version": "1.0.0"
+ },
+ "openaire-mcp": {
+  "package": "@mrfentmen/openaire-mcp",
+  "version": "1.0.1"
+ },
+ "openalex-mcp": {
+  "package": "@mrfentmen/openalex-mcp",
+  "version": "1.1.0"
+ },
+ "openapi-scout-mcp": {
+  "package": "openapi-scout-mcp",
+  "version": "1.0.3"
+ },
+ "openbeautyfacts-mcp": {
+  "package": "@mrfentmen/openbeautyfacts-mcp",
+  "version": "1.0.2"
  }
 }
