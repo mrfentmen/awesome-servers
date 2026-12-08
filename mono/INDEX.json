@@ -9598,5 +9598,205 @@
  "hn-reddit-mcp": {
   "package": "hn-reddit-mcp",
   "version": "1.0.2"
+ },
+ "hoa-budget-compare-mcp": {
+  "package": "@mrfentmen/hoa-budget-compare-mcp",
+  "version": "1.0.0"
+ },
+ "hoa-doc-review-mcp": {
+  "package": "@mrfentmen/hoa-doc-review-mcp",
+  "version": "1.0.0"
+ },
+ "hoa-dues-tracker-mcp": {
+  "package": "@mrfentmen/hoa-dues-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "hoa-fee-rule-tracker-mcp": {
+  "package": "@mrfentmen/hoa-fee-rule-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "hoa-guide-mcp": {
+  "package": "@mrfentmen/hoa-guide-mcp",
+  "version": "1.0.0"
+ },
+ "hocon-mcp": {
+  "package": "@mrfentmen/hocon-mcp",
+  "version": "1.0.0"
+ },
+ "holidays-mcp": {
+  "package": "holidays-mcp",
+  "version": "1.0.3"
+ },
+ "holyc-mcp": {
+  "package": "@mrfentmen/holyc-mcp",
+  "version": "1.0.0"
+ },
+ "home-battery-tracker-mcp": {
+  "package": "@mrfentmen/home-battery-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "home-depot-lumber-calculator-mcp": {
+  "package": "@mrfentmen/home-depot-lumber-calculator-mcp",
+  "version": "1.0.0"
+ },
+ "home-depot-paint-matcher-mcp": {
+  "package": "@mrfentmen/home-depot-paint-matcher-mcp",
+  "version": "1.0.0"
+ },
+ "home-depot-tool-rental-mcp": {
+  "package": "@mrfentmen/home-depot-tool-rental-mcp",
+  "version": "1.0.0"
+ },
+ "home-diy-closet-build-plan-mcp": {
+  "package": "@mrfentmen/home-diy-closet-build-plan-mcp",
+  "version": "1.0.0"
+ },
+ "home-diy-outlet-safety-check-mcp": {
+  "package": "@mrfentmen/home-diy-outlet-safety-check-mcp",
+  "version": "1.0.0"
+ },
+ "home-diy-outlet-safety-index-mcp": {
+  "package": "@mrfentmen/home-diy-outlet-safety-index-mcp",
+  "version": "1.0.0"
+ },
+ "home-diy-outlet-safety-plan-mcp": {
+  "package": "@mrfentmen/home-diy-outlet-safety-plan-mcp",
+  "version": "1.0.0"
+ },
+ "home-diy-paint-estimate-cost-mcp": {
+  "package": "@mrfentmen/home-diy-paint-estimate-cost-mcp",
+  "version": "1.0.0"
+ },
+ "home-diy-paint-estimate-index-mcp": {
+  "package": "@mrfentmen/home-diy-paint-estimate-index-mcp",
+  "version": "1.0.0"
+ },
+ "home-diy-paint-estimate-match-mcp": {
+  "package": "@mrfentmen/home-diy-paint-estimate-match-mcp",
+  "version": "1.0.0"
+ },
+ "home-diy-renovation-budget-check-mcp": {
+  "package": "@mrfentmen/home-diy-renovation-budget-check-mcp",
+  "version": "1.0.0"
+ },
+ "home-diy-renovation-budget-cost-mcp": {
+  "package": "@mrfentmen/home-diy-renovation-budget-cost-mcp",
+  "version": "1.0.0"
+ },
+ "home-diy-renovation-budget-index-mcp": {
+  "package": "@mrfentmen/home-diy-renovation-budget-index-mcp",
+  "version": "1.0.0"
+ },
+ "home-diy-renovation-budget-match-mcp": {
+  "package": "@mrfentmen/home-diy-renovation-budget-match-mcp",
+  "version": "1.0.0"
+ },
+ "home-diy-renovation-budget-plan-mcp": {
+  "package": "@mrfentmen/home-diy-renovation-budget-plan-mcp",
+  "version": "1.0.0"
+ },
+ "home-diy-shelf-load-match-mcp": {
+  "package": "@mrfentmen/home-diy-shelf-load-match-mcp",
+  "version": "1.0.0"
+ },
+ "home-diy-shelf-load-plan-mcp": {
+  "package": "@mrfentmen/home-diy-shelf-load-plan-mcp",
+  "version": "1.0.0"
+ },
+ "home-diy-shelf-load-sim-mcp": {
+  "package": "@mrfentmen/home-diy-shelf-load-sim-mcp",
+  "version": "1.0.0"
+ },
+ "home-energy-waste-walkthrough-mcp": {
+  "package": "@mrfentmen/home-energy-waste-walkthrough-mcp",
+  "version": "1.0.0"
+ },
+ "home-equity-guide-mcp": {
+  "package": "@mrfentmen/home-equity-guide-mcp",
+  "version": "1.0.0"
+ },
+ "home-fire-escape-plan-checklist-mcp": {
+  "package": "@mrfentmen/home-fire-escape-plan-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "home-first-aid-build-plan-mcp": {
+  "package": "@mrfentmen/home-first-aid-build-plan-mcp",
+  "version": "1.0.0"
+ },
+ "home-inspection-flag-mcp": {
+  "package": "@mrfentmen/home-inspection-flag-mcp",
+  "version": "1.0.0"
+ },
+ "home-maintenance-schedule-mcp": {
+  "package": "@mrfentmen/home-maintenance-schedule-mcp",
+  "version": "1.0.0"
+ },
+ "home-staging-audit-mcp": {
+  "package": "@mrfentmen/home-staging-audit-mcp",
+  "version": "1.0.0"
+ },
+ "home-staging-checklist-mcp": {
+  "package": "@mrfentmen/home-staging-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "home-weather-compare-mcp": {
+  "package": "@mrfentmen/home-weather-compare-mcp",
+  "version": "1.0.0"
+ },
+ "homeadvisor-pro-guide-mcp": {
+  "package": "@mrfentmen/homeadvisor-pro-guide-mcp",
+  "version": "1.0.0"
+ },
+ "homebrew-beer-guide-mcp": {
+  "package": "@mrfentmen/homebrew-beer-guide-mcp",
+  "version": "1.0.0"
+ },
+ "homebrew-mcp": {
+  "package": "@mrfentmen/homebrew-mcp",
+  "version": "1.0.0"
+ },
+ "homebrew-recipe-calc-mcp": {
+  "package": "@mrfentmen/homebrew-recipe-calc-mcp",
+  "version": "1.0.0"
+ },
+ "homeschool-planner-mcp": {
+  "package": "@mrfentmen/homeschool-planner-mcp",
+  "version": "1.0.0"
+ },
+ "honey-extract-guide-mcp": {
+  "package": "@mrfentmen/honey-extract-guide-mcp",
+  "version": "1.0.0"
+ },
+ "honeymoon-fund-tracker-mcp": {
+  "package": "@mrfentmen/honeymoon-fund-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "honeymoon-planner-mcp": {
+  "package": "@mrfentmen/honeymoon-planner-mcp",
+  "version": "1.0.0"
+ },
+ "hoon-mcp": {
+  "package": "@mrfentmen/hoon-mcp",
+  "version": "1.0.0"
+ },
+ "horse-stable-audit-mcp": {
+  "package": "@mrfentmen/horse-stable-audit-mcp",
+  "version": "1.0.0"
+ },
+ "horse-stable-checklist-mcp": {
+  "package": "@mrfentmen/horse-stable-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "hose-bib-fix-guide-mcp": {
+  "package": "@mrfentmen/hose-bib-fix-guide-mcp",
+  "version": "1.0.0"
+ },
+ "hose-lay-basics-audit-mcp": {
+  "package": "@mrfentmen/hose-lay-basics-audit-mcp",
+  "version": "1.0.0"
+ },
+ "hose-lay-basics-guide-mcp": {
+  "package": "@mrfentmen/hose-lay-basics-guide-mcp",
+  "version": "1.0.0"
  }
 }
