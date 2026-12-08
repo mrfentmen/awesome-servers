@@ -10998,5 +10998,205 @@
  "joy-mcp": {
   "package": "@mrfentmen/joy-mcp",
   "version": "1.0.0"
+ },
+ "jpl-fireball-mcp": {
+  "package": "jpl-fireball-mcp",
+  "version": "1.0.2"
+ },
+ "jpl-horizons-mcp": {
+  "package": "@mrfentmen/jpl-horizons-mcp",
+  "version": "1.0.0"
+ },
+ "jpl-sbdb-mcp": {
+  "package": "jpl-sbdb-mcp",
+  "version": "1.0.2"
+ },
+ "jq-mcp": {
+  "package": "@mrfentmen/jq-mcp",
+  "version": "1.0.0"
+ },
+ "jsdelivr-mcp": {
+  "package": "@mrfentmen/jsdelivr-mcp",
+  "version": "1.0.3"
+ },
+ "json-schema-store-mcp": {
+  "package": "json-schema-store-mcp",
+  "version": "1.0.3"
+ },
+ "json-tools-mcp": {
+  "package": "json-tools-mcp",
+  "version": "1.0.2"
+ },
+ "json-with-comments-mcp": {
+  "package": "@mrfentmen/json-with-comments-mcp",
+  "version": "1.0.0"
+ },
+ "jsonc-mcp": {
+  "package": "@mrfentmen/jsonc-mcp",
+  "version": "1.0.1"
+ },
+ "jsondiff-mcp": {
+  "package": "@mrfentmen/jsondiff-mcp",
+  "version": "1.0.1"
+ },
+ "jsoniq-mcp": {
+  "package": "@mrfentmen/jsoniq-mcp",
+  "version": "1.0.0"
+ },
+ "jsonnet-mcp": {
+  "package": "@mrfentmen/jsonnet-mcp",
+  "version": "1.0.0"
+ },
+ "jsonpath-mcp": {
+  "package": "@mrfentmen/jsonpath-mcp",
+  "version": "1.0.1"
+ },
+ "jsonplaceholder-mcp": {
+  "package": "jsonplaceholder-mcp",
+  "version": "1.0.2"
+ },
+ "jsonschema-mcp": {
+  "package": "@mrfentmen/jsonschema-mcp",
+  "version": "1.0.1"
+ },
+ "jsp-mcp": {
+  "package": "@mrfentmen/jsp-mcp",
+  "version": "1.0.0"
+ },
+ "jte-mcp": {
+  "package": "@mrfentmen/jte-mcp",
+  "version": "1.0.0"
+ },
+ "julia-mcp": {
+  "package": "@mrfentmen/julia-mcp",
+  "version": "1.0.0"
+ },
+ "julia-repl-mcp": {
+  "package": "@mrfentmen/julia-repl-mcp",
+  "version": "1.0.0"
+ },
+ "jump-pack-picker-mcp": {
+  "package": "@mrfentmen/jump-pack-picker-mcp",
+  "version": "1.0.0"
+ },
+ "jump-start-guide-mcp": {
+  "package": "@mrfentmen/jump-start-guide-mcp",
+  "version": "1.0.0"
+ },
+ "juneteenth-guide-mcp": {
+  "package": "@mrfentmen/juneteenth-guide-mcp",
+  "version": "1.0.0"
+ },
+ "junk-drawer-organize-mcp": {
+  "package": "@mrfentmen/junk-drawer-organize-mcp",
+  "version": "1.0.0"
+ },
+ "just-mcp": {
+  "package": "@mrfentmen/just-mcp",
+  "version": "1.0.0"
+ },
+ "jwt-mcp": {
+  "package": "@mrfentmen/jwt-mcp",
+  "version": "1.0.2"
+ },
+ "jwt-tools-mcp": {
+  "package": "jwt-tools-mcp",
+  "version": "1.0.2"
+ },
+ "k-mcp": {
+  "package": "@mrfentmen/k-mcp",
+  "version": "1.0.0"
+ },
+ "k6-mcp": {
+  "package": "k6-mcp",
+  "version": "1.0.5"
+ },
+ "k9-unit-guide-audit-mcp": {
+  "package": "@mrfentmen/k9-unit-guide-audit-mcp",
+  "version": "1.0.0"
+ },
+ "k9-unit-guide-compare-mcp": {
+  "package": "@mrfentmen/k9-unit-guide-compare-mcp",
+  "version": "1.0.0"
+ },
+ "k9-unit-guide-plan-mcp": {
+  "package": "@mrfentmen/k9-unit-guide-plan-mcp",
+  "version": "1.0.0"
+ },
+ "k9-unit-guide-tracker-mcp": {
+  "package": "@mrfentmen/k9-unit-guide-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "kaggle-mcp": {
+  "package": "kaggle-mcp",
+  "version": "1.0.0"
+ },
+ "kaitai-struct-mcp": {
+  "package": "@mrfentmen/kaitai-struct-mcp",
+  "version": "1.0.0"
+ },
+ "kakounescript-mcp": {
+  "package": "@mrfentmen/kakounescript-mcp",
+  "version": "1.0.0"
+ },
+ "kanye-mcp": {
+  "package": "@mrfentmen/kanye-mcp",
+  "version": "1.0.3"
+ },
+ "karaoke-bar-finder-mcp": {
+  "package": "@mrfentmen/karaoke-bar-finder-mcp",
+  "version": "1.0.0"
+ },
+ "kayak-rental-audit-mcp": {
+  "package": "@mrfentmen/kayak-rental-audit-mcp",
+  "version": "1.0.0"
+ },
+ "kayak-roll-drill-mcp": {
+  "package": "@mrfentmen/kayak-roll-drill-mcp",
+  "version": "1.0.0"
+ },
+ "kcl-mcp": {
+  "package": "@mrfentmen/kcl-mcp",
+  "version": "1.0.0"
+ },
+ "kdl-mcp": {
+  "package": "@mrfentmen/kdl-mcp",
+  "version": "1.0.0"
+ },
+ "kegerator-setup-guide-mcp": {
+  "package": "@mrfentmen/kegerator-setup-guide-mcp",
+  "version": "1.0.0"
+ },
+ "kegg-mcp": {
+  "package": "@mrfentmen/kegg-mcp",
+  "version": "1.0.1"
+ },
+ "kerboscript-mcp": {
+  "package": "@mrfentmen/kerboscript-mcp",
+  "version": "1.0.0"
+ },
+ "keto-meal-plan-mcp": {
+  "package": "@mrfentmen/keto-meal-plan-mcp",
+  "version": "1.0.0"
+ },
+ "kettle-descale-guide-mcp": {
+  "package": "@mrfentmen/kettle-descale-guide-mcp",
+  "version": "1.0.0"
+ },
+ "keurig-pod-picker-mcp": {
+  "package": "@mrfentmen/keurig-pod-picker-mcp",
+  "version": "1.0.0"
+ },
+ "key-hook-guide-mcp": {
+  "package": "@mrfentmen/key-hook-guide-mcp",
+  "version": "1.0.0"
+ },
+ "key-rekey-schedule-mcp": {
+  "package": "@mrfentmen/key-rekey-schedule-mcp",
+  "version": "1.0.0"
+ },
+ "keyword-map-audit-mcp": {
+  "package": "@mrfentmen/keyword-map-audit-mcp",
+  "version": "1.0.0"
  }
 }
