@@ -21198,5 +21198,205 @@
  "swimming-lap-workout-plan-index-mcp": {
   "package": "@mrfentmen/swimming-lap-workout-plan-index-mcp",
   "version": "1.0.0"
+ },
+ "swimming-lap-workout-plan-plan-mcp": {
+  "package": "@mrfentmen/swimming-lap-workout-plan-plan-mcp",
+  "version": "1.0.0"
+ },
+ "swimming-lap-workout-plan-sim-mcp": {
+  "package": "@mrfentmen/swimming-lap-workout-plan-sim-mcp",
+  "version": "1.0.0"
+ },
+ "swimming-lap-workout-plan-track-mcp": {
+  "package": "@mrfentmen/swimming-lap-workout-plan-track-mcp",
+  "version": "1.0.0"
+ },
+ "swimming-open-water-ready-track-mcp": {
+  "package": "@mrfentmen/swimming-open-water-ready-track-mcp",
+  "version": "1.0.0"
+ },
+ "swimming-pool-etiquette-check-mcp": {
+  "package": "@mrfentmen/swimming-pool-etiquette-check-mcp",
+  "version": "1.0.0"
+ },
+ "swimming-pool-etiquette-compare-mcp": {
+  "package": "@mrfentmen/swimming-pool-etiquette-compare-mcp",
+  "version": "1.0.0"
+ },
+ "swimming-pool-etiquette-cost-mcp": {
+  "package": "@mrfentmen/swimming-pool-etiquette-cost-mcp",
+  "version": "1.0.0"
+ },
+ "swimming-pool-etiquette-index-mcp": {
+  "package": "@mrfentmen/swimming-pool-etiquette-index-mcp",
+  "version": "1.0.0"
+ },
+ "swimming-pool-etiquette-plan-mcp": {
+  "package": "@mrfentmen/swimming-pool-etiquette-plan-mcp",
+  "version": "1.0.0"
+ },
+ "swimming-triathlon-swim-leg-match-mcp": {
+  "package": "@mrfentmen/swimming-triathlon-swim-leg-match-mcp",
+  "version": "1.0.0"
+ },
+ "swimming-triathlon-swim-leg-sim-mcp": {
+  "package": "@mrfentmen/swimming-triathlon-swim-leg-sim-mcp",
+  "version": "1.0.0"
+ },
+ "swiss-sbb-mcp": {
+  "package": "swiss-sbb-mcp",
+  "version": "1.0.2"
+ },
+ "switchbot-mcp": {
+  "package": "switchbot-mcp",
+  "version": "1.0.1"
+ },
+ "sydney-bbq-park-book-check-mcp": {
+  "package": "@mrfentmen/sydney-bbq-park-book-check-mcp",
+  "version": "1.0.0"
+ },
+ "sydney-bbq-park-book-compare-mcp": {
+  "package": "@mrfentmen/sydney-bbq-park-book-compare-mcp",
+  "version": "1.0.0"
+ },
+ "sydney-bbq-park-book-match-mcp": {
+  "package": "@mrfentmen/sydney-bbq-park-book-match-mcp",
+  "version": "1.0.0"
+ },
+ "sydney-bbq-park-book-sim-mcp": {
+  "package": "@mrfentmen/sydney-bbq-park-book-sim-mcp",
+  "version": "1.0.0"
+ },
+ "sydney-beach-safety-check-match-mcp": {
+  "package": "@mrfentmen/sydney-beach-safety-check-match-mcp",
+  "version": "1.0.0"
+ },
+ "sydney-beach-safety-check-plan-mcp": {
+  "package": "@mrfentmen/sydney-beach-safety-check-plan-mcp",
+  "version": "1.0.0"
+ },
+ "sydney-blue-mountains-daytrip-index-mcp": {
+  "package": "@mrfentmen/sydney-blue-mountains-daytrip-index-mcp",
+  "version": "1.0.0"
+ },
+ "sydney-blue-mountains-daytrip-plan-mcp": {
+  "package": "@mrfentmen/sydney-blue-mountains-daytrip-plan-mcp",
+  "version": "1.0.0"
+ },
+ "sydney-blue-mountains-daytrip-sim-mcp": {
+  "package": "@mrfentmen/sydney-blue-mountains-daytrip-sim-mcp",
+  "version": "1.0.0"
+ },
+ "sydney-ferry-commute-check-mcp": {
+  "package": "@mrfentmen/sydney-ferry-commute-check-mcp",
+  "version": "1.0.0"
+ },
+ "sydney-ferry-commute-compare-mcp": {
+  "package": "@mrfentmen/sydney-ferry-commute-compare-mcp",
+  "version": "1.0.0"
+ },
+ "sydney-ferry-commute-cost-mcp": {
+  "package": "@mrfentmen/sydney-ferry-commute-cost-mcp",
+  "version": "1.0.0"
+ },
+ "sydney-ferry-commute-sim-mcp": {
+  "package": "@mrfentmen/sydney-ferry-commute-sim-mcp",
+  "version": "1.0.0"
+ },
+ "sydney-harbour-walk-compare-mcp": {
+  "package": "@mrfentmen/sydney-harbour-walk-compare-mcp",
+  "version": "1.0.0"
+ },
+ "syndication-deal-checklist-mcp": {
+  "package": "@mrfentmen/syndication-deal-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "syndication-deal-guide-mcp": {
+  "package": "@mrfentmen/syndication-deal-guide-mcp",
+  "version": "1.0.0"
+ },
+ "synoptic-mcp": {
+  "package": "synoptic-mcp",
+  "version": "1.0.3"
+ },
+ "syslog-rfc5424-mcp": {
+  "package": "@mrfentmen/syslog-rfc5424-mcp",
+  "version": "1.0.1"
+ },
+ "systemverilog-mcp": {
+  "package": "@mrfentmen/systemverilog-mcp",
+  "version": "1.0.0"
+ },
+ "t-bill-buy-guide-mcp": {
+  "package": "@mrfentmen/t-bill-buy-guide-mcp",
+  "version": "1.0.0"
+ },
+ "table-saw-safety-mcp": {
+  "package": "@mrfentmen/table-saw-safety-mcp",
+  "version": "1.0.0"
+ },
+ "tacacs-config-mcp": {
+  "package": "@mrfentmen/tacacs-config-mcp",
+  "version": "1.0.0"
+ },
+ "taco-truck-finder-mcp": {
+  "package": "@mrfentmen/taco-truck-finder-mcp",
+  "version": "1.0.0"
+ },
+ "tact-mcp": {
+  "package": "@mrfentmen/tact-mcp",
+  "version": "1.0.0"
+ },
+ "tail-light-bulb-guide-mcp": {
+  "package": "@mrfentmen/tail-light-bulb-guide-mcp",
+  "version": "1.0.0"
+ },
+ "tailgate-pack-list-mcp": {
+  "package": "@mrfentmen/tailgate-pack-list-mcp",
+  "version": "1.0.0"
+ },
+ "tally-mcp": {
+  "package": "tally-mcp",
+  "version": "1.1.5"
+ },
+ "talon-mcp": {
+  "package": "@mrfentmen/talon-mcp",
+  "version": "1.0.0"
+ },
+ "tandem-bike-guide-mcp": {
+  "package": "@mrfentmen/tandem-bike-guide-mcp",
+  "version": "1.0.0"
+ },
+ "tape-mcp": {
+  "package": "@mrfentmen/tape-mcp",
+  "version": "1.0.0"
+ },
+ "tarot-mcp": {
+  "package": "@mrfentmen/tarot-mcp",
+  "version": "1.0.2"
+ },
+ "tarp-ridgeline-guide-mcp": {
+  "package": "@mrfentmen/tarp-ridgeline-guide-mcp",
+  "version": "1.0.0"
+ },
+ "tart-shell-trim-mcp": {
+  "package": "@mrfentmen/tart-shell-trim-mcp",
+  "version": "1.0.0"
+ },
+ "taskrabbit-task-poster-mcp": {
+  "package": "@mrfentmen/taskrabbit-task-poster-mcp",
+  "version": "1.0.0"
+ },
+ "tasmota-mcp": {
+  "package": "tasmota-mcp",
+  "version": "1.0.2"
+ },
+ "tattoo-consent-checklist-mcp": {
+  "package": "@mrfentmen/tattoo-consent-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "tcgdex-mcp": {
+  "package": "@mrfentmen/tcgdex-mcp",
+  "version": "1.0.1"
  }
 }
