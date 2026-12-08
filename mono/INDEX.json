@@ -4798,5 +4798,205 @@
  "currant-jelly-guide-mcp": {
   "package": "@mrfentmen/currant-jelly-guide-mcp",
   "version": "1.0.0"
+ },
+ "currency-exchange-compare-mcp": {
+  "package": "@mrfentmen/currency-exchange-compare-mcp",
+  "version": "1.0.0"
+ },
+ "curry-mcp": {
+  "package": "@mrfentmen/curry-mcp",
+  "version": "1.0.0"
+ },
+ "curtain-rod-hang-guide-mcp": {
+  "package": "@mrfentmen/curtain-rod-hang-guide-mcp",
+  "version": "1.0.0"
+ },
+ "customerio-mcp": {
+  "package": "customerio-mcp",
+  "version": "1.1.4"
+ },
+ "cutting-board-oil-guide-mcp": {
+  "package": "@mrfentmen/cutting-board-oil-guide-mcp",
+  "version": "1.0.0"
+ },
+ "cve-circl-mcp": {
+  "package": "@mrfentmen/cve-circl-mcp",
+  "version": "1.0.0"
+ },
+ "cveawg-mcp": {
+  "package": "@mrfentmen/cveawg-mcp",
+  "version": "1.0.0"
+ },
+ "cwe-mcp": {
+  "package": "@mrfentmen/cwe-mcp",
+  "version": "1.0.1"
+ },
+ "cweb-mcp": {
+  "package": "@mrfentmen/cweb-mcp",
+  "version": "1.0.0"
+ },
+ "cwl-mcp": {
+  "package": "@mrfentmen/cwl-mcp",
+  "version": "1.0.0"
+ },
+ "cyberark-mcp": {
+  "package": "cyberark-mcp",
+  "version": "1.1.1"
+ },
+ "cycling-commute-route-safe-index-mcp": {
+  "package": "@mrfentmen/cycling-commute-route-safe-index-mcp",
+  "version": "1.0.0"
+ },
+ "cycling-commute-route-safe-track-mcp": {
+  "package": "@mrfentmen/cycling-commute-route-safe-track-mcp",
+  "version": "1.0.0"
+ },
+ "cycling-flat-repair-kit-index-mcp": {
+  "package": "@mrfentmen/cycling-flat-repair-kit-index-mcp",
+  "version": "1.0.0"
+ },
+ "cycling-flat-repair-kit-match-mcp": {
+  "package": "@mrfentmen/cycling-flat-repair-kit-match-mcp",
+  "version": "1.0.0"
+ },
+ "cycling-flat-repair-kit-plan-mcp": {
+  "package": "@mrfentmen/cycling-flat-repair-kit-plan-mcp",
+  "version": "1.0.0"
+ },
+ "cycling-flat-repair-kit-track-mcp": {
+  "package": "@mrfentmen/cycling-flat-repair-kit-track-mcp",
+  "version": "1.0.0"
+ },
+ "cycling-group-ride-ready-compare-mcp": {
+  "package": "@mrfentmen/cycling-group-ride-ready-compare-mcp",
+  "version": "1.0.0"
+ },
+ "cycling-winter-bike-storage-compare-mcp": {
+  "package": "@mrfentmen/cycling-winter-bike-storage-compare-mcp",
+  "version": "1.0.0"
+ },
+ "cycling-winter-bike-storage-track-mcp": {
+  "package": "@mrfentmen/cycling-winter-bike-storage-track-mcp",
+  "version": "1.0.0"
+ },
+ "cycript-mcp": {
+  "package": "@mrfentmen/cycript-mcp",
+  "version": "1.0.0"
+ },
+ "cylc-mcp": {
+  "package": "@mrfentmen/cylc-mcp",
+  "version": "1.0.0"
+ },
+ "cypher-mcp": {
+  "package": "@mrfentmen/cypher-mcp",
+  "version": "1.0.0"
+ },
+ "cython-mcp": {
+  "package": "@mrfentmen/cython-mcp",
+  "version": "1.0.0"
+ },
+ "d-mcp": {
+  "package": "@mrfentmen/d-mcp",
+  "version": "1.0.0"
+ },
+ "dadjoke-mcp": {
+  "package": "@mrfentmen/dadjoke-mcp",
+  "version": "1.0.1"
+ },
+ "dafny-mcp": {
+  "package": "@mrfentmen/dafny-mcp",
+  "version": "1.0.0"
+ },
+ "dahlia-tuber-guide-mcp": {
+  "package": "@mrfentmen/dahlia-tuber-guide-mcp",
+  "version": "1.0.0"
+ },
+ "dailymed-mcp": {
+  "package": "@mrfentmen/dailymed-mcp",
+  "version": "1.0.1"
+ },
+ "dailymotion-mcp": {
+  "package": "dailymotion-mcp",
+  "version": "1.0.5"
+ },
+ "darcs-patch-mcp": {
+  "package": "@mrfentmen/darcs-patch-mcp",
+  "version": "1.0.0"
+ },
+ "dart-mcp": {
+  "package": "@mrfentmen/dart-mcp",
+  "version": "1.0.0"
+ },
+ "dashboard-spec-checklist-mcp": {
+  "package": "@mrfentmen/dashboard-spec-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "dashboard-spec-compare-mcp": {
+  "package": "@mrfentmen/dashboard-spec-compare-mcp",
+  "version": "1.0.0"
+ },
+ "dashboard-spec-tracker-mcp": {
+  "package": "@mrfentmen/dashboard-spec-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "daslang-mcp": {
+  "package": "@mrfentmen/daslang-mcp",
+  "version": "1.0.0"
+ },
+ "data-contract-compare-mcp": {
+  "package": "@mrfentmen/data-contract-compare-mcp",
+  "version": "1.0.0"
+ },
+ "data-contract-tracker-mcp": {
+  "package": "@mrfentmen/data-contract-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "data-gouv-fr-mcp": {
+  "package": "@mrfentmen/data-gouv-fr-mcp",
+  "version": "1.0.0"
+ },
+ "data-gouv-mcp": {
+  "package": "data-gouv-mcp",
+  "version": "1.0.5"
+ },
+ "data-gov-au-mcp": {
+  "package": "@mrfentmen/data-gov-au-mcp",
+  "version": "1.0.0"
+ },
+ "data-gov-sg-mcp": {
+  "package": "@mrfentmen/data-gov-sg-mcp",
+  "version": "1.0.0"
+ },
+ "data-gov-uk-mcp": {
+  "package": "@mrfentmen/data-gov-uk-mcp",
+  "version": "1.0.0"
+ },
+ "data-label-tracker-mcp": {
+  "package": "@mrfentmen/data-label-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "data-pipeline-compare-mcp": {
+  "package": "@mrfentmen/data-pipeline-compare-mcp",
+  "version": "1.0.0"
+ },
+ "datacite-mcp": {
+  "package": "@mrfentmen/datacite-mcp",
+  "version": "1.0.0"
+ },
+ "datahub-countries-mcp": {
+  "package": "datahub-countries-mcp",
+  "version": "1.0.5"
+ },
+ "datamuse-mcp": {
+  "package": "@mrfentmen/datamuse-mcp",
+  "version": "1.0.5"
+ },
+ "dataone-mcp": {
+  "package": "@mrfentmen/dataone-mcp",
+  "version": "1.0.0"
+ },
+ "dataset-audit-guide-mcp": {
+  "package": "@mrfentmen/dataset-audit-guide-mcp",
+  "version": "1.0.0"
  }
 }
