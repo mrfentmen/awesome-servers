@@ -13398,5 +13398,205 @@
  "mlb-schedule-tracker-mcp": {
   "package": "@mrfentmen/mlb-schedule-tracker-mcp",
   "version": "1.0.0"
+ },
+ "mlb-score-tracker-mcp": {
+  "package": "@mrfentmen/mlb-score-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "mlb-stats-mcp": {
+  "package": "mlb-stats-mcp",
+  "version": "1.0.1"
+ },
+ "mlir-mcp": {
+  "package": "@mrfentmen/mlir-mcp",
+  "version": "1.0.0"
+ },
+ "mlk-day-guide-mcp": {
+  "package": "@mrfentmen/mlk-day-guide-mcp",
+  "version": "1.0.0"
+ },
+ "mls-score-tracker-mcp": {
+  "package": "@mrfentmen/mls-score-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "mmcif-mcp": {
+  "package": "@mrfentmen/mmcif-mcp",
+  "version": "1.0.1"
+ },
+ "mobygames-mcp": {
+  "package": "mobygames-mcp",
+  "version": "1.1.3"
+ },
+ "mod-load-order-mcp": {
+  "package": "@mrfentmen/mod-load-order-mcp",
+  "version": "1.0.0"
+ },
+ "model-compare-audit-mcp": {
+  "package": "@mrfentmen/model-compare-audit-mcp",
+  "version": "1.0.0"
+ },
+ "model-eval-checklist-mcp": {
+  "package": "@mrfentmen/model-eval-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "model-eval-compare-mcp": {
+  "package": "@mrfentmen/model-eval-compare-mcp",
+  "version": "1.0.0"
+ },
+ "model-eval-guide-mcp": {
+  "package": "@mrfentmen/model-eval-guide-mcp",
+  "version": "1.0.0"
+ },
+ "model-eval-tracker-mcp": {
+  "package": "@mrfentmen/model-eval-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "modelica-mcp": {
+  "package": "@mrfentmen/modelica-mcp",
+  "version": "1.0.0"
+ },
+ "modrinth-mcp": {
+  "package": "@mrfentmen/modrinth-mcp",
+  "version": "1.0.4"
+ },
+ "mods-mcp": {
+  "package": "@mrfentmen/mods-mcp",
+  "version": "1.0.0"
+ },
+ "modula-2-mcp": {
+  "package": "@mrfentmen/modula-2-mcp",
+  "version": "1.0.0"
+ },
+ "modula-3-mcp": {
+  "package": "@mrfentmen/modula-3-mcp",
+  "version": "1.0.0"
+ },
+ "module-management-system-mcp": {
+  "package": "@mrfentmen/module-management-system-mcp",
+  "version": "1.0.0"
+ },
+ "moen-faucet-finder-mcp": {
+  "package": "@mrfentmen/moen-faucet-finder-mcp",
+  "version": "1.0.0"
+ },
+ "mojo-mcp": {
+  "package": "@mrfentmen/mojo-mcp",
+  "version": "1.0.0"
+ },
+ "mol2-mcp": {
+  "package": "@mrfentmen/mol2-mcp",
+  "version": "1.0.0"
+ },
+ "mold-removal-guide-mcp": {
+  "package": "@mrfentmen/mold-removal-guide-mcp",
+  "version": "1.0.0"
+ },
+ "monkey-c-mcp": {
+  "package": "@mrfentmen/monkey-c-mcp",
+  "version": "1.0.0"
+ },
+ "monkey-mcp": {
+  "package": "@mrfentmen/monkey-mcp",
+  "version": "1.0.0"
+ },
+ "mooc-checklist-mcp": {
+  "package": "@mrfentmen/mooc-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "mooc-compare-mcp": {
+  "package": "@mrfentmen/mooc-compare-mcp",
+  "version": "1.0.0"
+ },
+ "moocode-mcp": {
+  "package": "@mrfentmen/moocode-mcp",
+  "version": "1.0.0"
+ },
+ "moon-phase-mcp": {
+  "package": "moon-phase-mcp",
+  "version": "1.0.2"
+ },
+ "moonbit-mcp": {
+  "package": "@mrfentmen/moonbit-mcp",
+  "version": "1.0.0"
+ },
+ "moonscript-mcp": {
+  "package": "@mrfentmen/moonscript-mcp",
+  "version": "1.0.0"
+ },
+ "morel-hunt-guide-mcp": {
+  "package": "@mrfentmen/morel-hunt-guide-mcp",
+  "version": "1.0.0"
+ },
+ "morse-mcp": {
+  "package": "@mrfentmen/morse-mcp",
+  "version": "1.0.1"
+ },
+ "mortgage-preapproval-pack-mcp": {
+  "package": "@mrfentmen/mortgage-preapproval-pack-mcp",
+  "version": "1.0.0"
+ },
+ "mortgage-refi-guide-mcp": {
+  "package": "@mrfentmen/mortgage-refi-guide-mcp",
+  "version": "1.0.0"
+ },
+ "mothers-day-guide-mcp": {
+  "package": "@mrfentmen/mothers-day-guide-mcp",
+  "version": "1.0.0"
+ },
+ "motoko-mcp": {
+  "package": "@mrfentmen/motoko-mcp",
+  "version": "1.0.0"
+ },
+ "motorcycle-license-guide-mcp": {
+  "package": "@mrfentmen/motorcycle-license-guide-mcp",
+  "version": "1.0.0"
+ },
+ "motorola-68k-assembly-mcp": {
+  "package": "@mrfentmen/motorola-68k-assembly-mcp",
+  "version": "1.0.0"
+ },
+ "move-box-inventory-mcp": {
+  "package": "@mrfentmen/move-box-inventory-mcp",
+  "version": "1.0.0"
+ },
+ "move-mcp": {
+  "package": "@mrfentmen/move-mcp",
+  "version": "1.0.0"
+ },
+ "movie-marathon-guide-mcp": {
+  "package": "@mrfentmen/movie-marathon-guide-mcp",
+  "version": "1.0.0"
+ },
+ "movie-marathon-tracker-mcp": {
+  "package": "@mrfentmen/movie-marathon-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "movie-theater-guide-mcp": {
+  "package": "@mrfentmen/movie-theater-guide-mcp",
+  "version": "1.0.0"
+ },
+ "moving-company-tracker-mcp": {
+  "package": "@mrfentmen/moving-company-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-address-change-list-check-mcp": {
+  "package": "@mrfentmen/moving-diy-address-change-list-check-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-address-change-list-compare-mcp": {
+  "package": "@mrfentmen/moving-diy-address-change-list-compare-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-address-change-list-cost-mcp": {
+  "package": "@mrfentmen/moving-diy-address-change-list-cost-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-address-change-list-index-mcp": {
+  "package": "@mrfentmen/moving-diy-address-change-list-index-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-address-change-list-match-mcp": {
+  "package": "@mrfentmen/moving-diy-address-change-list-match-mcp",
+  "version": "1.0.0"
  }
 }
