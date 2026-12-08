@@ -8398,5 +8398,205 @@
  "gardening-balcony-garden-check-mcp": {
   "package": "@mrfentmen/gardening-balcony-garden-check-mcp",
   "version": "1.0.0"
+ },
+ "gardening-balcony-garden-index-mcp": {
+  "package": "@mrfentmen/gardening-balcony-garden-index-mcp",
+  "version": "1.0.0"
+ },
+ "gardening-balcony-garden-sim-mcp": {
+  "package": "@mrfentmen/gardening-balcony-garden-sim-mcp",
+  "version": "1.0.0"
+ },
+ "gardening-container-water-cost-mcp": {
+  "package": "@mrfentmen/gardening-container-water-cost-mcp",
+  "version": "1.0.0"
+ },
+ "gardening-container-water-index-mcp": {
+  "package": "@mrfentmen/gardening-container-water-index-mcp",
+  "version": "1.0.0"
+ },
+ "gardening-container-water-match-mcp": {
+  "package": "@mrfentmen/gardening-container-water-match-mcp",
+  "version": "1.0.0"
+ },
+ "gardening-container-water-sim-mcp": {
+  "package": "@mrfentmen/gardening-container-water-sim-mcp",
+  "version": "1.0.0"
+ },
+ "gardening-pest-watch-cost-mcp": {
+  "package": "@mrfentmen/gardening-pest-watch-cost-mcp",
+  "version": "1.0.0"
+ },
+ "gardening-pest-watch-index-mcp": {
+  "package": "@mrfentmen/gardening-pest-watch-index-mcp",
+  "version": "1.0.0"
+ },
+ "gardening-pest-watch-match-mcp": {
+  "package": "@mrfentmen/gardening-pest-watch-match-mcp",
+  "version": "1.0.0"
+ },
+ "gardening-pest-watch-plan-mcp": {
+  "package": "@mrfentmen/gardening-pest-watch-plan-mcp",
+  "version": "1.0.0"
+ },
+ "gardening-seed-starting-check-mcp": {
+  "package": "@mrfentmen/gardening-seed-starting-check-mcp",
+  "version": "1.0.0"
+ },
+ "gardening-seed-starting-cost-mcp": {
+  "package": "@mrfentmen/gardening-seed-starting-cost-mcp",
+  "version": "1.0.0"
+ },
+ "gardening-seed-starting-plan-mcp": {
+  "package": "@mrfentmen/gardening-seed-starting-plan-mcp",
+  "version": "1.0.0"
+ },
+ "gardening-soil-health-check-mcp": {
+  "package": "@mrfentmen/gardening-soil-health-check-mcp",
+  "version": "1.0.0"
+ },
+ "gardening-soil-health-cost-mcp": {
+  "package": "@mrfentmen/gardening-soil-health-cost-mcp",
+  "version": "1.0.0"
+ },
+ "gardening-soil-health-match-mcp": {
+  "package": "@mrfentmen/gardening-soil-health-match-mcp",
+  "version": "1.0.0"
+ },
+ "gardening-soil-health-plan-mcp": {
+  "package": "@mrfentmen/gardening-soil-health-plan-mcp",
+  "version": "1.0.0"
+ },
+ "gardening-soil-health-sim-mcp": {
+  "package": "@mrfentmen/gardening-soil-health-sim-mcp",
+  "version": "1.0.0"
+ },
+ "gas-mcp": {
+  "package": "@mrfentmen/gas-mcp",
+  "version": "1.0.0"
+ },
+ "gas-plan-audit-mcp": {
+  "package": "@mrfentmen/gas-plan-audit-mcp",
+  "version": "1.0.0"
+ },
+ "gas-plan-tracker-mcp": {
+  "package": "@mrfentmen/gas-plan-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "gate-latch-guide-mcp": {
+  "package": "@mrfentmen/gate-latch-guide-mcp",
+  "version": "1.0.0"
+ },
+ "gateio-mcp": {
+  "package": "gateio-mcp",
+  "version": "1.0.2"
+ },
+ "gatus-mcp": {
+  "package": "gatus-mcp",
+  "version": "1.0.6"
+ },
+ "gazebo-kit-guide-mcp": {
+  "package": "@mrfentmen/gazebo-kit-guide-mcp",
+  "version": "1.0.0"
+ },
+ "gbfs-mcp": {
+  "package": "@mrfentmen/gbfs-mcp",
+  "version": "1.0.0"
+ },
+ "gbif-mcp": {
+  "package": "gbif-mcp",
+  "version": "1.0.1"
+ },
+ "gbxml-mcp": {
+  "package": "@mrfentmen/gbxml-mcp",
+  "version": "1.0.1"
+ },
+ "gcc-machine-description-mcp": {
+  "package": "@mrfentmen/gcc-machine-description-mcp",
+  "version": "1.0.0"
+ },
+ "gdacs-mcp": {
+  "package": "gdacs-mcp",
+  "version": "1.0.1"
+ },
+ "gdb-mcp": {
+  "package": "@mrfentmen/gdb-mcp",
+  "version": "1.0.0"
+ },
+ "gdc-mcp": {
+  "package": "@mrfentmen/gdc-mcp",
+  "version": "1.0.1"
+ },
+ "gdelt-mcp": {
+  "package": "gdelt-mcp",
+  "version": "1.0.3"
+ },
+ "gdscript-mcp": {
+  "package": "@mrfentmen/gdscript-mcp",
+  "version": "1.0.0"
+ },
+ "gdshader-mcp": {
+  "package": "@mrfentmen/gdshader-mcp",
+  "version": "1.0.0"
+ },
+ "gear-kit-audit-mcp": {
+  "package": "@mrfentmen/gear-kit-audit-mcp",
+  "version": "1.0.0"
+ },
+ "gear-kit-compare-mcp": {
+  "package": "@mrfentmen/gear-kit-compare-mcp",
+  "version": "1.0.0"
+ },
+ "gear-kit-guide-mcp": {
+  "package": "@mrfentmen/gear-kit-guide-mcp",
+  "version": "1.0.0"
+ },
+ "gear-kit-tracker-mcp": {
+  "package": "@mrfentmen/gear-kit-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "geckoterminal-mcp": {
+  "package": "geckoterminal-mcp",
+  "version": "1.0.8"
+ },
+ "geico-quote-compare-mcp": {
+  "package": "@mrfentmen/geico-quote-compare-mcp",
+  "version": "1.0.0"
+ },
+ "gemini-mcp": {
+  "package": "@mrfentmen/gemini-mcp",
+  "version": "1.0.2"
+ },
+ "gemstone-mcp": {
+  "package": "@mrfentmen/gemstone-mcp",
+  "version": "1.0.0"
+ },
+ "gender-reveal-guide-mcp": {
+  "package": "@mrfentmen/gender-reveal-guide-mcp",
+  "version": "1.0.0"
+ },
+ "genderize-mcp": {
+  "package": "genderize-mcp",
+  "version": "1.0.2"
+ },
+ "generac-generator-guide-mcp": {
+  "package": "@mrfentmen/generac-generator-guide-mcp",
+  "version": "1.0.0"
+ },
+ "generator-interlock-guide-mcp": {
+  "package": "@mrfentmen/generator-interlock-guide-mcp",
+  "version": "1.0.0"
+ },
+ "genero-4gl-mcp": {
+  "package": "@mrfentmen/genero-4gl-mcp",
+  "version": "1.0.0"
+ },
+ "genero-per-mcp": {
+  "package": "@mrfentmen/genero-per-mcp",
+  "version": "1.0.0"
+ },
+ "genie-mcp": {
+  "package": "@mrfentmen/genie-mcp",
+  "version": "1.0.0"
  }
 }
