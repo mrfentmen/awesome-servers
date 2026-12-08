@@ -19398,5 +19398,205 @@
  "serpentine-belt-check-mcp": {
   "package": "@mrfentmen/serpentine-belt-check-mcp",
   "version": "1.0.0"
+ },
+ "server-lag-diagnose-mcp": {
+  "package": "@mrfentmen/server-lag-diagnose-mcp",
+  "version": "1.0.0"
+ },
+ "service-plan-checklist-mcp": {
+  "package": "@mrfentmen/service-plan-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "service-plan-guide-mcp": {
+  "package": "@mrfentmen/service-plan-guide-mcp",
+  "version": "1.0.0"
+ },
+ "setlist-mcp": {
+  "package": "@mrfentmen/setlist-mcp",
+  "version": "1.0.4"
+ },
+ "sewer-line-scope-guide-mcp": {
+  "package": "@mrfentmen/sewer-line-scope-guide-mcp",
+  "version": "1.0.0"
+ },
+ "sfd-mcp": {
+  "package": "@mrfentmen/sfd-mcp",
+  "version": "1.0.0"
+ },
+ "shaderlab-mcp": {
+  "package": "@mrfentmen/shaderlab-mcp",
+  "version": "1.0.0"
+ },
+ "shark-tooth-hunt-mcp": {
+  "package": "@mrfentmen/shark-tooth-hunt-mcp",
+  "version": "1.0.0"
+ },
+ "shebang-sherpa-mcp": {
+  "package": "shebang-sherpa-mcp",
+  "version": "1.0.1"
+ },
+ "shell-collect-guide-mcp": {
+  "package": "@mrfentmen/shell-collect-guide-mcp",
+  "version": "1.0.0"
+ },
+ "shell-mcp": {
+  "package": "@mrfentmen/shell-mcp",
+  "version": "1.0.0"
+ },
+ "shellsession-mcp": {
+  "package": "@mrfentmen/shellsession-mcp",
+  "version": "1.0.0"
+ },
+ "shen-mcp": {
+  "package": "@mrfentmen/shen-mcp",
+  "version": "1.0.0"
+ },
+ "shields-mcp": {
+  "package": "shields-mcp",
+  "version": "1.0.2"
+ },
+ "shift-schedule-guide-mcp": {
+  "package": "@mrfentmen/shift-schedule-guide-mcp",
+  "version": "1.0.0"
+ },
+ "shipengine-mcp": {
+  "package": "shipengine-mcp",
+  "version": "1.0.0"
+ },
+ "shiplap-install-guide-mcp": {
+  "package": "@mrfentmen/shiplap-install-guide-mcp",
+  "version": "1.0.0"
+ },
+ "shoe-size-mcp": {
+  "package": "@mrfentmen/shoe-size-mcp",
+  "version": "1.0.0"
+ },
+ "shootproof-mcp": {
+  "package": "shootproof-mcp",
+  "version": "1.1.2"
+ },
+ "shorts-idea-audit-mcp": {
+  "package": "@mrfentmen/shorts-idea-audit-mcp",
+  "version": "1.0.0"
+ },
+ "shorts-idea-guide-mcp": {
+  "package": "@mrfentmen/shorts-idea-guide-mcp",
+  "version": "1.0.0"
+ },
+ "shorts-idea-tracker-mcp": {
+  "package": "@mrfentmen/shorts-idea-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "shower-chair-picker-mcp": {
+  "package": "@mrfentmen/shower-chair-picker-mcp",
+  "version": "1.0.0"
+ },
+ "shower-tile-regrout-mcp": {
+  "package": "@mrfentmen/shower-tile-regrout-mcp",
+  "version": "1.0.0"
+ },
+ "shun-knife-guide-mcp": {
+  "package": "@mrfentmen/shun-knife-guide-mcp",
+  "version": "1.0.0"
+ },
+ "shynet-mcp": {
+  "package": "shynet-mcp",
+  "version": "1.0.1"
+ },
+ "sibelius-mcp": {
+  "package": "@mrfentmen/sibelius-mcp",
+  "version": "1.0.1"
+ },
+ "side-hustle-tracker-mcp": {
+  "package": "@mrfentmen/side-hustle-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "sieve-mcp": {
+  "package": "@mrfentmen/sieve-mcp",
+  "version": "1.0.0"
+ },
+ "sigma-rules-mcp": {
+  "package": "@mrfentmen/sigma-rules-mcp",
+  "version": "1.0.0"
+ },
+ "sign-interpret-compare-mcp": {
+  "package": "@mrfentmen/sign-interpret-compare-mcp",
+  "version": "1.0.0"
+ },
+ "signal-mirror-guide-mcp": {
+  "package": "@mrfentmen/signal-mirror-guide-mcp",
+  "version": "1.0.0"
+ },
+ "silice-mcp": {
+  "package": "@mrfentmen/silice-mcp",
+  "version": "1.0.0"
+ },
+ "simbad-mcp": {
+  "package": "simbad-mcp",
+  "version": "1.0.3"
+ },
+ "simplecast-mcp": {
+  "package": "simplecast-mcp",
+  "version": "1.1.2"
+ },
+ "simplisafe-setup-mcp": {
+  "package": "@mrfentmen/simplisafe-setup-mcp",
+  "version": "1.0.0"
+ },
+ "sinao-mcp": {
+  "package": "sinao-mcp",
+  "version": "1.0.0"
+ },
+ "singularity-mcp": {
+  "package": "@mrfentmen/singularity-mcp",
+  "version": "1.0.0"
+ },
+ "sip-mcp": {
+  "package": "@mrfentmen/sip-mcp",
+  "version": "1.0.0"
+ },
+ "siriusxm-channel-guide-mcp": {
+  "package": "@mrfentmen/siriusxm-channel-guide-mcp",
+  "version": "1.0.0"
+ },
+ "size-chart-mcp": {
+  "package": "@mrfentmen/size-chart-mcp",
+  "version": "1.0.0"
+ },
+ "skateboard-trick-guide-mcp": {
+  "package": "@mrfentmen/skateboard-trick-guide-mcp",
+  "version": "1.0.0"
+ },
+ "skating-rink-finder-mcp": {
+  "package": "@mrfentmen/skating-rink-finder-mcp",
+  "version": "1.0.0"
+ },
+ "ski-lesson-finder-mcp": {
+  "package": "@mrfentmen/ski-lesson-finder-mcp",
+  "version": "1.0.0"
+ },
+ "ski-pass-checklist-mcp": {
+  "package": "@mrfentmen/ski-pass-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "ski-pass-tracker-mcp": {
+  "package": "@mrfentmen/ski-pass-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "ski-wax-guide-mcp": {
+  "package": "@mrfentmen/ski-wax-guide-mcp",
+  "version": "1.0.0"
+ },
+ "skills-movie-mcp": {
+  "package": "skills-movie-mcp",
+  "version": "1.0.1"
+ },
+ "skin-consult-audit-mcp": {
+  "package": "@mrfentmen/skin-consult-audit-mcp",
+  "version": "1.0.0"
+ },
+ "skin-consult-compare-mcp": {
+  "package": "@mrfentmen/skin-consult-compare-mcp",
+  "version": "1.0.0"
  }
 }
