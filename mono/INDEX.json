@@ -1198,5 +1198,205 @@
  "awk-mcp": {
   "package": "@mrfentmen/awk-mcp",
   "version": "1.0.0"
+ },
+ "axe-throwing-guide-mcp": {
+  "package": "@mrfentmen/axe-throwing-guide-mcp",
+  "version": "1.0.0"
+ },
+ "azalea-care-guide-mcp": {
+  "package": "@mrfentmen/azalea-care-guide-mcp",
+  "version": "1.0.0"
+ },
+ "b-formal-method-mcp": {
+  "package": "@mrfentmen/b-formal-method-mcp",
+  "version": "1.0.0"
+ },
+ "b-mcp": {
+  "package": "@mrfentmen/b-mcp",
+  "version": "1.0.0"
+ },
+ "b4x-mcp": {
+  "package": "@mrfentmen/b4x-mcp",
+  "version": "1.0.0"
+ },
+ "baby-food-check-mcp": {
+  "package": "@mrfentmen/baby-food-check-mcp",
+  "version": "1.0.0"
+ },
+ "baby-food-maker-guide-mcp": {
+  "package": "@mrfentmen/baby-food-maker-guide-mcp",
+  "version": "1.0.0"
+ },
+ "baby-food-puree-plan-mcp": {
+  "package": "@mrfentmen/baby-food-puree-plan-mcp",
+  "version": "1.0.0"
+ },
+ "baby-laundry-detergent-guide-mcp": {
+  "package": "@mrfentmen/baby-laundry-detergent-guide-mcp",
+  "version": "1.0.0"
+ },
+ "baby-name-picker-mcp": {
+  "package": "@mrfentmen/baby-name-picker-mcp",
+  "version": "1.0.0"
+ },
+ "baby-proof-checklist-mcp": {
+  "package": "@mrfentmen/baby-proof-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "baby-shower-compare-mcp": {
+  "package": "@mrfentmen/baby-shower-compare-mcp",
+  "version": "1.0.0"
+ },
+ "baby-shower-planner-mcp": {
+  "package": "@mrfentmen/baby-shower-planner-mcp",
+  "version": "1.0.0"
+ },
+ "babysitting-activity-bag-pack-check-mcp": {
+  "package": "@mrfentmen/babysitting-activity-bag-pack-check-mcp",
+  "version": "1.0.0"
+ },
+ "babysitting-activity-bag-pack-cost-mcp": {
+  "package": "@mrfentmen/babysitting-activity-bag-pack-cost-mcp",
+  "version": "1.0.0"
+ },
+ "babysitting-activity-bag-pack-match-mcp": {
+  "package": "@mrfentmen/babysitting-activity-bag-pack-match-mcp",
+  "version": "1.0.0"
+ },
+ "babysitting-activity-bag-pack-sim-mcp": {
+  "package": "@mrfentmen/babysitting-activity-bag-pack-sim-mcp",
+  "version": "1.0.0"
+ },
+ "babysitting-bedtime-routine-plan-check-mcp": {
+  "package": "@mrfentmen/babysitting-bedtime-routine-plan-check-mcp",
+  "version": "1.0.0"
+ },
+ "babysitting-bedtime-routine-plan-compare-mcp": {
+  "package": "@mrfentmen/babysitting-bedtime-routine-plan-compare-mcp",
+  "version": "1.0.0"
+ },
+ "babysitting-bedtime-routine-plan-cost-mcp": {
+  "package": "@mrfentmen/babysitting-bedtime-routine-plan-cost-mcp",
+  "version": "1.0.0"
+ },
+ "babysitting-bedtime-routine-plan-index-mcp": {
+  "package": "@mrfentmen/babysitting-bedtime-routine-plan-index-mcp",
+  "version": "1.0.0"
+ },
+ "babysitting-bedtime-routine-plan-match-mcp": {
+  "package": "@mrfentmen/babysitting-bedtime-routine-plan-match-mcp",
+  "version": "1.0.0"
+ },
+ "babysitting-bedtime-routine-plan-plan-mcp": {
+  "package": "@mrfentmen/babysitting-bedtime-routine-plan-plan-mcp",
+  "version": "1.0.0"
+ },
+ "babysitting-bedtime-routine-plan-sim-mcp": {
+  "package": "@mrfentmen/babysitting-bedtime-routine-plan-sim-mcp",
+  "version": "1.0.0"
+ },
+ "babysitting-emergency-card-fridge-check-mcp": {
+  "package": "@mrfentmen/babysitting-emergency-card-fridge-check-mcp",
+  "version": "1.0.0"
+ },
+ "babysitting-emergency-card-fridge-compare-mcp": {
+  "package": "@mrfentmen/babysitting-emergency-card-fridge-compare-mcp",
+  "version": "1.0.0"
+ },
+ "babysitting-emergency-card-fridge-plan-mcp": {
+  "package": "@mrfentmen/babysitting-emergency-card-fridge-plan-mcp",
+  "version": "1.0.0"
+ },
+ "babysitting-emergency-card-fridge-sim-mcp": {
+  "package": "@mrfentmen/babysitting-emergency-card-fridge-sim-mcp",
+  "version": "1.0.0"
+ },
+ "babysitting-emergency-card-fridge-track-mcp": {
+  "package": "@mrfentmen/babysitting-emergency-card-fridge-track-mcp",
+  "version": "1.0.0"
+ },
+ "babysitting-parent-handoff-notes-check-mcp": {
+  "package": "@mrfentmen/babysitting-parent-handoff-notes-check-mcp",
+  "version": "1.0.0"
+ },
+ "babysitting-parent-handoff-notes-compare-mcp": {
+  "package": "@mrfentmen/babysitting-parent-handoff-notes-compare-mcp",
+  "version": "1.0.0"
+ },
+ "babysitting-parent-handoff-notes-track-mcp": {
+  "package": "@mrfentmen/babysitting-parent-handoff-notes-track-mcp",
+  "version": "1.0.0"
+ },
+ "babysitting-rate-card-sheet-check-mcp": {
+  "package": "@mrfentmen/babysitting-rate-card-sheet-check-mcp",
+  "version": "1.0.0"
+ },
+ "babysitting-rate-card-sheet-compare-mcp": {
+  "package": "@mrfentmen/babysitting-rate-card-sheet-compare-mcp",
+  "version": "1.0.0"
+ },
+ "babysitting-rate-card-sheet-index-mcp": {
+  "package": "@mrfentmen/babysitting-rate-card-sheet-index-mcp",
+  "version": "1.0.0"
+ },
+ "babysitting-rate-card-sheet-plan-mcp": {
+  "package": "@mrfentmen/babysitting-rate-card-sheet-plan-mcp",
+  "version": "1.0.0"
+ },
+ "backflow-test-audit-mcp": {
+  "package": "@mrfentmen/backflow-test-audit-mcp",
+  "version": "1.0.0"
+ },
+ "backflow-test-checklist-mcp": {
+  "package": "@mrfentmen/backflow-test-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "backflow-test-guide-mcp": {
+  "package": "@mrfentmen/backflow-test-guide-mcp",
+  "version": "1.0.0"
+ },
+ "backpack-fit-guide-mcp": {
+  "package": "@mrfentmen/backpack-fit-guide-mcp",
+  "version": "1.0.0"
+ },
+ "backpack-meal-pack-mcp": {
+  "package": "@mrfentmen/backpack-meal-pack-mcp",
+  "version": "1.0.0"
+ },
+ "backyard-wedding-budget-split-sheet-match-mcp": {
+  "package": "@mrfentmen/backyard-wedding-budget-split-sheet-match-mcp",
+  "version": "1.0.0"
+ },
+ "backyard-wedding-budget-split-sheet-plan-mcp": {
+  "package": "@mrfentmen/backyard-wedding-budget-split-sheet-plan-mcp",
+  "version": "1.0.0"
+ },
+ "backyard-wedding-favor-assembly-line-cost-mcp": {
+  "package": "@mrfentmen/backyard-wedding-favor-assembly-line-cost-mcp",
+  "version": "1.0.0"
+ },
+ "backyard-wedding-favor-assembly-line-index-mcp": {
+  "package": "@mrfentmen/backyard-wedding-favor-assembly-line-index-mcp",
+  "version": "1.0.0"
+ },
+ "backyard-wedding-favor-assembly-line-plan-mcp": {
+  "package": "@mrfentmen/backyard-wedding-favor-assembly-line-plan-mcp",
+  "version": "1.0.0"
+ },
+ "backyard-wedding-favor-assembly-line-sim-mcp": {
+  "package": "@mrfentmen/backyard-wedding-favor-assembly-line-sim-mcp",
+  "version": "1.0.0"
+ },
+ "backyard-wedding-guest-list-tiers-check-mcp": {
+  "package": "@mrfentmen/backyard-wedding-guest-list-tiers-check-mcp",
+  "version": "1.0.0"
+ },
+ "backyard-wedding-guest-list-tiers-cost-mcp": {
+  "package": "@mrfentmen/backyard-wedding-guest-list-tiers-cost-mcp",
+  "version": "1.0.0"
+ },
+ "backyard-wedding-guest-list-tiers-match-mcp": {
+  "package": "@mrfentmen/backyard-wedding-guest-list-tiers-match-mcp",
+  "version": "1.0.0"
  }
 }
