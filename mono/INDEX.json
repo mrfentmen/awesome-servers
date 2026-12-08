@@ -15398,5 +15398,205 @@
  "painting-art-brush-care-clean-cost-mcp": {
   "package": "@mrfentmen/painting-art-brush-care-clean-cost-mcp",
   "version": "1.0.0"
+ },
+ "painting-art-brush-care-clean-match-mcp": {
+  "package": "@mrfentmen/painting-art-brush-care-clean-match-mcp",
+  "version": "1.0.0"
+ },
+ "painting-art-brush-care-clean-plan-mcp": {
+  "package": "@mrfentmen/painting-art-brush-care-clean-plan-mcp",
+  "version": "1.0.0"
+ },
+ "painting-art-brush-care-clean-sim-mcp": {
+  "package": "@mrfentmen/painting-art-brush-care-clean-sim-mcp",
+  "version": "1.0.0"
+ },
+ "painting-art-canvas-prep-steps-compare-mcp": {
+  "package": "@mrfentmen/painting-art-canvas-prep-steps-compare-mcp",
+  "version": "1.0.0"
+ },
+ "painting-art-canvas-prep-steps-cost-mcp": {
+  "package": "@mrfentmen/painting-art-canvas-prep-steps-cost-mcp",
+  "version": "1.0.0"
+ },
+ "painting-art-canvas-prep-steps-index-mcp": {
+  "package": "@mrfentmen/painting-art-canvas-prep-steps-index-mcp",
+  "version": "1.0.0"
+ },
+ "painting-art-canvas-prep-steps-sim-mcp": {
+  "package": "@mrfentmen/painting-art-canvas-prep-steps-sim-mcp",
+  "version": "1.0.0"
+ },
+ "painting-art-sketchbook-habit-check-mcp": {
+  "package": "@mrfentmen/painting-art-sketchbook-habit-check-mcp",
+  "version": "1.0.0"
+ },
+ "painting-art-sketchbook-habit-cost-mcp": {
+  "package": "@mrfentmen/painting-art-sketchbook-habit-cost-mcp",
+  "version": "1.0.0"
+ },
+ "painting-art-sketchbook-habit-sim-mcp": {
+  "package": "@mrfentmen/painting-art-sketchbook-habit-sim-mcp",
+  "version": "1.0.0"
+ },
+ "painting-art-sketchbook-habit-track-mcp": {
+  "package": "@mrfentmen/painting-art-sketchbook-habit-track-mcp",
+  "version": "1.0.0"
+ },
+ "painting-art-watercolor-wash-plan-mcp": {
+  "package": "@mrfentmen/painting-art-watercolor-wash-plan-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-color-sample-boards-check-mcp": {
+  "package": "@mrfentmen/painting-home-color-sample-boards-check-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-color-sample-boards-compare-mcp": {
+  "package": "@mrfentmen/painting-home-color-sample-boards-compare-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-color-sample-boards-cost-mcp": {
+  "package": "@mrfentmen/painting-home-color-sample-boards-cost-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-color-sample-boards-index-mcp": {
+  "package": "@mrfentmen/painting-home-color-sample-boards-index-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-color-sample-boards-match-mcp": {
+  "package": "@mrfentmen/painting-home-color-sample-boards-match-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-color-sample-boards-plan-mcp": {
+  "package": "@mrfentmen/painting-home-color-sample-boards-plan-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-color-sample-boards-sim-mcp": {
+  "package": "@mrfentmen/painting-home-color-sample-boards-sim-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-exterior-touchup-check-mcp": {
+  "package": "@mrfentmen/painting-home-exterior-touchup-check-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-exterior-touchup-compare-mcp": {
+  "package": "@mrfentmen/painting-home-exterior-touchup-compare-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-exterior-touchup-index-mcp": {
+  "package": "@mrfentmen/painting-home-exterior-touchup-index-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-exterior-touchup-match-mcp": {
+  "package": "@mrfentmen/painting-home-exterior-touchup-match-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-exterior-touchup-sim-mcp": {
+  "package": "@mrfentmen/painting-home-exterior-touchup-sim-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-exterior-touchup-track-mcp": {
+  "package": "@mrfentmen/painting-home-exterior-touchup-track-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-paint-disposal-drop-check-mcp": {
+  "package": "@mrfentmen/painting-home-paint-disposal-drop-check-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-paint-disposal-drop-compare-mcp": {
+  "package": "@mrfentmen/painting-home-paint-disposal-drop-compare-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-paint-disposal-drop-cost-mcp": {
+  "package": "@mrfentmen/painting-home-paint-disposal-drop-cost-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-paint-disposal-drop-index-mcp": {
+  "package": "@mrfentmen/painting-home-paint-disposal-drop-index-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-paint-disposal-drop-match-mcp": {
+  "package": "@mrfentmen/painting-home-paint-disposal-drop-match-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-paint-disposal-drop-plan-mcp": {
+  "package": "@mrfentmen/painting-home-paint-disposal-drop-plan-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-paint-disposal-drop-sim-mcp": {
+  "package": "@mrfentmen/painting-home-paint-disposal-drop-sim-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-paint-disposal-drop-track-mcp": {
+  "package": "@mrfentmen/painting-home-paint-disposal-drop-track-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-roller-technique-wall-compare-mcp": {
+  "package": "@mrfentmen/painting-home-roller-technique-wall-compare-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-roller-technique-wall-plan-mcp": {
+  "package": "@mrfentmen/painting-home-roller-technique-wall-plan-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-roller-technique-wall-sim-mcp": {
+  "package": "@mrfentmen/painting-home-roller-technique-wall-sim-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-roller-technique-wall-track-mcp": {
+  "package": "@mrfentmen/painting-home-roller-technique-wall-track-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-room-prep-tape-compare-mcp": {
+  "package": "@mrfentmen/painting-home-room-prep-tape-compare-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-room-prep-tape-cost-mcp": {
+  "package": "@mrfentmen/painting-home-room-prep-tape-cost-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-room-prep-tape-sim-mcp": {
+  "package": "@mrfentmen/painting-home-room-prep-tape-sim-mcp",
+  "version": "1.0.0"
+ },
+ "painting-home-room-prep-tape-track-mcp": {
+  "package": "@mrfentmen/painting-home-room-prep-tape-track-mcp",
+  "version": "1.0.0"
+ },
+ "paleo-meal-plan-mcp": {
+  "package": "@mrfentmen/paleo-meal-plan-mcp",
+  "version": "1.0.0"
+ },
+ "pan-mcp": {
+  "package": "@mrfentmen/pan-mcp",
+  "version": "1.0.0"
+ },
+ "pandora-playlist-mcp": {
+  "package": "@mrfentmen/pandora-playlist-mcp",
+  "version": "1.0.0"
+ },
+ "pannier-pack-balance-mcp": {
+  "package": "@mrfentmen/pannier-pack-balance-mcp",
+  "version": "1.0.0"
+ },
+ "pantry-label-guide-mcp": {
+  "package": "@mrfentmen/pantry-label-guide-mcp",
+  "version": "1.0.0"
+ },
+ "pants-mcp": {
+  "package": "@mrfentmen/pants-mcp",
+  "version": "1.0.0"
+ },
+ "papyrus-mcp": {
+  "package": "@mrfentmen/papyrus-mcp",
+  "version": "1.0.0"
+ },
+ "paracord-bracelet-guide-mcp": {
+  "package": "@mrfentmen/paracord-bracelet-guide-mcp",
+  "version": "1.0.0"
+ },
+ "paramedic-skills-guide-audit-mcp": {
+  "package": "@mrfentmen/paramedic-skills-guide-audit-mcp",
+  "version": "1.0.0"
  }
 }
