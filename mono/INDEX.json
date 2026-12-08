@@ -15798,5 +15798,205 @@
  "patient-advocate-guide-checklist-mcp": {
   "package": "@mrfentmen/patient-advocate-guide-checklist-mcp",
   "version": "1.0.0"
+ },
+ "patient-advocate-guide-guide-mcp": {
+  "package": "@mrfentmen/patient-advocate-guide-guide-mcp",
+  "version": "1.0.0"
+ },
+ "patient-advocate-guide-plan-mcp": {
+  "package": "@mrfentmen/patient-advocate-guide-plan-mcp",
+  "version": "1.0.0"
+ },
+ "patient-intake-audit-mcp": {
+  "package": "@mrfentmen/patient-intake-audit-mcp",
+  "version": "1.0.0"
+ },
+ "patient-intake-checklist-mcp": {
+  "package": "@mrfentmen/patient-intake-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "patient-intake-compare-mcp": {
+  "package": "@mrfentmen/patient-intake-compare-mcp",
+  "version": "1.0.0"
+ },
+ "patient-intake-guide-mcp": {
+  "package": "@mrfentmen/patient-intake-guide-mcp",
+  "version": "1.0.0"
+ },
+ "patient-intake-tracker-mcp": {
+  "package": "@mrfentmen/patient-intake-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "patio-slab-guide-mcp": {
+  "package": "@mrfentmen/patio-slab-guide-mcp",
+  "version": "1.0.0"
+ },
+ "patrol-shift-plan-checklist-mcp": {
+  "package": "@mrfentmen/patrol-shift-plan-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "patrol-shift-plan-plan-mcp": {
+  "package": "@mrfentmen/patrol-shift-plan-plan-mcp",
+  "version": "1.0.0"
+ },
+ "pattern-grading-mcp": {
+  "package": "@mrfentmen/pattern-grading-mcp",
+  "version": "1.0.0"
+ },
+ "pattern-size-grade-mcp": {
+  "package": "@mrfentmen/pattern-size-grade-mcp",
+  "version": "1.0.0"
+ },
+ "pawn-mcp": {
+  "package": "@mrfentmen/pawn-mcp",
+  "version": "1.0.0"
+ },
+ "pawn-shop-guide-mcp": {
+  "package": "@mrfentmen/pawn-shop-guide-mcp",
+  "version": "1.0.0"
+ },
+ "pawpaw-patch-guide-mcp": {
+  "package": "@mrfentmen/pawpaw-patch-guide-mcp",
+  "version": "1.0.0"
+ },
+ "paycheck-split-plan-mcp": {
+  "package": "@mrfentmen/paycheck-split-plan-mcp",
+  "version": "1.0.0"
+ },
+ "paycheck-track-guide-mcp": {
+  "package": "@mrfentmen/paycheck-track-guide-mcp",
+  "version": "1.0.0"
+ },
+ "paycheck-track-tracker-mcp": {
+  "package": "@mrfentmen/paycheck-track-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "paypal-mcp": {
+  "package": "@mrfentmen/paypal-mcp",
+  "version": "1.1.6"
+ },
+ "payroll-audit-mcp": {
+  "package": "@mrfentmen/payroll-audit-mcp",
+  "version": "1.0.0"
+ },
+ "payroll-checklist-mcp": {
+  "package": "@mrfentmen/payroll-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "payroll-compare-mcp": {
+  "package": "@mrfentmen/payroll-compare-mcp",
+  "version": "1.0.0"
+ },
+ "payroll-guide-mcp": {
+  "package": "@mrfentmen/payroll-guide-mcp",
+  "version": "1.0.0"
+ },
+ "payroll-tracker-mcp": {
+  "package": "@mrfentmen/payroll-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "pbdb-mcp": {
+  "package": "pbdb-mcp",
+  "version": "1.0.2"
+ },
+ "pcb-review-audit-mcp": {
+  "package": "@mrfentmen/pcb-review-audit-mcp",
+  "version": "1.0.0"
+ },
+ "pcb-review-checklist-mcp": {
+  "package": "@mrfentmen/pcb-review-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "pcgamingwiki-mcp": {
+  "package": "@mrfentmen/pcgamingwiki-mcp",
+  "version": "1.0.1"
+ },
+ "pdb-mcp": {
+  "package": "pdb-mcp",
+  "version": "1.0.1"
+ },
+ "pddl-mcp": {
+  "package": "@mrfentmen/pddl-mcp",
+  "version": "1.0.0"
+ },
+ "pdf-generator-mcp": {
+  "package": "@mrfentmen/pdf-generator-mcp",
+  "version": "1.0.4"
+ },
+ "peach-thin-guide-mcp": {
+  "package": "@mrfentmen/peach-thin-guide-mcp",
+  "version": "1.0.0"
+ },
+ "peach-tree-thin-guide-mcp": {
+  "package": "@mrfentmen/peach-tree-thin-guide-mcp",
+  "version": "1.0.0"
+ },
+ "peakdesign-mcp": {
+  "package": "peakdesign-mcp",
+  "version": "1.1.3"
+ },
+ "pecan-harvest-guide-mcp": {
+  "package": "@mrfentmen/pecan-harvest-guide-mcp",
+  "version": "1.0.0"
+ },
+ "pedestal-sink-install-mcp": {
+  "package": "@mrfentmen/pedestal-sink-install-mcp",
+  "version": "1.0.0"
+ },
+ "pedicab-tour-guide-mcp": {
+  "package": "@mrfentmen/pedicab-tour-guide-mcp",
+  "version": "1.0.0"
+ },
+ "peer-review-audit-mcp": {
+  "package": "@mrfentmen/peer-review-audit-mcp",
+  "version": "1.0.0"
+ },
+ "peer-review-compare-mcp": {
+  "package": "@mrfentmen/peer-review-compare-mcp",
+  "version": "1.0.0"
+ },
+ "peer-review-tracker-mcp": {
+  "package": "@mrfentmen/peer-review-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "peering-deal-audit-mcp": {
+  "package": "@mrfentmen/peering-deal-audit-mcp",
+  "version": "1.0.0"
+ },
+ "peering-deal-tracker-mcp": {
+  "package": "@mrfentmen/peering-deal-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "peeringdb-mcp": {
+  "package": "@mrfentmen/peeringdb-mcp",
+  "version": "1.0.0"
+ },
+ "peertube-mcp": {
+  "package": "peertube-mcp",
+  "version": "1.0.2"
+ },
+ "pegboard-layout-guide-mcp": {
+  "package": "@mrfentmen/pegboard-layout-guide-mcp",
+  "version": "1.0.0"
+ },
+ "pegjs-mcp": {
+  "package": "@mrfentmen/pegjs-mcp",
+  "version": "1.0.0"
+ },
+ "pellet-grill-guide-mcp": {
+  "package": "@mrfentmen/pellet-grill-guide-mcp",
+  "version": "1.0.0"
+ },
+ "pellet-stove-guide-mcp": {
+  "package": "@mrfentmen/pellet-stove-guide-mcp",
+  "version": "1.0.0"
+ },
+ "peloton-bike-setup-guide-mcp": {
+  "package": "@mrfentmen/peloton-bike-setup-guide-mcp",
+  "version": "1.0.0"
+ },
+ "peloton-class-schedule-mcp": {
+  "package": "@mrfentmen/peloton-class-schedule-mcp",
+  "version": "1.0.0"
  }
 }
