@@ -5798,5 +5798,205 @@
  "dragonball-mcp": {
   "package": "dragonball-mcp",
   "version": "1.0.6"
+ },
+ "drainage-hole-drill-mcp": {
+  "package": "@mrfentmen/drainage-hole-drill-mcp",
+  "version": "1.0.0"
+ },
+ "dress-bustle-guide-mcp": {
+  "package": "@mrfentmen/dress-bustle-guide-mcp",
+  "version": "1.0.0"
+ },
+ "drill-bit-sharpen-mcp": {
+  "package": "@mrfentmen/drill-bit-sharpen-mcp",
+  "version": "1.0.0"
+ },
+ "drill-library-audit-mcp": {
+  "package": "@mrfentmen/drill-library-audit-mcp",
+  "version": "1.0.0"
+ },
+ "drill-library-checklist-mcp": {
+  "package": "@mrfentmen/drill-library-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "drill-library-compare-mcp": {
+  "package": "@mrfentmen/drill-library-compare-mcp",
+  "version": "1.0.0"
+ },
+ "drill-library-tracker-mcp": {
+  "package": "@mrfentmen/drill-library-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "drinking-water-mcp": {
+  "package": "@mrfentmen/drinking-water-mcp",
+  "version": "1.0.0"
+ },
+ "drip-line-layout-mcp": {
+  "package": "@mrfentmen/drip-line-layout-mcp",
+  "version": "1.0.0"
+ },
+ "drip-line-plan-mcp": {
+  "package": "@mrfentmen/drip-line-plan-mcp",
+  "version": "1.0.0"
+ },
+ "drive-in-theater-finder-mcp": {
+  "package": "@mrfentmen/drive-in-theater-finder-mcp",
+  "version": "1.0.0"
+ },
+ "driver-permit-practice-mcp": {
+  "package": "@mrfentmen/driver-permit-practice-mcp",
+  "version": "1.0.0"
+ },
+ "drought-mcp": {
+  "package": "@mrfentmen/drought-mcp",
+  "version": "1.0.2"
+ },
+ "drug-shortages-mcp": {
+  "package": "@mrfentmen/drug-shortages-mcp",
+  "version": "1.0.0"
+ },
+ "drum-loop-checklist-mcp": {
+  "package": "@mrfentmen/drum-loop-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "drum-loop-compare-mcp": {
+  "package": "@mrfentmen/drum-loop-compare-mcp",
+  "version": "1.0.0"
+ },
+ "drum-loop-tracker-mcp": {
+  "package": "@mrfentmen/drum-loop-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "dryer-sheet-alt-guide-mcp": {
+  "package": "@mrfentmen/dryer-sheet-alt-guide-mcp",
+  "version": "1.0.0"
+ },
+ "dryer-vent-clean-mcp": {
+  "package": "@mrfentmen/dryer-vent-clean-mcp",
+  "version": "1.0.0"
+ },
+ "drywall-patch-guide-mcp": {
+  "package": "@mrfentmen/drywall-patch-guide-mcp",
+  "version": "1.0.0"
+ },
+ "dtrace-mcp": {
+  "package": "@mrfentmen/dtrace-mcp",
+  "version": "1.0.0"
+ },
+ "dts-device-tree-mcp": {
+  "package": "@mrfentmen/dts-device-tree-mcp",
+  "version": "1.0.1"
+ },
+ "duck-blind-build-mcp": {
+  "package": "@mrfentmen/duck-blind-build-mcp",
+  "version": "1.0.0"
+ },
+ "duck-coop-guide-mcp": {
+  "package": "@mrfentmen/duck-coop-guide-mcp",
+  "version": "1.0.0"
+ },
+ "duck-creek-mcp": {
+  "package": "@mrfentmen/duck-creek-mcp",
+  "version": "1.0.1"
+ },
+ "duck-mcp": {
+  "package": "duck-mcp",
+  "version": "1.0.4"
+ },
+ "duckduckgo-mcp": {
+  "package": "@mrfentmen/duckduckgo-mcp",
+  "version": "1.0.4"
+ },
+ "dummyjson-mcp": {
+  "package": "dummyjson-mcp",
+  "version": "1.0.4"
+ },
+ "dune-mcp": {
+  "package": "@mrfentmen/dune-mcp",
+  "version": "1.0.0"
+ },
+ "dungeon-loot-table-mcp": {
+  "package": "@mrfentmen/dungeon-loot-table-mcp",
+  "version": "1.0.0"
+ },
+ "duolingo-mcp": {
+  "package": "duolingo-mcp",
+  "version": "1.0.4"
+ },
+ "dutch-oven-coal-count-mcp": {
+  "package": "@mrfentmen/dutch-oven-coal-count-mcp",
+  "version": "1.0.0"
+ },
+ "duty-free-limit-guide-mcp": {
+  "package": "@mrfentmen/duty-free-limit-guide-mcp",
+  "version": "1.0.0"
+ },
+ "dwarffortress-mcp": {
+  "package": "dwarffortress-mcp",
+  "version": "1.0.4"
+ },
+ "dye-lot-match-mcp": {
+  "package": "@mrfentmen/dye-lot-match-mcp",
+  "version": "1.0.0"
+ },
+ "dylan-mcp": {
+  "package": "@mrfentmen/dylan-mcp",
+  "version": "1.0.0"
+ },
+ "dyson-vacuum-picker-mcp": {
+  "package": "@mrfentmen/dyson-vacuum-picker-mcp",
+  "version": "1.0.0"
+ },
+ "e-mcp": {
+  "package": "@mrfentmen/e-mcp",
+  "version": "1.0.0"
+ },
+ "ead-mcp": {
+  "package": "@mrfentmen/ead-mcp",
+  "version": "1.0.0"
+ },
+ "eagle-cad-mcp": {
+  "package": "@mrfentmen/eagle-cad-mcp",
+  "version": "1.0.1"
+ },
+ "ear-train-audit-mcp": {
+  "package": "@mrfentmen/ear-train-audit-mcp",
+  "version": "1.0.0"
+ },
+ "ear-train-checklist-mcp": {
+  "package": "@mrfentmen/ear-train-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "ear-train-guide-mcp": {
+  "package": "@mrfentmen/ear-train-guide-mcp",
+  "version": "1.0.0"
+ },
+ "ear-train-tracker-mcp": {
+  "package": "@mrfentmen/ear-train-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "earnest-money-tracker-mcp": {
+  "package": "@mrfentmen/earnest-money-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "earplug-db-picker-mcp": {
+  "package": "@mrfentmen/earplug-db-picker-mcp",
+  "version": "1.0.0"
+ },
+ "earth-day-guide-mcp": {
+  "package": "@mrfentmen/earth-day-guide-mcp",
+  "version": "1.0.0"
+ },
+ "earth-fossil-site-check-mcp": {
+  "package": "@mrfentmen/earth-fossil-site-check-mcp",
+  "version": "1.0.0"
+ },
+ "earth-fossil-site-cost-mcp": {
+  "package": "@mrfentmen/earth-fossil-site-cost-mcp",
+  "version": "1.0.0"
+ },
+ "earth-fossil-site-index-mcp": {
+  "package": "@mrfentmen/earth-fossil-site-index-mcp",
+  "version": "1.0.0"
  }
 }
