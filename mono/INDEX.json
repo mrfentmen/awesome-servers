@@ -12398,5 +12398,205 @@
  "london-tube-commute-check-mcp": {
   "package": "@mrfentmen/london-tube-commute-check-mcp",
   "version": "1.0.0"
+ },
+ "lookml-mcp": {
+  "package": "@mrfentmen/lookml-mcp",
+  "version": "1.0.0"
+ },
+ "loomscript-mcp": {
+  "package": "@mrfentmen/loomscript-mcp",
+  "version": "1.0.0"
+ },
+ "loops-mcp": {
+  "package": "@mrfentmen/loops-mcp",
+  "version": "1.0.5"
+ },
+ "loquat-eat-guide-mcp": {
+  "package": "@mrfentmen/loquat-eat-guide-mcp",
+  "version": "1.0.0"
+ },
+ "lor-cards-mcp": {
+  "package": "@mrfentmen/lor-cards-mcp",
+  "version": "1.0.0"
+ },
+ "lorcana-mcp": {
+  "package": "@mrfentmen/lorcana-mcp",
+  "version": "1.0.2"
+ },
+ "lorem-mcp": {
+  "package": "@mrfentmen/lorem-mcp",
+  "version": "1.0.2"
+ },
+ "loss-run-tracker-mcp": {
+  "package": "@mrfentmen/loss-run-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "lost-luggage-claim-mcp": {
+  "package": "@mrfentmen/lost-luggage-claim-mcp",
+  "version": "1.0.0"
+ },
+ "lost-pet-checklist-mcp": {
+  "package": "@mrfentmen/lost-pet-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "lost-pet-compare-mcp": {
+  "package": "@mrfentmen/lost-pet-compare-mcp",
+  "version": "1.0.0"
+ },
+ "lost-pet-flyer-search-mcp": {
+  "package": "@mrfentmen/lost-pet-flyer-search-mcp",
+  "version": "1.0.0"
+ },
+ "lost-pet-guide-mcp": {
+  "package": "@mrfentmen/lost-pet-guide-mcp",
+  "version": "1.0.0"
+ },
+ "lost-pet-planner-mcp": {
+  "package": "@mrfentmen/lost-pet-planner-mcp",
+  "version": "1.0.0"
+ },
+ "lost-pet-tracker-mcp": {
+  "package": "@mrfentmen/lost-pet-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "lostmedia-mcp": {
+  "package": "lostmedia-mcp",
+  "version": "1.0.3"
+ },
+ "lotion-bar-recipe-mcp": {
+  "package": "@mrfentmen/lotion-bar-recipe-mcp",
+  "version": "1.0.0"
+ },
+ "lotr-mcp": {
+  "package": "lotr-mcp",
+  "version": "1.0.2"
+ },
+ "louisvuitton-mcp": {
+  "package": "louisvuitton-mcp",
+  "version": "1.1.2"
+ },
+ "ls-dyna-mcp": {
+  "package": "@mrfentmen/ls-dyna-mcp",
+  "version": "1.0.1"
+ },
+ "lsat-logic-drill-mcp": {
+  "package": "@mrfentmen/lsat-logic-drill-mcp",
+  "version": "1.0.0"
+ },
+ "lsat-prep-guide-mcp": {
+  "package": "@mrfentmen/lsat-prep-guide-mcp",
+  "version": "1.0.0"
+ },
+ "lsl-mcp": {
+  "package": "@mrfentmen/lsl-mcp",
+  "version": "1.0.0"
+ },
+ "lua-mcp": {
+  "package": "@mrfentmen/lua-mcp",
+  "version": "1.0.0"
+ },
+ "luau-mcp": {
+  "package": "@mrfentmen/luau-mcp",
+  "version": "1.0.0"
+ },
+ "luchtmeetnet-mcp": {
+  "package": "luchtmeetnet-mcp",
+  "version": "1.0.3"
+ },
+ "lululemon-size-guide-mcp": {
+  "package": "@mrfentmen/lululemon-size-guide-mcp",
+  "version": "1.0.0"
+ },
+ "lunar-new-year-guide-mcp": {
+  "package": "@mrfentmen/lunar-new-year-guide-mcp",
+  "version": "1.0.0"
+ },
+ "lunchbox-idea-guide-mcp": {
+  "package": "@mrfentmen/lunchbox-idea-guide-mcp",
+  "version": "1.0.0"
+ },
+ "lutron-dimmer-guide-mcp": {
+  "package": "@mrfentmen/lutron-dimmer-guide-mcp",
+  "version": "1.0.0"
+ },
+ "lyrics-mcp": {
+  "package": "lyrics-mcp",
+  "version": "1.0.2"
+ },
+ "m-mcp": {
+  "package": "@mrfentmen/m-mcp",
+  "version": "1.0.0"
+ },
+ "m3u-mcp": {
+  "package": "@mrfentmen/m3u-mcp",
+  "version": "1.0.0"
+ },
+ "m4-mcp": {
+  "package": "@mrfentmen/m4-mcp",
+  "version": "1.0.0"
+ },
+ "m4sugar-mcp": {
+  "package": "@mrfentmen/m4sugar-mcp",
+  "version": "1.0.0"
+ },
+ "mac-lookup-mcp": {
+  "package": "mac-lookup-mcp",
+  "version": "1.0.2"
+ },
+ "macaron-foot-fix-mcp": {
+  "package": "@mrfentmen/macaron-foot-fix-mcp",
+  "version": "1.0.0"
+ },
+ "macaulay2-mcp": {
+  "package": "@mrfentmen/macaulay2-mcp",
+  "version": "1.0.0"
+ },
+ "macrame-guide-mcp": {
+  "package": "@mrfentmen/macrame-guide-mcp",
+  "version": "1.0.0"
+ },
+ "madhappy-mcp": {
+  "package": "madhappy-mcp",
+  "version": "1.1.3"
+ },
+ "mail-tm-mcp": {
+  "package": "mail-tm-mcp",
+  "version": "1.0.2"
+ },
+ "mailbox-post-guide-mcp": {
+  "package": "@mrfentmen/mailbox-post-guide-mcp",
+  "version": "1.0.0"
+ },
+ "mailchimp-mcp": {
+  "package": "@mrfentmen/mailchimp-mcp",
+  "version": "1.1.6"
+ },
+ "mailgun-mcp": {
+  "package": "mailgun-mcp",
+  "version": "1.1.2"
+ },
+ "mailjet-mcp": {
+  "package": "mailjet-mcp",
+  "version": "1.0.5"
+ },
+ "maintenance-ticket-audit-mcp": {
+  "package": "@mrfentmen/maintenance-ticket-audit-mcp",
+  "version": "1.0.0"
+ },
+ "maintenance-ticket-checklist-mcp": {
+  "package": "@mrfentmen/maintenance-ticket-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "maintenance-ticket-compare-mcp": {
+  "package": "@mrfentmen/maintenance-ticket-compare-mcp",
+  "version": "1.0.0"
+ },
+ "maintenance-ticket-tracker-mcp": {
+  "package": "@mrfentmen/maintenance-ticket-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "makefile-mcp": {
+  "package": "@mrfentmen/makefile-mcp",
+  "version": "1.0.0"
  }
 }
