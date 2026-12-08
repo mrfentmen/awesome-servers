@@ -11798,5 +11798,205 @@
  "lawn-care-weed-spot-treat-track-mcp": {
   "package": "@mrfentmen/lawn-care-weed-spot-treat-track-mcp",
   "version": "1.0.0"
+ },
+ "lawn-doctor-schedule-mcp": {
+  "package": "@mrfentmen/lawn-doctor-schedule-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-mower-blade-mcp": {
+  "package": "@mrfentmen/lawn-mower-blade-mcp",
+  "version": "1.0.0"
+ },
+ "ldf-mcp": {
+  "package": "@mrfentmen/ldf-mcp",
+  "version": "1.0.0"
+ },
+ "le-creuset-pot-picker-mcp": {
+  "package": "@mrfentmen/le-creuset-pot-picker-mcp",
+  "version": "1.0.0"
+ },
+ "lead-pipe-check-guide-mcp": {
+  "package": "@mrfentmen/lead-pipe-check-guide-mcp",
+  "version": "1.0.0"
+ },
+ "lead-score-guide-mcp": {
+  "package": "@mrfentmen/lead-score-guide-mcp",
+  "version": "1.0.0"
+ },
+ "leader-length-guide-mcp": {
+  "package": "@mrfentmen/leader-length-guide-mcp",
+  "version": "1.0.0"
+ },
+ "leaf-blower-compare-mcp": {
+  "package": "@mrfentmen/leaf-blower-compare-mcp",
+  "version": "1.0.0"
+ },
+ "leak-survey-compare-mcp": {
+  "package": "@mrfentmen/leak-survey-compare-mcp",
+  "version": "1.0.0"
+ },
+ "leak-survey-guide-mcp": {
+  "package": "@mrfentmen/leak-survey-guide-mcp",
+  "version": "1.0.0"
+ },
+ "leak-survey-tracker-mcp": {
+  "package": "@mrfentmen/leak-survey-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "lean-4-mcp": {
+  "package": "@mrfentmen/lean-4-mcp",
+  "version": "1.0.0"
+ },
+ "lease-renewal-compare-mcp": {
+  "package": "@mrfentmen/lease-renewal-compare-mcp",
+  "version": "1.0.0"
+ },
+ "lease-renewal-tracker-mcp": {
+  "package": "@mrfentmen/lease-renewal-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "leave-no-trace-check-mcp": {
+  "package": "@mrfentmen/leave-no-trace-check-mcp",
+  "version": "1.0.0"
+ },
+ "leave-no-trace-guide-mcp": {
+  "package": "@mrfentmen/leave-no-trace-guide-mcp",
+  "version": "1.0.0"
+ },
+ "ledes-mcp": {
+  "package": "@mrfentmen/ledes-mcp",
+  "version": "1.0.0"
+ },
+ "leetcode-mcp": {
+  "package": "@mrfentmen/leetcode-mcp",
+  "version": "1.0.3"
+ },
+ "legal-aid-finder-mcp": {
+  "package": "@mrfentmen/legal-aid-finder-mcp",
+  "version": "1.0.0"
+ },
+ "legislation-gov-uk-mcp": {
+  "package": "@mrfentmen/legislation-gov-uk-mcp",
+  "version": "1.0.0"
+ },
+ "lego-build-guide-mcp": {
+  "package": "@mrfentmen/lego-build-guide-mcp",
+  "version": "1.0.0"
+ },
+ "lego-set-finder-mcp": {
+  "package": "@mrfentmen/lego-set-finder-mcp",
+  "version": "1.0.0"
+ },
+ "lemmy-mcp": {
+  "package": "lemmy-mcp",
+  "version": "1.0.4"
+ },
+ "lemon-law-guide-mcp": {
+  "package": "@mrfentmen/lemon-law-guide-mcp",
+  "version": "1.0.0"
+ },
+ "lemon-tree-indoor-mcp": {
+  "package": "@mrfentmen/lemon-tree-indoor-mcp",
+  "version": "1.0.0"
+ },
+ "lemonsqueezy-mcp": {
+  "package": "lemonsqueezy-mcp",
+  "version": "1.1.3"
+ },
+ "lennox-furnace-guide-mcp": {
+  "package": "@mrfentmen/lennox-furnace-guide-mcp",
+  "version": "1.0.0"
+ },
+ "leo-mcp": {
+  "package": "@mrfentmen/leo-mcp",
+  "version": "1.0.0"
+ },
+ "lesson-plan-audit-mcp": {
+  "package": "@mrfentmen/lesson-plan-audit-mcp",
+  "version": "1.0.0"
+ },
+ "lesson-plan-guide-mcp": {
+  "package": "@mrfentmen/lesson-plan-guide-mcp",
+  "version": "1.0.0"
+ },
+ "lever-mcp": {
+  "package": "lever-mcp",
+  "version": "1.0.6"
+ },
+ "lex-mcp": {
+  "package": "@mrfentmen/lex-mcp",
+  "version": "1.0.0"
+ },
+ "lfe-mcp": {
+  "package": "@mrfentmen/lfe-mcp",
+  "version": "1.0.0"
+ },
+ "liberty-mutual-quote-mcp": {
+  "package": "@mrfentmen/liberty-mutual-quote-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-card-signup-visit-check-mcp": {
+  "package": "@mrfentmen/libraries-card-signup-visit-check-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-card-signup-visit-compare-mcp": {
+  "package": "@mrfentmen/libraries-card-signup-visit-compare-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-card-signup-visit-cost-mcp": {
+  "package": "@mrfentmen/libraries-card-signup-visit-cost-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-card-signup-visit-index-mcp": {
+  "package": "@mrfentmen/libraries-card-signup-visit-index-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-card-signup-visit-plan-mcp": {
+  "package": "@mrfentmen/libraries-card-signup-visit-plan-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-card-signup-visit-track-mcp": {
+  "package": "@mrfentmen/libraries-card-signup-visit-track-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-digital-lending-setup-check-mcp": {
+  "package": "@mrfentmen/libraries-digital-lending-setup-check-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-digital-lending-setup-compare-mcp": {
+  "package": "@mrfentmen/libraries-digital-lending-setup-compare-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-digital-lending-setup-cost-mcp": {
+  "package": "@mrfentmen/libraries-digital-lending-setup-cost-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-digital-lending-setup-index-mcp": {
+  "package": "@mrfentmen/libraries-digital-lending-setup-index-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-digital-lending-setup-match-mcp": {
+  "package": "@mrfentmen/libraries-digital-lending-setup-match-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-digital-lending-setup-plan-mcp": {
+  "package": "@mrfentmen/libraries-digital-lending-setup-plan-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-digital-lending-setup-track-mcp": {
+  "package": "@mrfentmen/libraries-digital-lending-setup-track-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-holds-list-queue-check-mcp": {
+  "package": "@mrfentmen/libraries-holds-list-queue-check-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-holds-list-queue-compare-mcp": {
+  "package": "@mrfentmen/libraries-holds-list-queue-compare-mcp",
+  "version": "1.0.0"
+ },
+ "libraries-holds-list-queue-cost-mcp": {
+  "package": "@mrfentmen/libraries-holds-list-queue-cost-mcp",
+  "version": "1.0.0"
  }
 }
