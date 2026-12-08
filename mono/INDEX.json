@@ -8998,5 +8998,205 @@
  "graduations-party-plan-backyard-plan-mcp": {
   "package": "@mrfentmen/graduations-party-plan-backyard-plan-mcp",
   "version": "1.0.0"
+ },
+ "graduations-photo-spot-setup-compare-mcp": {
+  "package": "@mrfentmen/graduations-photo-spot-setup-compare-mcp",
+  "version": "1.0.0"
+ },
+ "graduations-photo-spot-setup-plan-mcp": {
+  "package": "@mrfentmen/graduations-photo-spot-setup-plan-mcp",
+  "version": "1.0.0"
+ },
+ "graduations-photo-spot-setup-track-mcp": {
+  "package": "@mrfentmen/graduations-photo-spot-setup-track-mcp",
+  "version": "1.0.0"
+ },
+ "grain-mcp": {
+  "package": "@mrfentmen/grain-mcp",
+  "version": "1.0.0"
+ },
+ "grammatical-framework-mcp": {
+  "package": "@mrfentmen/grammatical-framework-mcp",
+  "version": "1.0.0"
+ },
+ "grandparents-day-guide-mcp": {
+  "package": "@mrfentmen/grandparents-day-guide-mcp",
+  "version": "1.0.0"
+ },
+ "grape-prune-guide-mcp": {
+  "package": "@mrfentmen/grape-prune-guide-mcp",
+  "version": "1.0.0"
+ },
+ "graph-algorithms-mcp": {
+  "package": "@mrfentmen/graph-algorithms-mcp",
+  "version": "1.0.1"
+ },
+ "graph-modeling-language-mcp": {
+  "package": "@mrfentmen/graph-modeling-language-mcp",
+  "version": "1.0.0"
+ },
+ "graphql-mcp": {
+  "package": "@mrfentmen/graphql-mcp",
+  "version": "1.0.0"
+ },
+ "gre-quant-drill-mcp": {
+  "package": "@mrfentmen/gre-quant-drill-mcp",
+  "version": "1.0.0"
+ },
+ "grease-trap-audit-mcp": {
+  "package": "@mrfentmen/grease-trap-audit-mcp",
+  "version": "1.0.0"
+ },
+ "grease-trap-tracker-mcp": {
+  "package": "@mrfentmen/grease-trap-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "green-card-audit-mcp": {
+  "package": "@mrfentmen/green-card-audit-mcp",
+  "version": "1.0.0"
+ },
+ "green-card-checklist-mcp": {
+  "package": "@mrfentmen/green-card-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "green-card-guide-mcp": {
+  "package": "@mrfentmen/green-card-guide-mcp",
+  "version": "1.0.0"
+ },
+ "greenhouse-mcp": {
+  "package": "@mrfentmen/greenhouse-mcp",
+  "version": "1.0.6"
+ },
+ "greenhouse-vent-guide-mcp": {
+  "package": "@mrfentmen/greenhouse-vent-guide-mcp",
+  "version": "1.0.0"
+ },
+ "greyhound-booking-guide-mcp": {
+  "package": "@mrfentmen/greyhound-booking-guide-mcp",
+  "version": "1.0.0"
+ },
+ "greynoise-mcp": {
+  "package": "greynoise-mcp",
+  "version": "1.1.0"
+ },
+ "grid-carbon-mcp": {
+  "package": "@mrfentmen/grid-carbon-mcp",
+  "version": "1.0.0"
+ },
+ "grief-support-guide-mcp": {
+  "package": "@mrfentmen/grief-support-guide-mcp",
+  "version": "1.0.0"
+ },
+ "grill-grate-clean-guide-mcp": {
+  "package": "@mrfentmen/grill-grate-clean-guide-mcp",
+  "version": "1.0.0"
+ },
+ "grilling-brisket-smoke-check-mcp": {
+  "package": "@mrfentmen/grilling-brisket-smoke-check-mcp",
+  "version": "1.0.0"
+ },
+ "grilling-brisket-smoke-track-mcp": {
+  "package": "@mrfentmen/grilling-brisket-smoke-track-mcp",
+  "version": "1.0.0"
+ },
+ "grilling-charcoal-setup-check-mcp": {
+  "package": "@mrfentmen/grilling-charcoal-setup-check-mcp",
+  "version": "1.0.0"
+ },
+ "grilling-charcoal-setup-compare-mcp": {
+  "package": "@mrfentmen/grilling-charcoal-setup-compare-mcp",
+  "version": "1.0.0"
+ },
+ "grilling-charcoal-setup-plan-mcp": {
+  "package": "@mrfentmen/grilling-charcoal-setup-plan-mcp",
+  "version": "1.0.0"
+ },
+ "grilling-charcoal-setup-track-mcp": {
+  "package": "@mrfentmen/grilling-charcoal-setup-track-mcp",
+  "version": "1.0.0"
+ },
+ "grilling-gas-grill-care-index-mcp": {
+  "package": "@mrfentmen/grilling-gas-grill-care-index-mcp",
+  "version": "1.0.0"
+ },
+ "grilling-veggie-grill-basket-match-mcp": {
+  "package": "@mrfentmen/grilling-veggie-grill-basket-match-mcp",
+  "version": "1.0.0"
+ },
+ "grilling-veggie-grill-basket-track-mcp": {
+  "package": "@mrfentmen/grilling-veggie-grill-basket-track-mcp",
+  "version": "1.0.0"
+ },
+ "grind-size-chart-mcp": {
+  "package": "@mrfentmen/grind-size-chart-mcp",
+  "version": "1.0.0"
+ },
+ "grocery-list-checklist-mcp": {
+  "package": "@mrfentmen/grocery-list-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "grocery-list-compare-mcp": {
+  "package": "@mrfentmen/grocery-list-compare-mcp",
+  "version": "1.0.0"
+ },
+ "grocery-list-tracker-mcp": {
+  "package": "@mrfentmen/grocery-list-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "grooming-brush-picker-mcp": {
+  "package": "@mrfentmen/grooming-brush-picker-mcp",
+  "version": "1.0.0"
+ },
+ "groovy-mcp": {
+  "package": "@mrfentmen/groovy-mcp",
+  "version": "1.0.0"
+ },
+ "groovy-server-pages-mcp": {
+  "package": "@mrfentmen/groovy-server-pages-mcp",
+  "version": "1.0.0"
+ },
+ "groq-mcp": {
+  "package": "@mrfentmen/groq-mcp",
+  "version": "1.0.5"
+ },
+ "growth-percentile-tracker-mcp": {
+  "package": "@mrfentmen/growth-percentile-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "gs1-gdsn-mcp": {
+  "package": "@mrfentmen/gs1-gdsn-mcp",
+  "version": "1.0.0"
+ },
+ "gsc-mcp": {
+  "package": "@mrfentmen/gsc-mcp",
+  "version": "1.0.0"
+ },
+ "gsdml-mcp": {
+  "package": "@mrfentmen/gsdml-mcp",
+  "version": "1.0.0"
+ },
+ "gta-6-mcp": {
+  "package": "@mrfentmen/gta-6-mcp",
+  "version": "1.1.0"
+ },
+ "gtkrc-mcp": {
+  "package": "@mrfentmen/gtkrc-mcp",
+  "version": "1.0.0"
+ },
+ "guardian-mcp": {
+  "package": "@mrfentmen/guardian-mcp",
+  "version": "1.0.3"
+ },
+ "gucci-mcp": {
+  "package": "gucci-mcp",
+  "version": "1.0.6"
+ },
+ "guildwars2-mcp": {
+  "package": "@mrfentmen/guildwars2-mcp",
+  "version": "1.0.0"
+ },
+ "guitar-practice-checklist-mcp": {
+  "package": "@mrfentmen/guitar-practice-checklist-mcp",
+  "version": "1.0.0"
  }
 }
