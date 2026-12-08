@@ -23398,5 +23398,205 @@
  "vgmdb-mcp": {
   "package": "vgmdb-mcp",
   "version": "1.0.3"
+ },
+ "vhdl-mcp": {
+  "package": "@mrfentmen/vhdl-mcp",
+  "version": "1.0.0"
+ },
+ "via-ferrata-kit-guide-mcp": {
+  "package": "@mrfentmen/via-ferrata-kit-guide-mcp",
+  "version": "1.0.0"
+ },
+ "victorinox-knife-guide-mcp": {
+  "package": "@mrfentmen/victorinox-knife-guide-mcp",
+  "version": "1.0.0"
+ },
+ "videographer-hours-picker-mcp": {
+  "package": "@mrfentmen/videographer-hours-picker-mcp",
+  "version": "1.0.0"
+ },
+ "vim-script-mcp": {
+  "package": "@mrfentmen/vim-script-mcp",
+  "version": "1.0.0"
+ },
+ "vin-decoder-mcp": {
+  "package": "vin-decoder-mcp",
+  "version": "1.0.3"
+ },
+ "vin-history-guide-mcp": {
+  "package": "@mrfentmen/vin-history-guide-mcp",
+  "version": "1.0.0"
+ },
+ "vin-history-tracker-mcp": {
+  "package": "@mrfentmen/vin-history-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "vinyl-collect-audit-mcp": {
+  "package": "@mrfentmen/vinyl-collect-audit-mcp",
+  "version": "1.0.0"
+ },
+ "vinyl-collect-guide-mcp": {
+  "package": "@mrfentmen/vinyl-collect-guide-mcp",
+  "version": "1.0.0"
+ },
+ "vinyl-record-clean-mcp": {
+  "package": "@mrfentmen/vinyl-record-clean-mcp",
+  "version": "1.0.0"
+ },
+ "vinyl-records-audit-mcp": {
+  "package": "@mrfentmen/vinyl-records-audit-mcp",
+  "version": "1.0.0"
+ },
+ "vinyl-records-compare-mcp": {
+  "package": "@mrfentmen/vinyl-records-compare-mcp",
+  "version": "1.0.0"
+ },
+ "viper-mcp": {
+  "package": "@mrfentmen/viper-mcp",
+  "version": "1.0.0"
+ },
+ "virustotal-mcp": {
+  "package": "virustotal-mcp",
+  "version": "1.0.1"
+ },
+ "vision-exam-guide-mcp": {
+  "package": "@mrfentmen/vision-exam-guide-mcp",
+  "version": "1.0.0"
+ },
+ "vision-exam-tracker-mcp": {
+  "package": "@mrfentmen/vision-exam-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "visiting-hours-guide-compare-mcp": {
+  "package": "@mrfentmen/visiting-hours-guide-compare-mcp",
+  "version": "1.0.0"
+ },
+ "visiting-hours-guide-plan-mcp": {
+  "package": "@mrfentmen/visiting-hours-guide-plan-mcp",
+  "version": "1.0.0"
+ },
+ "visiting-hours-guide-tracker-mcp": {
+  "package": "@mrfentmen/visiting-hours-guide-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "vista-print-card-mcp": {
+  "package": "@mrfentmen/vista-print-card-mcp",
+  "version": "1.0.0"
+ },
+ "visual-basic-net-mcp": {
+  "package": "@mrfentmen/visual-basic-net-mcp",
+  "version": "1.0.0"
+ },
+ "vitals-log-audit-mcp": {
+  "package": "@mrfentmen/vitals-log-audit-mcp",
+  "version": "1.0.0"
+ },
+ "vitals-log-tracker-mcp": {
+  "package": "@mrfentmen/vitals-log-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "vivint-security-setup-mcp": {
+  "package": "@mrfentmen/vivint-security-setup-mcp",
+  "version": "1.0.0"
+ },
+ "vlan-plan-audit-mcp": {
+  "package": "@mrfentmen/vlan-plan-audit-mcp",
+  "version": "1.0.0"
+ },
+ "vlan-plan-checklist-mcp": {
+  "package": "@mrfentmen/vlan-plan-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "vndb-mcp": {
+  "package": "@mrfentmen/vndb-mcp",
+  "version": "1.0.4"
+ },
+ "vocadb-mcp": {
+  "package": "vocadb-mcp",
+  "version": "1.0.3"
+ },
+ "vocal-warmup-audit-mcp": {
+  "package": "@mrfentmen/vocal-warmup-audit-mcp",
+  "version": "1.0.0"
+ },
+ "vocal-warmup-checklist-mcp": {
+  "package": "@mrfentmen/vocal-warmup-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "vocal-warmup-compare-mcp": {
+  "package": "@mrfentmen/vocal-warmup-compare-mcp",
+  "version": "1.0.0"
+ },
+ "vocal-warmup-guide-mcp": {
+  "package": "@mrfentmen/vocal-warmup-guide-mcp",
+  "version": "1.0.0"
+ },
+ "vocal-warmup-tracker-mcp": {
+  "package": "@mrfentmen/vocal-warmup-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "voice-over-checklist-mcp": {
+  "package": "@mrfentmen/voice-over-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "voice-over-compare-mcp": {
+  "package": "@mrfentmen/voice-over-compare-mcp",
+  "version": "1.0.0"
+ },
+ "voice-over-guide-mcp": {
+  "package": "@mrfentmen/voice-over-guide-mcp",
+  "version": "1.0.0"
+ },
+ "volcano-mcp": {
+  "package": "@mrfentmen/volcano-mcp",
+  "version": "1.0.2"
+ },
+ "volt-mcp": {
+  "package": "@mrfentmen/volt-mcp",
+  "version": "1.0.0"
+ },
+ "volunteer-roster-audit-mcp": {
+  "package": "@mrfentmen/volunteer-roster-audit-mcp",
+  "version": "1.0.0"
+ },
+ "volunteer-roster-guide-mcp": {
+  "package": "@mrfentmen/volunteer-roster-guide-mcp",
+  "version": "1.0.0"
+ },
+ "volunteer-shift-compare-mcp": {
+  "package": "@mrfentmen/volunteer-shift-compare-mcp",
+  "version": "1.0.0"
+ },
+ "volunteer-shift-plan-mcp": {
+  "package": "@mrfentmen/volunteer-shift-plan-mcp",
+  "version": "1.0.0"
+ },
+ "volunteer-shift-tracker-mcp": {
+  "package": "@mrfentmen/volunteer-shift-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "volunteering-food-bank-sort-index-mcp": {
+  "package": "@mrfentmen/volunteering-food-bank-sort-index-mcp",
+  "version": "1.0.0"
+ },
+ "volunteering-food-bank-sort-sim-mcp": {
+  "package": "@mrfentmen/volunteering-food-bank-sort-sim-mcp",
+  "version": "1.0.0"
+ },
+ "volunteering-hour-tracking-log-check-mcp": {
+  "package": "@mrfentmen/volunteering-hour-tracking-log-check-mcp",
+  "version": "1.0.0"
+ },
+ "volunteering-mentor-match-intake-cost-mcp": {
+  "package": "@mrfentmen/volunteering-mentor-match-intake-cost-mcp",
+  "version": "1.0.0"
+ },
+ "volunteering-mentor-match-intake-sim-mcp": {
+  "package": "@mrfentmen/volunteering-mentor-match-intake-sim-mcp",
+  "version": "1.0.0"
+ },
+ "volunteering-mentor-match-intake-track-mcp": {
+  "package": "@mrfentmen/volunteering-mentor-match-intake-track-mcp",
+  "version": "1.0.0"
  }
 }
