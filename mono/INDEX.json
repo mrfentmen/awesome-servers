@@ -4598,5 +4598,205 @@
  "crc-mcp": {
   "package": "@mrfentmen/crc-mcp",
   "version": "1.0.1"
+ },
+ "credit-card-audit-mcp": {
+  "package": "@mrfentmen/credit-card-audit-mcp",
+  "version": "1.0.0"
+ },
+ "credit-freeze-audit-mcp": {
+  "package": "@mrfentmen/credit-freeze-audit-mcp",
+  "version": "1.0.0"
+ },
+ "credit-freeze-guide-mcp": {
+  "package": "@mrfentmen/credit-freeze-guide-mcp",
+  "version": "1.0.0"
+ },
+ "credit-freeze-tracker-mcp": {
+  "package": "@mrfentmen/credit-freeze-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "credit-score-audit-mcp": {
+  "package": "@mrfentmen/credit-score-audit-mcp",
+  "version": "1.0.0"
+ },
+ "crevasse-rescue-basics-mcp": {
+  "package": "@mrfentmen/crevasse-rescue-basics-mcp",
+  "version": "1.0.0"
+ },
+ "cricapi-mcp": {
+  "package": "cricapi-mcp",
+  "version": "1.0.6"
+ },
+ "crisp-mcp": {
+  "package": "@mrfentmen/crisp-mcp",
+  "version": "1.1.8"
+ },
+ "crm-pipeline-checklist-mcp": {
+  "package": "@mrfentmen/crm-pipeline-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "crm-pipeline-guide-mcp": {
+  "package": "@mrfentmen/crm-pipeline-guide-mcp",
+  "version": "1.0.0"
+ },
+ "crm-pipeline-tracker-mcp": {
+  "package": "@mrfentmen/crm-pipeline-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "crochet-stitch-guide-mcp": {
+  "package": "@mrfentmen/crochet-stitch-guide-mcp",
+  "version": "1.0.0"
+ },
+ "crockpot-slow-cook-mcp": {
+  "package": "@mrfentmen/crockpot-slow-cook-mcp",
+  "version": "1.0.0"
+ },
+ "croissant-laminate-guide-mcp": {
+  "package": "@mrfentmen/croissant-laminate-guide-mcp",
+  "version": "1.0.0"
+ },
+ "cron-mcp": {
+  "package": "@mrfentmen/cron-mcp",
+  "version": "1.0.7"
+ },
+ "cron-schedule-mcp": {
+  "package": "@mrfentmen/cron-schedule-mcp",
+  "version": "1.0.1"
+ },
+ "crop-plan-tracker-mcp": {
+  "package": "@mrfentmen/crop-plan-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "cross-stitch-pattern-mcp": {
+  "package": "@mrfentmen/cross-stitch-pattern-mcp",
+  "version": "1.0.0"
+ },
+ "crossfit-wod-tracker-mcp": {
+  "package": "@mrfentmen/crossfit-wod-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "crossref-mcp": {
+  "package": "@mrfentmen/crossref-mcp",
+  "version": "1.0.1"
+ },
+ "crown-molding-guide-mcp": {
+  "package": "@mrfentmen/crown-molding-guide-mcp",
+  "version": "1.0.0"
+ },
+ "crt-sh-mcp": {
+  "package": "@mrfentmen/crt-sh-mcp",
+  "version": "1.0.0"
+ },
+ "cruise-plan-audit-mcp": {
+  "package": "@mrfentmen/cruise-plan-audit-mcp",
+  "version": "1.0.0"
+ },
+ "cruise-plan-checklist-mcp": {
+  "package": "@mrfentmen/cruise-plan-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "crypto-com-mcp": {
+  "package": "crypto-com-mcp",
+  "version": "1.0.5"
+ },
+ "crypto-tools-mcp": {
+  "package": "crypto-tools-mcp",
+  "version": "1.0.7"
+ },
+ "cryptorank-mcp": {
+  "package": "cryptorank-mcp",
+  "version": "1.0.9"
+ },
+ "crypttab-mcp": {
+  "package": "@mrfentmen/crypttab-mcp",
+  "version": "1.0.0"
+ },
+ "cs2-agents-mcp": {
+  "package": "@mrfentmen/cs2-agents-mcp",
+  "version": "1.0.0"
+ },
+ "cs2-collections-mcp": {
+  "package": "@mrfentmen/cs2-collections-mcp",
+  "version": "1.0.0"
+ },
+ "cs2-crates-mcp": {
+  "package": "@mrfentmen/cs2-crates-mcp",
+  "version": "1.0.0"
+ },
+ "cs2-graffiti-mcp": {
+  "package": "@mrfentmen/cs2-graffiti-mcp",
+  "version": "1.0.0"
+ },
+ "cs2-items-mcp": {
+  "package": "@mrfentmen/cs2-items-mcp",
+  "version": "1.0.0"
+ },
+ "cs2-music-kits-mcp": {
+  "package": "@mrfentmen/cs2-music-kits-mcp",
+  "version": "1.0.0"
+ },
+ "cs2-stickers-mcp": {
+  "package": "@mrfentmen/cs2-stickers-mcp",
+  "version": "1.0.0"
+ },
+ "csharp-mcp": {
+  "package": "@mrfentmen/csharp-mcp",
+  "version": "1.0.0"
+ },
+ "csound-document-mcp": {
+  "package": "@mrfentmen/csound-document-mcp",
+  "version": "1.0.0"
+ },
+ "csound-mcp": {
+  "package": "@mrfentmen/csound-mcp",
+  "version": "1.0.0"
+ },
+ "csound-score-mcp": {
+  "package": "@mrfentmen/csound-score-mcp",
+  "version": "1.0.0"
+ },
+ "csv-mcp": {
+  "package": "@mrfentmen/csv-mcp",
+  "version": "1.0.6"
+ },
+ "csv-tools-mcp": {
+  "package": "@mrfentmen/csv-tools-mcp",
+  "version": "1.0.1"
+ },
+ "ctan-mcp": {
+  "package": "ctan-mcp",
+  "version": "1.0.5"
+ },
+ "cucumber-trellis-build-mcp": {
+  "package": "@mrfentmen/cucumber-trellis-build-mcp",
+  "version": "1.0.0"
+ },
+ "cuda-mcp": {
+  "package": "@mrfentmen/cuda-mcp",
+  "version": "1.0.0"
+ },
+ "cue-mcp": {
+  "package": "@mrfentmen/cue-mcp",
+  "version": "1.0.0"
+ },
+ "cue-sheet-mcp": {
+  "package": "@mrfentmen/cue-sheet-mcp",
+  "version": "1.0.0"
+ },
+ "cuisinart-picker-mcp": {
+  "package": "@mrfentmen/cuisinart-picker-mcp",
+  "version": "1.0.0"
+ },
+ "cupping-score-sheet-mcp": {
+  "package": "@mrfentmen/cupping-score-sheet-mcp",
+  "version": "1.0.0"
+ },
+ "curl-config-mcp": {
+  "package": "@mrfentmen/curl-config-mcp",
+  "version": "1.0.0"
+ },
+ "currant-jelly-guide-mcp": {
+  "package": "@mrfentmen/currant-jelly-guide-mcp",
+  "version": "1.0.0"
  }
 }
