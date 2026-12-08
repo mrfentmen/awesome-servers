@@ -16798,5 +16798,205 @@
  "plumbing-diy-faucet-swap-guide-cost-mcp": {
   "package": "@mrfentmen/plumbing-diy-faucet-swap-guide-cost-mcp",
   "version": "1.0.0"
+ },
+ "plumbing-diy-faucet-swap-guide-index-mcp": {
+  "package": "@mrfentmen/plumbing-diy-faucet-swap-guide-index-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-faucet-swap-guide-match-mcp": {
+  "package": "@mrfentmen/plumbing-diy-faucet-swap-guide-match-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-faucet-swap-guide-plan-mcp": {
+  "package": "@mrfentmen/plumbing-diy-faucet-swap-guide-plan-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-faucet-swap-guide-sim-mcp": {
+  "package": "@mrfentmen/plumbing-diy-faucet-swap-guide-sim-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-faucet-swap-guide-track-mcp": {
+  "package": "@mrfentmen/plumbing-diy-faucet-swap-guide-track-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-leak-fix-first-compare-mcp": {
+  "package": "@mrfentmen/plumbing-diy-leak-fix-first-compare-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-leak-fix-first-index-mcp": {
+  "package": "@mrfentmen/plumbing-diy-leak-fix-first-index-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-leak-fix-first-match-mcp": {
+  "package": "@mrfentmen/plumbing-diy-leak-fix-first-match-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-leak-fix-first-plan-mcp": {
+  "package": "@mrfentmen/plumbing-diy-leak-fix-first-plan-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-leak-fix-first-sim-mcp": {
+  "package": "@mrfentmen/plumbing-diy-leak-fix-first-sim-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-shutoff-valve-map-check-mcp": {
+  "package": "@mrfentmen/plumbing-diy-shutoff-valve-map-check-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-shutoff-valve-map-compare-mcp": {
+  "package": "@mrfentmen/plumbing-diy-shutoff-valve-map-compare-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-shutoff-valve-map-cost-mcp": {
+  "package": "@mrfentmen/plumbing-diy-shutoff-valve-map-cost-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-shutoff-valve-map-index-mcp": {
+  "package": "@mrfentmen/plumbing-diy-shutoff-valve-map-index-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-shutoff-valve-map-match-mcp": {
+  "package": "@mrfentmen/plumbing-diy-shutoff-valve-map-match-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-shutoff-valve-map-plan-mcp": {
+  "package": "@mrfentmen/plumbing-diy-shutoff-valve-map-plan-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-toilet-flapper-swap-check-mcp": {
+  "package": "@mrfentmen/plumbing-diy-toilet-flapper-swap-check-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-toilet-flapper-swap-compare-mcp": {
+  "package": "@mrfentmen/plumbing-diy-toilet-flapper-swap-compare-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-toilet-flapper-swap-cost-mcp": {
+  "package": "@mrfentmen/plumbing-diy-toilet-flapper-swap-cost-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-toilet-flapper-swap-index-mcp": {
+  "package": "@mrfentmen/plumbing-diy-toilet-flapper-swap-index-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-toilet-flapper-swap-match-mcp": {
+  "package": "@mrfentmen/plumbing-diy-toilet-flapper-swap-match-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-toilet-flapper-swap-sim-mcp": {
+  "package": "@mrfentmen/plumbing-diy-toilet-flapper-swap-sim-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-toilet-flapper-swap-track-mcp": {
+  "package": "@mrfentmen/plumbing-diy-toilet-flapper-swap-track-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-job-guide-mcp": {
+  "package": "@mrfentmen/plumbing-job-guide-mcp",
+  "version": "1.0.0"
+ },
+ "plus-one-rule-guide-mcp": {
+  "package": "@mrfentmen/plus-one-rule-guide-mcp",
+  "version": "1.0.0"
+ },
+ "pmi-drop-tracker-mcp": {
+  "package": "@mrfentmen/pmi-drop-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "pmp-formula-sheet-mcp": {
+  "package": "@mrfentmen/pmp-formula-sheet-mcp",
+  "version": "1.0.0"
+ },
+ "poa-document-tracker-mcp": {
+  "package": "@mrfentmen/poa-document-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "pocket-door-fix-mcp": {
+  "package": "@mrfentmen/pocket-door-fix-mcp",
+  "version": "1.0.0"
+ },
+ "pocketbase-mcp": {
+  "package": "@mrfentmen/pocketbase-mcp",
+  "version": "1.0.1"
+ },
+ "pod-6-mcp": {
+  "package": "@mrfentmen/pod-6-mcp",
+  "version": "1.0.0"
+ },
+ "pod-upload-mcp": {
+  "package": "@mrfentmen/pod-upload-mcp",
+  "version": "1.0.0"
+ },
+ "podcast-edit-audit-mcp": {
+  "package": "@mrfentmen/podcast-edit-audit-mcp",
+  "version": "1.0.0"
+ },
+ "podcast-edit-checklist-mcp": {
+  "package": "@mrfentmen/podcast-edit-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "podcast-feed-audit-mcp": {
+  "package": "@mrfentmen/podcast-feed-audit-mcp",
+  "version": "1.0.0"
+ },
+ "podcast-feed-checklist-mcp": {
+  "package": "@mrfentmen/podcast-feed-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "podcast-feed-compare-mcp": {
+  "package": "@mrfentmen/podcast-feed-compare-mcp",
+  "version": "1.0.0"
+ },
+ "podcast-feed-tracker-mcp": {
+  "package": "@mrfentmen/podcast-feed-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "pods-moving-quote-mcp": {
+  "package": "@mrfentmen/pods-moving-quote-mcp",
+  "version": "1.0.0"
+ },
+ "poetry-mcp": {
+  "package": "poetry-mcp",
+  "version": "1.0.2"
+ },
+ "poetrydb-mcp": {
+  "package": "@mrfentmen/poetrydb-mcp",
+  "version": "1.0.2"
+ },
+ "pogoscript-mcp": {
+  "package": "@mrfentmen/pogoscript-mcp",
+  "version": "1.0.0"
+ },
+ "poke-bowl-builder-mcp": {
+  "package": "@mrfentmen/poke-bowl-builder-mcp",
+  "version": "1.0.0"
+ },
+ "pokeapi-mcp": {
+  "package": "@mrfentmen/pokeapi-mcp",
+  "version": "1.0.0"
+ },
+ "pokemon-tcg-mcp": {
+  "package": "pokemon-tcg-mcp",
+  "version": "1.0.3"
+ },
+ "pokemontcg-mcp": {
+  "package": "@mrfentmen/pokemontcg-mcp",
+  "version": "1.0.0"
+ },
+ "poker-mcp": {
+  "package": "@mrfentmen/poker-mcp",
+  "version": "1.0.1"
+ },
+ "polar-mcp": {
+  "package": "@mrfentmen/polar-mcp",
+  "version": "1.0.0"
+ },
+ "pole-saw-guide-mcp": {
+  "package": "@mrfentmen/pole-saw-guide-mcp",
+  "version": "1.0.0"
+ },
+ "police-academy-prep-audit-mcp": {
+  "package": "@mrfentmen/police-academy-prep-audit-mcp",
+  "version": "1.0.0"
  }
 }
