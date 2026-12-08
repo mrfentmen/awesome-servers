@@ -9398,5 +9398,205 @@
  "heat-pump-guide-mcp": {
   "package": "@mrfentmen/heat-pump-guide-mcp",
   "version": "1.0.0"
+ },
+ "hebcal-mcp": {
+  "package": "@mrfentmen/hebcal-mcp",
+  "version": "1.0.0"
+ },
+ "hedge-trimmer-guide-mcp": {
+  "package": "@mrfentmen/hedge-trimmer-guide-mcp",
+  "version": "1.0.0"
+ },
+ "helius-mcp": {
+  "package": "@mrfentmen/helius-mcp",
+  "version": "1.0.7"
+ },
+ "hem-allowance-chart-mcp": {
+  "package": "@mrfentmen/hem-allowance-chart-mcp",
+  "version": "1.0.0"
+ },
+ "herb-garden-plan-mcp": {
+  "package": "@mrfentmen/herb-garden-plan-mcp",
+  "version": "1.0.0"
+ },
+ "hermes-mcp": {
+  "package": "hermes-mcp",
+  "version": "1.0.6"
+ },
+ "hex-mcp": {
+  "package": "hex-mcp",
+  "version": "1.0.3"
+ },
+ "hex-pm-mcp": {
+  "package": "@mrfentmen/hex-pm-mcp",
+  "version": "1.0.0"
+ },
+ "hexclad-pan-guide-mcp": {
+  "package": "@mrfentmen/hexclad-pan-guide-mcp",
+  "version": "1.0.0"
+ },
+ "hexdump-mcp": {
+  "package": "@mrfentmen/hexdump-mcp",
+  "version": "1.0.1"
+ },
+ "hgnc-mcp": {
+  "package": "@mrfentmen/hgnc-mcp",
+  "version": "1.0.1"
+ },
+ "hibp-mcp": {
+  "package": "hibp-mcp",
+  "version": "1.1.5"
+ },
+ "hickory-nut-crack-mcp": {
+  "package": "@mrfentmen/hickory-nut-crack-mcp",
+  "version": "1.0.0"
+ },
+ "hiddenpalace-mcp": {
+  "package": "hiddenpalace-mcp",
+  "version": "1.0.3"
+ },
+ "hiking-bear-safety-basics-match-mcp": {
+  "package": "@mrfentmen/hiking-bear-safety-basics-match-mcp",
+  "version": "1.0.0"
+ },
+ "hiking-bear-safety-basics-plan-mcp": {
+  "package": "@mrfentmen/hiking-bear-safety-basics-plan-mcp",
+  "version": "1.0.0"
+ },
+ "hiking-bear-safety-basics-sim-mcp": {
+  "package": "@mrfentmen/hiking-bear-safety-basics-sim-mcp",
+  "version": "1.0.0"
+ },
+ "hiking-blister-care-kit-check-mcp": {
+  "package": "@mrfentmen/hiking-blister-care-kit-check-mcp",
+  "version": "1.0.0"
+ },
+ "hiking-blister-care-kit-cost-mcp": {
+  "package": "@mrfentmen/hiking-blister-care-kit-cost-mcp",
+  "version": "1.0.0"
+ },
+ "hiking-blister-care-kit-match-mcp": {
+  "package": "@mrfentmen/hiking-blister-care-kit-match-mcp",
+  "version": "1.0.0"
+ },
+ "hiking-day-hike-pack-check-mcp": {
+  "package": "@mrfentmen/hiking-day-hike-pack-check-mcp",
+  "version": "1.0.0"
+ },
+ "hiking-day-hike-pack-cost-mcp": {
+  "package": "@mrfentmen/hiking-day-hike-pack-cost-mcp",
+  "version": "1.0.0"
+ },
+ "hiking-day-hike-pack-track-mcp": {
+  "package": "@mrfentmen/hiking-day-hike-pack-track-mcp",
+  "version": "1.0.0"
+ },
+ "hiking-ten-essentials-check-compare-mcp": {
+  "package": "@mrfentmen/hiking-ten-essentials-check-compare-mcp",
+  "version": "1.0.0"
+ },
+ "hiking-ten-essentials-check-cost-mcp": {
+  "package": "@mrfentmen/hiking-ten-essentials-check-cost-mcp",
+  "version": "1.0.0"
+ },
+ "hiking-ten-essentials-check-match-mcp": {
+  "package": "@mrfentmen/hiking-ten-essentials-check-match-mcp",
+  "version": "1.0.0"
+ },
+ "hiking-trail-finder-mcp": {
+  "package": "@mrfentmen/hiking-trail-finder-mcp",
+  "version": "1.0.0"
+ },
+ "hiking-trail-snack-plan-check-mcp": {
+  "package": "@mrfentmen/hiking-trail-snack-plan-check-mcp",
+  "version": "1.0.0"
+ },
+ "hiking-trail-snack-plan-index-mcp": {
+  "package": "@mrfentmen/hiking-trail-snack-plan-index-mcp",
+  "version": "1.0.0"
+ },
+ "hiking-trail-snack-plan-plan-mcp": {
+  "package": "@mrfentmen/hiking-trail-snack-plan-plan-mcp",
+  "version": "1.0.0"
+ },
+ "hiking-trail-snack-plan-track-mcp": {
+  "package": "@mrfentmen/hiking-trail-snack-plan-track-mcp",
+  "version": "1.0.0"
+ },
+ "hiking-trail-tracker-mcp": {
+  "package": "@mrfentmen/hiking-trail-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "hikingproject-mcp": {
+  "package": "hikingproject-mcp",
+  "version": "1.0.1"
+ },
+ "hilton-booking-guide-mcp": {
+  "package": "@mrfentmen/hilton-booking-guide-mcp",
+  "version": "1.0.0"
+ },
+ "hilton-event-planner-mcp": {
+  "package": "@mrfentmen/hilton-event-planner-mcp",
+  "version": "1.0.0"
+ },
+ "hilton-room-service-mcp": {
+  "package": "@mrfentmen/hilton-room-service-mcp",
+  "version": "1.0.0"
+ },
+ "himalayas-mcp": {
+  "package": "@mrfentmen/himalayas-mcp",
+  "version": "1.0.0"
+ },
+ "hims-care-guide-mcp": {
+  "package": "@mrfentmen/hims-care-guide-mcp",
+  "version": "1.0.0"
+ },
+ "hip-mcp": {
+  "package": "@mrfentmen/hip-mcp",
+  "version": "1.0.0"
+ },
+ "hipsum-mcp": {
+  "package": "hipsum-mcp",
+  "version": "1.0.2"
+ },
+ "hitch-size-guide-mcp": {
+  "package": "@mrfentmen/hitch-size-guide-mcp",
+  "version": "1.0.0"
+ },
+ "hiveql-mcp": {
+  "package": "@mrfentmen/hiveql-mcp",
+  "version": "1.0.0"
+ },
+ "hl7-cda-mcp": {
+  "package": "@mrfentmen/hl7-cda-mcp",
+  "version": "1.0.0"
+ },
+ "hl7-message-audit-mcp": {
+  "package": "@mrfentmen/hl7-message-audit-mcp",
+  "version": "1.0.0"
+ },
+ "hl7-message-guide-mcp": {
+  "package": "@mrfentmen/hl7-message-guide-mcp",
+  "version": "1.0.0"
+ },
+ "hl7-message-tracker-mcp": {
+  "package": "@mrfentmen/hl7-message-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "hl7-v2-mcp": {
+  "package": "@mrfentmen/hl7-v2-mcp",
+  "version": "1.0.1"
+ },
+ "hlsl-mcp": {
+  "package": "@mrfentmen/hlsl-mcp",
+  "version": "1.0.0"
+ },
+ "hm-outfit-picker-mcp": {
+  "package": "@mrfentmen/hm-outfit-picker-mcp",
+  "version": "1.0.0"
+ },
+ "hn-reddit-mcp": {
+  "package": "hn-reddit-mcp",
+  "version": "1.0.2"
  }
 }
