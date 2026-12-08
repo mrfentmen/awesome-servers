@@ -12998,5 +12998,205 @@
  "memegen-mcp": {
   "package": "memegen-mcp",
   "version": "1.0.3"
+ },
+ "memorial-day-guide-mcp": {
+  "package": "@mrfentmen/memorial-day-guide-mcp",
+  "version": "1.0.0"
+ },
+ "mempool-mcp": {
+  "package": "mempool-mcp",
+  "version": "1.0.2"
+ },
+ "mentorship-checklist-mcp": {
+  "package": "@mrfentmen/mentorship-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "mentorship-compare-mcp": {
+  "package": "@mrfentmen/mentorship-compare-mcp",
+  "version": "1.0.0"
+ },
+ "meowfacts-mcp": {
+  "package": "meowfacts-mcp",
+  "version": "1.0.2"
+ },
+ "mercury-mcp": {
+  "package": "@mrfentmen/mercury-mcp",
+  "version": "1.0.0"
+ },
+ "merge-conflict-forecaster-mcp": {
+  "package": "merge-conflict-forecaster-mcp",
+  "version": "1.0.2"
+ },
+ "meringue-peak-guide-mcp": {
+  "package": "@mrfentmen/meringue-peak-guide-mcp",
+  "version": "1.0.0"
+ },
+ "merry-maids-booking-mcp": {
+  "package": "@mrfentmen/merry-maids-booking-mcp",
+  "version": "1.0.0"
+ },
+ "meson-mcp": {
+  "package": "@mrfentmen/meson-mcp",
+  "version": "1.0.0"
+ },
+ "met-no-mcp": {
+  "package": "met-no-mcp",
+  "version": "1.0.1"
+ },
+ "metabolights-mcp": {
+  "package": "@mrfentmen/metabolights-mcp",
+  "version": "1.0.1"
+ },
+ "metacpan-mcp": {
+  "package": "@mrfentmen/metacpan-mcp",
+  "version": "1.0.1"
+ },
+ "metafont-mcp": {
+  "package": "@mrfentmen/metafont-mcp",
+  "version": "1.0.0"
+ },
+ "metal-detect-permit-mcp": {
+  "package": "@mrfentmen/metal-detect-permit-mcp",
+  "version": "1.0.0"
+ },
+ "metal-mcp": {
+  "package": "@mrfentmen/metal-mcp",
+  "version": "1.0.0"
+ },
+ "metal-roof-guide-mcp": {
+  "package": "@mrfentmen/metal-roof-guide-mcp",
+  "version": "1.0.0"
+ },
+ "metamath-mcp": {
+  "package": "@mrfentmen/metamath-mcp",
+  "version": "1.0.0"
+ },
+ "metapost-mcp": {
+  "package": "@mrfentmen/metapost-mcp",
+  "version": "1.0.0"
+ },
+ "metar-mcp": {
+  "package": "@mrfentmen/metar-mcp",
+  "version": "1.0.1"
+ },
+ "meter-read-checklist-mcp": {
+  "package": "@mrfentmen/meter-read-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "meter-read-compare-mcp": {
+  "package": "@mrfentmen/meter-read-compare-mcp",
+  "version": "1.0.0"
+ },
+ "meter-read-tracker-mcp": {
+  "package": "@mrfentmen/meter-read-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "metmuseum-mcp": {
+  "package": "@mrfentmen/metmuseum-mcp",
+  "version": "1.0.2"
+ },
+ "metoffice-mcp": {
+  "package": "metoffice-mcp",
+  "version": "1.0.1"
+ },
+ "metric-catalog-checklist-mcp": {
+  "package": "@mrfentmen/metric-catalog-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "metric-catalog-compare-mcp": {
+  "package": "@mrfentmen/metric-catalog-compare-mcp",
+  "version": "1.0.0"
+ },
+ "metric-catalog-guide-mcp": {
+  "package": "@mrfentmen/metric-catalog-guide-mcp",
+  "version": "1.0.0"
+ },
+ "metronome-mcp": {
+  "package": "metronome-mcp",
+  "version": "1.0.2"
+ },
+ "mets-mcp": {
+  "package": "@mrfentmen/mets-mcp",
+  "version": "1.0.0"
+ },
+ "metta-mcp": {
+  "package": "@mrfentmen/metta-mcp",
+  "version": "1.0.0"
+ },
+ "mexc-mcp": {
+  "package": "mexc-mcp",
+  "version": "1.0.2"
+ },
+ "mfapi-mcp": {
+  "package": "@mrfentmen/mfapi-mcp",
+  "version": "1.0.1"
+ },
+ "mgm-mcp": {
+  "package": "mgm-mcp",
+  "version": "1.0.3"
+ },
+ "miami-art-deco-walk-check-mcp": {
+  "package": "@mrfentmen/miami-art-deco-walk-check-mcp",
+  "version": "1.0.0"
+ },
+ "miami-art-deco-walk-index-mcp": {
+  "package": "@mrfentmen/miami-art-deco-walk-index-mcp",
+  "version": "1.0.0"
+ },
+ "miami-beach-day-pack-cost-mcp": {
+  "package": "@mrfentmen/miami-beach-day-pack-cost-mcp",
+  "version": "1.0.0"
+ },
+ "miami-beach-day-pack-match-mcp": {
+  "package": "@mrfentmen/miami-beach-day-pack-match-mcp",
+  "version": "1.0.0"
+ },
+ "miami-condo-insurance-index-mcp": {
+  "package": "@mrfentmen/miami-condo-insurance-index-mcp",
+  "version": "1.0.0"
+ },
+ "miami-condo-insurance-plan-mcp": {
+  "package": "@mrfentmen/miami-condo-insurance-plan-mcp",
+  "version": "1.0.0"
+ },
+ "miami-everglades-trip-compare-mcp": {
+  "package": "@mrfentmen/miami-everglades-trip-compare-mcp",
+  "version": "1.0.0"
+ },
+ "miami-everglades-trip-match-mcp": {
+  "package": "@mrfentmen/miami-everglades-trip-match-mcp",
+  "version": "1.0.0"
+ },
+ "miami-everglades-trip-plan-mcp": {
+  "package": "@mrfentmen/miami-everglades-trip-plan-mcp",
+  "version": "1.0.0"
+ },
+ "miami-hurricane-shutters-compare-mcp": {
+  "package": "@mrfentmen/miami-hurricane-shutters-compare-mcp",
+  "version": "1.0.0"
+ },
+ "miami-hurricane-shutters-cost-mcp": {
+  "package": "@mrfentmen/miami-hurricane-shutters-cost-mcp",
+  "version": "1.0.0"
+ },
+ "miami-hurricane-shutters-plan-mcp": {
+  "package": "@mrfentmen/miami-hurricane-shutters-plan-mcp",
+  "version": "1.0.0"
+ },
+ "michelson-mcp": {
+  "package": "@mrfentmen/michelson-mcp",
+  "version": "1.0.0"
+ },
+ "microcks-mcp": {
+  "package": "microcks-mcp",
+  "version": "1.0.0"
+ },
+ "microlink-mcp": {
+  "package": "microlink-mcp",
+  "version": "1.0.2"
+ },
+ "microscope-slide-checklist-mcp": {
+  "package": "@mrfentmen/microscope-slide-checklist-mcp",
+  "version": "1.0.0"
  }
 }
