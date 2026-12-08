@@ -12198,5 +12198,205 @@
  "literate-coffeescript-mcp": {
   "package": "@mrfentmen/literate-coffeescript-mcp",
   "version": "1.0.0"
+ },
+ "literate-haskell-mcp": {
+  "package": "@mrfentmen/literate-haskell-mcp",
+  "version": "1.0.0"
+ },
+ "little-league-guide-mcp": {
+  "package": "@mrfentmen/little-league-guide-mcp",
+  "version": "1.0.0"
+ },
+ "livecode-script-mcp": {
+  "package": "@mrfentmen/livecode-script-mcp",
+  "version": "1.0.0"
+ },
+ "livescript-mcp": {
+  "package": "@mrfentmen/livescript-mcp",
+  "version": "1.0.0"
+ },
+ "livestock-care-audit-mcp": {
+  "package": "@mrfentmen/livestock-care-audit-mcp",
+  "version": "1.0.0"
+ },
+ "livestock-care-checklist-mcp": {
+  "package": "@mrfentmen/livestock-care-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "livestream-setup-guide-mcp": {
+  "package": "@mrfentmen/livestream-setup-guide-mcp",
+  "version": "1.0.0"
+ },
+ "living-will-guide-mcp": {
+  "package": "@mrfentmen/living-will-guide-mcp",
+  "version": "1.0.0"
+ },
+ "llc-setup-guide-mcp": {
+  "package": "@mrfentmen/llc-setup-guide-mcp",
+  "version": "1.0.0"
+ },
+ "llc-setup-tracker-mcp": {
+  "package": "@mrfentmen/llc-setup-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "llvm-ir-mcp": {
+  "package": "@mrfentmen/llvm-ir-mcp",
+  "version": "1.0.0"
+ },
+ "llvm-mcp": {
+  "package": "@mrfentmen/llvm-mcp",
+  "version": "1.0.0"
+ },
+ "llvm-tablegen-mcp": {
+  "package": "@mrfentmen/llvm-tablegen-mcp",
+  "version": "1.0.0"
+ },
+ "lobster-mcp": {
+  "package": "lobster-mcp",
+  "version": "1.1.0"
+ },
+ "lobsters-mcp": {
+  "package": "@mrfentmen/lobsters-mcp",
+  "version": "1.0.1"
+ },
+ "loc-mcp": {
+  "package": "loc-mcp",
+  "version": "1.1.0"
+ },
+ "locale-format-mcp": {
+  "package": "@mrfentmen/locale-format-mcp",
+  "version": "1.0.1"
+ },
+ "lock-compare-sheet-mcp": {
+  "package": "@mrfentmen/lock-compare-sheet-mcp",
+  "version": "1.0.0"
+ },
+ "locksmith-audit-mcp": {
+  "package": "@mrfentmen/locksmith-audit-mcp",
+  "version": "1.0.0"
+ },
+ "locksmith-compare-mcp": {
+  "package": "@mrfentmen/locksmith-compare-mcp",
+  "version": "1.0.0"
+ },
+ "lockstep-mcp": {
+  "package": "@mrfentmen/lockstep-mcp",
+  "version": "1.0.1"
+ },
+ "lodge-cast-iron-guide-mcp": {
+  "package": "@mrfentmen/lodge-cast-iron-guide-mcp",
+  "version": "1.0.0"
+ },
+ "log-monitor-checklist-mcp": {
+  "package": "@mrfentmen/log-monitor-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "log-monitor-tracker-mcp": {
+  "package": "@mrfentmen/log-monitor-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "logitech-keyboard-picker-mcp": {
+  "package": "@mrfentmen/logitech-keyboard-picker-mcp",
+  "version": "1.0.0"
+ },
+ "logos-mcp": {
+  "package": "@mrfentmen/logos-mcp",
+  "version": "1.0.0"
+ },
+ "logseq-mcp": {
+  "package": "@mrfentmen/logseq-mcp",
+  "version": "1.0.1"
+ },
+ "logtalk-mcp": {
+  "package": "@mrfentmen/logtalk-mcp",
+  "version": "1.0.0"
+ },
+ "logto-mcp": {
+  "package": "logto-mcp",
+  "version": "1.0.2"
+ },
+ "loinc-mcp": {
+  "package": "@mrfentmen/loinc-mcp",
+  "version": "1.0.0"
+ },
+ "lol-datadragon-mcp": {
+  "package": "@mrfentmen/lol-datadragon-mcp",
+  "version": "1.0.0"
+ },
+ "lol-runes-mcp": {
+  "package": "@mrfentmen/lol-runes-mcp",
+  "version": "1.0.0"
+ },
+ "lol-spells-mcp": {
+  "package": "@mrfentmen/lol-spells-mcp",
+  "version": "1.0.0"
+ },
+ "lolcode-mcp": {
+  "package": "@mrfentmen/lolcode-mcp",
+  "version": "1.0.0"
+ },
+ "london-heathrow-transfer-check-mcp": {
+  "package": "@mrfentmen/london-heathrow-transfer-check-mcp",
+  "version": "1.0.0"
+ },
+ "london-heathrow-transfer-compare-mcp": {
+  "package": "@mrfentmen/london-heathrow-transfer-compare-mcp",
+  "version": "1.0.0"
+ },
+ "london-heathrow-transfer-match-mcp": {
+  "package": "@mrfentmen/london-heathrow-transfer-match-mcp",
+  "version": "1.0.0"
+ },
+ "london-heathrow-transfer-plan-mcp": {
+  "package": "@mrfentmen/london-heathrow-transfer-plan-mcp",
+  "version": "1.0.0"
+ },
+ "london-heathrow-transfer-sim-mcp": {
+  "package": "@mrfentmen/london-heathrow-transfer-sim-mcp",
+  "version": "1.0.0"
+ },
+ "london-pub-walk-compare-mcp": {
+  "package": "@mrfentmen/london-pub-walk-compare-mcp",
+  "version": "1.0.0"
+ },
+ "london-pub-walk-index-mcp": {
+  "package": "@mrfentmen/london-pub-walk-index-mcp",
+  "version": "1.0.0"
+ },
+ "london-pub-walk-sim-mcp": {
+  "package": "@mrfentmen/london-pub-walk-sim-mcp",
+  "version": "1.0.0"
+ },
+ "london-pub-walk-track-mcp": {
+  "package": "@mrfentmen/london-pub-walk-track-mcp",
+  "version": "1.0.0"
+ },
+ "london-rain-gear-kit-cost-mcp": {
+  "package": "@mrfentmen/london-rain-gear-kit-cost-mcp",
+  "version": "1.0.0"
+ },
+ "london-rain-gear-kit-match-mcp": {
+  "package": "@mrfentmen/london-rain-gear-kit-match-mcp",
+  "version": "1.0.0"
+ },
+ "london-rain-gear-kit-sim-mcp": {
+  "package": "@mrfentmen/london-rain-gear-kit-sim-mcp",
+  "version": "1.0.0"
+ },
+ "london-rain-gear-kit-track-mcp": {
+  "package": "@mrfentmen/london-rain-gear-kit-track-mcp",
+  "version": "1.0.0"
+ },
+ "london-theatre-night-compare-mcp": {
+  "package": "@mrfentmen/london-theatre-night-compare-mcp",
+  "version": "1.0.0"
+ },
+ "london-theatre-night-match-mcp": {
+  "package": "@mrfentmen/london-theatre-night-match-mcp",
+  "version": "1.0.0"
+ },
+ "london-tube-commute-check-mcp": {
+  "package": "@mrfentmen/london-tube-commute-check-mcp",
+  "version": "1.0.0"
  }
 }
