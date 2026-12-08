@@ -11598,5 +11598,205 @@
  "landscaping-yard-drainage-match-mcp": {
   "package": "@mrfentmen/landscaping-yard-drainage-match-mcp",
   "version": "1.0.0"
+ },
+ "landscaping-yard-drainage-plan-mcp": {
+  "package": "@mrfentmen/landscaping-yard-drainage-plan-mcp",
+  "version": "1.0.0"
+ },
+ "landscaping-yard-drainage-sim-mcp": {
+  "package": "@mrfentmen/landscaping-yard-drainage-sim-mcp",
+  "version": "1.0.0"
+ },
+ "landxml-mcp": {
+  "package": "@mrfentmen/landxml-mcp",
+  "version": "1.0.1"
+ },
+ "langium-mcp": {
+  "package": "@mrfentmen/langium-mcp",
+  "version": "1.0.0"
+ },
+ "languagetool-mcp": {
+  "package": "languagetool-mcp",
+  "version": "1.0.3"
+ },
+ "lantern-lumen-picker-mcp": {
+  "package": "@mrfentmen/lantern-lumen-picker-mcp",
+  "version": "1.0.0"
+ },
+ "lantern-mantle-guide-mcp": {
+  "package": "@mrfentmen/lantern-mantle-guide-mcp",
+  "version": "1.0.0"
+ },
+ "laser-tag-finder-mcp": {
+  "package": "@mrfentmen/laser-tag-finder-mcp",
+  "version": "1.0.0"
+ },
+ "lasik-compare-mcp": {
+  "package": "@mrfentmen/lasik-compare-mcp",
+  "version": "1.0.0"
+ },
+ "lasso-mcp": {
+  "package": "@mrfentmen/lasso-mcp",
+  "version": "1.0.0"
+ },
+ "lastfm-mcp": {
+  "package": "lastfm-mcp",
+  "version": "1.0.5"
+ },
+ "latency-bench-checklist-mcp": {
+  "package": "@mrfentmen/latency-bench-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "latency-bench-guide-mcp": {
+  "package": "@mrfentmen/latency-bench-guide-mcp",
+  "version": "1.0.0"
+ },
+ "latency-bench-tracker-mcp": {
+  "package": "@mrfentmen/latency-bench-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "launch-library-mcp": {
+  "package": "launch-library-mcp",
+  "version": "1.0.1"
+ },
+ "launch-plan-checklist-mcp": {
+  "package": "@mrfentmen/launch-plan-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "launch-plan-compare-mcp": {
+  "package": "@mrfentmen/launch-plan-compare-mcp",
+  "version": "1.0.0"
+ },
+ "launch-plan-tracker-mcp": {
+  "package": "@mrfentmen/launch-plan-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "launchlibrary-mcp": {
+  "package": "@mrfentmen/launchlibrary-mcp",
+  "version": "1.0.0"
+ },
+ "laundry-strip-guide-mcp": {
+  "package": "@mrfentmen/laundry-strip-guide-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-leaf-cleanup-route-check-mcp": {
+  "package": "@mrfentmen/lawn-care-leaf-cleanup-route-check-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-leaf-cleanup-route-compare-mcp": {
+  "package": "@mrfentmen/lawn-care-leaf-cleanup-route-compare-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-leaf-cleanup-route-cost-mcp": {
+  "package": "@mrfentmen/lawn-care-leaf-cleanup-route-cost-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-leaf-cleanup-route-index-mcp": {
+  "package": "@mrfentmen/lawn-care-leaf-cleanup-route-index-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-leaf-cleanup-route-match-mcp": {
+  "package": "@mrfentmen/lawn-care-leaf-cleanup-route-match-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-leaf-cleanup-route-plan-mcp": {
+  "package": "@mrfentmen/lawn-care-leaf-cleanup-route-plan-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-leaf-cleanup-route-sim-mcp": {
+  "package": "@mrfentmen/lawn-care-leaf-cleanup-route-sim-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-mow-schedule-height-check-mcp": {
+  "package": "@mrfentmen/lawn-care-mow-schedule-height-check-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-mow-schedule-height-compare-mcp": {
+  "package": "@mrfentmen/lawn-care-mow-schedule-height-compare-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-mow-schedule-height-cost-mcp": {
+  "package": "@mrfentmen/lawn-care-mow-schedule-height-cost-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-mow-schedule-height-index-mcp": {
+  "package": "@mrfentmen/lawn-care-mow-schedule-height-index-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-mow-schedule-height-match-mcp": {
+  "package": "@mrfentmen/lawn-care-mow-schedule-height-match-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-mow-schedule-height-sim-mcp": {
+  "package": "@mrfentmen/lawn-care-mow-schedule-height-sim-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-mow-schedule-height-track-mcp": {
+  "package": "@mrfentmen/lawn-care-mow-schedule-height-track-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-overseed-fall-plan-check-mcp": {
+  "package": "@mrfentmen/lawn-care-overseed-fall-plan-check-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-overseed-fall-plan-cost-mcp": {
+  "package": "@mrfentmen/lawn-care-overseed-fall-plan-cost-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-overseed-fall-plan-match-mcp": {
+  "package": "@mrfentmen/lawn-care-overseed-fall-plan-match-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-overseed-fall-plan-track-mcp": {
+  "package": "@mrfentmen/lawn-care-overseed-fall-plan-track-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-schedule-mcp": {
+  "package": "@mrfentmen/lawn-care-schedule-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-sprinkler-head-fix-compare-mcp": {
+  "package": "@mrfentmen/lawn-care-sprinkler-head-fix-compare-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-sprinkler-head-fix-cost-mcp": {
+  "package": "@mrfentmen/lawn-care-sprinkler-head-fix-cost-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-sprinkler-head-fix-index-mcp": {
+  "package": "@mrfentmen/lawn-care-sprinkler-head-fix-index-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-sprinkler-head-fix-plan-mcp": {
+  "package": "@mrfentmen/lawn-care-sprinkler-head-fix-plan-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-sprinkler-head-fix-track-mcp": {
+  "package": "@mrfentmen/lawn-care-sprinkler-head-fix-track-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-weed-spot-treat-check-mcp": {
+  "package": "@mrfentmen/lawn-care-weed-spot-treat-check-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-weed-spot-treat-compare-mcp": {
+  "package": "@mrfentmen/lawn-care-weed-spot-treat-compare-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-weed-spot-treat-cost-mcp": {
+  "package": "@mrfentmen/lawn-care-weed-spot-treat-cost-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-weed-spot-treat-index-mcp": {
+  "package": "@mrfentmen/lawn-care-weed-spot-treat-index-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-weed-spot-treat-sim-mcp": {
+  "package": "@mrfentmen/lawn-care-weed-spot-treat-sim-mcp",
+  "version": "1.0.0"
+ },
+ "lawn-care-weed-spot-treat-track-mcp": {
+  "package": "@mrfentmen/lawn-care-weed-spot-treat-track-mcp",
+  "version": "1.0.0"
  }
 }
