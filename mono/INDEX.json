@@ -19598,5 +19598,205 @@
  "skin-consult-compare-mcp": {
   "package": "@mrfentmen/skin-consult-compare-mcp",
   "version": "1.0.0"
+ },
+ "skin-consult-guide-mcp": {
+  "package": "@mrfentmen/skin-consult-guide-mcp",
+  "version": "1.0.0"
+ },
+ "skincare-barrier-repair-check-mcp": {
+  "package": "@mrfentmen/skincare-barrier-repair-check-mcp",
+  "version": "1.0.0"
+ },
+ "skincare-barrier-repair-index-mcp": {
+  "package": "@mrfentmen/skincare-barrier-repair-index-mcp",
+  "version": "1.0.0"
+ },
+ "skincare-barrier-repair-match-mcp": {
+  "package": "@mrfentmen/skincare-barrier-repair-match-mcp",
+  "version": "1.0.0"
+ },
+ "skincare-barrier-repair-plan-mcp": {
+  "package": "@mrfentmen/skincare-barrier-repair-plan-mcp",
+  "version": "1.0.0"
+ },
+ "skincare-ingredient-stack-cost-mcp": {
+  "package": "@mrfentmen/skincare-ingredient-stack-cost-mcp",
+  "version": "1.0.0"
+ },
+ "skincare-ingredient-stack-index-mcp": {
+  "package": "@mrfentmen/skincare-ingredient-stack-index-mcp",
+  "version": "1.0.0"
+ },
+ "skincare-ingredient-stack-plan-mcp": {
+  "package": "@mrfentmen/skincare-ingredient-stack-plan-mcp",
+  "version": "1.0.0"
+ },
+ "skincare-ingredient-stack-sim-mcp": {
+  "package": "@mrfentmen/skincare-ingredient-stack-sim-mcp",
+  "version": "1.0.0"
+ },
+ "skincare-patch-test-index-mcp": {
+  "package": "@mrfentmen/skincare-patch-test-index-mcp",
+  "version": "1.0.0"
+ },
+ "skincare-patch-test-match-mcp": {
+  "package": "@mrfentmen/skincare-patch-test-match-mcp",
+  "version": "1.0.0"
+ },
+ "skincare-patch-test-plan-mcp": {
+  "package": "@mrfentmen/skincare-patch-test-plan-mcp",
+  "version": "1.0.0"
+ },
+ "skincare-routine-conflict-check-mcp": {
+  "package": "@mrfentmen/skincare-routine-conflict-check-mcp",
+  "version": "1.0.0"
+ },
+ "skincare-routine-conflict-plan-mcp": {
+  "package": "@mrfentmen/skincare-routine-conflict-plan-mcp",
+  "version": "1.0.0"
+ },
+ "skincare-routine-conflict-sim-mcp": {
+  "package": "@mrfentmen/skincare-routine-conflict-sim-mcp",
+  "version": "1.0.0"
+ },
+ "skincare-sun-exposure-index-mcp": {
+  "package": "@mrfentmen/skincare-sun-exposure-index-mcp",
+  "version": "1.0.0"
+ },
+ "skincare-sun-exposure-match-mcp": {
+  "package": "@mrfentmen/skincare-sun-exposure-match-mcp",
+  "version": "1.0.0"
+ },
+ "skip-mcp": {
+  "package": "@mrfentmen/skip-mcp",
+  "version": "1.0.0"
+ },
+ "skydiving-guide-mcp": {
+  "package": "@mrfentmen/skydiving-guide-mcp",
+  "version": "1.0.0"
+ },
+ "skylight-leak-guide-mcp": {
+  "package": "@mrfentmen/skylight-leak-guide-mcp",
+  "version": "1.0.0"
+ },
+ "sla-credit-audit-mcp": {
+  "package": "@mrfentmen/sla-credit-audit-mcp",
+  "version": "1.0.0"
+ },
+ "sla-credit-checklist-mcp": {
+  "package": "@mrfentmen/sla-credit-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "slack-mcp": {
+  "package": "@mrfentmen/slack-mcp",
+  "version": "1.1.6"
+ },
+ "slackline-setup-guide-mcp": {
+  "package": "@mrfentmen/slackline-setup-guide-mcp",
+  "version": "1.0.0"
+ },
+ "slang-mcp": {
+  "package": "@mrfentmen/slang-mcp",
+  "version": "1.0.0"
+ },
+ "slash-mcp": {
+  "package": "@mrfentmen/slash-mcp",
+  "version": "1.0.0"
+ },
+ "sled-pick-guide-mcp": {
+  "package": "@mrfentmen/sled-pick-guide-mcp",
+  "version": "1.0.0"
+ },
+ "sleeper-mcp": {
+  "package": "@mrfentmen/sleeper-mcp",
+  "version": "1.0.0"
+ },
+ "sleeping-pad-r-value-mcp": {
+  "package": "@mrfentmen/sleeping-pad-r-value-mcp",
+  "version": "1.0.0"
+ },
+ "slice-mcp": {
+  "package": "@mrfentmen/slice-mcp",
+  "version": "1.0.0"
+ },
+ "smali-mcp": {
+  "package": "@mrfentmen/smali-mcp",
+  "version": "1.0.0"
+ },
+ "small-bar-pour-cost-mcp": {
+  "package": "@mrfentmen/small-bar-pour-cost-mcp",
+  "version": "1.0.0"
+ },
+ "small-business-contract-review-check-mcp": {
+  "package": "@mrfentmen/small-business-contract-review-check-mcp",
+  "version": "1.0.0"
+ },
+ "small-business-hiring-compliance-check-mcp": {
+  "package": "@mrfentmen/small-business-hiring-compliance-check-mcp",
+  "version": "1.0.0"
+ },
+ "small-business-license-permit-check-mcp": {
+  "package": "@mrfentmen/small-business-license-permit-check-mcp",
+  "version": "1.0.0"
+ },
+ "small-business-pricing-check-mcp": {
+  "package": "@mrfentmen/small-business-pricing-check-mcp",
+  "version": "1.0.0"
+ },
+ "small-business-week-mcp": {
+  "package": "@mrfentmen/small-business-week-mcp",
+  "version": "1.0.0"
+ },
+ "small-claims-audit-mcp": {
+  "package": "@mrfentmen/small-claims-audit-mcp",
+  "version": "1.0.0"
+ },
+ "small-claims-checklist-mcp": {
+  "package": "@mrfentmen/small-claims-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "small-claims-guide-mcp": {
+  "package": "@mrfentmen/small-claims-guide-mcp",
+  "version": "1.0.0"
+ },
+ "smalltalk-mcp": {
+  "package": "@mrfentmen/smalltalk-mcp",
+  "version": "1.0.0"
+ },
+ "smart-contract-audit-mcp": {
+  "package": "@mrfentmen/smart-contract-audit-mcp",
+  "version": "1.0.0"
+ },
+ "smart-contract-checklist-mcp": {
+  "package": "@mrfentmen/smart-contract-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "smart-home-automation-conflict-cost-mcp": {
+  "package": "@mrfentmen/smart-home-automation-conflict-cost-mcp",
+  "version": "1.0.0"
+ },
+ "smart-home-automation-conflict-index-mcp": {
+  "package": "@mrfentmen/smart-home-automation-conflict-index-mcp",
+  "version": "1.0.0"
+ },
+ "smart-home-automation-conflict-plan-mcp": {
+  "package": "@mrfentmen/smart-home-automation-conflict-plan-mcp",
+  "version": "1.0.0"
+ },
+ "smart-home-device-compat-check-mcp": {
+  "package": "@mrfentmen/smart-home-device-compat-check-mcp",
+  "version": "1.0.0"
+ },
+ "smart-home-device-compat-match-mcp": {
+  "package": "@mrfentmen/smart-home-device-compat-match-mcp",
+  "version": "1.0.0"
+ },
+ "smart-home-energy-schedule-index-mcp": {
+  "package": "@mrfentmen/smart-home-energy-schedule-index-mcp",
+  "version": "1.0.0"
+ },
+ "smart-home-energy-schedule-match-mcp": {
+  "package": "@mrfentmen/smart-home-energy-schedule-match-mcp",
+  "version": "1.0.0"
  }
 }
