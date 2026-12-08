@@ -10398,5 +10398,205 @@
  "ink-mcp": {
   "package": "@mrfentmen/ink-mcp",
   "version": "1.0.0"
+ },
+ "inline-skate-brake-guide-mcp": {
+  "package": "@mrfentmen/inline-skate-brake-guide-mcp",
+  "version": "1.0.0"
+ },
+ "inngest-mcp": {
+  "package": "inngest-mcp",
+  "version": "1.0.3"
+ },
+ "inno-setup-mcp": {
+  "package": "@mrfentmen/inno-setup-mcp",
+  "version": "1.0.0"
+ },
+ "inspection-log-audit-mcp": {
+  "package": "@mrfentmen/inspection-log-audit-mcp",
+  "version": "1.0.0"
+ },
+ "inspection-log-checklist-mcp": {
+  "package": "@mrfentmen/inspection-log-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "inspection-log-tracker-mcp": {
+  "package": "@mrfentmen/inspection-log-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "inspire-hep-mcp": {
+  "package": "@mrfentmen/inspire-hep-mcp",
+  "version": "1.0.1"
+ },
+ "inspirehep-mcp": {
+  "package": "@mrfentmen/inspirehep-mcp",
+  "version": "1.0.0"
+ },
+ "inspirobot-mcp": {
+  "package": "inspirobot-mcp",
+  "version": "1.0.2"
+ },
+ "instacart-delivery-scheduler-mcp": {
+  "package": "@mrfentmen/instacart-delivery-scheduler-mcp",
+  "version": "1.0.0"
+ },
+ "instacart-grocery-list-mcp": {
+  "package": "@mrfentmen/instacart-grocery-list-mcp",
+  "version": "1.0.0"
+ },
+ "instacart-shopper-guide-mcp": {
+  "package": "@mrfentmen/instacart-shopper-guide-mcp",
+  "version": "1.0.0"
+ },
+ "instant-pot-timer-mcp": {
+  "package": "@mrfentmen/instant-pot-timer-mcp",
+  "version": "1.0.0"
+ },
+ "insurance-claim-audit-mcp": {
+  "package": "@mrfentmen/insurance-claim-audit-mcp",
+  "version": "1.0.0"
+ },
+ "insurance-claim-compare-mcp": {
+  "package": "@mrfentmen/insurance-claim-compare-mcp",
+  "version": "1.0.0"
+ },
+ "insurance-claim-guide-mcp": {
+  "package": "@mrfentmen/insurance-claim-guide-mcp",
+  "version": "1.0.0"
+ },
+ "insurance-claim-tracker-mcp": {
+  "package": "@mrfentmen/insurance-claim-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "insurance-preauth-guide-audit-mcp": {
+  "package": "@mrfentmen/insurance-preauth-guide-audit-mcp",
+  "version": "1.0.0"
+ },
+ "insurance-preauth-guide-checklist-mcp": {
+  "package": "@mrfentmen/insurance-preauth-guide-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "insurance-preauth-guide-compare-mcp": {
+  "package": "@mrfentmen/insurance-preauth-guide-compare-mcp",
+  "version": "1.0.0"
+ },
+ "interior-design-compare-mcp": {
+  "package": "@mrfentmen/interior-design-compare-mcp",
+  "version": "1.0.0"
+ },
+ "internet-archive-mcp": {
+  "package": "@mrfentmen/internet-archive-mcp",
+  "version": "1.0.0"
+ },
+ "internetarchive-mcp": {
+  "package": "@mrfentmen/internetarchive-mcp",
+  "version": "1.0.0"
+ },
+ "interpro-mcp": {
+  "package": "@mrfentmen/interpro-mcp",
+  "version": "1.0.2"
+ },
+ "interview-loop-audit-mcp": {
+  "package": "@mrfentmen/interview-loop-audit-mcp",
+  "version": "1.0.0"
+ },
+ "interview-loop-guide-mcp": {
+  "package": "@mrfentmen/interview-loop-guide-mcp",
+  "version": "1.0.0"
+ },
+ "interview-loop-tracker-mcp": {
+  "package": "@mrfentmen/interview-loop-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "interview-prep-audit-mcp": {
+  "package": "@mrfentmen/interview-prep-audit-mcp",
+  "version": "1.0.0"
+ },
+ "interview-star-prep-mcp": {
+  "package": "@mrfentmen/interview-star-prep-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-salary-ask-script-check-mcp": {
+  "package": "@mrfentmen/interviews-salary-ask-script-check-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-salary-ask-script-cost-mcp": {
+  "package": "@mrfentmen/interviews-salary-ask-script-cost-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-salary-ask-script-index-mcp": {
+  "package": "@mrfentmen/interviews-salary-ask-script-index-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-salary-ask-script-match-mcp": {
+  "package": "@mrfentmen/interviews-salary-ask-script-match-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-salary-ask-script-track-mcp": {
+  "package": "@mrfentmen/interviews-salary-ask-script-track-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-star-story-bank-check-mcp": {
+  "package": "@mrfentmen/interviews-star-story-bank-check-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-star-story-bank-compare-mcp": {
+  "package": "@mrfentmen/interviews-star-story-bank-compare-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-star-story-bank-plan-mcp": {
+  "package": "@mrfentmen/interviews-star-story-bank-plan-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-star-story-bank-sim-mcp": {
+  "package": "@mrfentmen/interviews-star-story-bank-sim-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-star-story-bank-track-mcp": {
+  "package": "@mrfentmen/interviews-star-story-bank-track-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-thank-you-note-send-check-mcp": {
+  "package": "@mrfentmen/interviews-thank-you-note-send-check-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-thank-you-note-send-compare-mcp": {
+  "package": "@mrfentmen/interviews-thank-you-note-send-compare-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-thank-you-note-send-cost-mcp": {
+  "package": "@mrfentmen/interviews-thank-you-note-send-cost-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-thank-you-note-send-index-mcp": {
+  "package": "@mrfentmen/interviews-thank-you-note-send-index-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-thank-you-note-send-plan-mcp": {
+  "package": "@mrfentmen/interviews-thank-you-note-send-plan-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-thank-you-note-send-sim-mcp": {
+  "package": "@mrfentmen/interviews-thank-you-note-send-sim-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-thank-you-note-send-track-mcp": {
+  "package": "@mrfentmen/interviews-thank-you-note-send-track-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-video-setup-check-check-mcp": {
+  "package": "@mrfentmen/interviews-video-setup-check-check-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-video-setup-check-compare-mcp": {
+  "package": "@mrfentmen/interviews-video-setup-check-compare-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-video-setup-check-cost-mcp": {
+  "package": "@mrfentmen/interviews-video-setup-check-cost-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-video-setup-check-index-mcp": {
+  "package": "@mrfentmen/interviews-video-setup-check-index-mcp",
+  "version": "1.0.0"
  }
 }
