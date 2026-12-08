@@ -5598,5 +5598,205 @@
  "dogs-dog-adoption-index-mcp": {
   "package": "@mrfentmen/dogs-dog-adoption-index-mcp",
   "version": "1.0.0"
+ },
+ "dogs-dog-adoption-plan-mcp": {
+  "package": "@mrfentmen/dogs-dog-adoption-plan-mcp",
+  "version": "1.0.0"
+ },
+ "dogs-dog-adoption-sim-mcp": {
+  "package": "@mrfentmen/dogs-dog-adoption-sim-mcp",
+  "version": "1.0.0"
+ },
+ "dogs-dog-enrichment-match-mcp": {
+  "package": "@mrfentmen/dogs-dog-enrichment-match-mcp",
+  "version": "1.0.0"
+ },
+ "dogs-dog-enrichment-plan-mcp": {
+  "package": "@mrfentmen/dogs-dog-enrichment-plan-mcp",
+  "version": "1.0.0"
+ },
+ "dogs-dog-enrichment-sim-mcp": {
+  "package": "@mrfentmen/dogs-dog-enrichment-sim-mcp",
+  "version": "1.0.0"
+ },
+ "dogs-dog-reactivity-check-mcp": {
+  "package": "@mrfentmen/dogs-dog-reactivity-check-mcp",
+  "version": "1.0.0"
+ },
+ "dogs-dog-reactivity-cost-mcp": {
+  "package": "@mrfentmen/dogs-dog-reactivity-cost-mcp",
+  "version": "1.0.0"
+ },
+ "dogs-dog-reactivity-index-mcp": {
+  "package": "@mrfentmen/dogs-dog-reactivity-index-mcp",
+  "version": "1.0.0"
+ },
+ "dogs-dog-reactivity-match-mcp": {
+  "package": "@mrfentmen/dogs-dog-reactivity-match-mcp",
+  "version": "1.0.0"
+ },
+ "dogs-dog-reactivity-plan-mcp": {
+  "package": "@mrfentmen/dogs-dog-reactivity-plan-mcp",
+  "version": "1.0.0"
+ },
+ "dogs-dog-reactivity-sim-mcp": {
+  "package": "@mrfentmen/dogs-dog-reactivity-sim-mcp",
+  "version": "1.0.0"
+ },
+ "dogs-puppy-schedule-index-mcp": {
+  "package": "@mrfentmen/dogs-puppy-schedule-index-mcp",
+  "version": "1.0.0"
+ },
+ "dogs-senior-dog-cost-mcp": {
+  "package": "@mrfentmen/dogs-senior-dog-cost-mcp",
+  "version": "1.0.0"
+ },
+ "dogs-senior-dog-index-mcp": {
+  "package": "@mrfentmen/dogs-senior-dog-index-mcp",
+  "version": "1.0.0"
+ },
+ "dogs-senior-dog-match-mcp": {
+  "package": "@mrfentmen/dogs-senior-dog-match-mcp",
+  "version": "1.0.0"
+ },
+ "dogs-senior-dog-plan-mcp": {
+  "package": "@mrfentmen/dogs-senior-dog-plan-mcp",
+  "version": "1.0.0"
+ },
+ "doh-mcp": {
+  "package": "doh-mcp",
+  "version": "1.1.1"
+ },
+ "dominos-group-order-mcp": {
+  "package": "@mrfentmen/dominos-group-order-mcp",
+  "version": "1.0.0"
+ },
+ "dominos-pizza-tracker-mcp": {
+  "package": "@mrfentmen/dominos-pizza-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "dominos-store-finder-mcp": {
+  "package": "@mrfentmen/dominos-store-finder-mcp",
+  "version": "1.0.0"
+ },
+ "donation-receipt-audit-mcp": {
+  "package": "@mrfentmen/donation-receipt-audit-mcp",
+  "version": "1.0.0"
+ },
+ "donation-receipt-checklist-mcp": {
+  "package": "@mrfentmen/donation-receipt-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "donation-receipt-compare-mcp": {
+  "package": "@mrfentmen/donation-receipt-compare-mcp",
+  "version": "1.0.0"
+ },
+ "donation-receipt-guide-mcp": {
+  "package": "@mrfentmen/donation-receipt-guide-mcp",
+  "version": "1.0.0"
+ },
+ "donation-receipt-log-mcp": {
+  "package": "@mrfentmen/donation-receipt-log-mcp",
+  "version": "1.0.0"
+ },
+ "donut-fry-temp-mcp": {
+  "package": "@mrfentmen/donut-fry-temp-mcp",
+  "version": "1.0.0"
+ },
+ "doomwiki-mcp": {
+  "package": "doomwiki-mcp",
+  "version": "1.0.5"
+ },
+ "door-weatherstrip-guide-mcp": {
+  "package": "@mrfentmen/door-weatherstrip-guide-mcp",
+  "version": "1.0.0"
+ },
+ "doorbell-camera-setup-mcp": {
+  "package": "@mrfentmen/doorbell-camera-setup-mcp",
+  "version": "1.0.0"
+ },
+ "doorbell-transformer-guide-mcp": {
+  "package": "@mrfentmen/doorbell-transformer-guide-mcp",
+  "version": "1.0.0"
+ },
+ "doordash-dasher-earnings-mcp": {
+  "package": "@mrfentmen/doordash-dasher-earnings-mcp",
+  "version": "1.0.0"
+ },
+ "doordash-order-tracker-mcp": {
+  "package": "@mrfentmen/doordash-order-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "doordash-promo-finder-mcp": {
+  "package": "@mrfentmen/doordash-promo-finder-mcp",
+  "version": "1.0.0"
+ },
+ "doppler-mcp": {
+  "package": "doppler-mcp",
+  "version": "1.0.7"
+ },
+ "dorm-life-audit-mcp": {
+  "package": "@mrfentmen/dorm-life-audit-mcp",
+  "version": "1.0.0"
+ },
+ "dorm-life-guide-mcp": {
+  "package": "@mrfentmen/dorm-life-guide-mcp",
+  "version": "1.0.0"
+ },
+ "dorm-life-planner-mcp": {
+  "package": "@mrfentmen/dorm-life-planner-mcp",
+  "version": "1.0.0"
+ },
+ "dota-benchmarks-mcp": {
+  "package": "@mrfentmen/dota-benchmarks-mcp",
+  "version": "1.0.0"
+ },
+ "dota-items-mcp": {
+  "package": "@mrfentmen/dota-items-mcp",
+  "version": "1.0.0"
+ },
+ "dota-live-games-mcp": {
+  "package": "@mrfentmen/dota-live-games-mcp",
+  "version": "1.0.0"
+ },
+ "dota-matches-mcp": {
+  "package": "@mrfentmen/dota-matches-mcp",
+  "version": "1.0.0"
+ },
+ "dota-matchups-mcp": {
+  "package": "@mrfentmen/dota-matchups-mcp",
+  "version": "1.0.0"
+ },
+ "dota-players-mcp": {
+  "package": "@mrfentmen/dota-players-mcp",
+  "version": "1.0.0"
+ },
+ "dota-pro-matches-mcp": {
+  "package": "@mrfentmen/dota-pro-matches-mcp",
+  "version": "1.0.0"
+ },
+ "downrigger-setup-guide-mcp": {
+  "package": "@mrfentmen/downrigger-setup-guide-mcp",
+  "version": "1.0.0"
+ },
+ "dpla-mcp": {
+  "package": "dpla-mcp",
+  "version": "1.1.0"
+ },
+ "dracoon-mcp": {
+  "package": "dracoon-mcp",
+  "version": "1.0.0"
+ },
+ "draft-stopper-guide-mcp": {
+  "package": "@mrfentmen/draft-stopper-guide-mcp",
+  "version": "1.0.0"
+ },
+ "draftkings-lineup-guide-mcp": {
+  "package": "@mrfentmen/draftkings-lineup-guide-mcp",
+  "version": "1.0.0"
+ },
+ "dragonball-mcp": {
+  "package": "dragonball-mcp",
+  "version": "1.0.6"
  }
 }
