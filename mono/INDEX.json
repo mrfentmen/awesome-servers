@@ -16198,5 +16198,205 @@
  "pet-adoption-compare-mcp": {
   "package": "@mrfentmen/pet-adoption-compare-mcp",
   "version": "1.0.0"
+ },
+ "pet-adoption-guide-mcp": {
+  "package": "@mrfentmen/pet-adoption-guide-mcp",
+  "version": "1.0.0"
+ },
+ "pet-adoption-tracker-mcp": {
+  "package": "@mrfentmen/pet-adoption-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "pet-boarding-audit-mcp": {
+  "package": "@mrfentmen/pet-boarding-audit-mcp",
+  "version": "1.0.0"
+ },
+ "pet-boarding-checklist-mcp": {
+  "package": "@mrfentmen/pet-boarding-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "pet-first-aid-kit-mcp": {
+  "package": "@mrfentmen/pet-first-aid-kit-mcp",
+  "version": "1.0.0"
+ },
+ "pet-food-audit-mcp": {
+  "package": "@mrfentmen/pet-food-audit-mcp",
+  "version": "1.0.0"
+ },
+ "pet-food-checklist-mcp": {
+  "package": "@mrfentmen/pet-food-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "pet-food-guide-mcp": {
+  "package": "@mrfentmen/pet-food-guide-mcp",
+  "version": "1.0.0"
+ },
+ "pet-food-planner-mcp": {
+  "package": "@mrfentmen/pet-food-planner-mcp",
+  "version": "1.0.0"
+ },
+ "pet-grooming-audit-mcp": {
+  "package": "@mrfentmen/pet-grooming-audit-mcp",
+  "version": "1.0.0"
+ },
+ "pet-grooming-guide-mcp": {
+  "package": "@mrfentmen/pet-grooming-guide-mcp",
+  "version": "1.0.0"
+ },
+ "pet-insurance-compare-mcp": {
+  "package": "@mrfentmen/pet-insurance-compare-mcp",
+  "version": "1.0.0"
+ },
+ "petco-grooming-booking-mcp": {
+  "package": "@mrfentmen/petco-grooming-booking-mcp",
+  "version": "1.0.0"
+ },
+ "petco-grooming-slot-cost-mcp": {
+  "package": "@mrfentmen/petco-grooming-slot-cost-mcp",
+  "version": "1.0.0"
+ },
+ "petco-grooming-slot-index-mcp": {
+  "package": "@mrfentmen/petco-grooming-slot-index-mcp",
+  "version": "1.0.0"
+ },
+ "petco-grooming-slot-sim-mcp": {
+  "package": "@mrfentmen/petco-grooming-slot-sim-mcp",
+  "version": "1.0.0"
+ },
+ "petco-pet-food-shelf-life-index-mcp": {
+  "package": "@mrfentmen/petco-pet-food-shelf-life-index-mcp",
+  "version": "1.0.0"
+ },
+ "petco-pet-food-shelf-life-match-mcp": {
+  "package": "@mrfentmen/petco-pet-food-shelf-life-match-mcp",
+  "version": "1.0.0"
+ },
+ "petco-pet-food-shelf-life-plan-mcp": {
+  "package": "@mrfentmen/petco-pet-food-shelf-life-plan-mcp",
+  "version": "1.0.0"
+ },
+ "petco-pet-food-shelf-life-sim-mcp": {
+  "package": "@mrfentmen/petco-pet-food-shelf-life-sim-mcp",
+  "version": "1.0.0"
+ },
+ "petco-prescription-refill-cost-mcp": {
+  "package": "@mrfentmen/petco-prescription-refill-cost-mcp",
+  "version": "1.0.0"
+ },
+ "petco-prescription-refill-sim-mcp": {
+  "package": "@mrfentmen/petco-prescription-refill-sim-mcp",
+  "version": "1.0.0"
+ },
+ "petco-product-fit-cost-mcp": {
+  "package": "@mrfentmen/petco-product-fit-cost-mcp",
+  "version": "1.0.0"
+ },
+ "petco-product-fit-index-mcp": {
+  "package": "@mrfentmen/petco-product-fit-index-mcp",
+  "version": "1.0.0"
+ },
+ "petco-product-fit-match-mcp": {
+  "package": "@mrfentmen/petco-product-fit-match-mcp",
+  "version": "1.0.0"
+ },
+ "petco-product-fit-plan-mcp": {
+  "package": "@mrfentmen/petco-product-fit-plan-mcp",
+  "version": "1.0.0"
+ },
+ "petco-store-stock-check-mcp": {
+  "package": "@mrfentmen/petco-store-stock-check-mcp",
+  "version": "1.0.0"
+ },
+ "petco-store-stock-index-mcp": {
+  "package": "@mrfentmen/petco-store-stock-index-mcp",
+  "version": "1.0.0"
+ },
+ "petco-store-stock-match-mcp": {
+  "package": "@mrfentmen/petco-store-stock-match-mcp",
+  "version": "1.0.0"
+ },
+ "petco-store-stock-plan-mcp": {
+  "package": "@mrfentmen/petco-store-stock-plan-mcp",
+  "version": "1.0.0"
+ },
+ "petsmart-training-guide-mcp": {
+  "package": "@mrfentmen/petsmart-training-guide-mcp",
+  "version": "1.0.0"
+ },
+ "pexels-mcp": {
+  "package": "@mrfentmen/pexels-mcp",
+  "version": "1.0.1"
+ },
+ "pga-tour-schedule-mcp": {
+  "package": "@mrfentmen/pga-tour-schedule-mcp",
+  "version": "1.0.0"
+ },
+ "pharmacy-audit-mcp": {
+  "package": "@mrfentmen/pharmacy-audit-mcp",
+  "version": "1.0.0"
+ },
+ "pharmacy-guide-mcp": {
+  "package": "@mrfentmen/pharmacy-guide-mcp",
+  "version": "1.0.0"
+ },
+ "pharo-mcp": {
+  "package": "@mrfentmen/pharo-mcp",
+  "version": "1.0.0"
+ },
+ "phemex-mcp": {
+  "package": "phemex-mcp",
+  "version": "1.0.2"
+ },
+ "phishing-quiz-checklist-mcp": {
+  "package": "@mrfentmen/phishing-quiz-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "pho-spot-finder-mcp": {
+  "package": "@mrfentmen/pho-spot-finder-mcp",
+  "version": "1.0.0"
+ },
+ "phone-validator-mcp": {
+  "package": "phone-validator-mcp",
+  "version": "1.0.2"
+ },
+ "photo-release-form-mcp": {
+  "package": "@mrfentmen/photo-release-form-mcp",
+  "version": "1.0.0"
+ },
+ "photo-shot-list-mcp": {
+  "package": "@mrfentmen/photo-shot-list-mcp",
+  "version": "1.0.0"
+ },
+ "photography-landscape-tripod-plan-cost-mcp": {
+  "package": "@mrfentmen/photography-landscape-tripod-plan-cost-mcp",
+  "version": "1.0.0"
+ },
+ "photography-landscape-tripod-plan-plan-mcp": {
+  "package": "@mrfentmen/photography-landscape-tripod-plan-plan-mcp",
+  "version": "1.0.0"
+ },
+ "photography-lens-cleaning-care-cost-mcp": {
+  "package": "@mrfentmen/photography-lens-cleaning-care-cost-mcp",
+  "version": "1.0.0"
+ },
+ "photography-lens-cleaning-care-plan-mcp": {
+  "package": "@mrfentmen/photography-lens-cleaning-care-plan-mcp",
+  "version": "1.0.0"
+ },
+ "photography-photo-backup-system-compare-mcp": {
+  "package": "@mrfentmen/photography-photo-backup-system-compare-mcp",
+  "version": "1.0.0"
+ },
+ "photography-photo-backup-system-cost-mcp": {
+  "package": "@mrfentmen/photography-photo-backup-system-cost-mcp",
+  "version": "1.0.0"
+ },
+ "photography-photo-backup-system-plan-mcp": {
+  "package": "@mrfentmen/photography-photo-backup-system-plan-mcp",
+  "version": "1.0.0"
+ },
+ "photography-photo-backup-system-track-mcp": {
+  "package": "@mrfentmen/photography-photo-backup-system-track-mcp",
+  "version": "1.0.0"
  }
 }
