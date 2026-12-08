@@ -20198,5 +20198,205 @@
  "spectrum-license-guide-mcp": {
   "package": "@mrfentmen/spectrum-license-guide-mcp",
   "version": "1.0.0"
+ },
+ "speedrun-mcp": {
+  "package": "@mrfentmen/speedrun-mcp",
+  "version": "1.0.0"
+ },
+ "spef-mcp": {
+  "package": "@mrfentmen/spef-mcp",
+  "version": "1.0.0"
+ },
+ "spin-cast-guide-mcp": {
+  "package": "@mrfentmen/spin-cast-guide-mcp",
+  "version": "1.0.0"
+ },
+ "spin-mop-compare-mcp": {
+  "package": "@mrfentmen/spin-mop-compare-mcp",
+  "version": "1.0.0"
+ },
+ "spir-v-mcp": {
+  "package": "@mrfentmen/spir-v-mcp",
+  "version": "1.0.0"
+ },
+ "spline-font-database-mcp": {
+  "package": "@mrfentmen/spline-font-database-mcp",
+  "version": "1.0.0"
+ },
+ "split-end-dust-guide-mcp": {
+  "package": "@mrfentmen/split-end-dust-guide-mcp",
+  "version": "1.0.0"
+ },
+ "split-mcp": {
+  "package": "split-mcp",
+  "version": "1.0.1"
+ },
+ "spoke-tension-check-mcp": {
+  "package": "@mrfentmen/spoke-tension-check-mcp",
+  "version": "1.0.0"
+ },
+ "sponsor-deal-compare-mcp": {
+  "package": "@mrfentmen/sponsor-deal-compare-mcp",
+  "version": "1.0.0"
+ },
+ "sponsor-deal-guide-mcp": {
+  "package": "@mrfentmen/sponsor-deal-guide-mcp",
+  "version": "1.0.0"
+ },
+ "sponsor-deal-tracker-mcp": {
+  "package": "@mrfentmen/sponsor-deal-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "sponsor-file-guide-mcp": {
+  "package": "@mrfentmen/sponsor-file-guide-mcp",
+  "version": "1.0.0"
+ },
+ "sponsor-file-tracker-mcp": {
+  "package": "@mrfentmen/sponsor-file-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "spoonacular-mcp": {
+  "package": "@mrfentmen/spoonacular-mcp",
+  "version": "1.0.3"
+ },
+ "sports-basketball-shot-check-mcp": {
+  "package": "@mrfentmen/sports-basketball-shot-check-mcp",
+  "version": "1.0.0"
+ },
+ "sports-basketball-shot-cost-mcp": {
+  "package": "@mrfentmen/sports-basketball-shot-cost-mcp",
+  "version": "1.0.0"
+ },
+ "sports-basketball-shot-index-mcp": {
+  "package": "@mrfentmen/sports-basketball-shot-index-mcp",
+  "version": "1.0.0"
+ },
+ "sports-basketball-shot-match-mcp": {
+  "package": "@mrfentmen/sports-basketball-shot-match-mcp",
+  "version": "1.0.0"
+ },
+ "sports-basketball-shot-plan-mcp": {
+  "package": "@mrfentmen/sports-basketball-shot-plan-mcp",
+  "version": "1.0.0"
+ },
+ "sports-fantasy-lineup-cost-mcp": {
+  "package": "@mrfentmen/sports-fantasy-lineup-cost-mcp",
+  "version": "1.0.0"
+ },
+ "sports-fantasy-lineup-index-mcp": {
+  "package": "@mrfentmen/sports-fantasy-lineup-index-mcp",
+  "version": "1.0.0"
+ },
+ "sports-fantasy-lineup-plan-mcp": {
+  "package": "@mrfentmen/sports-fantasy-lineup-plan-mcp",
+  "version": "1.0.0"
+ },
+ "sports-fantasy-lineup-sim-mcp": {
+  "package": "@mrfentmen/sports-fantasy-lineup-sim-mcp",
+  "version": "1.0.0"
+ },
+ "sports-marathon-pace-check-mcp": {
+  "package": "@mrfentmen/sports-marathon-pace-check-mcp",
+  "version": "1.0.0"
+ },
+ "sports-marathon-pace-match-mcp": {
+  "package": "@mrfentmen/sports-marathon-pace-match-mcp",
+  "version": "1.0.0"
+ },
+ "sports-marathon-pace-plan-mcp": {
+  "package": "@mrfentmen/sports-marathon-pace-plan-mcp",
+  "version": "1.0.0"
+ },
+ "sports-marathon-pace-sim-mcp": {
+  "package": "@mrfentmen/sports-marathon-pace-sim-mcp",
+  "version": "1.0.0"
+ },
+ "sports-physical-checklist-mcp": {
+  "package": "@mrfentmen/sports-physical-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "sports-scores-mcp": {
+  "package": "@mrfentmen/sports-scores-mcp",
+  "version": "1.0.2"
+ },
+ "sports-soccer-load-check-mcp": {
+  "package": "@mrfentmen/sports-soccer-load-check-mcp",
+  "version": "1.0.0"
+ },
+ "sports-soccer-load-cost-mcp": {
+  "package": "@mrfentmen/sports-soccer-load-cost-mcp",
+  "version": "1.0.0"
+ },
+ "sports-soccer-load-index-mcp": {
+  "package": "@mrfentmen/sports-soccer-load-index-mcp",
+  "version": "1.0.0"
+ },
+ "sports-soccer-load-plan-mcp": {
+  "package": "@mrfentmen/sports-soccer-load-plan-mcp",
+  "version": "1.0.0"
+ },
+ "sports-soccer-load-sim-mcp": {
+  "package": "@mrfentmen/sports-soccer-load-sim-mcp",
+  "version": "1.0.0"
+ },
+ "sports-tennis-string-cost-mcp": {
+  "package": "@mrfentmen/sports-tennis-string-cost-mcp",
+  "version": "1.0.0"
+ },
+ "sports-tennis-string-match-mcp": {
+  "package": "@mrfentmen/sports-tennis-string-match-mcp",
+  "version": "1.0.0"
+ },
+ "sports-tennis-string-plan-mcp": {
+  "package": "@mrfentmen/sports-tennis-string-plan-mcp",
+  "version": "1.0.0"
+ },
+ "sportyandrich-mcp": {
+  "package": "sportyandrich-mcp",
+  "version": "1.1.3"
+ },
+ "spotify-mcp": {
+  "package": "@mrfentmen/spotify-mcp",
+  "version": "1.1.6"
+ },
+ "spotify-playlist-builder-mcp": {
+  "package": "@mrfentmen/spotify-playlist-builder-mcp",
+  "version": "1.0.0"
+ },
+ "spreaker-mcp": {
+  "package": "spreaker-mcp",
+  "version": "1.1.2"
+ },
+ "spring-roll-wrap-mcp": {
+  "package": "@mrfentmen/spring-roll-wrap-mcp",
+  "version": "1.0.0"
+ },
+ "sprinkler-head-fix-mcp": {
+  "package": "@mrfentmen/sprinkler-head-fix-mcp",
+  "version": "1.0.0"
+ },
+ "sprout-jar-guide-mcp": {
+  "package": "@mrfentmen/sprout-jar-guide-mcp",
+  "version": "1.0.0"
+ },
+ "sqf-mcp": {
+  "package": "@mrfentmen/sqf-mcp",
+  "version": "1.0.0"
+ },
+ "sql-format-mcp": {
+  "package": "@mrfentmen/sql-format-mcp",
+  "version": "1.0.1"
+ },
+ "sql-formatter-mcp": {
+  "package": "sql-formatter-mcp",
+  "version": "1.0.2"
+ },
+ "sql-mcp": {
+  "package": "@mrfentmen/sql-mcp",
+  "version": "1.0.0"
+ },
+ "sqlite-mcp": {
+  "package": "@mrfentmen/sqlite-mcp",
+  "version": "1.0.1"
  }
 }
