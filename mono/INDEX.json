@@ -6798,5 +6798,205 @@
  "estate-probate-document-pack-check-mcp": {
   "package": "@mrfentmen/estate-probate-document-pack-check-mcp",
   "version": "1.0.0"
+ },
+ "estate-sale-finder-mcp": {
+  "package": "@mrfentmen/estate-sale-finder-mcp",
+  "version": "1.0.0"
+ },
+ "estate-will-readiness-check-mcp": {
+  "package": "@mrfentmen/estate-will-readiness-check-mcp",
+  "version": "1.0.0"
+ },
+ "etherpad-mcp": {
+  "package": "etherpad-mcp",
+  "version": "1.0.0"
+ },
+ "etherscan-mcp": {
+  "package": "@mrfentmen/etherscan-mcp",
+  "version": "1.1.4"
+ },
+ "ethplorer-mcp": {
+  "package": "ethplorer-mcp",
+  "version": "1.1.1"
+ },
+ "etsy-mcp": {
+  "package": "@mrfentmen/etsy-mcp",
+  "version": "1.0.6"
+ },
+ "etsy-shop-finder-mcp": {
+  "package": "@mrfentmen/etsy-shop-finder-mcp",
+  "version": "1.0.0"
+ },
+ "euphoria-mcp": {
+  "package": "@mrfentmen/euphoria-mcp",
+  "version": "1.0.0"
+ },
+ "europe-data-mcp": {
+  "package": "@mrfentmen/europe-data-mcp",
+  "version": "1.0.0"
+ },
+ "europepmc-mcp": {
+  "package": "@mrfentmen/europepmc-mcp",
+  "version": "1.0.0"
+ },
+ "eurostat-mcp": {
+  "package": "@mrfentmen/eurostat-mcp",
+  "version": "1.0.2"
+ },
+ "ev-charger-compare-mcp": {
+  "package": "@mrfentmen/ev-charger-compare-mcp",
+  "version": "1.0.0"
+ },
+ "ev-charger-guide-mcp": {
+  "package": "@mrfentmen/ev-charger-guide-mcp",
+  "version": "1.0.0"
+ },
+ "ev-charger-install-mcp": {
+  "package": "@mrfentmen/ev-charger-install-mcp",
+  "version": "1.0.0"
+ },
+ "ev-charger-tracker-mcp": {
+  "package": "@mrfentmen/ev-charger-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "ev-tax-credit-guide-mcp": {
+  "package": "@mrfentmen/ev-tax-credit-guide-mcp",
+  "version": "1.0.0"
+ },
+ "evaporative-cooler-guide-mcp": {
+  "package": "@mrfentmen/evaporative-cooler-guide-mcp",
+  "version": "1.0.0"
+ },
+ "eve-status-mcp": {
+  "package": "@mrfentmen/eve-status-mcp",
+  "version": "1.0.0"
+ },
+ "event-b-mcp": {
+  "package": "@mrfentmen/event-b-mcp",
+  "version": "1.0.0"
+ },
+ "eveonline-mcp": {
+  "package": "@mrfentmen/eveonline-mcp",
+  "version": "1.0.3"
+ },
+ "eviction-notice-guide-mcp": {
+  "package": "@mrfentmen/eviction-notice-guide-mcp",
+  "version": "1.0.0"
+ },
+ "evidence-diff-mcp": {
+  "package": "evidence-diff-mcp",
+  "version": "1.0.5"
+ },
+ "evidence-log-guide-compare-mcp": {
+  "package": "@mrfentmen/evidence-log-guide-compare-mcp",
+  "version": "1.0.0"
+ },
+ "evidence-log-guide-plan-mcp": {
+  "package": "@mrfentmen/evidence-log-guide-plan-mcp",
+  "version": "1.0.0"
+ },
+ "exavault-mcp": {
+  "package": "exavault-mcp",
+  "version": "1.0.0"
+ },
+ "excel-mcp": {
+  "package": "@mrfentmen/excel-mcp",
+  "version": "1.0.5"
+ },
+ "excellon-mcp": {
+  "package": "@mrfentmen/excellon-mcp",
+  "version": "1.0.0"
+ },
+ "exit-interview-audit-mcp": {
+  "package": "@mrfentmen/exit-interview-audit-mcp",
+  "version": "1.0.0"
+ },
+ "exit-interview-checklist-mcp": {
+  "package": "@mrfentmen/exit-interview-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "exit-interview-compare-mcp": {
+  "package": "@mrfentmen/exit-interview-compare-mcp",
+  "version": "1.0.0"
+ },
+ "exit-interview-guide-mcp": {
+  "package": "@mrfentmen/exit-interview-guide-mcp",
+  "version": "1.0.0"
+ },
+ "exit-interview-prep-mcp": {
+  "package": "@mrfentmen/exit-interview-prep-mcp",
+  "version": "1.0.0"
+ },
+ "exit-interview-tracker-mcp": {
+  "package": "@mrfentmen/exit-interview-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "exoplanet-archive-mcp": {
+  "package": "@mrfentmen/exoplanet-archive-mcp",
+  "version": "1.0.0"
+ },
+ "exoplanet-mcp": {
+  "package": "exoplanet-mcp",
+  "version": "1.0.1"
+ },
+ "exoplanets-mcp": {
+  "package": "exoplanets-mcp",
+  "version": "1.0.4"
+ },
+ "expense-report-compare-mcp": {
+  "package": "@mrfentmen/expense-report-compare-mcp",
+  "version": "1.0.0"
+ },
+ "expense-report-guide-mcp": {
+  "package": "@mrfentmen/expense-report-guide-mcp",
+  "version": "1.0.0"
+ },
+ "expense-report-tracker-mcp": {
+  "package": "@mrfentmen/expense-report-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "experiment-plan-compare-mcp": {
+  "package": "@mrfentmen/experiment-plan-compare-mcp",
+  "version": "1.0.0"
+ },
+ "experiment-plan-tracker-mcp": {
+  "package": "@mrfentmen/experiment-plan-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "extended-warranty-guide-mcp": {
+  "package": "@mrfentmen/extended-warranty-guide-mcp",
+  "version": "1.0.0"
+ },
+ "f-droid-mcp": {
+  "package": "f-droid-mcp",
+  "version": "1.0.4"
+ },
+ "f1-data-mcp": {
+  "package": "@mrfentmen/f1-data-mcp",
+  "version": "1.0.0"
+ },
+ "f1-mcp": {
+  "package": "@mrfentmen/f1-mcp",
+  "version": "1.0.1"
+ },
+ "faa-flight-status-mcp": {
+  "package": "@mrfentmen/faa-flight-status-mcp",
+  "version": "1.0.0"
+ },
+ "fabric-prewash-guide-mcp": {
+  "package": "@mrfentmen/fabric-prewash-guide-mcp",
+  "version": "1.0.0"
+ },
+ "fabric-spec-mcp": {
+  "package": "@mrfentmen/fabric-spec-mcp",
+  "version": "1.0.0"
+ },
+ "faceit-mcp": {
+  "package": "faceit-mcp",
+  "version": "1.0.2"
+ },
+ "fact-check-checklist-mcp": {
+  "package": "@mrfentmen/fact-check-checklist-mcp",
+  "version": "1.0.0"
  }
 }
