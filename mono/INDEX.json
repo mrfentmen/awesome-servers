@@ -21598,5 +21598,205 @@
  "teeth-whiten-strip-plan-mcp": {
   "package": "@mrfentmen/teeth-whiten-strip-plan-mcp",
   "version": "1.0.0"
+ },
+ "teething-relief-guide-mcp": {
+  "package": "@mrfentmen/teething-relief-guide-mcp",
+  "version": "1.0.0"
+ },
+ "telegram-mcp": {
+  "package": "@mrfentmen/telegram-mcp",
+  "version": "1.1.6"
+ },
+ "telehealth-compare-mcp": {
+  "package": "@mrfentmen/telehealth-compare-mcp",
+  "version": "1.0.0"
+ },
+ "telehealth-visit-prep-audit-mcp": {
+  "package": "@mrfentmen/telehealth-visit-prep-audit-mcp",
+  "version": "1.0.0"
+ },
+ "telehealth-visit-prep-checklist-mcp": {
+  "package": "@mrfentmen/telehealth-visit-prep-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "telnetbbs-mcp": {
+  "package": "telnetbbs-mcp",
+  "version": "1.0.3"
+ },
+ "temenos-t24-mcp": {
+  "package": "@mrfentmen/temenos-t24-mcp",
+  "version": "1.0.1"
+ },
+ "tempura-batter-temp-mcp": {
+  "package": "@mrfentmen/tempura-batter-temp-mcp",
+  "version": "1.0.0"
+ },
+ "tenant-eviction-risk-check-mcp": {
+  "package": "@mrfentmen/tenant-eviction-risk-check-mcp",
+  "version": "1.0.0"
+ },
+ "tenant-lease-audit-check-mcp": {
+  "package": "@mrfentmen/tenant-lease-audit-check-mcp",
+  "version": "1.0.0"
+ },
+ "tenant-rights-audit-mcp": {
+  "package": "@mrfentmen/tenant-rights-audit-mcp",
+  "version": "1.0.0"
+ },
+ "tenant-rights-checklist-mcp": {
+  "package": "@mrfentmen/tenant-rights-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "tenant-rights-compare-mcp": {
+  "package": "@mrfentmen/tenant-rights-compare-mcp",
+  "version": "1.0.0"
+ },
+ "tenant-rights-guide-mcp": {
+  "package": "@mrfentmen/tenant-rights-guide-mcp",
+  "version": "1.0.0"
+ },
+ "tenant-screen-audit-mcp": {
+  "package": "@mrfentmen/tenant-screen-audit-mcp",
+  "version": "1.0.0"
+ },
+ "tenant-screen-compare-mcp": {
+  "package": "@mrfentmen/tenant-screen-compare-mcp",
+  "version": "1.0.0"
+ },
+ "tenant-screen-guide-mcp": {
+  "package": "@mrfentmen/tenant-screen-guide-mcp",
+  "version": "1.0.0"
+ },
+ "tenant-screen-tracker-mcp": {
+  "package": "@mrfentmen/tenant-screen-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "tenant-utility-setup-check-mcp": {
+  "package": "@mrfentmen/tenant-utility-setup-check-mcp",
+  "version": "1.0.0"
+ },
+ "tennis-lesson-compare-mcp": {
+  "package": "@mrfentmen/tennis-lesson-compare-mcp",
+  "version": "1.0.0"
+ },
+ "tennis-lesson-finder-mcp": {
+  "package": "@mrfentmen/tennis-lesson-finder-mcp",
+  "version": "1.0.0"
+ },
+ "tennis-lesson-guide-mcp": {
+  "package": "@mrfentmen/tennis-lesson-guide-mcp",
+  "version": "1.0.0"
+ },
+ "tent-seam-seal-guide-mcp": {
+  "package": "@mrfentmen/tent-seam-seal-guide-mcp",
+  "version": "1.0.0"
+ },
+ "terminix-pest-plan-mcp": {
+  "package": "@mrfentmen/terminix-pest-plan-mcp",
+  "version": "1.0.0"
+ },
+ "termite-inspection-guide-mcp": {
+  "package": "@mrfentmen/termite-inspection-guide-mcp",
+  "version": "1.0.0"
+ },
+ "terra-mcp": {
+  "package": "@mrfentmen/terra-mcp",
+  "version": "1.0.0"
+ },
+ "terraform-registry-mcp": {
+  "package": "terraform-registry-mcp",
+  "version": "1.0.2"
+ },
+ "tesla-charging-map-mcp": {
+  "package": "@mrfentmen/tesla-charging-map-mcp",
+  "version": "1.0.0"
+ },
+ "tesla-solar-quote-mcp": {
+  "package": "@mrfentmen/tesla-solar-quote-mcp",
+  "version": "1.0.0"
+ },
+ "test-prep-gre-checklist-mcp": {
+  "package": "@mrfentmen/test-prep-gre-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "test-prep-gre-compare-mcp": {
+  "package": "@mrfentmen/test-prep-gre-compare-mcp",
+  "version": "1.0.0"
+ },
+ "test-prep-gre-guide-mcp": {
+  "package": "@mrfentmen/test-prep-gre-guide-mcp",
+  "version": "1.0.0"
+ },
+ "test-prep-sat-compare-mcp": {
+  "package": "@mrfentmen/test-prep-sat-compare-mcp",
+  "version": "1.0.0"
+ },
+ "test-shape-mcp": {
+  "package": "test-shape-mcp",
+  "version": "1.0.3"
+ },
+ "tetriswiki-mcp": {
+  "package": "tetriswiki-mcp",
+  "version": "1.0.3"
+ },
+ "text-diff-mcp": {
+  "package": "@mrfentmen/text-diff-mcp",
+  "version": "1.0.1"
+ },
+ "text-tools-mcp": {
+  "package": "text-tools-mcp",
+  "version": "1.0.3"
+ },
+ "textfiles-mcp": {
+  "package": "textfiles-mcp",
+  "version": "1.0.3"
+ },
+ "textgrid-mcp": {
+  "package": "@mrfentmen/textgrid-mcp",
+  "version": "1.0.0"
+ },
+ "tfl-mcp": {
+  "package": "@mrfentmen/tfl-mcp",
+  "version": "1.0.2"
+ },
+ "tfl-status-mcp": {
+  "package": "tfl-status-mcp",
+  "version": "1.0.2"
+ },
+ "tft-mcp": {
+  "package": "@mrfentmen/tft-mcp",
+  "version": "1.0.0"
+ },
+ "thank-you-note-timed-mcp": {
+  "package": "@mrfentmen/thank-you-note-timed-mcp",
+  "version": "1.0.0"
+ },
+ "thank-you-wall-mcp": {
+  "package": "@mrfentmen/thank-you-wall-mcp",
+  "version": "1.0.0"
+ },
+ "thanksgiving-dinner-guide-mcp": {
+  "package": "@mrfentmen/thanksgiving-dinner-guide-mcp",
+  "version": "1.0.0"
+ },
+ "thanksgiving-turkey-timer-mcp": {
+  "package": "@mrfentmen/thanksgiving-turkey-timer-mcp",
+  "version": "1.0.0"
+ },
+ "the-trivia-api-mcp": {
+  "package": "the-trivia-api-mcp",
+  "version": "1.0.2"
+ },
+ "theaudiodb-mcp": {
+  "package": "theaudiodb-mcp",
+  "version": "1.0.1"
+ },
+ "thecocktaildb-mcp": {
+  "package": "thecocktaildb-mcp",
+  "version": "1.0.1"
+ },
+ "thegraph-mcp": {
+  "package": "thegraph-mcp",
+  "version": "1.0.1"
  }
 }
