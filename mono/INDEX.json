@@ -17598,5 +17598,205 @@
  "rabbit-hutch-setup-mcp": {
   "package": "@mrfentmen/rabbit-hutch-setup-mcp",
   "version": "1.0.0"
+ },
+ "rack-elevation-audit-mcp": {
+  "package": "@mrfentmen/rack-elevation-audit-mcp",
+  "version": "1.0.0"
+ },
+ "rack-elevation-checklist-mcp": {
+  "package": "@mrfentmen/rack-elevation-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "rack-elevation-tracker-mcp": {
+  "package": "@mrfentmen/rack-elevation-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "rack-mount-guide-mcp": {
+  "package": "@mrfentmen/rack-mount-guide-mcp",
+  "version": "1.0.0"
+ },
+ "racket-mcp": {
+  "package": "@mrfentmen/racket-mcp",
+  "version": "1.0.0"
+ },
+ "radarr-mcp": {
+  "package": "radarr-mcp",
+  "version": "1.0.5"
+ },
+ "radiance-mcp": {
+  "package": "@mrfentmen/radiance-mcp",
+  "version": "1.0.1"
+ },
+ "radiant-barrier-guide-mcp": {
+  "package": "@mrfentmen/radiant-barrier-guide-mcp",
+  "version": "1.0.0"
+ },
+ "radio-browser-mcp": {
+  "package": "radio-browser-mcp",
+  "version": "1.0.3"
+ },
+ "radio-garden-mcp": {
+  "package": "radio-garden-mcp",
+  "version": "1.0.2"
+ },
+ "radon-test-guide-mcp": {
+  "package": "@mrfentmen/radon-test-guide-mcp",
+  "version": "1.0.0"
+ },
+ "radon-test-kit-guide-mcp": {
+  "package": "@mrfentmen/radon-test-kit-guide-mcp",
+  "version": "1.0.0"
+ },
+ "rag-check-audit-mcp": {
+  "package": "@mrfentmen/rag-check-audit-mcp",
+  "version": "1.0.0"
+ },
+ "rag-check-checklist-mcp": {
+  "package": "@mrfentmen/rag-check-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "rag-check-compare-mcp": {
+  "package": "@mrfentmen/rag-check-compare-mcp",
+  "version": "1.0.0"
+ },
+ "rag-check-guide-mcp": {
+  "package": "@mrfentmen/rag-check-guide-mcp",
+  "version": "1.0.0"
+ },
+ "rag-check-tracker-mcp": {
+  "package": "@mrfentmen/rag-check-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "ragel-mcp": {
+  "package": "@mrfentmen/ragel-mcp",
+  "version": "1.0.0"
+ },
+ "raiderio-mcp": {
+  "package": "@mrfentmen/raiderio-mcp",
+  "version": "1.0.1"
+ },
+ "rail-infrastructure-mcp": {
+  "package": "@mrfentmen/rail-infrastructure-mcp",
+  "version": "1.0.0"
+ },
+ "rain-barrel-setup-mcp": {
+  "package": "@mrfentmen/rain-barrel-setup-mcp",
+  "version": "1.0.0"
+ },
+ "rain-basement-damp-plan-mcp": {
+  "package": "@mrfentmen/rain-basement-damp-plan-mcp",
+  "version": "1.0.0"
+ },
+ "rain-bird-zone-mcp": {
+  "package": "@mrfentmen/rain-bird-zone-mcp",
+  "version": "1.0.0"
+ },
+ "rain-cistern-sizing-cost-mcp": {
+  "package": "@mrfentmen/rain-cistern-sizing-cost-mcp",
+  "version": "1.0.0"
+ },
+ "rain-cistern-sizing-match-mcp": {
+  "package": "@mrfentmen/rain-cistern-sizing-match-mcp",
+  "version": "1.0.0"
+ },
+ "rain-commute-rain-check-mcp": {
+  "package": "@mrfentmen/rain-commute-rain-check-mcp",
+  "version": "1.0.0"
+ },
+ "rain-commute-rain-cost-mcp": {
+  "package": "@mrfentmen/rain-commute-rain-cost-mcp",
+  "version": "1.0.0"
+ },
+ "rain-commute-rain-sim-mcp": {
+  "package": "@mrfentmen/rain-commute-rain-sim-mcp",
+  "version": "1.0.0"
+ },
+ "rain-garden-guide-mcp": {
+  "package": "@mrfentmen/rain-garden-guide-mcp",
+  "version": "1.0.0"
+ },
+ "rain-rain-garden-check-mcp": {
+  "package": "@mrfentmen/rain-rain-garden-check-mcp",
+  "version": "1.0.0"
+ },
+ "rain-rain-garden-cost-mcp": {
+  "package": "@mrfentmen/rain-rain-garden-cost-mcp",
+  "version": "1.0.0"
+ },
+ "rain-rain-garden-match-mcp": {
+  "package": "@mrfentmen/rain-rain-garden-match-mcp",
+  "version": "1.0.0"
+ },
+ "rain-roof-leak-check-mcp": {
+  "package": "@mrfentmen/rain-roof-leak-check-mcp",
+  "version": "1.0.0"
+ },
+ "rain-roof-leak-cost-mcp": {
+  "package": "@mrfentmen/rain-roof-leak-cost-mcp",
+  "version": "1.0.0"
+ },
+ "rain-roof-leak-match-mcp": {
+  "package": "@mrfentmen/rain-roof-leak-match-mcp",
+  "version": "1.0.0"
+ },
+ "rain-roof-leak-plan-mcp": {
+  "package": "@mrfentmen/rain-roof-leak-plan-mcp",
+  "version": "1.0.0"
+ },
+ "raindrop-mcp": {
+  "package": "@mrfentmen/raindrop-mcp",
+  "version": "1.0.5"
+ },
+ "rainviewer-mcp": {
+  "package": "rainviewer-mcp",
+  "version": "1.0.3"
+ },
+ "raised-bed-soil-guide-mcp": {
+  "package": "@mrfentmen/raised-bed-soil-guide-mcp",
+  "version": "1.0.0"
+ },
+ "raised-bed-soil-mix-mcp": {
+  "package": "@mrfentmen/raised-bed-soil-mix-mcp",
+  "version": "1.0.0"
+ },
+ "raku-mcp": {
+  "package": "@mrfentmen/raku-mcp",
+  "version": "1.0.0"
+ },
+ "ramen-noodle-pull-guide-mcp": {
+  "package": "@mrfentmen/ramen-noodle-pull-guide-mcp",
+  "version": "1.0.0"
+ },
+ "ramen-shop-finder-mcp": {
+  "package": "@mrfentmen/ramen-shop-finder-mcp",
+  "version": "1.0.0"
+ },
+ "ramp-harvest-ethics-mcp": {
+  "package": "@mrfentmen/ramp-harvest-ethics-mcp",
+  "version": "1.0.0"
+ },
+ "ramp-inspect-audit-mcp": {
+  "package": "@mrfentmen/ramp-inspect-audit-mcp",
+  "version": "1.0.0"
+ },
+ "ramp-inspect-checklist-mcp": {
+  "package": "@mrfentmen/ramp-inspect-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "ramp-inspect-guide-mcp": {
+  "package": "@mrfentmen/ramp-inspect-guide-mcp",
+  "version": "1.0.0"
+ },
+ "random-animals-mcp": {
+  "package": "random-animals-mcp",
+  "version": "1.0.3"
+ },
+ "random-word-mcp": {
+  "package": "random-word-mcp",
+  "version": "1.0.2"
+ },
+ "randomuser-mcp": {
+  "package": "@mrfentmen/randomuser-mcp",
+  "version": "1.0.2"
  }
 }
