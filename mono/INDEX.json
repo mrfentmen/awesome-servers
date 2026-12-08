@@ -9998,5 +9998,205 @@
  "html-plusphp-mcp": {
   "package": "@mrfentmen/html-plusphp-mcp",
   "version": "1.0.0"
+ },
+ "html-plusrazor-mcp": {
+  "package": "@mrfentmen/html-plusrazor-mcp",
+  "version": "1.0.0"
+ },
+ "html-to-markdown-mcp": {
+  "package": "@mrfentmen/html-to-markdown-mcp",
+  "version": "1.0.4"
+ },
+ "hts-tariff-mcp": {
+  "package": "@mrfentmen/hts-tariff-mcp",
+  "version": "1.0.0"
+ },
+ "http-check-mcp": {
+  "package": "@mrfentmen/http-check-mcp",
+  "version": "1.0.1"
+ },
+ "http-inspector-mcp": {
+  "package": "http-inspector-mcp",
+  "version": "1.0.2"
+ },
+ "httpbin-mcp": {
+  "package": "@mrfentmen/httpbin-mcp",
+  "version": "1.0.2"
+ },
+ "htx-mcp": {
+  "package": "htx-mcp",
+  "version": "1.0.2"
+ },
+ "hubitat-mcp": {
+  "package": "hubitat-mcp",
+  "version": "1.0.3"
+ },
+ "hubspot-mcp": {
+  "package": "@mrfentmen/hubspot-mcp",
+  "version": "1.1.6"
+ },
+ "hudsonrock-mcp": {
+  "package": "hudsonrock-mcp",
+  "version": "1.0.2"
+ },
+ "huggingface-mcp": {
+  "package": "@mrfentmen/huggingface-mcp",
+  "version": "1.0.3"
+ },
+ "hulu-watchlist-picker-mcp": {
+  "package": "@mrfentmen/hulu-watchlist-picker-mcp",
+  "version": "1.0.0"
+ },
+ "human-feedback-audit-mcp": {
+  "package": "@mrfentmen/human-feedback-audit-mcp",
+  "version": "1.0.0"
+ },
+ "human-feedback-checklist-mcp": {
+  "package": "@mrfentmen/human-feedback-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "humana-medicare-guide-mcp": {
+  "package": "@mrfentmen/humana-medicare-guide-mcp",
+  "version": "1.0.0"
+ },
+ "humidifier-clean-guide-mcp": {
+  "package": "@mrfentmen/humidifier-clean-guide-mcp",
+  "version": "1.0.0"
+ },
+ "hunting-license-audit-mcp": {
+  "package": "@mrfentmen/hunting-license-audit-mcp",
+  "version": "1.0.0"
+ },
+ "hunting-license-guide-mcp": {
+  "package": "@mrfentmen/hunting-license-guide-mcp",
+  "version": "1.0.0"
+ },
+ "hurl-mcp": {
+  "package": "@mrfentmen/hurl-mcp",
+  "version": "1.0.0"
+ },
+ "hurricane-shutter-guide-mcp": {
+  "package": "@mrfentmen/hurricane-shutter-guide-mcp",
+  "version": "1.0.0"
+ },
+ "hvac-cert-prep-mcp": {
+  "package": "@mrfentmen/hvac-cert-prep-mcp",
+  "version": "1.0.0"
+ },
+ "hvac-repair-guide-mcp": {
+  "package": "@mrfentmen/hvac-repair-guide-mcp",
+  "version": "1.0.0"
+ },
+ "hxml-mcp": {
+  "package": "@mrfentmen/hxml-mcp",
+  "version": "1.0.0"
+ },
+ "hy-mcp": {
+  "package": "@mrfentmen/hy-mcp",
+  "version": "1.0.0"
+ },
+ "hybrid-battery-guide-mcp": {
+  "package": "@mrfentmen/hybrid-battery-guide-mcp",
+  "version": "1.0.0"
+ },
+ "hydrant-map-guide-audit-mcp": {
+  "package": "@mrfentmen/hydrant-map-guide-audit-mcp",
+  "version": "1.0.0"
+ },
+ "hydrant-map-guide-checklist-mcp": {
+  "package": "@mrfentmen/hydrant-map-guide-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "hydrant-map-guide-guide-mcp": {
+  "package": "@mrfentmen/hydrant-map-guide-guide-mcp",
+  "version": "1.0.0"
+ },
+ "hydrant-map-guide-plan-mcp": {
+  "package": "@mrfentmen/hydrant-map-guide-plan-mcp",
+  "version": "1.0.0"
+ },
+ "hydrant-map-guide-tracker-mcp": {
+  "package": "@mrfentmen/hydrant-map-guide-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "hydro-flask-guide-mcp": {
+  "package": "@mrfentmen/hydro-flask-guide-mcp",
+  "version": "1.0.0"
+ },
+ "hyphy-mcp": {
+  "package": "@mrfentmen/hyphy-mcp",
+  "version": "1.0.0"
+ },
+ "iana-tld-mcp": {
+  "package": "iana-tld-mcp",
+  "version": "1.0.2"
+ },
+ "iban-mcp": {
+  "package": "@mrfentmen/iban-mcp",
+  "version": "1.0.1"
+ },
+ "iban-validator-mcp": {
+  "package": "iban-validator-mcp",
+  "version": "1.0.2"
+ },
+ "ibm-cobol-copybook-check-mcp": {
+  "package": "@mrfentmen/ibm-cobol-copybook-check-mcp",
+  "version": "1.0.0"
+ },
+ "ibm-cobol-copybook-index-mcp": {
+  "package": "@mrfentmen/ibm-cobol-copybook-index-mcp",
+  "version": "1.0.0"
+ },
+ "ibm-cobol-copybook-sim-mcp": {
+  "package": "@mrfentmen/ibm-cobol-copybook-sim-mcp",
+  "version": "1.0.0"
+ },
+ "ibm-db2-plan-check-mcp": {
+  "package": "@mrfentmen/ibm-db2-plan-check-mcp",
+  "version": "1.0.0"
+ },
+ "ibm-db2-plan-cost-mcp": {
+  "package": "@mrfentmen/ibm-db2-plan-cost-mcp",
+  "version": "1.0.0"
+ },
+ "ibm-db2-plan-sim-mcp": {
+  "package": "@mrfentmen/ibm-db2-plan-sim-mcp",
+  "version": "1.0.0"
+ },
+ "ibm-zos-dataset-check-mcp": {
+  "package": "@mrfentmen/ibm-zos-dataset-check-mcp",
+  "version": "1.0.0"
+ },
+ "ibm-zos-dataset-cost-mcp": {
+  "package": "@mrfentmen/ibm-zos-dataset-cost-mcp",
+  "version": "1.0.0"
+ },
+ "ibm-zos-dataset-index-mcp": {
+  "package": "@mrfentmen/ibm-zos-dataset-index-mcp",
+  "version": "1.0.0"
+ },
+ "ibm-zos-dataset-match-mcp": {
+  "package": "@mrfentmen/ibm-zos-dataset-match-mcp",
+  "version": "1.0.0"
+ },
+ "ibm-zos-dataset-plan-mcp": {
+  "package": "@mrfentmen/ibm-zos-dataset-plan-mcp",
+  "version": "1.0.0"
+ },
+ "ical-mcp": {
+  "package": "@mrfentmen/ical-mcp",
+  "version": "1.0.1"
+ },
+ "icd10-mcp": {
+  "package": "@mrfentmen/icd10-mcp",
+  "version": "1.0.1"
+ },
+ "icd11-mcp": {
+  "package": "@mrfentmen/icd11-mcp",
+  "version": "1.0.0"
+ },
+ "ice-axe-length-mcp": {
+  "package": "@mrfentmen/ice-axe-length-mcp",
+  "version": "1.0.0"
  }
 }
