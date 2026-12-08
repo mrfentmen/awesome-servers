@@ -12598,5 +12598,205 @@
  "makefile-mcp": {
   "package": "@mrfentmen/makefile-mcp",
   "version": "1.0.0"
+ },
+ "makeup-brush-hygiene-check-mcp": {
+  "package": "@mrfentmen/makeup-brush-hygiene-check-mcp",
+  "version": "1.0.0"
+ },
+ "makeup-brush-hygiene-cost-mcp": {
+  "package": "@mrfentmen/makeup-brush-hygiene-cost-mcp",
+  "version": "1.0.0"
+ },
+ "makeup-brush-hygiene-index-mcp": {
+  "package": "@mrfentmen/makeup-brush-hygiene-index-mcp",
+  "version": "1.0.0"
+ },
+ "makeup-brush-hygiene-sim-mcp": {
+  "package": "@mrfentmen/makeup-brush-hygiene-sim-mcp",
+  "version": "1.0.0"
+ },
+ "makeup-event-look-check-mcp": {
+  "package": "@mrfentmen/makeup-event-look-check-mcp",
+  "version": "1.0.0"
+ },
+ "makeup-event-look-index-mcp": {
+  "package": "@mrfentmen/makeup-event-look-index-mcp",
+  "version": "1.0.0"
+ },
+ "makeup-event-look-match-mcp": {
+  "package": "@mrfentmen/makeup-event-look-match-mcp",
+  "version": "1.0.0"
+ },
+ "makeup-event-look-sim-mcp": {
+  "package": "@mrfentmen/makeup-event-look-sim-mcp",
+  "version": "1.0.0"
+ },
+ "makeup-foundation-shade-check-mcp": {
+  "package": "@mrfentmen/makeup-foundation-shade-check-mcp",
+  "version": "1.0.0"
+ },
+ "makeup-foundation-shade-index-mcp": {
+  "package": "@mrfentmen/makeup-foundation-shade-index-mcp",
+  "version": "1.0.0"
+ },
+ "makeup-foundation-shade-match-mcp": {
+  "package": "@mrfentmen/makeup-foundation-shade-match-mcp",
+  "version": "1.0.0"
+ },
+ "makeup-foundation-shade-plan-mcp": {
+  "package": "@mrfentmen/makeup-foundation-shade-plan-mcp",
+  "version": "1.0.0"
+ },
+ "makeup-foundation-shade-sim-mcp": {
+  "package": "@mrfentmen/makeup-foundation-shade-sim-mcp",
+  "version": "1.0.0"
+ },
+ "makeup-look-recreate-check-mcp": {
+  "package": "@mrfentmen/makeup-look-recreate-check-mcp",
+  "version": "1.0.0"
+ },
+ "makeup-look-recreate-match-mcp": {
+  "package": "@mrfentmen/makeup-look-recreate-match-mcp",
+  "version": "1.0.0"
+ },
+ "makeup-look-recreate-plan-mcp": {
+  "package": "@mrfentmen/makeup-look-recreate-plan-mcp",
+  "version": "1.0.0"
+ },
+ "makeup-makeup-expiry-cost-mcp": {
+  "package": "@mrfentmen/makeup-makeup-expiry-cost-mcp",
+  "version": "1.0.0"
+ },
+ "makeup-makeup-expiry-match-mcp": {
+  "package": "@mrfentmen/makeup-makeup-expiry-match-mcp",
+  "version": "1.0.0"
+ },
+ "makeup-makeup-expiry-sim-mcp": {
+  "package": "@mrfentmen/makeup-makeup-expiry-sim-mcp",
+  "version": "1.0.0"
+ },
+ "makita-drill-guide-mcp": {
+  "package": "@mrfentmen/makita-drill-guide-mcp",
+  "version": "1.0.0"
+ },
+ "mako-mcp": {
+  "package": "@mrfentmen/mako-mcp",
+  "version": "1.0.0"
+ },
+ "maltiverse-mcp": {
+  "package": "maltiverse-mcp",
+  "version": "1.0.2"
+ },
+ "mandrill-mcp": {
+  "package": "mandrill-mcp",
+  "version": "1.0.0"
+ },
+ "mangadex-mcp": {
+  "package": "mangadex-mcp",
+  "version": "1.0.3"
+ },
+ "mango-pit-grow-mcp": {
+  "package": "@mrfentmen/mango-pit-grow-mcp",
+  "version": "1.0.0"
+ },
+ "manuscript-plan-checklist-mcp": {
+  "package": "@mrfentmen/manuscript-plan-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "manuscript-plan-compare-mcp": {
+  "package": "@mrfentmen/manuscript-plan-compare-mcp",
+  "version": "1.0.0"
+ },
+ "map-compass-bearing-mcp": {
+  "package": "@mrfentmen/map-compass-bearing-mcp",
+  "version": "1.0.0"
+ },
+ "map-fold-guide-mcp": {
+  "package": "@mrfentmen/map-fold-guide-mcp",
+  "version": "1.0.0"
+ },
+ "maple-mcp": {
+  "package": "@mrfentmen/maple-mcp",
+  "version": "1.0.0"
+ },
+ "maple-tap-guide-mcp": {
+  "package": "@mrfentmen/maple-tap-guide-mcp",
+  "version": "1.0.0"
+ },
+ "marathon-training-plan-mcp": {
+  "package": "@mrfentmen/marathon-training-plan-mcp",
+  "version": "1.0.0"
+ },
+ "march-bracket-pick-mcp": {
+  "package": "@mrfentmen/march-bracket-pick-mcp",
+  "version": "1.0.0"
+ },
+ "mardi-gras-guide-mcp": {
+  "package": "@mrfentmen/mardi-gras-guide-mcp",
+  "version": "1.0.0"
+ },
+ "marine-forecast-mcp": {
+  "package": "marine-forecast-mcp",
+  "version": "1.0.2"
+ },
+ "markdown-mcp": {
+  "package": "@mrfentmen/markdown-mcp",
+  "version": "1.0.4"
+ },
+ "marketstack-mcp": {
+  "package": "marketstack-mcp",
+  "version": "1.1.2"
+ },
+ "marlowe-mcp": {
+  "package": "@mrfentmen/marlowe-mcp",
+  "version": "1.0.0"
+ },
+ "marriott-booking-guide-mcp": {
+  "package": "@mrfentmen/marriott-booking-guide-mcp",
+  "version": "1.0.0"
+ },
+ "marriott-event-planner-mcp": {
+  "package": "@mrfentmen/marriott-event-planner-mcp",
+  "version": "1.0.0"
+ },
+ "marriott-rewards-tracker-mcp": {
+  "package": "@mrfentmen/marriott-rewards-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "marriott-room-upgrade-mcp": {
+  "package": "@mrfentmen/marriott-room-upgrade-mcp",
+  "version": "1.0.0"
+ },
+ "martial-arts-dojo-checklist-mcp": {
+  "package": "@mrfentmen/martial-arts-dojo-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "martial-arts-finder-mcp": {
+  "package": "@mrfentmen/martial-arts-finder-mcp",
+  "version": "1.0.0"
+ },
+ "massage-therapy-audit-mcp": {
+  "package": "@mrfentmen/massage-therapy-audit-mcp",
+  "version": "1.0.0"
+ },
+ "mast-mcp": {
+  "package": "@mrfentmen/mast-mcp",
+  "version": "1.0.5"
+ },
+ "mastodon-mcp": {
+  "package": "@mrfentmen/mastodon-mcp",
+  "version": "1.1.2"
+ },
+ "matcha-whisk-guide-mcp": {
+  "package": "@mrfentmen/matcha-whisk-guide-mcp",
+  "version": "1.0.0"
+ },
+ "material-takeoff-audit-mcp": {
+  "package": "@mrfentmen/material-takeoff-audit-mcp",
+  "version": "1.0.0"
+ },
+ "material-takeoff-compare-mcp": {
+  "package": "@mrfentmen/material-takeoff-compare-mcp",
+  "version": "1.0.0"
  }
 }
