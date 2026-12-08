@@ -20798,5 +20798,205 @@
  "storm-prep-compare-mcp": {
   "package": "@mrfentmen/storm-prep-compare-mcp",
   "version": "1.0.0"
+ },
+ "storm-prep-guide-mcp": {
+  "package": "@mrfentmen/storm-prep-guide-mcp",
+  "version": "1.0.0"
+ },
+ "stormglass-mcp": {
+  "package": "stormglass-mcp",
+  "version": "1.0.1"
+ },
+ "storyblok-mcp": {
+  "package": "@mrfentmen/storyblok-mcp",
+  "version": "1.0.4"
+ },
+ "strawberry-patch-guide-mcp": {
+  "package": "@mrfentmen/strawberry-patch-guide-mcp",
+  "version": "1.0.0"
+ },
+ "strawberry-runner-guide-mcp": {
+  "package": "@mrfentmen/strawberry-runner-guide-mcp",
+  "version": "1.0.0"
+ },
+ "stream-overlay-checklist-mcp": {
+  "package": "@mrfentmen/stream-overlay-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "streaming-checklist-mcp": {
+  "package": "@mrfentmen/streaming-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "streaming-compare-mcp": {
+  "package": "@mrfentmen/streaming-compare-mcp",
+  "version": "1.0.0"
+ },
+ "string-db-mcp": {
+  "package": "@mrfentmen/string-db-mcp",
+  "version": "1.0.2"
+ },
+ "string-trimmer-line-mcp": {
+  "package": "@mrfentmen/string-trimmer-line-mcp",
+  "version": "1.0.0"
+ },
+ "stripe-mcp": {
+  "package": "@mrfentmen/stripe-mcp",
+  "version": "1.1.2"
+ },
+ "stroller-fold-compare-mcp": {
+  "package": "@mrfentmen/stroller-fold-compare-mcp",
+  "version": "1.0.0"
+ },
+ "student-loan-checklist-mcp": {
+  "package": "@mrfentmen/student-loan-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "student-loan-compare-mcp": {
+  "package": "@mrfentmen/student-loan-compare-mcp",
+  "version": "1.0.0"
+ },
+ "student-loan-tracker-mcp": {
+  "package": "@mrfentmen/student-loan-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "studio-light-audit-mcp": {
+  "package": "@mrfentmen/studio-light-audit-mcp",
+  "version": "1.0.0"
+ },
+ "study-group-audit-mcp": {
+  "package": "@mrfentmen/study-group-audit-mcp",
+  "version": "1.0.0"
+ },
+ "study-group-checklist-mcp": {
+  "package": "@mrfentmen/study-group-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "study-group-planner-mcp": {
+  "package": "@mrfentmen/study-group-planner-mcp",
+  "version": "1.0.0"
+ },
+ "study-group-tracker-mcp": {
+  "package": "@mrfentmen/study-group-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "subcontractor-audit-mcp": {
+  "package": "@mrfentmen/subcontractor-audit-mcp",
+  "version": "1.0.0"
+ },
+ "subcontractor-guide-mcp": {
+  "package": "@mrfentmen/subcontractor-guide-mcp",
+  "version": "1.0.0"
+ },
+ "subcontractor-tracker-mcp": {
+  "package": "@mrfentmen/subcontractor-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "submarine-cables-mcp": {
+  "package": "@mrfentmen/submarine-cables-mcp",
+  "version": "1.0.0"
+ },
+ "subscription-audit-mcp": {
+  "package": "@mrfentmen/subscription-audit-mcp",
+  "version": "1.0.0"
+ },
+ "substitute-plan-compare-mcp": {
+  "package": "@mrfentmen/substitute-plan-compare-mcp",
+  "version": "1.0.0"
+ },
+ "substitute-plan-tracker-mcp": {
+  "package": "@mrfentmen/substitute-plan-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "sudoers-mcp": {
+  "package": "@mrfentmen/sudoers-mcp",
+  "version": "1.0.0"
+ },
+ "sudoku-mcp": {
+  "package": "sudoku-mcp",
+  "version": "1.0.2"
+ },
+ "sugarss-mcp": {
+  "package": "@mrfentmen/sugarss-mcp",
+  "version": "1.0.0"
+ },
+ "suit-rental-compare-mcp": {
+  "package": "@mrfentmen/suit-rental-compare-mcp",
+  "version": "1.0.0"
+ },
+ "summer-cooling-cost-check-mcp": {
+  "package": "@mrfentmen/summer-cooling-cost-check-mcp",
+  "version": "1.0.0"
+ },
+ "summer-cooling-cost-cost-mcp": {
+  "package": "@mrfentmen/summer-cooling-cost-cost-mcp",
+  "version": "1.0.0"
+ },
+ "summer-cooling-cost-index-mcp": {
+  "package": "@mrfentmen/summer-cooling-cost-index-mcp",
+  "version": "1.0.0"
+ },
+ "summer-cooling-cost-match-mcp": {
+  "package": "@mrfentmen/summer-cooling-cost-match-mcp",
+  "version": "1.0.0"
+ },
+ "summer-cooling-cost-sim-mcp": {
+  "package": "@mrfentmen/summer-cooling-cost-sim-mcp",
+  "version": "1.0.0"
+ },
+ "summer-heat-index-check-mcp": {
+  "package": "@mrfentmen/summer-heat-index-check-mcp",
+  "version": "1.0.0"
+ },
+ "summer-heat-index-index-mcp": {
+  "package": "@mrfentmen/summer-heat-index-index-mcp",
+  "version": "1.0.0"
+ },
+ "summer-heat-index-match-mcp": {
+  "package": "@mrfentmen/summer-heat-index-match-mcp",
+  "version": "1.0.0"
+ },
+ "summer-heat-index-plan-mcp": {
+  "package": "@mrfentmen/summer-heat-index-plan-mcp",
+  "version": "1.0.0"
+ },
+ "summer-hydration-plan-cost-mcp": {
+  "package": "@mrfentmen/summer-hydration-plan-cost-mcp",
+  "version": "1.0.0"
+ },
+ "summer-hydration-plan-sim-mcp": {
+  "package": "@mrfentmen/summer-hydration-plan-sim-mcp",
+  "version": "1.0.0"
+ },
+ "summer-summer-wardrobe-check-mcp": {
+  "package": "@mrfentmen/summer-summer-wardrobe-check-mcp",
+  "version": "1.0.0"
+ },
+ "summer-summer-wardrobe-sim-mcp": {
+  "package": "@mrfentmen/summer-summer-wardrobe-sim-mcp",
+  "version": "1.0.0"
+ },
+ "summer-window-shade-cost-mcp": {
+  "package": "@mrfentmen/summer-window-shade-cost-mcp",
+  "version": "1.0.0"
+ },
+ "summer-window-shade-index-mcp": {
+  "package": "@mrfentmen/summer-window-shade-index-mcp",
+  "version": "1.0.0"
+ },
+ "summer-window-shade-match-mcp": {
+  "package": "@mrfentmen/summer-window-shade-match-mcp",
+  "version": "1.0.0"
+ },
+ "summer-window-shade-sim-mcp": {
+  "package": "@mrfentmen/summer-window-shade-sim-mcp",
+  "version": "1.0.0"
+ },
+ "sump-pump-guide-mcp": {
+  "package": "@mrfentmen/sump-pump-guide-mcp",
+  "version": "1.0.0"
+ },
+ "sump-pump-test-mcp": {
+  "package": "@mrfentmen/sump-pump-test-mcp",
+  "version": "1.0.0"
  }
 }
