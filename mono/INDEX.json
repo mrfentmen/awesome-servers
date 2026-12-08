@@ -2598,5 +2598,205 @@
  "budget-variance-tracker-mcp": {
   "package": "@mrfentmen/budget-variance-tracker-mcp",
   "version": "1.0.0"
+ },
+ "bug-triage-checklist-mcp": {
+  "package": "@mrfentmen/bug-triage-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "bug-triage-compare-mcp": {
+  "package": "@mrfentmen/bug-triage-compare-mcp",
+  "version": "1.0.0"
+ },
+ "build-cache-mcp": {
+  "package": "build-cache-mcp",
+  "version": "1.0.6"
+ },
+ "building-permit-audit-mcp": {
+  "package": "@mrfentmen/building-permit-audit-mcp",
+  "version": "1.0.0"
+ },
+ "buildstream-mcp": {
+  "package": "@mrfentmen/buildstream-mcp",
+  "version": "1.0.0"
+ },
+ "bulbapedia-mcp": {
+  "package": "bulbapedia-mcp",
+  "version": "1.0.5"
+ },
+ "bumper-scratch-fix-mcp": {
+  "package": "@mrfentmen/bumper-scratch-fix-mcp",
+  "version": "1.0.0"
+ },
+ "bundlephobia-mcp": {
+  "package": "@mrfentmen/bundlephobia-mcp",
+  "version": "1.0.5"
+ },
+ "bungee-jump-guide-mcp": {
+  "package": "@mrfentmen/bungee-jump-guide-mcp",
+  "version": "1.0.0"
+ },
+ "burberry-mcp": {
+  "package": "burberry-mcp",
+  "version": "1.1.1"
+ },
+ "burn-permit-check-mcp": {
+  "package": "@mrfentmen/burn-permit-check-mcp",
+  "version": "1.0.0"
+ },
+ "burr-grinder-clean-mcp": {
+  "package": "@mrfentmen/burr-grinder-clean-mcp",
+  "version": "1.0.0"
+ },
+ "bus-route-checklist-mcp": {
+  "package": "@mrfentmen/bus-route-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "bus-route-compare-mcp": {
+  "package": "@mrfentmen/bus-route-compare-mcp",
+  "version": "1.0.0"
+ },
+ "bus-route-guide-mcp": {
+  "package": "@mrfentmen/bus-route-guide-mcp",
+  "version": "1.0.0"
+ },
+ "bus-route-tracker-mcp": {
+  "package": "@mrfentmen/bus-route-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "business-license-checklist-mcp": {
+  "package": "@mrfentmen/business-license-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "business-license-planner-mcp": {
+  "package": "@mrfentmen/business-license-planner-mcp",
+  "version": "1.0.0"
+ },
+ "butter-churn-guide-mcp": {
+  "package": "@mrfentmen/butter-churn-guide-mcp",
+  "version": "1.0.0"
+ },
+ "buttercream-crust-guide-mcp": {
+  "package": "@mrfentmen/buttercream-crust-guide-mcp",
+  "version": "1.0.0"
+ },
+ "buttonhole-foot-guide-mcp": {
+  "package": "@mrfentmen/buttonhole-foot-guide-mcp",
+  "version": "1.0.0"
+ },
+ "c-mcp": {
+  "package": "@mrfentmen/c-mcp",
+  "version": "1.0.0"
+ },
+ "c2hs-haskell-mcp": {
+  "package": "@mrfentmen/c2hs-haskell-mcp",
+  "version": "1.0.0"
+ },
+ "c3-mcp": {
+  "package": "@mrfentmen/c3-mcp",
+  "version": "1.0.0"
+ },
+ "cabal-config-mcp": {
+  "package": "@mrfentmen/cabal-config-mcp",
+  "version": "1.0.0"
+ },
+ "cabin-filter-change-mcp": {
+  "package": "@mrfentmen/cabin-filter-change-mcp",
+  "version": "1.0.0"
+ },
+ "cabin-filter-swap-mcp": {
+  "package": "@mrfentmen/cabin-filter-swap-mcp",
+  "version": "1.0.0"
+ },
+ "cable-label-checklist-mcp": {
+  "package": "@mrfentmen/cable-label-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "cache-cover-size-mcp": {
+  "package": "@mrfentmen/cache-cover-size-mcp",
+  "version": "1.0.0"
+ },
+ "cactus-sunburn-fix-mcp": {
+  "package": "@mrfentmen/cactus-sunburn-fix-mcp",
+  "version": "1.0.0"
+ },
+ "cadence-mcp": {
+  "package": "@mrfentmen/cadence-mcp",
+  "version": "1.0.0"
+ },
+ "cafe-tip-calc-mcp": {
+  "package": "@mrfentmen/cafe-tip-calc-mcp",
+  "version": "1.0.0"
+ },
+ "cafeteria-menu-audit-mcp": {
+  "package": "@mrfentmen/cafeteria-menu-audit-mcp",
+  "version": "1.0.0"
+ },
+ "cafeteria-menu-guide-mcp": {
+  "package": "@mrfentmen/cafeteria-menu-guide-mcp",
+  "version": "1.0.0"
+ },
+ "cairo-mcp": {
+  "package": "@mrfentmen/cairo-mcp",
+  "version": "1.0.0"
+ },
+ "cairo-zero-mcp": {
+  "package": "@mrfentmen/cairo-zero-mcp",
+  "version": "1.0.0"
+ },
+ "calcom-mcp": {
+  "package": "calcom-mcp",
+  "version": "1.1.4"
+ },
+ "california-coastal-erosion-check-mcp": {
+  "package": "@mrfentmen/california-coastal-erosion-check-mcp",
+  "version": "1.0.0"
+ },
+ "california-coastal-erosion-index-mcp": {
+  "package": "@mrfentmen/california-coastal-erosion-index-mcp",
+  "version": "1.0.0"
+ },
+ "california-coastal-erosion-match-mcp": {
+  "package": "@mrfentmen/california-coastal-erosion-match-mcp",
+  "version": "1.0.0"
+ },
+ "california-coastal-erosion-plan-mcp": {
+  "package": "@mrfentmen/california-coastal-erosion-plan-mcp",
+  "version": "1.0.0"
+ },
+ "california-coastal-erosion-sim-mcp": {
+  "package": "@mrfentmen/california-coastal-erosion-sim-mcp",
+  "version": "1.0.0"
+ },
+ "california-fire-insurance-match-mcp": {
+  "package": "@mrfentmen/california-fire-insurance-match-mcp",
+  "version": "1.0.0"
+ },
+ "california-fire-insurance-plan-mcp": {
+  "package": "@mrfentmen/california-fire-insurance-plan-mcp",
+  "version": "1.0.0"
+ },
+ "california-fire-insurance-sim-mcp": {
+  "package": "@mrfentmen/california-fire-insurance-sim-mcp",
+  "version": "1.0.0"
+ },
+ "california-quake-kit-check-mcp": {
+  "package": "@mrfentmen/california-quake-kit-check-mcp",
+  "version": "1.0.0"
+ },
+ "california-quake-kit-cost-mcp": {
+  "package": "@mrfentmen/california-quake-kit-cost-mcp",
+  "version": "1.0.0"
+ },
+ "california-quake-kit-index-mcp": {
+  "package": "@mrfentmen/california-quake-kit-index-mcp",
+  "version": "1.0.0"
+ },
+ "california-quake-kit-match-mcp": {
+  "package": "@mrfentmen/california-quake-kit-match-mcp",
+  "version": "1.0.0"
+ },
+ "california-quake-kit-plan-mcp": {
+  "package": "@mrfentmen/california-quake-kit-plan-mcp",
+  "version": "1.0.0"
  }
 }
