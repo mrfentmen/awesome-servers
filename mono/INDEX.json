@@ -19198,5 +19198,205 @@
  "seattle-ferry-commute-sim-mcp": {
   "package": "@mrfentmen/seattle-ferry-commute-sim-mcp",
   "version": "1.0.0"
+ },
+ "seattle-ferry-commute-track-mcp": {
+  "package": "@mrfentmen/seattle-ferry-commute-track-mcp",
+  "version": "1.0.0"
+ },
+ "seattle-hiking-daytrip-cost-mcp": {
+  "package": "@mrfentmen/seattle-hiking-daytrip-cost-mcp",
+  "version": "1.0.0"
+ },
+ "seattle-hiking-daytrip-match-mcp": {
+  "package": "@mrfentmen/seattle-hiking-daytrip-match-mcp",
+  "version": "1.0.0"
+ },
+ "seattle-pike-market-run-check-mcp": {
+  "package": "@mrfentmen/seattle-pike-market-run-check-mcp",
+  "version": "1.0.0"
+ },
+ "seattle-pike-market-run-plan-mcp": {
+  "package": "@mrfentmen/seattle-pike-market-run-plan-mcp",
+  "version": "1.0.0"
+ },
+ "seattle-rain-gear-kit-check-mcp": {
+  "package": "@mrfentmen/seattle-rain-gear-kit-check-mcp",
+  "version": "1.0.0"
+ },
+ "seattle-rain-gear-kit-compare-mcp": {
+  "package": "@mrfentmen/seattle-rain-gear-kit-compare-mcp",
+  "version": "1.0.0"
+ },
+ "seattle-rain-gear-kit-cost-mcp": {
+  "package": "@mrfentmen/seattle-rain-gear-kit-cost-mcp",
+  "version": "1.0.0"
+ },
+ "seattle-rain-gear-kit-index-mcp": {
+  "package": "@mrfentmen/seattle-rain-gear-kit-index-mcp",
+  "version": "1.0.0"
+ },
+ "seattle-rain-gear-kit-match-mcp": {
+  "package": "@mrfentmen/seattle-rain-gear-kit-match-mcp",
+  "version": "1.0.0"
+ },
+ "seattle-rain-gear-kit-plan-mcp": {
+  "package": "@mrfentmen/seattle-rain-gear-kit-plan-mcp",
+  "version": "1.0.0"
+ },
+ "seattle-rain-gear-kit-sim-mcp": {
+  "package": "@mrfentmen/seattle-rain-gear-kit-sim-mcp",
+  "version": "1.0.0"
+ },
+ "seattle-rain-gear-kit-track-mcp": {
+  "package": "@mrfentmen/seattle-rain-gear-kit-track-mcp",
+  "version": "1.0.0"
+ },
+ "sec-edgar-mcp": {
+  "package": "@mrfentmen/sec-edgar-mcp",
+  "version": "1.0.2"
+ },
+ "secret-hygiene-mcp": {
+  "package": "secret-hygiene-mcp",
+  "version": "1.0.2"
+ },
+ "sed-mcp": {
+  "package": "@mrfentmen/sed-mcp",
+  "version": "1.0.0"
+ },
+ "seed-starting-calendar-mcp": {
+  "package": "@mrfentmen/seed-starting-calendar-mcp",
+  "version": "1.0.0"
+ },
+ "seed-starting-guide-mcp": {
+  "package": "@mrfentmen/seed-starting-guide-mcp",
+  "version": "1.0.0"
+ },
+ "seed7-mcp": {
+  "package": "@mrfentmen/seed7-mcp",
+  "version": "1.0.0"
+ },
+ "sefaria-mcp": {
+  "package": "sefaria-mcp",
+  "version": "1.0.2"
+ },
+ "segaretro-mcp": {
+  "package": "segaretro-mcp",
+  "version": "1.0.4"
+ },
+ "segway-tour-guide-mcp": {
+  "package": "@mrfentmen/segway-tour-guide-mcp",
+  "version": "1.0.0"
+ },
+ "seismicportal-mcp": {
+  "package": "seismicportal-mcp",
+  "version": "1.0.2"
+ },
+ "self-mcp": {
+  "package": "@mrfentmen/self-mcp",
+  "version": "1.0.0"
+ },
+ "selinux-mcp": {
+  "package": "@mrfentmen/selinux-mcp",
+  "version": "1.0.0"
+ },
+ "selinux-policy-mcp": {
+  "package": "@mrfentmen/selinux-policy-mcp",
+  "version": "1.0.0"
+ },
+ "semantic-scholar-mcp": {
+  "package": "semantic-scholar-mcp",
+  "version": "1.0.3"
+ },
+ "semver-mcp": {
+  "package": "@mrfentmen/semver-mcp",
+  "version": "1.0.2"
+ },
+ "send-off-exit-picker-mcp": {
+  "package": "@mrfentmen/send-off-exit-picker-mcp",
+  "version": "1.0.0"
+ },
+ "senior-driver-guide-mcp": {
+  "package": "@mrfentmen/senior-driver-guide-mcp",
+  "version": "1.0.0"
+ },
+ "sensor-calib-audit-mcp": {
+  "package": "@mrfentmen/sensor-calib-audit-mcp",
+  "version": "1.0.0"
+ },
+ "sensor-calib-checklist-mcp": {
+  "package": "@mrfentmen/sensor-calib-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "sensor-calib-compare-mcp": {
+  "package": "@mrfentmen/sensor-calib-compare-mcp",
+  "version": "1.0.0"
+ },
+ "sensor-calib-guide-mcp": {
+  "package": "@mrfentmen/sensor-calib-guide-mcp",
+  "version": "1.0.0"
+ },
+ "sentry-mcp": {
+  "package": "@mrfentmen/sentry-mcp",
+  "version": "1.1.6"
+ },
+ "seo-plan-audit-mcp": {
+  "package": "@mrfentmen/seo-plan-audit-mcp",
+  "version": "1.0.0"
+ },
+ "seo-plan-guide-mcp": {
+  "package": "@mrfentmen/seo-plan-guide-mcp",
+  "version": "1.0.0"
+ },
+ "seoul-mcp": {
+  "package": "seoul-mcp",
+  "version": "1.0.1"
+ },
+ "sephora-shade-matcher-mcp": {
+  "package": "@mrfentmen/sephora-shade-matcher-mcp",
+  "version": "1.0.0"
+ },
+ "septa-mcp": {
+  "package": "septa-mcp",
+  "version": "1.0.3"
+ },
+ "septic-pump-audit-mcp": {
+  "package": "@mrfentmen/septic-pump-audit-mcp",
+  "version": "1.0.0"
+ },
+ "septic-pump-compare-mcp": {
+  "package": "@mrfentmen/septic-pump-compare-mcp",
+  "version": "1.0.0"
+ },
+ "septic-pump-guide-mcp": {
+  "package": "@mrfentmen/septic-pump-guide-mcp",
+  "version": "1.0.0"
+ },
+ "septic-pump-schedule-mcp": {
+  "package": "@mrfentmen/septic-pump-schedule-mcp",
+  "version": "1.0.0"
+ },
+ "septic-pump-tracker-mcp": {
+  "package": "@mrfentmen/septic-pump-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "septic-tank-guide-mcp": {
+  "package": "@mrfentmen/septic-tank-guide-mcp",
+  "version": "1.0.0"
+ },
+ "serger-thread-guide-mcp": {
+  "package": "@mrfentmen/serger-thread-guide-mcp",
+  "version": "1.0.0"
+ },
+ "serger-thread-order-mcp": {
+  "package": "@mrfentmen/serger-thread-order-mcp",
+  "version": "1.0.0"
+ },
+ "sermon-prep-compare-mcp": {
+  "package": "@mrfentmen/sermon-prep-compare-mcp",
+  "version": "1.0.0"
+ },
+ "serpentine-belt-check-mcp": {
+  "package": "@mrfentmen/serpentine-belt-check-mcp",
+  "version": "1.0.0"
  }
 }
