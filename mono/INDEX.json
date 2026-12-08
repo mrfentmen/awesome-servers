@@ -21798,5 +21798,205 @@
  "thegraph-mcp": {
   "package": "thegraph-mcp",
   "version": "1.0.1"
+ },
+ "theme-park-ticket-mcp": {
+  "package": "@mrfentmen/theme-park-ticket-mcp",
+  "version": "1.0.0"
+ },
+ "themealdb-mcp": {
+  "package": "@mrfentmen/themealdb-mcp",
+  "version": "1.0.1"
+ },
+ "themuse-mcp": {
+  "package": "themuse-mcp",
+  "version": "1.0.5"
+ },
+ "theoddsapi-mcp": {
+  "package": "theoddsapi-mcp",
+  "version": "1.1.2"
+ },
+ "therapy-note-audit-mcp": {
+  "package": "@mrfentmen/therapy-note-audit-mcp",
+  "version": "1.0.0"
+ },
+ "therapy-note-checklist-mcp": {
+  "package": "@mrfentmen/therapy-note-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "therapy-note-guide-mcp": {
+  "package": "@mrfentmen/therapy-note-guide-mcp",
+  "version": "1.0.0"
+ },
+ "therapy-note-tracker-mcp": {
+  "package": "@mrfentmen/therapy-note-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "thermostat-schedule-plan-mcp": {
+  "package": "@mrfentmen/thermostat-schedule-plan-mcp",
+  "version": "1.0.0"
+ },
+ "thermostat-wire-guide-mcp": {
+  "package": "@mrfentmen/thermostat-wire-guide-mcp",
+  "version": "1.0.0"
+ },
+ "theses-fr-mcp": {
+  "package": "@mrfentmen/theses-fr-mcp",
+  "version": "1.0.0"
+ },
+ "thesis-audit-mcp": {
+  "package": "@mrfentmen/thesis-audit-mcp",
+  "version": "1.0.0"
+ },
+ "thesis-planner-mcp": {
+  "package": "@mrfentmen/thesis-planner-mcp",
+  "version": "1.0.0"
+ },
+ "thesis-tracker-mcp": {
+  "package": "@mrfentmen/thesis-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "thesportsdb-mcp": {
+  "package": "thesportsdb-mcp",
+  "version": "1.0.2"
+ },
+ "thimbleberry-pick-guide-mcp": {
+  "package": "@mrfentmen/thimbleberry-pick-guide-mcp",
+  "version": "1.0.0"
+ },
+ "thrift-mcp": {
+  "package": "@mrfentmen/thrift-mcp",
+  "version": "1.0.0"
+ },
+ "thrift-store-finder-mcp": {
+  "package": "@mrfentmen/thrift-store-finder-mcp",
+  "version": "1.0.0"
+ },
+ "thumbtack-pro-finder-mcp": {
+  "package": "@mrfentmen/thumbtack-pro-finder-mcp",
+  "version": "1.0.0"
+ },
+ "thunderstore-mods-mcp": {
+  "package": "@mrfentmen/thunderstore-mods-mcp",
+  "version": "1.0.0"
+ },
+ "ti-program-mcp": {
+  "package": "@mrfentmen/ti-program-mcp",
+  "version": "1.0.0"
+ },
+ "ticket-resale-compare-mcp": {
+  "package": "@mrfentmen/ticket-resale-compare-mcp",
+  "version": "1.0.0"
+ },
+ "tide-chart-read-mcp": {
+  "package": "@mrfentmen/tide-chart-read-mcp",
+  "version": "1.0.0"
+ },
+ "tides-mcp": {
+  "package": "tides-mcp",
+  "version": "1.0.6"
+ },
+ "tiingo-mcp": {
+  "package": "tiingo-mcp",
+  "version": "1.0.5"
+ },
+ "tile-grout-guide-mcp": {
+  "package": "@mrfentmen/tile-grout-guide-mcp",
+  "version": "1.0.0"
+ },
+ "time-off-audit-mcp": {
+  "package": "@mrfentmen/time-off-audit-mcp",
+  "version": "1.0.0"
+ },
+ "time-off-checklist-mcp": {
+  "package": "@mrfentmen/time-off-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "time-off-compare-mcp": {
+  "package": "@mrfentmen/time-off-compare-mcp",
+  "version": "1.0.0"
+ },
+ "time-tools-mcp": {
+  "package": "time-tools-mcp",
+  "version": "1.0.2"
+ },
+ "timeapi-mcp": {
+  "package": "@mrfentmen/timeapi-mcp",
+  "version": "1.0.0"
+ },
+ "timesheet-audit-mcp": {
+  "package": "@mrfentmen/timesheet-audit-mcp",
+  "version": "1.0.0"
+ },
+ "timezone-mcp": {
+  "package": "@mrfentmen/timezone-mcp",
+  "version": "1.0.1"
+ },
+ "tip-up-rig-guide-mcp": {
+  "package": "@mrfentmen/tip-up-rig-guide-mcp",
+  "version": "1.0.0"
+ },
+ "tire-bead-seat-guide-mcp": {
+  "package": "@mrfentmen/tire-bead-seat-guide-mcp",
+  "version": "1.0.0"
+ },
+ "tire-pressure-chart-mcp": {
+  "package": "@mrfentmen/tire-pressure-chart-mcp",
+  "version": "1.0.0"
+ },
+ "tire-rotation-plan-mcp": {
+  "package": "@mrfentmen/tire-rotation-plan-mcp",
+  "version": "1.0.0"
+ },
+ "title-insurance-compare-mcp": {
+  "package": "@mrfentmen/title-insurance-compare-mcp",
+  "version": "1.0.0"
+ },
+ "title-transfer-audit-mcp": {
+  "package": "@mrfentmen/title-transfer-audit-mcp",
+  "version": "1.0.0"
+ },
+ "title-transfer-checklist-mcp": {
+  "package": "@mrfentmen/title-transfer-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "title-transfer-guide-mcp": {
+  "package": "@mrfentmen/title-transfer-guide-mcp",
+  "version": "1.0.0"
+ },
+ "tl-verilog-mcp": {
+  "package": "@mrfentmen/tl-verilog-mcp",
+  "version": "1.0.0"
+ },
+ "tla-mcp": {
+  "package": "@mrfentmen/tla-mcp",
+  "version": "1.0.0"
+ },
+ "tla-plus-mcp": {
+  "package": "@mrfentmen/tla-plus-mcp",
+  "version": "1.0.0"
+ },
+ "tmdb-mcp": {
+  "package": "@mrfentmen/tmdb-mcp",
+  "version": "1.1.0"
+ },
+ "tmdl-mcp": {
+  "package": "@mrfentmen/tmdl-mcp",
+  "version": "1.0.0"
+ },
+ "toddler-bed-transition-mcp": {
+  "package": "@mrfentmen/toddler-bed-transition-mcp",
+  "version": "1.0.0"
+ },
+ "toefl-speaking-timer-mcp": {
+  "package": "@mrfentmen/toefl-speaking-timer-mcp",
+  "version": "1.0.0"
+ },
+ "tofu-press-guide-mcp": {
+  "package": "@mrfentmen/tofu-press-guide-mcp",
+  "version": "1.0.0"
+ },
+ "toilet-flapper-fix-mcp": {
+  "package": "@mrfentmen/toilet-flapper-fix-mcp",
+  "version": "1.0.0"
  }
 }
