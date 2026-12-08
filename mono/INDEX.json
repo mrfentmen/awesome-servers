@@ -21998,5 +21998,205 @@
  "toilet-flapper-fix-mcp": {
   "package": "@mrfentmen/toilet-flapper-fix-mcp",
   "version": "1.0.0"
+ },
+ "toit-mcp": {
+  "package": "@mrfentmen/toit-mcp",
+  "version": "1.0.0"
+ },
+ "tokyo-coin-laundry-map-cost-mcp": {
+  "package": "@mrfentmen/tokyo-coin-laundry-map-cost-mcp",
+  "version": "1.0.0"
+ },
+ "tokyo-coin-laundry-map-plan-mcp": {
+  "package": "@mrfentmen/tokyo-coin-laundry-map-plan-mcp",
+  "version": "1.0.0"
+ },
+ "tokyo-coin-laundry-map-track-mcp": {
+  "package": "@mrfentmen/tokyo-coin-laundry-map-track-mcp",
+  "version": "1.0.0"
+ },
+ "tokyo-konbini-eats-plan-mcp": {
+  "package": "@mrfentmen/tokyo-konbini-eats-plan-mcp",
+  "version": "1.0.0"
+ },
+ "tokyo-konbini-eats-sim-mcp": {
+  "package": "@mrfentmen/tokyo-konbini-eats-sim-mcp",
+  "version": "1.0.0"
+ },
+ "tokyo-konbini-eats-track-mcp": {
+  "package": "@mrfentmen/tokyo-konbini-eats-track-mcp",
+  "version": "1.0.0"
+ },
+ "tokyo-kyoto-daytrip-check-mcp": {
+  "package": "@mrfentmen/tokyo-kyoto-daytrip-check-mcp",
+  "version": "1.0.0"
+ },
+ "tokyo-kyoto-daytrip-index-mcp": {
+  "package": "@mrfentmen/tokyo-kyoto-daytrip-index-mcp",
+  "version": "1.0.0"
+ },
+ "tokyo-kyoto-daytrip-plan-mcp": {
+  "package": "@mrfentmen/tokyo-kyoto-daytrip-plan-mcp",
+  "version": "1.0.0"
+ },
+ "tokyo-kyoto-daytrip-sim-mcp": {
+  "package": "@mrfentmen/tokyo-kyoto-daytrip-sim-mcp",
+  "version": "1.0.0"
+ },
+ "tokyo-rail-pass-plan-check-mcp": {
+  "package": "@mrfentmen/tokyo-rail-pass-plan-check-mcp",
+  "version": "1.0.0"
+ },
+ "tokyo-ramen-tour-check-mcp": {
+  "package": "@mrfentmen/tokyo-ramen-tour-check-mcp",
+  "version": "1.0.0"
+ },
+ "tokyo-ramen-tour-compare-mcp": {
+  "package": "@mrfentmen/tokyo-ramen-tour-compare-mcp",
+  "version": "1.0.0"
+ },
+ "tokyo-ramen-tour-index-mcp": {
+  "package": "@mrfentmen/tokyo-ramen-tour-index-mcp",
+  "version": "1.0.0"
+ },
+ "tokyo-ramen-tour-plan-mcp": {
+  "package": "@mrfentmen/tokyo-ramen-tour-plan-mcp",
+  "version": "1.0.0"
+ },
+ "tokyo-ramen-tour-track-mcp": {
+  "package": "@mrfentmen/tokyo-ramen-tour-track-mcp",
+  "version": "1.0.0"
+ },
+ "tolk-mcp": {
+  "package": "@mrfentmen/tolk-mcp",
+  "version": "1.0.0"
+ },
+ "toll-pass-audit-mcp": {
+  "package": "@mrfentmen/toll-pass-audit-mcp",
+  "version": "1.0.0"
+ },
+ "toll-pass-checklist-mcp": {
+  "package": "@mrfentmen/toll-pass-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "toll-pass-tracker-mcp": {
+  "package": "@mrfentmen/toll-pass-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "tomato-grow-guide-mcp": {
+  "package": "@mrfentmen/tomato-grow-guide-mcp",
+  "version": "1.0.0"
+ },
+ "toml-mcp": {
+  "package": "@mrfentmen/toml-mcp",
+  "version": "1.0.1"
+ },
+ "tool-call-audit-mcp": {
+  "package": "@mrfentmen/tool-call-audit-mcp",
+  "version": "1.0.0"
+ },
+ "tool-call-checklist-mcp": {
+  "package": "@mrfentmen/tool-call-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "tool-call-guide-mcp": {
+  "package": "@mrfentmen/tool-call-guide-mcp",
+  "version": "1.0.0"
+ },
+ "toolbox-talk-audit-mcp": {
+  "package": "@mrfentmen/toolbox-talk-audit-mcp",
+  "version": "1.0.0"
+ },
+ "toolbox-talk-checklist-mcp": {
+  "package": "@mrfentmen/toolbox-talk-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "toolbox-talk-guide-mcp": {
+  "package": "@mrfentmen/toolbox-talk-guide-mcp",
+  "version": "1.0.0"
+ },
+ "toolbox-talk-tracker-mcp": {
+  "package": "@mrfentmen/toolbox-talk-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "toolchain-lens-mcp": {
+  "package": "toolchain-lens-mcp",
+  "version": "1.0.2"
+ },
+ "tor-config-mcp": {
+  "package": "@mrfentmen/tor-config-mcp",
+  "version": "1.0.0"
+ },
+ "torah-mcp": {
+  "package": "torah-mcp",
+  "version": "1.0.5"
+ },
+ "torque-wrench-setting-mcp": {
+  "package": "@mrfentmen/torque-wrench-setting-mcp",
+  "version": "1.0.0"
+ },
+ "totp-mcp": {
+  "package": "@mrfentmen/totp-mcp",
+  "version": "1.0.1"
+ },
+ "tournament-bracket-mcp": {
+  "package": "@mrfentmen/tournament-bracket-mcp",
+  "version": "1.0.0"
+ },
+ "towel-bar-anchor-guide-mcp": {
+  "package": "@mrfentmen/towel-bar-anchor-guide-mcp",
+  "version": "1.0.0"
+ },
+ "tower-site-audit-mcp": {
+  "package": "@mrfentmen/tower-site-audit-mcp",
+  "version": "1.0.0"
+ },
+ "tower-site-checklist-mcp": {
+  "package": "@mrfentmen/tower-site-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "town-hall-audit-mcp": {
+  "package": "@mrfentmen/town-hall-audit-mcp",
+  "version": "1.0.0"
+ },
+ "town-hall-guide-mcp": {
+  "package": "@mrfentmen/town-hall-guide-mcp",
+  "version": "1.0.0"
+ },
+ "town-hall-planner-mcp": {
+  "package": "@mrfentmen/town-hall-planner-mcp",
+  "version": "1.0.0"
+ },
+ "toyota-maintenance-tracker-mcp": {
+  "package": "@mrfentmen/toyota-maintenance-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "tp-link-mesh-setup-mcp": {
+  "package": "@mrfentmen/tp-link-mesh-setup-mcp",
+  "version": "1.0.0"
+ },
+ "traccar-mcp": {
+  "package": "traccar-mcp",
+  "version": "1.0.0"
+ },
+ "traceql-mcp": {
+  "package": "@mrfentmen/traceql-mcp",
+  "version": "1.0.0"
+ },
+ "track-club-tracker-mcp": {
+  "package": "@mrfentmen/track-club-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "track-interval-timer-mcp": {
+  "package": "@mrfentmen/track-interval-timer-mcp",
+  "version": "1.0.0"
+ },
+ "tradacoms-mcp": {
+  "package": "@mrfentmen/tradacoms-mcp",
+  "version": "1.0.0"
+ },
+ "trade-in-value-checklist-mcp": {
+  "package": "@mrfentmen/trade-in-value-checklist-mcp",
+  "version": "1.0.0"
  }
 }
