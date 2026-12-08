@@ -7198,5 +7198,205 @@
  "feature-store-checklist-mcp": {
   "package": "@mrfentmen/feature-store-checklist-mcp",
   "version": "1.0.0"
+ },
+ "feature-store-compare-mcp": {
+  "package": "@mrfentmen/feature-store-compare-mcp",
+  "version": "1.0.0"
+ },
+ "fec-mcp": {
+  "package": "fec-mcp",
+  "version": "1.1.0"
+ },
+ "federal-register-mcp": {
+  "package": "@mrfentmen/federal-register-mcp",
+  "version": "1.0.4"
+ },
+ "fedex-ship-tracker-mcp": {
+  "package": "@mrfentmen/fedex-ship-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "fedex-tracking-guide-mcp": {
+  "package": "@mrfentmen/fedex-tracking-guide-mcp",
+  "version": "1.0.0"
+ },
+ "feedly-mcp": {
+  "package": "feedly-mcp",
+  "version": "1.0.5"
+ },
+ "fema-disaster-guide-mcp": {
+  "package": "@mrfentmen/fema-disaster-guide-mcp",
+  "version": "1.0.0"
+ },
+ "fema-disasters-mcp": {
+  "package": "@mrfentmen/fema-disasters-mcp",
+  "version": "1.0.0"
+ },
+ "fema-mcp": {
+  "package": "fema-mcp",
+  "version": "1.0.3"
+ },
+ "fence-picket-fix-mcp": {
+  "package": "@mrfentmen/fence-picket-fix-mcp",
+  "version": "1.0.0"
+ },
+ "fender-install-guide-mcp": {
+  "package": "@mrfentmen/fender-install-guide-mcp",
+  "version": "1.0.0"
+ },
+ "fendi-mcp": {
+  "package": "fendi-mcp",
+  "version": "1.0.6"
+ },
+ "fennel-mcp": {
+  "package": "@mrfentmen/fennel-mcp",
+  "version": "1.0.0"
+ },
+ "fern-mist-schedule-mcp": {
+  "package": "@mrfentmen/fern-mist-schedule-mcp",
+  "version": "1.0.0"
+ },
+ "festival-booth-audit-mcp": {
+  "package": "@mrfentmen/festival-booth-audit-mcp",
+  "version": "1.0.0"
+ },
+ "fha-loan-guide-mcp": {
+  "package": "@mrfentmen/fha-loan-guide-mcp",
+  "version": "1.0.0"
+ },
+ "fhir-bundle-checklist-mcp": {
+  "package": "@mrfentmen/fhir-bundle-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "fhir-bundle-guide-mcp": {
+  "package": "@mrfentmen/fhir-bundle-guide-mcp",
+  "version": "1.0.0"
+ },
+ "fhir-shorthand-mcp": {
+  "package": "@mrfentmen/fhir-shorthand-mcp",
+  "version": "1.0.0"
+ },
+ "fiber-splice-checklist-mcp": {
+  "package": "@mrfentmen/fiber-splice-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "fiber-splice-guide-mcp": {
+  "package": "@mrfentmen/fiber-splice-guide-mcp",
+  "version": "1.0.0"
+ },
+ "fibex-mcp": {
+  "package": "@mrfentmen/fibex-mcp",
+  "version": "1.0.0"
+ },
+ "fiddle-leaf-drop-fix-mcp": {
+  "package": "@mrfentmen/fiddle-leaf-drop-fix-mcp",
+  "version": "1.0.0"
+ },
+ "fiddlehead-id-guide-mcp": {
+  "package": "@mrfentmen/fiddlehead-id-guide-mcp",
+  "version": "1.0.0"
+ },
+ "field-lining-guide-mcp": {
+  "package": "@mrfentmen/field-lining-guide-mcp",
+  "version": "1.0.0"
+ },
+ "field-sample-checklist-mcp": {
+  "package": "@mrfentmen/field-sample-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "field-sample-compare-mcp": {
+  "package": "@mrfentmen/field-sample-compare-mcp",
+  "version": "1.0.0"
+ },
+ "field-trip-audit-mcp": {
+  "package": "@mrfentmen/field-trip-audit-mcp",
+  "version": "1.0.0"
+ },
+ "field-trip-checklist-mcp": {
+  "package": "@mrfentmen/field-trip-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "field-trip-guide-mcp": {
+  "package": "@mrfentmen/field-trip-guide-mcp",
+  "version": "1.0.0"
+ },
+ "fifth-wheel-guide-mcp": {
+  "package": "@mrfentmen/fifth-wheel-guide-mcp",
+  "version": "1.0.0"
+ },
+ "fig-tree-winter-guide-mcp": {
+  "package": "@mrfentmen/fig-tree-winter-guide-mcp",
+  "version": "1.0.0"
+ },
+ "figlet-font-mcp": {
+  "package": "@mrfentmen/figlet-font-mcp",
+  "version": "1.0.0"
+ },
+ "figma-mcp": {
+  "package": "@mrfentmen/figma-mcp",
+  "version": "1.1.6"
+ },
+ "figshare-mcp": {
+  "package": "@mrfentmen/figshare-mcp",
+  "version": "1.0.0"
+ },
+ "filebench-wml-mcp": {
+  "package": "@mrfentmen/filebench-wml-mcp",
+  "version": "1.0.0"
+ },
+ "filerun-mcp": {
+  "package": "filerun-mcp",
+  "version": "1.0.1"
+ },
+ "film-festival-guide-mcp": {
+  "package": "@mrfentmen/film-festival-guide-mcp",
+  "version": "1.0.0"
+ },
+ "filterscript-mcp": {
+  "package": "@mrfentmen/filterscript-mcp",
+  "version": "1.0.0"
+ },
+ "finalspace-mcp": {
+  "package": "finalspace-mcp",
+  "version": "1.0.2"
+ },
+ "finance-calc-mcp": {
+  "package": "@mrfentmen/finance-calc-mcp",
+  "version": "1.0.1"
+ },
+ "financial-aid-guide-mcp": {
+  "package": "@mrfentmen/financial-aid-guide-mcp",
+  "version": "1.0.0"
+ },
+ "financial-data-mcp": {
+  "package": "financial-data-mcp",
+  "version": "1.0.3"
+ },
+ "fingrid-mcp": {
+  "package": "fingrid-mcp",
+  "version": "1.0.3"
+ },
+ "finnhub-mcp": {
+  "package": "@mrfentmen/finnhub-mcp",
+  "version": "1.0.1"
+ },
+ "fire-academy-prep-audit-mcp": {
+  "package": "@mrfentmen/fire-academy-prep-audit-mcp",
+  "version": "1.0.0"
+ },
+ "fire-academy-prep-guide-mcp": {
+  "package": "@mrfentmen/fire-academy-prep-guide-mcp",
+  "version": "1.0.0"
+ },
+ "fire-engine-check-audit-mcp": {
+  "package": "@mrfentmen/fire-engine-check-audit-mcp",
+  "version": "1.0.0"
+ },
+ "fire-engine-check-tracker-mcp": {
+  "package": "@mrfentmen/fire-engine-check-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "fire-extinguisher-check-mcp": {
+  "package": "@mrfentmen/fire-extinguisher-check-mcp",
+  "version": "1.0.0"
  }
 }
