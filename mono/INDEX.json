@@ -1398,5 +1398,205 @@
  "backyard-wedding-guest-list-tiers-match-mcp": {
   "package": "@mrfentmen/backyard-wedding-guest-list-tiers-match-mcp",
   "version": "1.0.0"
+ },
+ "backyard-wedding-guest-list-tiers-plan-mcp": {
+  "package": "@mrfentmen/backyard-wedding-guest-list-tiers-plan-mcp",
+  "version": "1.0.0"
+ },
+ "backyard-wedding-guest-list-tiers-track-mcp": {
+  "package": "@mrfentmen/backyard-wedding-guest-list-tiers-track-mcp",
+  "version": "1.0.0"
+ },
+ "backyard-wedding-photo-timeline-day-check-mcp": {
+  "package": "@mrfentmen/backyard-wedding-photo-timeline-day-check-mcp",
+  "version": "1.0.0"
+ },
+ "backyard-wedding-photo-timeline-day-cost-mcp": {
+  "package": "@mrfentmen/backyard-wedding-photo-timeline-day-cost-mcp",
+  "version": "1.0.0"
+ },
+ "backyard-wedding-photo-timeline-day-index-mcp": {
+  "package": "@mrfentmen/backyard-wedding-photo-timeline-day-index-mcp",
+  "version": "1.0.0"
+ },
+ "backyard-wedding-photo-timeline-day-match-mcp": {
+  "package": "@mrfentmen/backyard-wedding-photo-timeline-day-match-mcp",
+  "version": "1.0.0"
+ },
+ "backyard-wedding-photo-timeline-day-sim-mcp": {
+  "package": "@mrfentmen/backyard-wedding-photo-timeline-day-sim-mcp",
+  "version": "1.0.0"
+ },
+ "backyard-wedding-playlist-build-dance-cost-mcp": {
+  "package": "@mrfentmen/backyard-wedding-playlist-build-dance-cost-mcp",
+  "version": "1.0.0"
+ },
+ "baconipsum-mcp": {
+  "package": "baconipsum-mcp",
+  "version": "1.0.6"
+ },
+ "bagel-boil-timer-mcp": {
+  "package": "@mrfentmen/bagel-boil-timer-mcp",
+  "version": "1.0.0"
+ },
+ "bait-shop-guide-mcp": {
+  "package": "@mrfentmen/bait-shop-guide-mcp",
+  "version": "1.0.0"
+ },
+ "baitcaster-backlash-fix-mcp": {
+  "package": "@mrfentmen/baitcaster-backlash-fix-mcp",
+  "version": "1.0.0"
+ },
+ "baking-cookie-batch-check-mcp": {
+  "package": "@mrfentmen/baking-cookie-batch-check-mcp",
+  "version": "1.0.0"
+ },
+ "baking-cookie-batch-cost-mcp": {
+  "package": "@mrfentmen/baking-cookie-batch-cost-mcp",
+  "version": "1.0.0"
+ },
+ "baking-cookie-batch-index-mcp": {
+  "package": "@mrfentmen/baking-cookie-batch-index-mcp",
+  "version": "1.0.0"
+ },
+ "baking-cookie-batch-match-mcp": {
+  "package": "@mrfentmen/baking-cookie-batch-match-mcp",
+  "version": "1.0.0"
+ },
+ "baking-cookie-batch-sim-mcp": {
+  "package": "@mrfentmen/baking-cookie-batch-sim-mcp",
+  "version": "1.0.0"
+ },
+ "baking-cookie-batch-track-mcp": {
+  "package": "@mrfentmen/baking-cookie-batch-track-mcp",
+  "version": "1.0.0"
+ },
+ "baking-layer-cake-compare-mcp": {
+  "package": "@mrfentmen/baking-layer-cake-compare-mcp",
+  "version": "1.0.0"
+ },
+ "baking-layer-cake-sim-mcp": {
+  "package": "@mrfentmen/baking-layer-cake-sim-mcp",
+  "version": "1.0.0"
+ },
+ "baking-layer-cake-track-mcp": {
+  "package": "@mrfentmen/baking-layer-cake-track-mcp",
+  "version": "1.0.0"
+ },
+ "baking-pie-crust-flake-check-mcp": {
+  "package": "@mrfentmen/baking-pie-crust-flake-check-mcp",
+  "version": "1.0.0"
+ },
+ "baking-pie-crust-flake-compare-mcp": {
+  "package": "@mrfentmen/baking-pie-crust-flake-compare-mcp",
+  "version": "1.0.0"
+ },
+ "baking-pie-crust-flake-cost-mcp": {
+  "package": "@mrfentmen/baking-pie-crust-flake-cost-mcp",
+  "version": "1.0.0"
+ },
+ "baking-pie-crust-flake-index-mcp": {
+  "package": "@mrfentmen/baking-pie-crust-flake-index-mcp",
+  "version": "1.0.0"
+ },
+ "baking-pie-crust-flake-match-mcp": {
+  "package": "@mrfentmen/baking-pie-crust-flake-match-mcp",
+  "version": "1.0.0"
+ },
+ "baking-pie-crust-flake-sim-mcp": {
+  "package": "@mrfentmen/baking-pie-crust-flake-sim-mcp",
+  "version": "1.0.0"
+ },
+ "baking-pie-crust-flake-track-mcp": {
+  "package": "@mrfentmen/baking-pie-crust-flake-track-mcp",
+  "version": "1.0.0"
+ },
+ "baking-sourdough-starter-check-mcp": {
+  "package": "@mrfentmen/baking-sourdough-starter-check-mcp",
+  "version": "1.0.0"
+ },
+ "baking-sourdough-starter-cost-mcp": {
+  "package": "@mrfentmen/baking-sourdough-starter-cost-mcp",
+  "version": "1.0.0"
+ },
+ "baking-sourdough-starter-match-mcp": {
+  "package": "@mrfentmen/baking-sourdough-starter-match-mcp",
+  "version": "1.0.0"
+ },
+ "baking-sourdough-starter-sim-mcp": {
+  "package": "@mrfentmen/baking-sourdough-starter-sim-mcp",
+  "version": "1.0.0"
+ },
+ "balance-transfer-checklist-mcp": {
+  "package": "@mrfentmen/balance-transfer-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "balenciaga-mcp": {
+  "package": "balenciaga-mcp",
+  "version": "1.1.1"
+ },
+ "ballerina-mcp": {
+  "package": "@mrfentmen/ballerina-mcp",
+  "version": "1.0.0"
+ },
+ "baml-mcp": {
+  "package": "@mrfentmen/baml-mcp",
+  "version": "1.0.0"
+ },
+ "band-rehearse-guide-mcp": {
+  "package": "@mrfentmen/band-rehearse-guide-mcp",
+  "version": "1.0.0"
+ },
+ "band-rehearse-tracker-mcp": {
+  "package": "@mrfentmen/band-rehearse-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "bandcamp-mcp": {
+  "package": "@mrfentmen/bandcamp-mcp",
+  "version": "1.0.5"
+ },
+ "bank-reconcile-compare-mcp": {
+  "package": "@mrfentmen/bank-reconcile-compare-mcp",
+  "version": "1.0.0"
+ },
+ "bank-reconcile-tracker-mcp": {
+  "package": "@mrfentmen/bank-reconcile-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "bankofcanada-mcp": {
+  "package": "@mrfentmen/bankofcanada-mcp",
+  "version": "1.0.5"
+ },
+ "baptism-planning-guide-mcp": {
+  "package": "@mrfentmen/baptism-planning-guide-mcp",
+  "version": "1.0.0"
+ },
+ "bar-cart-setup-mcp": {
+  "package": "@mrfentmen/bar-cart-setup-mcp",
+  "version": "1.0.0"
+ },
+ "bar-exam-prep-mcp": {
+  "package": "@mrfentmen/bar-exam-prep-mcp",
+  "version": "1.0.0"
+ },
+ "bar-exam-schedule-mcp": {
+  "package": "@mrfentmen/bar-exam-schedule-mcp",
+  "version": "1.0.0"
+ },
+ "bar-tape-wrap-mcp": {
+  "package": "@mrfentmen/bar-tape-wrap-mcp",
+  "version": "1.0.0"
+ },
+ "barber-chair-audit-mcp": {
+  "package": "@mrfentmen/barber-chair-audit-mcp",
+  "version": "1.0.0"
+ },
+ "barber-chair-checklist-mcp": {
+  "package": "@mrfentmen/barber-chair-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "barber-chair-guide-mcp": {
+  "package": "@mrfentmen/barber-chair-guide-mcp",
+  "version": "1.0.0"
  }
 }
