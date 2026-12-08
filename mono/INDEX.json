@@ -5998,5 +5998,205 @@
  "earth-fossil-site-index-mcp": {
   "package": "@mrfentmen/earth-fossil-site-index-mcp",
   "version": "1.0.0"
+ },
+ "earth-groundwater-check-mcp": {
+  "package": "@mrfentmen/earth-groundwater-check-mcp",
+  "version": "1.0.0"
+ },
+ "earth-groundwater-index-mcp": {
+  "package": "@mrfentmen/earth-groundwater-index-mcp",
+  "version": "1.0.0"
+ },
+ "earth-groundwater-plan-mcp": {
+  "package": "@mrfentmen/earth-groundwater-plan-mcp",
+  "version": "1.0.0"
+ },
+ "earth-landslide-risk-check-mcp": {
+  "package": "@mrfentmen/earth-landslide-risk-check-mcp",
+  "version": "1.0.0"
+ },
+ "earth-landslide-risk-match-mcp": {
+  "package": "@mrfentmen/earth-landslide-risk-match-mcp",
+  "version": "1.0.0"
+ },
+ "earth-landslide-risk-plan-mcp": {
+  "package": "@mrfentmen/earth-landslide-risk-plan-mcp",
+  "version": "1.0.0"
+ },
+ "earth-soil-profile-cost-mcp": {
+  "package": "@mrfentmen/earth-soil-profile-cost-mcp",
+  "version": "1.0.0"
+ },
+ "earth-soil-profile-sim-mcp": {
+  "package": "@mrfentmen/earth-soil-profile-sim-mcp",
+  "version": "1.0.0"
+ },
+ "earthly-mcp": {
+  "package": "@mrfentmen/earthly-mcp",
+  "version": "1.0.0"
+ },
+ "earthquake-aftershock-plan-cost-mcp": {
+  "package": "@mrfentmen/earthquake-aftershock-plan-cost-mcp",
+  "version": "1.0.0"
+ },
+ "earthquake-emergency-water-check-mcp": {
+  "package": "@mrfentmen/earthquake-emergency-water-check-mcp",
+  "version": "1.0.0"
+ },
+ "earthquake-emergency-water-index-mcp": {
+  "package": "@mrfentmen/earthquake-emergency-water-index-mcp",
+  "version": "1.0.0"
+ },
+ "earthquake-emergency-water-match-mcp": {
+  "package": "@mrfentmen/earthquake-emergency-water-match-mcp",
+  "version": "1.0.0"
+ },
+ "earthquake-emergency-water-sim-mcp": {
+  "package": "@mrfentmen/earthquake-emergency-water-sim-mcp",
+  "version": "1.0.0"
+ },
+ "earthquake-fault-distance-cost-mcp": {
+  "package": "@mrfentmen/earthquake-fault-distance-cost-mcp",
+  "version": "1.0.0"
+ },
+ "earthquake-fault-distance-match-mcp": {
+  "package": "@mrfentmen/earthquake-fault-distance-match-mcp",
+  "version": "1.0.0"
+ },
+ "earthquake-fault-distance-plan-mcp": {
+  "package": "@mrfentmen/earthquake-fault-distance-plan-mcp",
+  "version": "1.0.0"
+ },
+ "earthquake-fault-distance-sim-mcp": {
+  "package": "@mrfentmen/earthquake-fault-distance-sim-mcp",
+  "version": "1.0.0"
+ },
+ "earthquake-home-retrofit-cost-mcp": {
+  "package": "@mrfentmen/earthquake-home-retrofit-cost-mcp",
+  "version": "1.0.0"
+ },
+ "earthquake-home-retrofit-index-mcp": {
+  "package": "@mrfentmen/earthquake-home-retrofit-index-mcp",
+  "version": "1.0.0"
+ },
+ "earthquake-home-retrofit-match-mcp": {
+  "package": "@mrfentmen/earthquake-home-retrofit-match-mcp",
+  "version": "1.0.0"
+ },
+ "earthquake-home-retrofit-sim-mcp": {
+  "package": "@mrfentmen/earthquake-home-retrofit-sim-mcp",
+  "version": "1.0.0"
+ },
+ "earthquake-soft-story-index-mcp": {
+  "package": "@mrfentmen/earthquake-soft-story-index-mcp",
+  "version": "1.0.0"
+ },
+ "earthquake-soft-story-match-mcp": {
+  "package": "@mrfentmen/earthquake-soft-story-match-mcp",
+  "version": "1.0.0"
+ },
+ "earthquake-soft-story-plan-mcp": {
+  "package": "@mrfentmen/earthquake-soft-story-plan-mcp",
+  "version": "1.0.0"
+ },
+ "earthquake-soft-story-sim-mcp": {
+  "package": "@mrfentmen/earthquake-soft-story-sim-mcp",
+  "version": "1.0.0"
+ },
+ "easter-egg-hunt-finder-mcp": {
+  "package": "@mrfentmen/easter-egg-hunt-finder-mcp",
+  "version": "1.0.0"
+ },
+ "easter-ham-guide-mcp": {
+  "package": "@mrfentmen/easter-ham-guide-mcp",
+  "version": "1.0.0"
+ },
+ "easycrypt-mcp": {
+  "package": "@mrfentmen/easycrypt-mcp",
+  "version": "1.0.0"
+ },
+ "ebay-bid-tracker-mcp": {
+  "package": "@mrfentmen/ebay-bid-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "ebay-mcp": {
+  "package": "@mrfentmen/ebay-mcp",
+  "version": "1.1.4"
+ },
+ "ebi-search-mcp": {
+  "package": "ebi-search-mcp",
+  "version": "1.0.4"
+ },
+ "ec-mcp": {
+  "package": "@mrfentmen/ec-mcp",
+  "version": "1.0.0"
+ },
+ "ecb-mcp": {
+  "package": "@mrfentmen/ecb-mcp",
+  "version": "1.0.1"
+ },
+ "eccc-mcp": {
+  "package": "eccc-mcp",
+  "version": "1.0.4"
+ },
+ "ecere-projects-mcp": {
+  "package": "@mrfentmen/ecere-projects-mcp",
+  "version": "1.0.0"
+ },
+ "ecfr-mcp": {
+  "package": "@mrfentmen/ecfr-mcp",
+  "version": "1.0.0"
+ },
+ "ecl-mcp": {
+  "package": "@mrfentmen/ecl-mcp",
+  "version": "1.0.0"
+ },
+ "eclipse-mcp": {
+  "package": "@mrfentmen/eclipse-mcp",
+  "version": "1.0.0"
+ },
+ "ecmarkup-mcp": {
+  "package": "@mrfentmen/ecmarkup-mcp",
+  "version": "1.0.0"
+ },
+ "ecobee-mcp": {
+  "package": "ecobee-mcp",
+  "version": "1.0.4"
+ },
+ "ecobee-setup-helper-mcp": {
+  "package": "@mrfentmen/ecobee-setup-helper-mcp",
+  "version": "1.0.0"
+ },
+ "edamame-salt-timing-mcp": {
+  "package": "@mrfentmen/edamame-salt-timing-mcp",
+  "version": "1.0.0"
+ },
+ "edgar-mcp": {
+  "package": "@mrfentmen/edgar-mcp",
+  "version": "1.0.3"
+ },
+ "edgeql-mcp": {
+  "package": "@mrfentmen/edgeql-mcp",
+  "version": "1.0.0"
+ },
+ "edifact-mcp": {
+  "package": "@mrfentmen/edifact-mcp",
+  "version": "1.0.0"
+ },
+ "editorial-cal-checklist-mcp": {
+  "package": "@mrfentmen/editorial-cal-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "editorial-cal-guide-mcp": {
+  "package": "@mrfentmen/editorial-cal-guide-mcp",
+  "version": "1.0.0"
+ },
+ "editorial-cal-tracker-mcp": {
+  "package": "@mrfentmen/editorial-cal-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "edje-data-collection-mcp": {
+  "package": "@mrfentmen/edje-data-collection-mcp",
+  "version": "1.0.0"
  }
 }
