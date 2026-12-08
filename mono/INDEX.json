@@ -1998,5 +1998,205 @@
  "birding-warbler-id-spring-track-mcp": {
   "package": "@mrfentmen/birding-warbler-id-spring-track-mcp",
   "version": "1.0.0"
+ },
+ "birthday-party-guide-mcp": {
+  "package": "@mrfentmen/birthday-party-guide-mcp",
+  "version": "1.0.0"
+ },
+ "birthday-party-planner-mcp": {
+  "package": "@mrfentmen/birthday-party-planner-mcp",
+  "version": "1.0.0"
+ },
+ "bison-mcp": {
+  "package": "@mrfentmen/bison-mcp",
+  "version": "1.0.0"
+ },
+ "bitbake-mcp": {
+  "package": "@mrfentmen/bitbake-mcp",
+  "version": "1.0.0"
+ },
+ "bitbucket-mcp": {
+  "package": "@mrfentmen/bitbucket-mcp",
+  "version": "1.0.5"
+ },
+ "bitcoiner-mcp": {
+  "package": "bitcoiner-mcp",
+  "version": "1.0.5"
+ },
+ "bitfinex-mcp": {
+  "package": "bitfinex-mcp",
+  "version": "1.0.5"
+ },
+ "bitflyer-mcp": {
+  "package": "bitflyer-mcp",
+  "version": "1.0.5"
+ },
+ "bitget-mcp": {
+  "package": "bitget-mcp",
+  "version": "1.0.5"
+ },
+ "bithumb-mcp": {
+  "package": "@mrfentmen/bithumb-mcp",
+  "version": "1.0.5"
+ },
+ "bitso-mcp": {
+  "package": "bitso-mcp",
+  "version": "1.0.5"
+ },
+ "bitstamp-mcp": {
+  "package": "bitstamp-mcp",
+  "version": "1.0.5"
+ },
+ "bitwarden-mcp": {
+  "package": "@mrfentmen/bitwarden-mcp",
+  "version": "1.0.7"
+ },
+ "bkk-mcp": {
+  "package": "bkk-mcp",
+  "version": "1.0.3"
+ },
+ "blackout-curtain-guide-mcp": {
+  "package": "@mrfentmen/blackout-curtain-guide-mcp",
+  "version": "1.0.0"
+ },
+ "blind-install-guide-mcp": {
+  "package": "@mrfentmen/blind-install-guide-mcp",
+  "version": "1.0.0"
+ },
+ "blink-camera-setup-mcp": {
+  "package": "@mrfentmen/blink-camera-setup-mcp",
+  "version": "1.0.0"
+ },
+ "blister-care-kit-mcp": {
+  "package": "@mrfentmen/blister-care-kit-mcp",
+  "version": "1.0.0"
+ },
+ "blister-tape-kit-mcp": {
+  "package": "@mrfentmen/blister-tape-kit-mcp",
+  "version": "1.0.0"
+ },
+ "blitzbasic-mcp": {
+  "package": "@mrfentmen/blitzbasic-mcp",
+  "version": "1.0.0"
+ },
+ "blitzmax-mcp": {
+  "package": "@mrfentmen/blitzmax-mcp",
+  "version": "1.0.0"
+ },
+ "blizzard-mcp": {
+  "package": "blizzard-mcp",
+  "version": "1.0.5"
+ },
+ "block-party-audit-mcp": {
+  "package": "@mrfentmen/block-party-audit-mcp",
+  "version": "1.0.0"
+ },
+ "block-party-checklist-mcp": {
+  "package": "@mrfentmen/block-party-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "block-party-compare-mcp": {
+  "package": "@mrfentmen/block-party-compare-mcp",
+  "version": "1.0.0"
+ },
+ "block-party-guide-mcp": {
+  "package": "@mrfentmen/block-party-guide-mcp",
+  "version": "1.0.0"
+ },
+ "block-party-planner-mcp": {
+  "package": "@mrfentmen/block-party-planner-mcp",
+  "version": "1.0.0"
+ },
+ "blockchain-info-mcp": {
+  "package": "@mrfentmen/blockchain-info-mcp",
+  "version": "1.0.1"
+ },
+ "blockchain-mcp": {
+  "package": "@mrfentmen/blockchain-mcp",
+  "version": "1.0.5"
+ },
+ "blockchair-mcp": {
+  "package": "@mrfentmen/blockchair-mcp",
+  "version": "1.0.0"
+ },
+ "blockcypher-mcp": {
+  "package": "blockcypher-mcp",
+  "version": "1.0.5"
+ },
+ "blocking-mat-setup-mcp": {
+  "package": "@mrfentmen/blocking-mat-setup-mcp",
+  "version": "1.0.0"
+ },
+ "blood-drive-compare-mcp": {
+  "package": "@mrfentmen/blood-drive-compare-mcp",
+  "version": "1.0.0"
+ },
+ "blood-drive-tracker-mcp": {
+  "package": "@mrfentmen/blood-drive-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "blood-pressure-log-mcp": {
+  "package": "@mrfentmen/blood-pressure-log-mcp",
+  "version": "1.0.0"
+ },
+ "bls-mcp": {
+  "package": "@mrfentmen/bls-mcp",
+  "version": "1.0.1"
+ },
+ "blubrry-mcp": {
+  "package": "blubrry-mcp",
+  "version": "1.0.7"
+ },
+ "blue-apron-recipe-box-mcp": {
+  "package": "@mrfentmen/blue-apron-recipe-box-mcp",
+  "version": "1.0.0"
+ },
+ "blueberry-ph-guide-mcp": {
+  "package": "@mrfentmen/blueberry-ph-guide-mcp",
+  "version": "1.0.0"
+ },
+ "blueprint-set-audit-mcp": {
+  "package": "@mrfentmen/blueprint-set-audit-mcp",
+  "version": "1.0.0"
+ },
+ "blueprint-set-guide-mcp": {
+  "package": "@mrfentmen/blueprint-set-guide-mcp",
+  "version": "1.0.0"
+ },
+ "blueprint-set-tracker-mcp": {
+  "package": "@mrfentmen/blueprint-set-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "bluesky-mcp": {
+  "package": "@mrfentmen/bluesky-mcp",
+  "version": "1.0.5"
+ },
+ "bluespec-bh-mcp": {
+  "package": "@mrfentmen/bluespec-bh-mcp",
+  "version": "1.0.0"
+ },
+ "bluespec-mcp": {
+  "package": "@mrfentmen/bluespec-mcp",
+  "version": "1.0.0"
+ },
+ "bmkg-mcp": {
+  "package": "bmkg-mcp",
+  "version": "1.0.6"
+ },
+ "board-game-cafe-finder-mcp": {
+  "package": "@mrfentmen/board-game-cafe-finder-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-game-night-picks-check-mcp": {
+  "package": "@mrfentmen/board-games-game-night-picks-check-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-game-night-picks-compare-mcp": {
+  "package": "@mrfentmen/board-games-game-night-picks-compare-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-game-night-picks-cost-mcp": {
+  "package": "@mrfentmen/board-games-game-night-picks-cost-mcp",
+  "version": "1.0.0"
  }
 }
