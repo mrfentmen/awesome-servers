@@ -998,5 +998,205 @@
  "attic-fan-guide-mcp": {
   "package": "@mrfentmen/attic-fan-guide-mcp",
   "version": "1.0.0"
+ },
+ "attic-insulation-guide-mcp": {
+  "package": "@mrfentmen/attic-insulation-guide-mcp",
+  "version": "1.0.0"
+ },
+ "atv-oil-change-mcp": {
+  "package": "@mrfentmen/atv-oil-change-mcp",
+  "version": "1.0.0"
+ },
+ "audible-audiobook-picker-mcp": {
+  "package": "@mrfentmen/audible-audiobook-picker-mcp",
+  "version": "1.0.0"
+ },
+ "audience-grow-guide-mcp": {
+  "package": "@mrfentmen/audience-grow-guide-mcp",
+  "version": "1.0.0"
+ },
+ "audiobook-compare-mcp": {
+  "package": "@mrfentmen/audiobook-compare-mcp",
+  "version": "1.0.0"
+ },
+ "audiobook-tracker-mcp": {
+  "package": "@mrfentmen/audiobook-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "audit-trail-audit-mcp": {
+  "package": "@mrfentmen/audit-trail-audit-mcp",
+  "version": "1.0.0"
+ },
+ "audit-trail-compare-mcp": {
+  "package": "@mrfentmen/audit-trail-compare-mcp",
+  "version": "1.0.0"
+ },
+ "audit-trail-guide-mcp": {
+  "package": "@mrfentmen/audit-trail-guide-mcp",
+  "version": "1.0.0"
+ },
+ "audit-trail-tracker-mcp": {
+  "package": "@mrfentmen/audit-trail-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "auditd-mcp": {
+  "package": "@mrfentmen/auditd-mcp",
+  "version": "1.0.0"
+ },
+ "audius-mcp": {
+  "package": "audius-mcp",
+  "version": "1.0.6"
+ },
+ "augeas-mcp": {
+  "package": "@mrfentmen/augeas-mcp",
+  "version": "1.0.0"
+ },
+ "auger-blade-sharpen-mcp": {
+  "package": "@mrfentmen/auger-blade-sharpen-mcp",
+  "version": "1.0.0"
+ },
+ "aur-mcp": {
+  "package": "@mrfentmen/aur-mcp",
+  "version": "1.0.0"
+ },
+ "auspost-mcp": {
+  "package": "auspost-mcp",
+  "version": "1.0.0"
+ },
+ "auto-diagnostics-brake-noise-check-mcp": {
+  "package": "@mrfentmen/auto-diagnostics-brake-noise-check-mcp",
+  "version": "1.0.0"
+ },
+ "auto-diagnostics-brake-noise-index-mcp": {
+  "package": "@mrfentmen/auto-diagnostics-brake-noise-index-mcp",
+  "version": "1.0.0"
+ },
+ "auto-diagnostics-brake-noise-match-mcp": {
+  "package": "@mrfentmen/auto-diagnostics-brake-noise-match-mcp",
+  "version": "1.0.0"
+ },
+ "auto-diagnostics-brake-noise-plan-mcp": {
+  "package": "@mrfentmen/auto-diagnostics-brake-noise-plan-mcp",
+  "version": "1.0.0"
+ },
+ "auto-diagnostics-ev-battery-plan-mcp": {
+  "package": "@mrfentmen/auto-diagnostics-ev-battery-plan-mcp",
+  "version": "1.0.0"
+ },
+ "auto-diagnostics-ev-battery-sim-mcp": {
+  "package": "@mrfentmen/auto-diagnostics-ev-battery-sim-mcp",
+  "version": "1.0.0"
+ },
+ "auto-diagnostics-live-sensor-check-mcp": {
+  "package": "@mrfentmen/auto-diagnostics-live-sensor-check-mcp",
+  "version": "1.0.0"
+ },
+ "auto-diagnostics-live-sensor-cost-mcp": {
+  "package": "@mrfentmen/auto-diagnostics-live-sensor-cost-mcp",
+  "version": "1.0.0"
+ },
+ "auto-diagnostics-live-sensor-index-mcp": {
+  "package": "@mrfentmen/auto-diagnostics-live-sensor-index-mcp",
+  "version": "1.0.0"
+ },
+ "auto-diagnostics-live-sensor-match-mcp": {
+  "package": "@mrfentmen/auto-diagnostics-live-sensor-match-mcp",
+  "version": "1.0.0"
+ },
+ "auto-diagnostics-live-sensor-plan-mcp": {
+  "package": "@mrfentmen/auto-diagnostics-live-sensor-plan-mcp",
+  "version": "1.0.0"
+ },
+ "auto-diagnostics-live-sensor-sim-mcp": {
+  "package": "@mrfentmen/auto-diagnostics-live-sensor-sim-mcp",
+  "version": "1.0.0"
+ },
+ "auto-diagnostics-misfire-index-mcp": {
+  "package": "@mrfentmen/auto-diagnostics-misfire-index-mcp",
+  "version": "1.0.0"
+ },
+ "auto-diagnostics-misfire-match-mcp": {
+  "package": "@mrfentmen/auto-diagnostics-misfire-match-mcp",
+  "version": "1.0.0"
+ },
+ "auto-diagnostics-misfire-plan-mcp": {
+  "package": "@mrfentmen/auto-diagnostics-misfire-plan-mcp",
+  "version": "1.0.0"
+ },
+ "auto-diagnostics-misfire-sim-mcp": {
+  "package": "@mrfentmen/auto-diagnostics-misfire-sim-mcp",
+  "version": "1.0.0"
+ },
+ "auto-diagnostics-obd-codes-check-mcp": {
+  "package": "@mrfentmen/auto-diagnostics-obd-codes-check-mcp",
+  "version": "1.0.0"
+ },
+ "auto-diagnostics-obd-codes-cost-mcp": {
+  "package": "@mrfentmen/auto-diagnostics-obd-codes-cost-mcp",
+  "version": "1.0.0"
+ },
+ "auto-diagnostics-obd-codes-index-mcp": {
+  "package": "@mrfentmen/auto-diagnostics-obd-codes-index-mcp",
+  "version": "1.0.0"
+ },
+ "auto-diagnostics-obd-codes-plan-mcp": {
+  "package": "@mrfentmen/auto-diagnostics-obd-codes-plan-mcp",
+  "version": "1.0.0"
+ },
+ "auto-diagnostics-obd-codes-sim-mcp": {
+  "package": "@mrfentmen/auto-diagnostics-obd-codes-sim-mcp",
+  "version": "1.0.0"
+ },
+ "auto-warranty-guide-mcp": {
+  "package": "@mrfentmen/auto-warranty-guide-mcp",
+  "version": "1.0.0"
+ },
+ "autohotkey-mcp": {
+  "package": "@mrfentmen/autohotkey-mcp",
+  "version": "1.0.0"
+ },
+ "autoit-mcp": {
+  "package": "@mrfentmen/autoit-mcp",
+  "version": "1.0.0"
+ },
+ "automationml-mcp": {
+  "package": "@mrfentmen/automationml-mcp",
+  "version": "1.0.0"
+ },
+ "autosar-arxml-mcp": {
+  "package": "@mrfentmen/autosar-arxml-mcp",
+  "version": "1.0.0"
+ },
+ "autotools-mcp": {
+  "package": "@mrfentmen/autotools-mcp",
+  "version": "1.0.1"
+ },
+ "avalanche-beacon-guide-mcp": {
+  "package": "@mrfentmen/avalanche-beacon-guide-mcp",
+  "version": "1.0.0"
+ },
+ "avatar-mcp": {
+  "package": "avatar-mcp",
+  "version": "1.0.5"
+ },
+ "avianne-mcp": {
+  "package": "avianne-mcp",
+  "version": "1.1.2"
+ },
+ "aviation-weather-mcp": {
+  "package": "@mrfentmen/aviation-weather-mcp",
+  "version": "1.0.6"
+ },
+ "aviationweather-mcp": {
+  "package": "@mrfentmen/aviationweather-mcp",
+  "version": "1.0.0"
+ },
+ "avisynth-mcp": {
+  "package": "@mrfentmen/avisynth-mcp",
+  "version": "1.0.0"
+ },
+ "awk-mcp": {
+  "package": "@mrfentmen/awk-mcp",
+  "version": "1.0.0"
  }
 }
