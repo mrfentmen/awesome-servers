@@ -6598,5 +6598,205 @@
  "emt-exam-prep-guide-mcp": {
   "package": "@mrfentmen/emt-exam-prep-guide-mcp",
   "version": "1.0.0"
+ },
+ "endian-mcp": {
+  "package": "@mrfentmen/endian-mcp",
+  "version": "1.0.1"
+ },
+ "endoflife-date-mcp": {
+  "package": "@mrfentmen/endoflife-date-mcp",
+  "version": "1.0.0"
+ },
+ "endoflife-mcp": {
+  "package": "@mrfentmen/endoflife-mcp",
+  "version": "1.0.4"
+ },
+ "energinet-mcp": {
+  "package": "energinet-mcp",
+  "version": "1.0.4"
+ },
+ "energy-charts-mcp": {
+  "package": "@mrfentmen/energy-charts-mcp",
+  "version": "1.0.0"
+ },
+ "enrico-mcp": {
+  "package": "enrico-mcp",
+  "version": "1.0.5"
+ },
+ "ensembl-mcp": {
+  "package": "@mrfentmen/ensembl-mcp",
+  "version": "1.0.1"
+ },
+ "ensideas-mcp": {
+  "package": "ensideas-mcp",
+  "version": "1.0.4"
+ },
+ "entur-mcp": {
+  "package": "entur-mcp",
+  "version": "1.0.3"
+ },
+ "env-config-audit-mcp": {
+  "package": "@mrfentmen/env-config-audit-mcp",
+  "version": "1.0.0"
+ },
+ "env-config-checklist-mcp": {
+  "package": "@mrfentmen/env-config-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "env-config-compare-mcp": {
+  "package": "@mrfentmen/env-config-compare-mcp",
+  "version": "1.0.0"
+ },
+ "env-contract-mcp": {
+  "package": "env-contract-mcp",
+  "version": "1.0.5"
+ },
+ "envirocar-mcp": {
+  "package": "envirocar-mcp",
+  "version": "1.0.4"
+ },
+ "eol-mcp": {
+  "package": "@mrfentmen/eol-mcp",
+  "version": "1.0.0"
+ },
+ "epa-echo-mcp": {
+  "package": "@mrfentmen/epa-echo-mcp",
+  "version": "1.0.2"
+ },
+ "epa-frs-mcp": {
+  "package": "epa-frs-mcp",
+  "version": "1.0.4"
+ },
+ "epic-free-games-mcp": {
+  "package": "epic-free-games-mcp",
+  "version": "1.0.5"
+ },
+ "epic-games-mcp": {
+  "package": "@mrfentmen/epic-games-mcp",
+  "version": "1.0.0"
+ },
+ "episodate-mcp": {
+  "package": "episodate-mcp",
+  "version": "1.0.4"
+ },
+ "epo-mcp": {
+  "package": "epo-mcp",
+  "version": "1.0.6"
+ },
+ "epson-ink-tracker-mcp": {
+  "package": "@mrfentmen/epson-ink-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "epss-mcp": {
+  "package": "@mrfentmen/epss-mcp",
+  "version": "1.0.1"
+ },
+ "eq-mcp": {
+  "package": "@mrfentmen/eq-mcp",
+  "version": "1.0.0"
+ },
+ "equipment-maint-checklist-mcp": {
+  "package": "@mrfentmen/equipment-maint-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "equipment-maint-guide-mcp": {
+  "package": "@mrfentmen/equipment-maint-guide-mcp",
+  "version": "1.0.0"
+ },
+ "equipment-maint-tracker-mcp": {
+  "package": "@mrfentmen/equipment-maint-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "er-api-mcp": {
+  "package": "@mrfentmen/er-api-mcp",
+  "version": "1.0.0"
+ },
+ "er-visit-prep-audit-mcp": {
+  "package": "@mrfentmen/er-visit-prep-audit-mcp",
+  "version": "1.0.0"
+ },
+ "er-visit-prep-guide-mcp": {
+  "package": "@mrfentmen/er-visit-prep-guide-mcp",
+  "version": "1.0.0"
+ },
+ "ergoscript-mcp": {
+  "package": "@mrfentmen/ergoscript-mcp",
+  "version": "1.0.0"
+ },
+ "ericemanuel-mcp": {
+  "package": "ericemanuel-mcp",
+  "version": "1.1.3"
+ },
+ "erlang-mcp": {
+  "package": "@mrfentmen/erlang-mcp",
+  "version": "1.0.0"
+ },
+ "escape-ladder-guide-mcp": {
+  "package": "@mrfentmen/escape-ladder-guide-mcp",
+  "version": "1.0.0"
+ },
+ "escape-room-finder-mcp": {
+  "package": "@mrfentmen/escape-room-finder-mcp",
+  "version": "1.0.0"
+ },
+ "escrow-shortage-fix-mcp": {
+  "package": "@mrfentmen/escrow-shortage-fix-mcp",
+  "version": "1.0.0"
+ },
+ "esim-travel-picker-mcp": {
+  "package": "@mrfentmen/esim-travel-picker-mcp",
+  "version": "1.0.0"
+ },
+ "esm-mcp": {
+  "package": "esm-mcp",
+  "version": "1.0.4"
+ },
+ "esplora-mcp": {
+  "package": "esplora-mcp",
+  "version": "1.0.5"
+ },
+ "espn-core-mcp": {
+  "package": "espn-core-mcp",
+  "version": "1.1.0"
+ },
+ "espn-fantasy-guide-mcp": {
+  "package": "@mrfentmen/espn-fantasy-guide-mcp",
+  "version": "1.0.0"
+ },
+ "espn-mcp": {
+  "package": "@mrfentmen/espn-mcp",
+  "version": "1.0.0"
+ },
+ "espn-score-tracker-mcp": {
+  "package": "@mrfentmen/espn-score-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "esports-compare-mcp": {
+  "package": "@mrfentmen/esports-compare-mcp",
+  "version": "1.0.0"
+ },
+ "espresso-shot-timer-mcp": {
+  "package": "@mrfentmen/espresso-shot-timer-mcp",
+  "version": "1.0.0"
+ },
+ "essential-oil-dilution-mcp": {
+  "package": "@mrfentmen/essential-oil-dilution-mcp",
+  "version": "1.0.0"
+ },
+ "estate-asset-inventory-check-mcp": {
+  "package": "@mrfentmen/estate-asset-inventory-check-mcp",
+  "version": "1.0.0"
+ },
+ "estate-funeral-cost-compare-check-mcp": {
+  "package": "@mrfentmen/estate-funeral-cost-compare-check-mcp",
+  "version": "1.0.0"
+ },
+ "estate-planning-guide-mcp": {
+  "package": "@mrfentmen/estate-planning-guide-mcp",
+  "version": "1.0.0"
+ },
+ "estate-probate-document-pack-check-mcp": {
+  "package": "@mrfentmen/estate-probate-document-pack-check-mcp",
+  "version": "1.0.0"
  }
 }
