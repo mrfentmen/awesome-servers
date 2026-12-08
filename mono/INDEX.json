@@ -198,5 +198,205 @@
  "active-oberon-mcp": {
   "package": "@mrfentmen/active-oberon-mcp",
   "version": "1.0.0"
+ },
+ "ad-campaign-audit-mcp": {
+  "package": "@mrfentmen/ad-campaign-audit-mcp",
+  "version": "1.0.0"
+ },
+ "ad-campaign-compare-mcp": {
+  "package": "@mrfentmen/ad-campaign-compare-mcp",
+  "version": "1.0.0"
+ },
+ "ad-campaign-tracker-mcp": {
+  "package": "@mrfentmen/ad-campaign-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "ada-audit-audit-mcp": {
+  "package": "@mrfentmen/ada-audit-audit-mcp",
+  "version": "1.0.0"
+ },
+ "ada-audit-guide-mcp": {
+  "package": "@mrfentmen/ada-audit-guide-mcp",
+  "version": "1.0.0"
+ },
+ "ada-audit-tracker-mcp": {
+  "package": "@mrfentmen/ada-audit-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "ada-mcp": {
+  "package": "@mrfentmen/ada-mcp",
+  "version": "1.0.0"
+ },
+ "adabas-natural-mcp": {
+  "package": "@mrfentmen/adabas-natural-mcp",
+  "version": "1.0.1"
+ },
+ "adblock-filter-list-mcp": {
+  "package": "@mrfentmen/adblock-filter-list-mcp",
+  "version": "1.0.0"
+ },
+ "adguardhome-mcp": {
+  "package": "adguardhome-mcp",
+  "version": "1.0.9"
+ },
+ "adidas-drop-tracker-mcp": {
+  "package": "@mrfentmen/adidas-drop-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "admissions-compare-mcp": {
+  "package": "@mrfentmen/admissions-compare-mcp",
+  "version": "1.0.0"
+ },
+ "admissions-tracker-mcp": {
+  "package": "@mrfentmen/admissions-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "adobe-font-metrics-mcp": {
+  "package": "@mrfentmen/adobe-font-metrics-mcp",
+  "version": "1.0.0"
+ },
+ "adobe-premiere-mcp": {
+  "package": "@mrfentmen/adobe-premiere-mcp",
+  "version": "1.0.6"
+ },
+ "adsb-mcp": {
+  "package": "@mrfentmen/adsb-mcp",
+  "version": "1.0.1"
+ },
+ "adsbdb-mcp": {
+  "package": "@mrfentmen/adsbdb-mcp",
+  "version": "1.0.1"
+ },
+ "adt-alarm-guide-mcp": {
+  "package": "@mrfentmen/adt-alarm-guide-mcp",
+  "version": "1.0.0"
+ },
+ "advice-mcp": {
+  "package": "advice-mcp",
+  "version": "1.0.6"
+ },
+ "adviceslip-mcp": {
+  "package": "@mrfentmen/adviceslip-mcp",
+  "version": "1.0.0"
+ },
+ "aetna-benefits-checker-mcp": {
+  "package": "@mrfentmen/aetna-benefits-checker-mcp",
+  "version": "1.0.0"
+ },
+ "affirmations-mcp": {
+  "package": "affirmations-mcp",
+  "version": "1.0.5"
+ },
+ "afm-mcp": {
+  "package": "@mrfentmen/afm-mcp",
+  "version": "1.0.0"
+ },
+ "aftershave-balm-picker-mcp": {
+  "package": "@mrfentmen/aftershave-balm-picker-mcp",
+  "version": "1.0.0"
+ },
+ "agda-mcp": {
+  "package": "@mrfentmen/agda-mcp",
+  "version": "1.0.0"
+ },
+ "agent-eval-checklist-mcp": {
+  "package": "@mrfentmen/agent-eval-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "agent-eval-compare-mcp": {
+  "package": "@mrfentmen/agent-eval-compare-mcp",
+  "version": "1.0.0"
+ },
+ "agify-mcp": {
+  "package": "agify-mcp",
+  "version": "1.0.6"
+ },
+ "ags-script-mcp": {
+  "package": "@mrfentmen/ags-script-mcp",
+  "version": "1.0.0"
+ },
+ "ai-tomogotchi-mcp": {
+  "package": "ai-tomogotchi-mcp",
+  "version": "1.0.1"
+ },
+ "aidl-mcp": {
+  "package": "@mrfentmen/aidl-mcp",
+  "version": "1.0.0"
+ },
+ "aidx-mcp": {
+  "package": "@mrfentmen/aidx-mcp",
+  "version": "1.0.0"
+ },
+ "aiken-mcp": {
+  "package": "@mrfentmen/aiken-mcp",
+  "version": "1.0.0"
+ },
+ "aimeleondore-mcp": {
+  "package": "aimeleondore-mcp",
+  "version": "1.0.8"
+ },
+ "air-fryer-convert-chart-mcp": {
+  "package": "@mrfentmen/air-fryer-convert-chart-mcp",
+  "version": "1.0.0"
+ },
+ "air-purifier-filter-mcp": {
+  "package": "@mrfentmen/air-purifier-filter-mcp",
+  "version": "1.0.0"
+ },
+ "air-quality-audit-mcp": {
+  "package": "@mrfentmen/air-quality-audit-mcp",
+  "version": "1.0.0"
+ },
+ "air-quality-commute-exposure-cost-mcp": {
+  "package": "@mrfentmen/air-quality-commute-exposure-cost-mcp",
+  "version": "1.0.0"
+ },
+ "air-quality-commute-exposure-index-mcp": {
+  "package": "@mrfentmen/air-quality-commute-exposure-index-mcp",
+  "version": "1.0.0"
+ },
+ "air-quality-compare-mcp": {
+  "package": "@mrfentmen/air-quality-compare-mcp",
+  "version": "1.0.0"
+ },
+ "air-quality-guide-mcp": {
+  "package": "@mrfentmen/air-quality-guide-mcp",
+  "version": "1.0.0"
+ },
+ "air-quality-indoor-voc-index-mcp": {
+  "package": "@mrfentmen/air-quality-indoor-voc-index-mcp",
+  "version": "1.0.0"
+ },
+ "air-quality-indoor-voc-plan-mcp": {
+  "package": "@mrfentmen/air-quality-indoor-voc-plan-mcp",
+  "version": "1.0.0"
+ },
+ "air-quality-indoor-voc-sim-mcp": {
+  "package": "@mrfentmen/air-quality-indoor-voc-sim-mcp",
+  "version": "1.0.0"
+ },
+ "air-quality-mcp": {
+  "package": "@mrfentmen/air-quality-mcp",
+  "version": "1.0.1"
+ },
+ "air-quality-mold-spore-check-mcp": {
+  "package": "@mrfentmen/air-quality-mold-spore-check-mcp",
+  "version": "1.0.0"
+ },
+ "air-quality-mold-spore-cost-mcp": {
+  "package": "@mrfentmen/air-quality-mold-spore-cost-mcp",
+  "version": "1.0.0"
+ },
+ "air-quality-mold-spore-index-mcp": {
+  "package": "@mrfentmen/air-quality-mold-spore-index-mcp",
+  "version": "1.0.0"
+ },
+ "air-quality-mold-spore-plan-mcp": {
+  "package": "@mrfentmen/air-quality-mold-spore-plan-mcp",
+  "version": "1.0.0"
+ },
+ "air-quality-mold-spore-sim-mcp": {
+  "package": "@mrfentmen/air-quality-mold-spore-sim-mcp",
+  "version": "1.0.0"
  }
 }
