@@ -14198,5 +14198,205 @@
  "netflix-watchlist-picker-mcp": {
   "package": "@mrfentmen/netflix-watchlist-picker-mcp",
   "version": "1.0.0"
+ },
+ "netgear-wifi-guide-mcp": {
+  "package": "@mrfentmen/netgear-wifi-guide-mcp",
+  "version": "1.0.0"
+ },
+ "netlinx-erb-mcp": {
+  "package": "@mrfentmen/netlinx-erb-mcp",
+  "version": "1.0.0"
+ },
+ "netlinx-mcp": {
+  "package": "@mrfentmen/netlinx-mcp",
+  "version": "1.0.0"
+ },
+ "netlinx-pluserb-mcp": {
+  "package": "@mrfentmen/netlinx-pluserb-mcp",
+  "version": "1.0.0"
+ },
+ "netlogo-mcp": {
+  "package": "@mrfentmen/netlogo-mcp",
+  "version": "1.0.0"
+ },
+ "nettle-harvest-guide-mcp": {
+  "package": "@mrfentmen/nettle-harvest-guide-mcp",
+  "version": "1.0.0"
+ },
+ "networking-followup-tracker-mcp": {
+  "package": "@mrfentmen/networking-followup-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "neuroml-mcp": {
+  "package": "@mrfentmen/neuroml-mcp",
+  "version": "1.0.1"
+ },
+ "neverbounce-mcp": {
+  "package": "neverbounce-mcp",
+  "version": "1.0.0"
+ },
+ "newborns-diaper-stock-count-check-mcp": {
+  "package": "@mrfentmen/newborns-diaper-stock-count-check-mcp",
+  "version": "1.0.0"
+ },
+ "newborns-diaper-stock-count-compare-mcp": {
+  "package": "@mrfentmen/newborns-diaper-stock-count-compare-mcp",
+  "version": "1.0.0"
+ },
+ "newborns-diaper-stock-count-match-mcp": {
+  "package": "@mrfentmen/newborns-diaper-stock-count-match-mcp",
+  "version": "1.0.0"
+ },
+ "newborns-diaper-stock-count-sim-mcp": {
+  "package": "@mrfentmen/newborns-diaper-stock-count-sim-mcp",
+  "version": "1.0.0"
+ },
+ "newborns-freezer-meal-train-compare-mcp": {
+  "package": "@mrfentmen/newborns-freezer-meal-train-compare-mcp",
+  "version": "1.0.0"
+ },
+ "newborns-freezer-meal-train-index-mcp": {
+  "package": "@mrfentmen/newborns-freezer-meal-train-index-mcp",
+  "version": "1.0.0"
+ },
+ "newborns-freezer-meal-train-match-mcp": {
+  "package": "@mrfentmen/newborns-freezer-meal-train-match-mcp",
+  "version": "1.0.0"
+ },
+ "newborns-sleep-shift-schedule-check-mcp": {
+  "package": "@mrfentmen/newborns-sleep-shift-schedule-check-mcp",
+  "version": "1.0.0"
+ },
+ "newborns-sleep-shift-schedule-index-mcp": {
+  "package": "@mrfentmen/newborns-sleep-shift-schedule-index-mcp",
+  "version": "1.0.0"
+ },
+ "newborns-sleep-shift-schedule-plan-mcp": {
+  "package": "@mrfentmen/newborns-sleep-shift-schedule-plan-mcp",
+  "version": "1.0.0"
+ },
+ "newborns-sleep-shift-schedule-sim-mcp": {
+  "package": "@mrfentmen/newborns-sleep-shift-schedule-sim-mcp",
+  "version": "1.0.0"
+ },
+ "newborns-sleep-shift-schedule-track-mcp": {
+  "package": "@mrfentmen/newborns-sleep-shift-schedule-track-mcp",
+  "version": "1.0.0"
+ },
+ "newborns-vaccine-visit-prep-check-mcp": {
+  "package": "@mrfentmen/newborns-vaccine-visit-prep-check-mcp",
+  "version": "1.0.0"
+ },
+ "newborns-vaccine-visit-prep-compare-mcp": {
+  "package": "@mrfentmen/newborns-vaccine-visit-prep-compare-mcp",
+  "version": "1.0.0"
+ },
+ "newborns-vaccine-visit-prep-cost-mcp": {
+  "package": "@mrfentmen/newborns-vaccine-visit-prep-cost-mcp",
+  "version": "1.0.0"
+ },
+ "newborns-vaccine-visit-prep-sim-mcp": {
+  "package": "@mrfentmen/newborns-vaccine-visit-prep-sim-mcp",
+  "version": "1.0.0"
+ },
+ "newborns-vaccine-visit-prep-track-mcp": {
+  "package": "@mrfentmen/newborns-vaccine-visit-prep-track-mcp",
+  "version": "1.0.0"
+ },
+ "newborns-visitor-rules-window-compare-mcp": {
+  "package": "@mrfentmen/newborns-visitor-rules-window-compare-mcp",
+  "version": "1.0.0"
+ },
+ "newborns-visitor-rules-window-cost-mcp": {
+  "package": "@mrfentmen/newborns-visitor-rules-window-cost-mcp",
+  "version": "1.0.0"
+ },
+ "newborns-visitor-rules-window-index-mcp": {
+  "package": "@mrfentmen/newborns-visitor-rules-window-index-mcp",
+  "version": "1.0.0"
+ },
+ "newborns-visitor-rules-window-match-mcp": {
+  "package": "@mrfentmen/newborns-visitor-rules-window-match-mcp",
+  "version": "1.0.0"
+ },
+ "newborns-visitor-rules-window-plan-mcp": {
+  "package": "@mrfentmen/newborns-visitor-rules-window-plan-mcp",
+  "version": "1.0.0"
+ },
+ "newborns-visitor-rules-window-track-mcp": {
+  "package": "@mrfentmen/newborns-visitor-rules-window-track-mcp",
+  "version": "1.0.0"
+ },
+ "newick-tree-mcp": {
+  "package": "@mrfentmen/newick-tree-mcp",
+  "version": "1.0.1"
+ },
+ "newlisp-mcp": {
+  "package": "@mrfentmen/newlisp-mcp",
+  "version": "1.0.0"
+ },
+ "newsroom-budget-tracker-mcp": {
+  "package": "@mrfentmen/newsroom-budget-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "nextbus-mcp": {
+  "package": "nextbus-mcp",
+  "version": "1.0.2"
+ },
+ "nextflow-mcp": {
+  "package": "@mrfentmen/nextflow-mcp",
+  "version": "1.0.0"
+ },
+ "nexus-phylo-mcp": {
+  "package": "@mrfentmen/nexus-phylo-mcp",
+  "version": "1.0.1"
+ },
+ "nfl-schedule-tracker-mcp": {
+  "package": "@mrfentmen/nfl-schedule-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "nfl-score-tracker-mcp": {
+  "package": "@mrfentmen/nfl-score-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "nft-collection-audit-mcp": {
+  "package": "@mrfentmen/nft-collection-audit-mcp",
+  "version": "1.0.0"
+ },
+ "nft-collection-tracker-mcp": {
+  "package": "@mrfentmen/nft-collection-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "nftables-mcp": {
+  "package": "@mrfentmen/nftables-mcp",
+  "version": "1.0.1"
+ },
+ "nhl-mcp": {
+  "package": "@mrfentmen/nhl-mcp",
+  "version": "1.0.2"
+ },
+ "nhtsa-mcp": {
+  "package": "nhtsa-mcp",
+  "version": "1.0.1"
+ },
+ "nice-mcp": {
+  "package": "@mrfentmen/nice-mcp",
+  "version": "1.0.0"
+ },
+ "nickel-mcp": {
+  "package": "@mrfentmen/nickel-mcp",
+  "version": "1.0.0"
+ },
+ "night-feeding-log-mcp": {
+  "package": "@mrfentmen/night-feeding-log-mcp",
+  "version": "1.0.0"
+ },
+ "nike-shoe-finder-mcp": {
+  "package": "@mrfentmen/nike-shoe-finder-mcp",
+  "version": "1.0.0"
+ },
+ "ninja-airfryer-cook-mcp": {
+  "package": "@mrfentmen/ninja-airfryer-cook-mcp",
+  "version": "1.0.0"
  }
 }
