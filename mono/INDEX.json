@@ -18398,5 +18398,205 @@
  "ring-mcp": {
   "package": "@mrfentmen/ring-mcp",
   "version": "1.0.0"
+ },
+ "riotgames-mcp": {
+  "package": "riotgames-mcp",
+  "version": "1.0.1"
+ },
+ "ripestat-mcp": {
+  "package": "@mrfentmen/ripestat-mcp",
+  "version": "1.0.0"
+ },
+ "riscv-assembly-mcp": {
+  "package": "@mrfentmen/riscv-assembly-mcp",
+  "version": "1.0.0"
+ },
+ "rmarkdown-mcp": {
+  "package": "@mrfentmen/rmarkdown-mcp",
+  "version": "1.0.0"
+ },
+ "rng-mcp": {
+  "package": "rng-mcp",
+  "version": "1.0.3"
+ },
+ "road-trip-audit-mcp": {
+  "package": "@mrfentmen/road-trip-audit-mcp",
+  "version": "1.0.0"
+ },
+ "road-trip-snack-pack-mcp": {
+  "package": "@mrfentmen/road-trip-snack-pack-mcp",
+  "version": "1.0.0"
+ },
+ "roast-level-compare-mcp": {
+  "package": "@mrfentmen/roast-level-compare-mcp",
+  "version": "1.0.0"
+ },
+ "roblox-games-mcp": {
+  "package": "@mrfentmen/roblox-games-mcp",
+  "version": "1.0.0"
+ },
+ "roblox-mcp": {
+  "package": "@mrfentmen/roblox-mcp",
+  "version": "1.0.3"
+ },
+ "robohash-mcp": {
+  "package": "robohash-mcp",
+  "version": "1.0.3"
+ },
+ "roborock-map-guide-mcp": {
+  "package": "@mrfentmen/roborock-map-guide-mcp",
+  "version": "1.0.0"
+ },
+ "robot-arm-guide-mcp": {
+  "package": "@mrfentmen/robot-arm-guide-mcp",
+  "version": "1.0.0"
+ },
+ "robot-vacuum-map-mcp": {
+  "package": "@mrfentmen/robot-vacuum-map-mcp",
+  "version": "1.0.0"
+ },
+ "robotframework-mcp": {
+  "package": "@mrfentmen/robotframework-mcp",
+  "version": "1.0.0"
+ },
+ "roc-mcp": {
+  "package": "@mrfentmen/roc-mcp",
+  "version": "1.0.0"
+ },
+ "rock-identify-audit-mcp": {
+  "package": "@mrfentmen/rock-identify-audit-mcp",
+  "version": "1.0.0"
+ },
+ "rock-identify-checklist-mcp": {
+  "package": "@mrfentmen/rock-identify-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "rock-identify-compare-mcp": {
+  "package": "@mrfentmen/rock-identify-compare-mcp",
+  "version": "1.0.0"
+ },
+ "rock-identify-guide-mcp": {
+  "package": "@mrfentmen/rock-identify-guide-mcp",
+  "version": "1.0.0"
+ },
+ "rock-identify-tracker-mcp": {
+  "package": "@mrfentmen/rock-identify-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "rocq-prover-mcp": {
+  "package": "@mrfentmen/rocq-prover-mcp",
+  "version": "1.0.0"
+ },
+ "roff-manpage-mcp": {
+  "package": "@mrfentmen/roff-manpage-mcp",
+  "version": "1.0.0"
+ },
+ "rolex-mcp": {
+  "package": "rolex-mcp",
+  "version": "1.0.6"
+ },
+ "rollbar-mcp": {
+  "package": "rollbar-mcp",
+  "version": "1.1.3"
+ },
+ "roller-skate-guide-mcp": {
+  "package": "@mrfentmen/roller-skate-guide-mcp",
+  "version": "1.0.0"
+ },
+ "rom-mcp": {
+  "package": "@mrfentmen/rom-mcp",
+  "version": "1.2.1"
+ },
+ "ron-swanson-mcp": {
+  "package": "ron-swanson-mcp",
+  "version": "1.0.2"
+ },
+ "roof-box-install-mcp": {
+  "package": "@mrfentmen/roof-box-install-mcp",
+  "version": "1.0.0"
+ },
+ "roof-rake-guide-mcp": {
+  "package": "@mrfentmen/roof-rake-guide-mcp",
+  "version": "1.0.0"
+ },
+ "roof-shingle-repair-mcp": {
+  "package": "@mrfentmen/roof-shingle-repair-mcp",
+  "version": "1.0.0"
+ },
+ "rooftop-garden-audit-mcp": {
+  "package": "@mrfentmen/rooftop-garden-audit-mcp",
+  "version": "1.0.0"
+ },
+ "ror-mcp": {
+  "package": "ror-mcp",
+  "version": "1.0.1"
+ },
+ "rose-hip-tea-guide-mcp": {
+  "package": "@mrfentmen/rose-hip-tea-guide-mcp",
+  "version": "1.0.0"
+ },
+ "rose-prune-guide-mcp": {
+  "package": "@mrfentmen/rose-prune-guide-mcp",
+  "version": "1.0.0"
+ },
+ "rosettanet-mcp": {
+  "package": "@mrfentmen/rosettanet-mcp",
+  "version": "1.0.0"
+ },
+ "roth-ira-compare-mcp": {
+  "package": "@mrfentmen/roth-ira-compare-mcp",
+  "version": "1.0.0"
+ },
+ "roth-ira-guide-mcp": {
+  "package": "@mrfentmen/roth-ira-guide-mcp",
+  "version": "1.0.0"
+ },
+ "roth-ira-ladder-guide-mcp": {
+  "package": "@mrfentmen/roth-ira-ladder-guide-mcp",
+  "version": "1.0.0"
+ },
+ "roth-ira-tracker-mcp": {
+  "package": "@mrfentmen/roth-ira-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "roto-rooter-drain-mcp": {
+  "package": "@mrfentmen/roto-rooter-drain-mcp",
+  "version": "1.0.0"
+ },
+ "rotor-resurface-guide-mcp": {
+  "package": "@mrfentmen/rotor-resurface-guide-mcp",
+  "version": "1.0.0"
+ },
+ "rouge-mcp": {
+  "package": "@mrfentmen/rouge-mcp",
+  "version": "1.0.0"
+ },
+ "router-bit-guide-mcp": {
+  "package": "@mrfentmen/router-bit-guide-mcp",
+  "version": "1.0.0"
+ },
+ "routeros-script-mcp": {
+  "package": "@mrfentmen/routeros-script-mcp",
+  "version": "1.0.0"
+ },
+ "rover-sitter-finder-mcp": {
+  "package": "@mrfentmen/rover-sitter-finder-mcp",
+  "version": "1.0.0"
+ },
+ "rpc-mcp": {
+  "package": "@mrfentmen/rpc-mcp",
+  "version": "1.0.0"
+ },
+ "rpgle-mcp": {
+  "package": "@mrfentmen/rpgle-mcp",
+  "version": "1.0.0"
+ },
+ "rss-mcp": {
+  "package": "@mrfentmen/rss-mcp",
+  "version": "1.0.5"
+ },
+ "rsvp-chase-list-mcp": {
+  "package": "@mrfentmen/rsvp-chase-list-mcp",
+  "version": "1.0.0"
  }
 }
