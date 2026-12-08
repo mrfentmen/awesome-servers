@@ -1,0 +1,202 @@
+{
+ "1c-enterprise-mcp": {
+  "package": "@mrfentmen/1c-enterprise-mcp",
+  "version": "1.0.0"
+ },
+ "2-dimensional-array-mcp": {
+  "package": "@mrfentmen/2-dimensional-array-mcp",
+  "version": "1.0.0"
+ },
+ "3d-printer-filament-mcp": {
+  "package": "@mrfentmen/3d-printer-filament-mcp",
+  "version": "1.0.0"
+ },
+ "3d-printer-troubleshoot-mcp": {
+  "package": "@mrfentmen/3d-printer-troubleshoot-mcp",
+  "version": "1.0.0"
+ },
+ "401k-rollover-checklist-mcp": {
+  "package": "@mrfentmen/401k-rollover-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "4d-mcp": {
+  "package": "@mrfentmen/4d-mcp",
+  "version": "1.0.0"
+ },
+ "529-plan-audit-mcp": {
+  "package": "@mrfentmen/529-plan-audit-mcp",
+  "version": "1.0.0"
+ },
+ "529-plan-compare-mcp": {
+  "package": "@mrfentmen/529-plan-compare-mcp",
+  "version": "1.0.0"
+ },
+ "529-plan-tracker-mcp": {
+  "package": "@mrfentmen/529-plan-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "5k-training-plan-mcp": {
+  "package": "@mrfentmen/5k-training-plan-mcp",
+  "version": "1.0.0"
+ },
+ "6502-assembly-mcp": {
+  "package": "@mrfentmen/6502-assembly-mcp",
+  "version": "1.0.0"
+ },
+ "68000-assembly-mcp": {
+  "package": "@mrfentmen/68000-assembly-mcp",
+  "version": "1.0.0"
+ },
+ "72-hour-kit-guide-mcp": {
+  "package": "@mrfentmen/72-hour-kit-guide-mcp",
+  "version": "1.0.0"
+ },
+ "7timer-mcp": {
+  "package": "7timer-mcp",
+  "version": "1.0.5"
+ },
+ "8bitpeoples-mcp": {
+  "package": "8bitpeoples-mcp",
+  "version": "1.0.5"
+ },
+ "a2l-mcp": {
+  "package": "@mrfentmen/a2l-mcp",
+  "version": "1.0.0"
+ },
+ "aaa-roadside-guide-mcp": {
+  "package": "@mrfentmen/aaa-roadside-guide-mcp",
+  "version": "1.0.0"
+ },
+ "aaf-mcp": {
+  "package": "@mrfentmen/aaf-mcp",
+  "version": "1.0.1"
+ },
+ "aama-dxf-mcp": {
+  "package": "@mrfentmen/aama-dxf-mcp",
+  "version": "1.0.0"
+ },
+ "ab-initio-mcp": {
+  "package": "@mrfentmen/ab-initio-mcp",
+  "version": "1.0.3"
+ },
+ "abap-cds-mcp": {
+  "package": "@mrfentmen/abap-cds-mcp",
+  "version": "1.0.0"
+ },
+ "abap-mcp": {
+  "package": "@mrfentmen/abap-mcp",
+  "version": "1.0.0"
+ },
+ "abc-notation-mcp": {
+  "package": "@mrfentmen/abc-notation-mcp",
+  "version": "1.0.0"
+ },
+ "abuseipdb-mcp": {
+  "package": "abuseipdb-mcp",
+  "version": "1.1.0"
+ },
+ "accessibility-caption-quality-check-mcp": {
+  "package": "@mrfentmen/accessibility-caption-quality-check-mcp",
+  "version": "1.0.0"
+ },
+ "accessibility-caption-quality-match-mcp": {
+  "package": "@mrfentmen/accessibility-caption-quality-match-mcp",
+  "version": "1.0.0"
+ },
+ "accessibility-caption-quality-plan-mcp": {
+  "package": "@mrfentmen/accessibility-caption-quality-plan-mcp",
+  "version": "1.0.0"
+ },
+ "accessibility-caption-quality-sim-mcp": {
+  "package": "@mrfentmen/accessibility-caption-quality-sim-mcp",
+  "version": "1.0.0"
+ },
+ "accessibility-contrast-audit-check-mcp": {
+  "package": "@mrfentmen/accessibility-contrast-audit-check-mcp",
+  "version": "1.0.0"
+ },
+ "accessibility-contrast-audit-match-mcp": {
+  "package": "@mrfentmen/accessibility-contrast-audit-match-mcp",
+  "version": "1.0.0"
+ },
+ "accessibility-contrast-audit-sim-mcp": {
+  "package": "@mrfentmen/accessibility-contrast-audit-sim-mcp",
+  "version": "1.0.0"
+ },
+ "accessibility-event-access-check-mcp": {
+  "package": "@mrfentmen/accessibility-event-access-check-mcp",
+  "version": "1.0.0"
+ },
+ "accessibility-event-access-cost-mcp": {
+  "package": "@mrfentmen/accessibility-event-access-cost-mcp",
+  "version": "1.0.0"
+ },
+ "accessibility-screen-reader-check-mcp": {
+  "package": "@mrfentmen/accessibility-screen-reader-check-mcp",
+  "version": "1.0.0"
+ },
+ "accessibility-screen-reader-cost-mcp": {
+  "package": "@mrfentmen/accessibility-screen-reader-cost-mcp",
+  "version": "1.0.0"
+ },
+ "accessibility-screen-reader-index-mcp": {
+  "package": "@mrfentmen/accessibility-screen-reader-index-mcp",
+  "version": "1.0.0"
+ },
+ "accessibility-screen-reader-plan-mcp": {
+  "package": "@mrfentmen/accessibility-screen-reader-plan-mcp",
+  "version": "1.0.0"
+ },
+ "accessibility-screen-reader-sim-mcp": {
+  "package": "@mrfentmen/accessibility-screen-reader-sim-mcp",
+  "version": "1.0.0"
+ },
+ "accessibility-wheelchair-route-check-mcp": {
+  "package": "@mrfentmen/accessibility-wheelchair-route-check-mcp",
+  "version": "1.0.0"
+ },
+ "accessibility-wheelchair-route-cost-mcp": {
+  "package": "@mrfentmen/accessibility-wheelchair-route-cost-mcp",
+  "version": "1.0.0"
+ },
+ "accessibility-wheelchair-route-index-mcp": {
+  "package": "@mrfentmen/accessibility-wheelchair-route-index-mcp",
+  "version": "1.0.0"
+ },
+ "accessibility-wheelchair-route-match-mcp": {
+  "package": "@mrfentmen/accessibility-wheelchair-route-match-mcp",
+  "version": "1.0.0"
+ },
+ "accessibility-wheelchair-route-plan-mcp": {
+  "package": "@mrfentmen/accessibility-wheelchair-route-plan-mcp",
+  "version": "1.0.0"
+ },
+ "ackee-mcp": {
+  "package": "ackee-mcp",
+  "version": "1.0.6"
+ },
+ "acl-anthology-mcp": {
+  "package": "@mrfentmen/acl-anthology-mcp",
+  "version": "1.0.0"
+ },
+ "acord-mcp": {
+  "package": "@mrfentmen/acord-mcp",
+  "version": "1.0.0"
+ },
+ "acorn-leach-guide-mcp": {
+  "package": "@mrfentmen/acorn-leach-guide-mcp",
+  "version": "1.0.0"
+ },
+ "acoustic-panel-place-mcp": {
+  "package": "@mrfentmen/acoustic-panel-place-mcp",
+  "version": "1.0.0"
+ },
+ "actionscript-mcp": {
+  "package": "@mrfentmen/actionscript-mcp",
+  "version": "1.0.0"
+ },
+ "active-oberon-mcp": {
+  "package": "@mrfentmen/active-oberon-mcp",
+  "version": "1.0.0"
+ }
+}
