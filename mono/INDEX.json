@@ -8198,5 +8198,205 @@
  "french-drain-guide-mcp": {
   "package": "@mrfentmen/french-drain-guide-mcp",
   "version": "1.0.0"
+ },
+ "french-press-ratio-guide-mcp": {
+  "package": "@mrfentmen/french-press-ratio-guide-mcp",
+  "version": "1.0.0"
+ },
+ "french-press-timer-mcp": {
+  "package": "@mrfentmen/french-press-timer-mcp",
+  "version": "1.0.0"
+ },
+ "freshdesk-mcp": {
+  "package": "@mrfentmen/freshdesk-mcp",
+  "version": "1.1.7"
+ },
+ "fridge-organize-guide-mcp": {
+  "package": "@mrfentmen/fridge-organize-guide-mcp",
+  "version": "1.0.0"
+ },
+ "frigate-mcp": {
+  "package": "frigate-mcp",
+  "version": "1.0.2"
+ },
+ "frog-gig-guide-mcp": {
+  "package": "@mrfentmen/frog-gig-guide-mcp",
+  "version": "1.0.0"
+ },
+ "front-load-smell-fix-mcp": {
+  "package": "@mrfentmen/front-load-smell-fix-mcp",
+  "version": "1.0.0"
+ },
+ "frontier-bag-fee-guide-mcp": {
+  "package": "@mrfentmen/frontier-bag-fee-guide-mcp",
+  "version": "1.0.0"
+ },
+ "frontier-fiber-checker-mcp": {
+  "package": "@mrfentmen/frontier-fiber-checker-mcp",
+  "version": "1.0.0"
+ },
+ "fruityvice-mcp": {
+  "package": "@mrfentmen/fruityvice-mcp",
+  "version": "1.0.2"
+ },
+ "fsa-spending-compare-mcp": {
+  "package": "@mrfentmen/fsa-spending-compare-mcp",
+  "version": "1.0.0"
+ },
+ "fsa-spending-tracker-mcp": {
+  "package": "@mrfentmen/fsa-spending-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "fsharp-mcp": {
+  "package": "@mrfentmen/fsharp-mcp",
+  "version": "1.0.0"
+ },
+ "fstar-mcp": {
+  "package": "@mrfentmen/fstar-mcp",
+  "version": "1.0.0"
+ },
+ "fuel-economy-mcp": {
+  "package": "fuel-economy-mcp",
+  "version": "1.0.2"
+ },
+ "fuel-injector-clean-guide-mcp": {
+  "package": "@mrfentmen/fuel-injector-clean-guide-mcp",
+  "version": "1.0.0"
+ },
+ "fueleconomy-mcp": {
+  "package": "@mrfentmen/fueleconomy-mcp",
+  "version": "1.0.5"
+ },
+ "func-mcp": {
+  "package": "@mrfentmen/func-mcp",
+  "version": "1.0.0"
+ },
+ "funeral-order-audit-mcp": {
+  "package": "@mrfentmen/funeral-order-audit-mcp",
+  "version": "1.0.0"
+ },
+ "funeral-order-compare-mcp": {
+  "package": "@mrfentmen/funeral-order-compare-mcp",
+  "version": "1.0.0"
+ },
+ "funeral-order-guide-mcp": {
+  "package": "@mrfentmen/funeral-order-guide-mcp",
+  "version": "1.0.0"
+ },
+ "funeral-order-tracker-mcp": {
+  "package": "@mrfentmen/funeral-order-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "funeral-planning-guide-mcp": {
+  "package": "@mrfentmen/funeral-planning-guide-mcp",
+  "version": "1.0.0"
+ },
+ "furnace-filter-guide-mcp": {
+  "package": "@mrfentmen/furnace-filter-guide-mcp",
+  "version": "1.0.0"
+ },
+ "furnace-filter-swap-mcp": {
+  "package": "@mrfentmen/furnace-filter-swap-mcp",
+  "version": "1.0.0"
+ },
+ "fuse-box-upgrade-mcp": {
+  "package": "@mrfentmen/fuse-box-upgrade-mcp",
+  "version": "1.0.0"
+ },
+ "futhark-mcp": {
+  "package": "@mrfentmen/futhark-mcp",
+  "version": "1.0.0"
+ },
+ "futurama-mcp": {
+  "package": "futurama-mcp",
+  "version": "1.0.2"
+ },
+ "g-code-mcp": {
+  "package": "@mrfentmen/g-code-mcp",
+  "version": "1.0.0"
+ },
+ "gaiter-fit-guide-mcp": {
+  "package": "@mrfentmen/gaiter-fit-guide-mcp",
+  "version": "1.0.0"
+ },
+ "game-call-guide-mcp": {
+  "package": "@mrfentmen/game-call-guide-mcp",
+  "version": "1.0.0"
+ },
+ "game-film-audit-mcp": {
+  "package": "@mrfentmen/game-film-audit-mcp",
+  "version": "1.0.0"
+ },
+ "game-film-compare-mcp": {
+  "package": "@mrfentmen/game-film-compare-mcp",
+  "version": "1.0.0"
+ },
+ "game-film-guide-mcp": {
+  "package": "@mrfentmen/game-film-guide-mcp",
+  "version": "1.0.0"
+ },
+ "game-film-tracker-mcp": {
+  "package": "@mrfentmen/game-film-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "game-night-compare-mcp": {
+  "package": "@mrfentmen/game-night-compare-mcp",
+  "version": "1.0.0"
+ },
+ "game-of-life-mcp": {
+  "package": "@mrfentmen/game-of-life-mcp",
+  "version": "1.0.1"
+ },
+ "gamebanana-mcp": {
+  "package": "gamebanana-mcp",
+  "version": "1.0.3"
+ },
+ "gamemaker-language-mcp": {
+  "package": "@mrfentmen/gamemaker-language-mcp",
+  "version": "1.0.0"
+ },
+ "gamerpower-mcp": {
+  "package": "@mrfentmen/gamerpower-mcp",
+  "version": "1.0.0"
+ },
+ "gaml-mcp": {
+  "package": "@mrfentmen/gaml-mcp",
+  "version": "1.0.0"
+ },
+ "gams-mcp": {
+  "package": "@mrfentmen/gams-mcp",
+  "version": "1.0.0"
+ },
+ "ganache-ratio-chart-mcp": {
+  "package": "@mrfentmen/ganache-ratio-chart-mcp",
+  "version": "1.0.0"
+ },
+ "gap-insurance-compare-mcp": {
+  "package": "@mrfentmen/gap-insurance-compare-mcp",
+  "version": "1.0.0"
+ },
+ "gap-mcp": {
+  "package": "@mrfentmen/gap-mcp",
+  "version": "1.0.0"
+ },
+ "garage-door-tune-mcp": {
+  "package": "@mrfentmen/garage-door-tune-mcp",
+  "version": "1.0.0"
+ },
+ "garage-organize-guide-mcp": {
+  "package": "@mrfentmen/garage-organize-guide-mcp",
+  "version": "1.0.0"
+ },
+ "garage-sale-guide-mcp": {
+  "package": "@mrfentmen/garage-sale-guide-mcp",
+  "version": "1.0.0"
+ },
+ "garbage-disposal-fix-mcp": {
+  "package": "@mrfentmen/garbage-disposal-fix-mcp",
+  "version": "1.0.0"
+ },
+ "gardening-balcony-garden-check-mcp": {
+  "package": "@mrfentmen/gardening-balcony-garden-check-mcp",
+  "version": "1.0.0"
  }
 }
