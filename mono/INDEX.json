@@ -13198,5 +13198,205 @@
  "microscope-slide-checklist-mcp": {
   "package": "@mrfentmen/microscope-slide-checklist-mcp",
   "version": "1.0.0"
+ },
+ "microscope-slide-compare-mcp": {
+  "package": "@mrfentmen/microscope-slide-compare-mcp",
+  "version": "1.0.0"
+ },
+ "microscope-slide-guide-mcp": {
+  "package": "@mrfentmen/microscope-slide-guide-mcp",
+  "version": "1.0.0"
+ },
+ "microsoft-developer-studio-project-mcp": {
+  "package": "@mrfentmen/microsoft-developer-studio-project-mcp",
+  "version": "1.0.0"
+ },
+ "microsoft-visual-studio-solution-mcp": {
+  "package": "@mrfentmen/microsoft-visual-studio-solution-mcp",
+  "version": "1.0.0"
+ },
+ "midi-tools-mcp": {
+  "package": "midi-tools-mcp",
+  "version": "1.0.2"
+ },
+ "migration-map-mcp": {
+  "package": "migration-map-mcp",
+  "version": "1.0.3"
+ },
+ "mil-std-1553-mcp": {
+  "package": "@mrfentmen/mil-std-1553-mcp",
+  "version": "1.0.1"
+ },
+ "military-discount-finder-audit-mcp": {
+  "package": "@mrfentmen/military-discount-finder-audit-mcp",
+  "version": "1.0.0"
+ },
+ "military-discount-finder-checklist-mcp": {
+  "package": "@mrfentmen/military-discount-finder-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "military-discount-finder-compare-mcp": {
+  "package": "@mrfentmen/military-discount-finder-compare-mcp",
+  "version": "1.0.0"
+ },
+ "military-discount-finder-guide-mcp": {
+  "package": "@mrfentmen/military-discount-finder-guide-mcp",
+  "version": "1.0.0"
+ },
+ "military-discount-finder-plan-mcp": {
+  "package": "@mrfentmen/military-discount-finder-plan-mcp",
+  "version": "1.0.0"
+ },
+ "military-discount-finder-tracker-mcp": {
+  "package": "@mrfentmen/military-discount-finder-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "military-pcs-move-audit-mcp": {
+  "package": "@mrfentmen/military-pcs-move-audit-mcp",
+  "version": "1.0.0"
+ },
+ "military-pcs-move-guide-mcp": {
+  "package": "@mrfentmen/military-pcs-move-guide-mcp",
+  "version": "1.0.0"
+ },
+ "military-pcs-move-tracker-mcp": {
+  "package": "@mrfentmen/military-pcs-move-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "milk-froth-temp-guide-mcp": {
+  "package": "@mrfentmen/milk-froth-temp-guide-mcp",
+  "version": "1.0.0"
+ },
+ "milk-paint-guide-mcp": {
+  "package": "@mrfentmen/milk-paint-guide-mcp",
+  "version": "1.0.0"
+ },
+ "mill-mcp": {
+  "package": "@mrfentmen/mill-mcp",
+  "version": "1.0.0"
+ },
+ "milvus-mcp": {
+  "package": "milvus-mcp",
+  "version": "1.0.3"
+ },
+ "milwaukee-tool-tracker-mcp": {
+  "package": "@mrfentmen/milwaukee-tool-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "mine-tour-safety-mcp": {
+  "package": "@mrfentmen/mine-tour-safety-mcp",
+  "version": "1.0.0"
+ },
+ "minecraft-mojang-mcp": {
+  "package": "minecraft-mojang-mcp",
+  "version": "1.0.2"
+ },
+ "minecraft-profile-mcp": {
+  "package": "@mrfentmen/minecraft-profile-mcp",
+  "version": "1.0.0"
+ },
+ "minecraft-server-mcp": {
+  "package": "@mrfentmen/minecraft-server-mcp",
+  "version": "1.0.0"
+ },
+ "minecraft-skin-mcp": {
+  "package": "@mrfentmen/minecraft-skin-mcp",
+  "version": "1.0.0"
+ },
+ "minecraft-versions-mcp": {
+  "package": "@mrfentmen/minecraft-versions-mcp",
+  "version": "1.0.0"
+ },
+ "mini-golf-finder-mcp": {
+  "package": "@mrfentmen/mini-golf-finder-mcp",
+  "version": "1.0.0"
+ },
+ "mini-split-install-mcp": {
+  "package": "@mrfentmen/mini-split-install-mcp",
+  "version": "1.0.0"
+ },
+ "minid-mcp": {
+  "package": "@mrfentmen/minid-mcp",
+  "version": "1.0.0"
+ },
+ "miniscript-mcp": {
+  "package": "@mrfentmen/miniscript-mcp",
+  "version": "1.0.0"
+ },
+ "minizinc-mcp": {
+  "package": "@mrfentmen/minizinc-mcp",
+  "version": "1.0.0"
+ },
+ "mint-mcp": {
+  "package": "@mrfentmen/mint-mcp",
+  "version": "1.0.0"
+ },
+ "mips-assembly-mcp": {
+  "package": "@mrfentmen/mips-assembly-mcp",
+  "version": "1.0.0"
+ },
+ "mirah-mcp": {
+  "package": "@mrfentmen/mirah-mcp",
+  "version": "1.0.0"
+ },
+ "mirc-script-mcp": {
+  "package": "@mrfentmen/mirc-script-mcp",
+  "version": "1.0.0"
+ },
+ "missoma-mcp": {
+  "package": "missoma-mcp",
+  "version": "1.1.3"
+ },
+ "mister-sparky-booking-mcp": {
+  "package": "@mrfentmen/mister-sparky-booking-mcp",
+  "version": "1.0.0"
+ },
+ "mit-admissions-guide-mcp": {
+  "package": "@mrfentmen/mit-admissions-guide-mcp",
+  "version": "1.0.0"
+ },
+ "miter-saw-guide-mcp": {
+  "package": "@mrfentmen/miter-saw-guide-mcp",
+  "version": "1.0.0"
+ },
+ "mitre-attack-mcp": {
+  "package": "@mrfentmen/mitre-attack-mcp",
+  "version": "1.0.3"
+ },
+ "mix-master-audit-mcp": {
+  "package": "@mrfentmen/mix-master-audit-mcp",
+  "version": "1.0.0"
+ },
+ "mix-master-compare-mcp": {
+  "package": "@mrfentmen/mix-master-compare-mcp",
+  "version": "1.0.0"
+ },
+ "mix-master-guide-mcp": {
+  "package": "@mrfentmen/mix-master-guide-mcp",
+  "version": "1.0.0"
+ },
+ "mix-master-tracker-mcp": {
+  "package": "@mrfentmen/mix-master-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "mixcloud-mcp": {
+  "package": "mixcloud-mcp",
+  "version": "1.0.2"
+ },
+ "mixpanel-mcp": {
+  "package": "@mrfentmen/mixpanel-mcp",
+  "version": "1.0.7"
+ },
+ "mizar-mcp": {
+  "package": "@mrfentmen/mizar-mcp",
+  "version": "1.0.0"
+ },
+ "mlb-mcp": {
+  "package": "mlb-mcp",
+  "version": "1.0.2"
+ },
+ "mlb-schedule-tracker-mcp": {
+  "package": "@mrfentmen/mlb-schedule-tracker-mcp",
+  "version": "1.0.0"
  }
 }
