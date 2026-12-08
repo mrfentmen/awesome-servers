@@ -17398,5 +17398,205 @@
  "publicwww-mcp": {
   "package": "publicwww-mcp",
   "version": "1.0.5"
+ },
+ "pubmed-mcp": {
+  "package": "@mrfentmen/pubmed-mcp",
+  "version": "1.1.0"
+ },
+ "pull-up-progression-mcp": {
+  "package": "@mrfentmen/pull-up-progression-mcp",
+  "version": "1.0.0"
+ },
+ "pulled-pork-guide-mcp": {
+  "package": "@mrfentmen/pulled-pork-guide-mcp",
+  "version": "1.0.0"
+ },
+ "pump-track-lap-timer-mcp": {
+  "package": "@mrfentmen/pump-track-lap-timer-mcp",
+  "version": "1.0.0"
+ },
+ "pumpkin-grow-guide-mcp": {
+  "package": "@mrfentmen/pumpkin-grow-guide-mcp",
+  "version": "1.0.0"
+ },
+ "punch-list-audit-mcp": {
+  "package": "@mrfentmen/punch-list-audit-mcp",
+  "version": "1.0.0"
+ },
+ "punch-list-compare-mcp": {
+  "package": "@mrfentmen/punch-list-compare-mcp",
+  "version": "1.0.0"
+ },
+ "punch-list-guide-mcp": {
+  "package": "@mrfentmen/punch-list-guide-mcp",
+  "version": "1.0.0"
+ },
+ "punycode-mcp": {
+  "package": "@mrfentmen/punycode-mcp",
+  "version": "1.0.1"
+ },
+ "puppet-mcp": {
+  "package": "@mrfentmen/puppet-mcp",
+  "version": "1.0.0"
+ },
+ "purebasic-mcp": {
+  "package": "@mrfentmen/purebasic-mcp",
+  "version": "1.0.0"
+ },
+ "purescript-mcp": {
+  "package": "@mrfentmen/purescript-mcp",
+  "version": "1.0.0"
+ },
+ "pusher-mcp": {
+  "package": "pusher-mcp",
+  "version": "1.1.4"
+ },
+ "puzzle-hint-ladder-mcp": {
+  "package": "@mrfentmen/puzzle-hint-ladder-mcp",
+  "version": "1.0.0"
+ },
+ "pvgis-mcp": {
+  "package": "pvgis-mcp",
+  "version": "1.0.5"
+ },
+ "pvs-mcp": {
+  "package": "@mrfentmen/pvs-mcp",
+  "version": "1.0.0"
+ },
+ "pydio-mcp": {
+  "package": "pydio-mcp",
+  "version": "1.0.1"
+ },
+ "pypi-mcp": {
+  "package": "@mrfentmen/pypi-mcp",
+  "version": "1.0.1"
+ },
+ "pypi-stats-mcp": {
+  "package": "pypi-stats-mcp",
+  "version": "1.0.1"
+ },
+ "pyret-mcp": {
+  "package": "@mrfentmen/pyret-mcp",
+  "version": "1.0.0"
+ },
+ "python-console-mcp": {
+  "package": "@mrfentmen/python-console-mcp",
+  "version": "1.0.0"
+ },
+ "python-mcp": {
+  "package": "@mrfentmen/python-mcp",
+  "version": "1.0.0"
+ },
+ "q-mcp": {
+  "package": "@mrfentmen/q-mcp",
+  "version": "1.0.0"
+ },
+ "qbittorrent-mcp": {
+  "package": "qbittorrent-mcp",
+  "version": "1.0.5"
+ },
+ "qmake-mcp": {
+  "package": "@mrfentmen/qmake-mcp",
+  "version": "1.0.0"
+ },
+ "qml-mcp": {
+  "package": "@mrfentmen/qml-mcp",
+  "version": "1.0.0"
+ },
+ "qr-code-mcp": {
+  "package": "qr-code-mcp",
+  "version": "1.0.3"
+ },
+ "qr-mcp": {
+  "package": "@mrfentmen/qr-mcp",
+  "version": "1.0.1"
+ },
+ "qti-mcp": {
+  "package": "@mrfentmen/qti-mcp",
+  "version": "1.0.0"
+ },
+ "qtscript-mcp": {
+  "package": "@mrfentmen/qtscript-mcp",
+  "version": "1.0.0"
+ },
+ "quake-mcp": {
+  "package": "@mrfentmen/quake-mcp",
+  "version": "1.0.0"
+ },
+ "quakec-mcp": {
+  "package": "@mrfentmen/quakec-mcp",
+  "version": "1.0.0"
+ },
+ "quantum-espresso-mcp": {
+  "package": "@mrfentmen/quantum-espresso-mcp",
+  "version": "1.0.1"
+ },
+ "quarter-close-audit-mcp": {
+  "package": "@mrfentmen/quarter-close-audit-mcp",
+  "version": "1.0.0"
+ },
+ "quarter-close-tracker-mcp": {
+  "package": "@mrfentmen/quarter-close-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "quarterly-tax-calendar-mcp": {
+  "package": "@mrfentmen/quarterly-tax-calendar-mcp",
+  "version": "1.0.0"
+ },
+ "quartus-simulation-ip-mcp": {
+  "package": "@mrfentmen/quartus-simulation-ip-mcp",
+  "version": "1.0.0"
+ },
+ "quest-log-template-mcp": {
+  "package": "@mrfentmen/quest-log-template-mcp",
+  "version": "1.0.0"
+ },
+ "quickbasic-mcp": {
+  "package": "@mrfentmen/quickbasic-mcp",
+  "version": "1.0.0"
+ },
+ "quickgo-mcp": {
+  "package": "@mrfentmen/quickgo-mcp",
+  "version": "1.0.1"
+ },
+ "quilt-binding-cut-mcp": {
+  "package": "@mrfentmen/quilt-binding-cut-mcp",
+  "version": "1.0.0"
+ },
+ "quilting-pattern-guide-mcp": {
+  "package": "@mrfentmen/quilting-pattern-guide-mcp",
+  "version": "1.0.0"
+ },
+ "quinceanera-guide-mcp": {
+  "package": "@mrfentmen/quinceanera-guide-mcp",
+  "version": "1.0.0"
+ },
+ "quint-mcp": {
+  "package": "@mrfentmen/quint-mcp",
+  "version": "1.0.0"
+ },
+ "quinzee-build-guide-mcp": {
+  "package": "@mrfentmen/quinzee-build-guide-mcp",
+  "version": "1.0.0"
+ },
+ "quip-mcp": {
+  "package": "quip-mcp",
+  "version": "1.1.2"
+ },
+ "quotes-mcp": {
+  "package": "quotes-mcp",
+  "version": "1.0.2"
+ },
+ "quran-mcp": {
+  "package": "@mrfentmen/quran-mcp",
+  "version": "1.0.2"
+ },
+ "r-mcp": {
+  "package": "@mrfentmen/r-mcp",
+  "version": "1.0.0"
+ },
+ "rabbit-hutch-setup-mcp": {
+  "package": "@mrfentmen/rabbit-hutch-setup-mcp",
+  "version": "1.0.0"
  }
 }
