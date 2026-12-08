@@ -18998,5 +18998,205 @@
  "school-bus-convert-mcp": {
   "package": "@mrfentmen/school-bus-convert-mcp",
   "version": "1.0.0"
+ },
+ "school-resource-guide-checklist-mcp": {
+  "package": "@mrfentmen/school-resource-guide-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "school-resource-guide-guide-mcp": {
+  "package": "@mrfentmen/school-resource-guide-guide-mcp",
+  "version": "1.0.0"
+ },
+ "school-resource-guide-tracker-mcp": {
+  "package": "@mrfentmen/school-resource-guide-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "school-safety-drill-audit-mcp": {
+  "package": "@mrfentmen/school-safety-drill-audit-mcp",
+  "version": "1.0.0"
+ },
+ "school-safety-drill-tracker-mcp": {
+  "package": "@mrfentmen/school-safety-drill-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "school-supply-cost-mcp": {
+  "package": "@mrfentmen/school-supply-cost-mcp",
+  "version": "1.0.0"
+ },
+ "scielo-mcp": {
+  "package": "@mrfentmen/scielo-mcp",
+  "version": "1.0.0"
+ },
+ "science-fair-guide-mcp": {
+  "package": "@mrfentmen/science-fair-guide-mcp",
+  "version": "1.0.0"
+ },
+ "science-fair-tracker-mcp": {
+  "package": "@mrfentmen/science-fair-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "scilab-mcp": {
+  "package": "@mrfentmen/scilab-mcp",
+  "version": "1.0.0"
+ },
+ "scilla-mcp": {
+  "package": "@mrfentmen/scilla-mcp",
+  "version": "1.0.0"
+ },
+ "scone-cut-vs-pat-mcp": {
+  "package": "@mrfentmen/scone-cut-vs-pat-mcp",
+  "version": "1.0.0"
+ },
+ "scooter-rental-guide-mcp": {
+  "package": "@mrfentmen/scooter-rental-guide-mcp",
+  "version": "1.0.0"
+ },
+ "scoresaber-mcp": {
+  "package": "@mrfentmen/scoresaber-mcp",
+  "version": "1.0.0"
+ },
+ "scorm-mcp": {
+  "package": "@mrfentmen/scorm-mcp",
+  "version": "1.0.0"
+ },
+ "scout-visit-audit-mcp": {
+  "package": "@mrfentmen/scout-visit-audit-mcp",
+  "version": "1.0.0"
+ },
+ "scout-visit-guide-mcp": {
+  "package": "@mrfentmen/scout-visit-guide-mcp",
+  "version": "1.0.0"
+ },
+ "scouting-report-guide-mcp": {
+  "package": "@mrfentmen/scouting-report-guide-mcp",
+  "version": "1.0.0"
+ },
+ "scouting-report-tracker-mcp": {
+  "package": "@mrfentmen/scouting-report-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "scrabble-mcp": {
+  "package": "scrabble-mcp",
+  "version": "1.0.2"
+ },
+ "scramble-grade-guide-mcp": {
+  "package": "@mrfentmen/scramble-grade-guide-mcp",
+  "version": "1.0.0"
+ },
+ "screen-print-guide-mcp": {
+  "package": "@mrfentmen/screen-print-guide-mcp",
+  "version": "1.0.0"
+ },
+ "screen-reader-audit-mcp": {
+  "package": "@mrfentmen/screen-reader-audit-mcp",
+  "version": "1.0.0"
+ },
+ "screen-reader-checklist-mcp": {
+  "package": "@mrfentmen/screen-reader-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "screen-reader-compare-mcp": {
+  "package": "@mrfentmen/screen-reader-compare-mcp",
+  "version": "1.0.0"
+ },
+ "screen-repair-guide-mcp": {
+  "package": "@mrfentmen/screen-repair-guide-mcp",
+  "version": "1.0.0"
+ },
+ "screenplaywriter-mcp": {
+  "package": "@mrfentmen/screenplaywriter-mcp",
+  "version": "1.0.3"
+ },
+ "scryfall-mcp": {
+  "package": "@mrfentmen/scryfall-mcp",
+  "version": "1.0.2"
+ },
+ "scuba-cert-guide-mcp": {
+  "package": "@mrfentmen/scuba-cert-guide-mcp",
+  "version": "1.0.0"
+ },
+ "sdc-mcp": {
+  "package": "@mrfentmen/sdc-mcp",
+  "version": "1.0.0"
+ },
+ "sea-glass-hunt-mcp": {
+  "package": "@mrfentmen/sea-glass-hunt-mcp",
+  "version": "1.0.0"
+ },
+ "seafile-mcp": {
+  "package": "seafile-mcp",
+  "version": "1.0.1"
+ },
+ "seamly2d-mcp": {
+  "package": "@mrfentmen/seamly2d-mcp",
+  "version": "1.0.0"
+ },
+ "season-plan-audit-mcp": {
+  "package": "@mrfentmen/season-plan-audit-mcp",
+  "version": "1.0.0"
+ },
+ "season-plan-checklist-mcp": {
+  "package": "@mrfentmen/season-plan-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "season-plan-guide-mcp": {
+  "package": "@mrfentmen/season-plan-guide-mcp",
+  "version": "1.0.0"
+ },
+ "season-plan-tracker-mcp": {
+  "package": "@mrfentmen/season-plan-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "seatgeek-mcp": {
+  "package": "seatgeek-mcp",
+  "version": "1.1.2"
+ },
+ "seating-chart-maker-mcp": {
+  "package": "@mrfentmen/seating-chart-maker-mcp",
+  "version": "1.0.0"
+ },
+ "seattle-coffee-crawl-check-mcp": {
+  "package": "@mrfentmen/seattle-coffee-crawl-check-mcp",
+  "version": "1.0.0"
+ },
+ "seattle-coffee-crawl-compare-mcp": {
+  "package": "@mrfentmen/seattle-coffee-crawl-compare-mcp",
+  "version": "1.0.0"
+ },
+ "seattle-coffee-crawl-cost-mcp": {
+  "package": "@mrfentmen/seattle-coffee-crawl-cost-mcp",
+  "version": "1.0.0"
+ },
+ "seattle-coffee-crawl-index-mcp": {
+  "package": "@mrfentmen/seattle-coffee-crawl-index-mcp",
+  "version": "1.0.0"
+ },
+ "seattle-coffee-crawl-match-mcp": {
+  "package": "@mrfentmen/seattle-coffee-crawl-match-mcp",
+  "version": "1.0.0"
+ },
+ "seattle-coffee-crawl-plan-mcp": {
+  "package": "@mrfentmen/seattle-coffee-crawl-plan-mcp",
+  "version": "1.0.0"
+ },
+ "seattle-coffee-crawl-sim-mcp": {
+  "package": "@mrfentmen/seattle-coffee-crawl-sim-mcp",
+  "version": "1.0.0"
+ },
+ "seattle-coffee-crawl-track-mcp": {
+  "package": "@mrfentmen/seattle-coffee-crawl-track-mcp",
+  "version": "1.0.0"
+ },
+ "seattle-ferry-commute-index-mcp": {
+  "package": "@mrfentmen/seattle-ferry-commute-index-mcp",
+  "version": "1.0.0"
+ },
+ "seattle-ferry-commute-match-mcp": {
+  "package": "@mrfentmen/seattle-ferry-commute-match-mcp",
+  "version": "1.0.0"
+ },
+ "seattle-ferry-commute-sim-mcp": {
+  "package": "@mrfentmen/seattle-ferry-commute-sim-mcp",
+  "version": "1.0.0"
  }
 }
