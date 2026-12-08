@@ -20398,5 +20398,205 @@
  "sqlite-mcp": {
   "package": "@mrfentmen/sqlite-mcp",
   "version": "1.0.1"
+ },
+ "sqlpl-mcp": {
+  "package": "@mrfentmen/sqlpl-mcp",
+  "version": "1.0.0"
+ },
+ "squarespace-mcp": {
+  "package": "squarespace-mcp",
+  "version": "1.0.5"
+ },
+ "squat-depth-fix-mcp": {
+  "package": "@mrfentmen/squat-depth-fix-mcp",
+  "version": "1.0.0"
+ },
+ "squirrel-mcp": {
+  "package": "@mrfentmen/squirrel-mcp",
+  "version": "1.0.0"
+ },
+ "srec-mcp": {
+  "package": "@mrfentmen/srec-mcp",
+  "version": "1.0.0"
+ },
+ "srecode-template-mcp": {
+  "package": "@mrfentmen/srecode-template-mcp",
+  "version": "1.0.0"
+ },
+ "srt-climb-guide-mcp": {
+  "package": "@mrfentmen/srt-climb-guide-mcp",
+  "version": "1.0.0"
+ },
+ "ssh-config-mcp": {
+  "package": "@mrfentmen/ssh-config-mcp",
+  "version": "1.0.0"
+ },
+ "sshd-config-mcp": {
+  "package": "@mrfentmen/sshd-config-mcp",
+  "version": "1.0.0"
+ },
+ "ssis-mcp": {
+  "package": "@mrfentmen/ssis-mcp",
+  "version": "1.0.1"
+ },
+ "ssl-cert-mcp": {
+  "package": "ssl-cert-mcp",
+  "version": "1.0.3"
+ },
+ "ssl-labs-mcp": {
+  "package": "ssl-labs-mcp",
+  "version": "1.0.2"
+ },
+ "st-patricks-guide-mcp": {
+  "package": "@mrfentmen/st-patricks-guide-mcp",
+  "version": "1.0.0"
+ },
+ "stackexchange-mcp": {
+  "package": "@mrfentmen/stackexchange-mcp",
+  "version": "1.0.1"
+ },
+ "stadiamaps-mcp": {
+  "package": "stadiamaps-mcp",
+  "version": "1.0.0"
+ },
+ "stadiumgoods-mcp": {
+  "package": "stadiumgoods-mcp",
+  "version": "1.0.6"
+ },
+ "stamps-postage-mcp": {
+  "package": "@mrfentmen/stamps-postage-mcp",
+  "version": "1.0.0"
+ },
+ "stan-mcp": {
+  "package": "@mrfentmen/stan-mcp",
+  "version": "1.0.0"
+ },
+ "standard-ml-mcp": {
+  "package": "@mrfentmen/standard-ml-mcp",
+  "version": "1.0.0"
+ },
+ "stanley-cup-finder-mcp": {
+  "package": "@mrfentmen/stanley-cup-finder-mcp",
+  "version": "1.0.0"
+ },
+ "stapi-mcp": {
+  "package": "stapi-mcp",
+  "version": "1.0.4"
+ },
+ "star-gaze-audit-mcp": {
+  "package": "@mrfentmen/star-gaze-audit-mcp",
+  "version": "1.0.0"
+ },
+ "star-gaze-compare-mcp": {
+  "package": "@mrfentmen/star-gaze-compare-mcp",
+  "version": "1.0.0"
+ },
+ "star-gaze-guide-mcp": {
+  "package": "@mrfentmen/star-gaze-guide-mcp",
+  "version": "1.0.0"
+ },
+ "star-gaze-tracker-mcp": {
+  "package": "@mrfentmen/star-gaze-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "star-nav-basics-mcp": {
+  "package": "@mrfentmen/star-nav-basics-mcp",
+  "version": "1.0.0"
+ },
+ "star-wars-mcp": {
+  "package": "star-wars-mcp",
+  "version": "1.0.2"
+ },
+ "starbucks-order-ahead-mcp": {
+  "package": "@mrfentmen/starbucks-order-ahead-mcp",
+  "version": "1.0.0"
+ },
+ "starbucks-store-finder-mcp": {
+  "package": "@mrfentmen/starbucks-store-finder-mcp",
+  "version": "1.0.0"
+ },
+ "stardew-wiki-mcp": {
+  "package": "stardew-wiki-mcp",
+  "version": "1.0.3"
+ },
+ "stargazing-astro-photo-start-check-mcp": {
+  "package": "@mrfentmen/stargazing-astro-photo-start-check-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-astro-photo-start-compare-mcp": {
+  "package": "@mrfentmen/stargazing-astro-photo-start-compare-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-astro-photo-start-cost-mcp": {
+  "package": "@mrfentmen/stargazing-astro-photo-start-cost-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-astro-photo-start-index-mcp": {
+  "package": "@mrfentmen/stargazing-astro-photo-start-index-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-astro-photo-start-match-mcp": {
+  "package": "@mrfentmen/stargazing-astro-photo-start-match-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-dark-sky-trip-compare-mcp": {
+  "package": "@mrfentmen/stargazing-dark-sky-trip-compare-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-dark-sky-trip-cost-mcp": {
+  "package": "@mrfentmen/stargazing-dark-sky-trip-cost-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-dark-sky-trip-index-mcp": {
+  "package": "@mrfentmen/stargazing-dark-sky-trip-index-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-dark-sky-trip-match-mcp": {
+  "package": "@mrfentmen/stargazing-dark-sky-trip-match-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-dark-sky-trip-plan-mcp": {
+  "package": "@mrfentmen/stargazing-dark-sky-trip-plan-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-dark-sky-trip-sim-mcp": {
+  "package": "@mrfentmen/stargazing-dark-sky-trip-sim-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-meteor-shower-watch-compare-mcp": {
+  "package": "@mrfentmen/stargazing-meteor-shower-watch-compare-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-meteor-shower-watch-index-mcp": {
+  "package": "@mrfentmen/stargazing-meteor-shower-watch-index-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-meteor-shower-watch-plan-mcp": {
+  "package": "@mrfentmen/stargazing-meteor-shower-watch-plan-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-meteor-shower-watch-track-mcp": {
+  "package": "@mrfentmen/stargazing-meteor-shower-watch-track-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-moon-phase-log-check-mcp": {
+  "package": "@mrfentmen/stargazing-moon-phase-log-check-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-moon-phase-log-compare-mcp": {
+  "package": "@mrfentmen/stargazing-moon-phase-log-compare-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-moon-phase-log-cost-mcp": {
+  "package": "@mrfentmen/stargazing-moon-phase-log-cost-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-moon-phase-log-index-mcp": {
+  "package": "@mrfentmen/stargazing-moon-phase-log-index-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-moon-phase-log-match-mcp": {
+  "package": "@mrfentmen/stargazing-moon-phase-log-match-mcp",
+  "version": "1.0.0"
  }
 }
