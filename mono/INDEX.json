@@ -22398,5 +22398,205 @@
  "trash-recycling-guide-mcp": {
   "package": "@mrfentmen/trash-recycling-guide-mcp",
   "version": "1.0.0"
+ },
+ "trash-recycling-planner-mcp": {
+  "package": "@mrfentmen/trash-recycling-planner-mcp",
+  "version": "1.0.0"
+ },
+ "travel-advisory-compare-mcp": {
+  "package": "@mrfentmen/travel-advisory-compare-mcp",
+  "version": "1.0.0"
+ },
+ "travel-advisory-guide-mcp": {
+  "package": "@mrfentmen/travel-advisory-guide-mcp",
+  "version": "1.0.0"
+ },
+ "travel-ball-budget-mcp": {
+  "package": "@mrfentmen/travel-ball-budget-mcp",
+  "version": "1.0.0"
+ },
+ "travel-campsite-shade-check-mcp": {
+  "package": "@mrfentmen/travel-campsite-shade-check-mcp",
+  "version": "1.0.0"
+ },
+ "travel-campsite-shade-cost-mcp": {
+  "package": "@mrfentmen/travel-campsite-shade-cost-mcp",
+  "version": "1.0.0"
+ },
+ "travel-campsite-shade-index-mcp": {
+  "package": "@mrfentmen/travel-campsite-shade-index-mcp",
+  "version": "1.0.0"
+ },
+ "travel-campsite-shade-match-mcp": {
+  "package": "@mrfentmen/travel-campsite-shade-match-mcp",
+  "version": "1.0.0"
+ },
+ "travel-hike-difficulty-index-mcp": {
+  "package": "@mrfentmen/travel-hike-difficulty-index-mcp",
+  "version": "1.0.0"
+ },
+ "travel-hike-difficulty-match-mcp": {
+  "package": "@mrfentmen/travel-hike-difficulty-match-mcp",
+  "version": "1.0.0"
+ },
+ "travel-insurance-compare-mcp": {
+  "package": "@mrfentmen/travel-insurance-compare-mcp",
+  "version": "1.0.0"
+ },
+ "travel-insurance-tracker-mcp": {
+  "package": "@mrfentmen/travel-insurance-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "travel-mug-picker-mcp": {
+  "package": "@mrfentmen/travel-mug-picker-mcp",
+  "version": "1.0.0"
+ },
+ "travel-passport-expiry-check-mcp": {
+  "package": "@mrfentmen/travel-passport-expiry-check-mcp",
+  "version": "1.0.0"
+ },
+ "travel-passport-expiry-cost-mcp": {
+  "package": "@mrfentmen/travel-passport-expiry-cost-mcp",
+  "version": "1.0.0"
+ },
+ "travel-passport-expiry-match-mcp": {
+  "package": "@mrfentmen/travel-passport-expiry-match-mcp",
+  "version": "1.0.0"
+ },
+ "travel-passport-expiry-sim-mcp": {
+  "package": "@mrfentmen/travel-passport-expiry-sim-mcp",
+  "version": "1.0.0"
+ },
+ "travel-roadtrip-ev-check-mcp": {
+  "package": "@mrfentmen/travel-roadtrip-ev-check-mcp",
+  "version": "1.0.0"
+ },
+ "travel-roadtrip-ev-cost-mcp": {
+  "package": "@mrfentmen/travel-roadtrip-ev-cost-mcp",
+  "version": "1.0.0"
+ },
+ "travel-roadtrip-ev-index-mcp": {
+  "package": "@mrfentmen/travel-roadtrip-ev-index-mcp",
+  "version": "1.0.0"
+ },
+ "travel-roadtrip-ev-match-mcp": {
+  "package": "@mrfentmen/travel-roadtrip-ev-match-mcp",
+  "version": "1.0.0"
+ },
+ "travel-roadtrip-ev-plan-mcp": {
+  "package": "@mrfentmen/travel-roadtrip-ev-plan-mcp",
+  "version": "1.0.0"
+ },
+ "travel-roadtrip-ev-sim-mcp": {
+  "package": "@mrfentmen/travel-roadtrip-ev-sim-mcp",
+  "version": "1.0.0"
+ },
+ "travel-toiletry-pack-mcp": {
+  "package": "@mrfentmen/travel-toiletry-pack-mcp",
+  "version": "1.0.0"
+ },
+ "travel-vaccine-checklist-mcp": {
+  "package": "@mrfentmen/travel-vaccine-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "travel-weather-window-check-mcp": {
+  "package": "@mrfentmen/travel-weather-window-check-mcp",
+  "version": "1.0.0"
+ },
+ "travel-weather-window-cost-mcp": {
+  "package": "@mrfentmen/travel-weather-window-cost-mcp",
+  "version": "1.0.0"
+ },
+ "travel-weather-window-index-mcp": {
+  "package": "@mrfentmen/travel-weather-window-index-mcp",
+  "version": "1.0.0"
+ },
+ "travel-weather-window-plan-mcp": {
+  "package": "@mrfentmen/travel-weather-window-plan-mcp",
+  "version": "1.0.0"
+ },
+ "traxnyc-mcp": {
+  "package": "traxnyc-mcp",
+  "version": "1.0.5"
+ },
+ "treasury-rates-mcp": {
+  "package": "treasury-rates-mcp",
+  "version": "1.1.0"
+ },
+ "treatment-plant-guide-mcp": {
+  "package": "@mrfentmen/treatment-plant-guide-mcp",
+  "version": "1.0.0"
+ },
+ "tree-stand-safety-mcp": {
+  "package": "@mrfentmen/tree-stand-safety-mcp",
+  "version": "1.0.0"
+ },
+ "trek-pole-length-mcp": {
+  "package": "@mrfentmen/trek-pole-length-mcp",
+  "version": "1.0.0"
+ },
+ "trekking-pole-length-mcp": {
+  "package": "@mrfentmen/trekking-pole-length-mcp",
+  "version": "1.0.0"
+ },
+ "trivia-mcp": {
+  "package": "trivia-mcp",
+  "version": "1.0.3"
+ },
+ "trivia-night-audit-mcp": {
+  "package": "@mrfentmen/trivia-night-audit-mcp",
+  "version": "1.0.0"
+ },
+ "trivia-night-compare-mcp": {
+  "package": "@mrfentmen/trivia-night-compare-mcp",
+  "version": "1.0.0"
+ },
+ "trophy-engrave-order-mcp": {
+  "package": "@mrfentmen/trophy-engrave-order-mcp",
+  "version": "1.0.0"
+ },
+ "trove-mcp": {
+  "package": "@mrfentmen/trove-mcp",
+  "version": "1.0.3"
+ },
+ "truck-camper-guide-mcp": {
+  "package": "@mrfentmen/truck-camper-guide-mcp",
+  "version": "1.0.0"
+ },
+ "truck-driver-guide-mcp": {
+  "package": "@mrfentmen/truck-driver-guide-mcp",
+  "version": "1.0.0"
+ },
+ "trucking-route-audit-mcp": {
+  "package": "@mrfentmen/trucking-route-audit-mcp",
+  "version": "1.0.0"
+ },
+ "truelayer-mcp": {
+  "package": "truelayer-mcp",
+  "version": "1.0.0"
+ },
+ "trugreen-lawn-plan-mcp": {
+  "package": "@mrfentmen/trugreen-lawn-plan-mcp",
+  "version": "1.0.0"
+ },
+ "truth-table-mcp": {
+  "package": "@mrfentmen/truth-table-mcp",
+  "version": "1.0.1"
+ },
+ "tsa-precheck-guide-mcp": {
+  "package": "@mrfentmen/tsa-precheck-guide-mcp",
+  "version": "1.0.0"
+ },
+ "tsa-wait-time-guide-mcp": {
+  "package": "@mrfentmen/tsa-wait-time-guide-mcp",
+  "version": "1.0.0"
+ },
+ "tsplib-data-mcp": {
+  "package": "@mrfentmen/tsplib-data-mcp",
+  "version": "1.0.0"
+ },
+ "tsql-mcp": {
+  "package": "@mrfentmen/tsql-mcp",
+  "version": "1.0.0"
  }
 }
