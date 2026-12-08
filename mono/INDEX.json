@@ -16398,5 +16398,205 @@
  "photography-photo-backup-system-track-mcp": {
   "package": "@mrfentmen/photography-photo-backup-system-track-mcp",
   "version": "1.0.0"
+ },
+ "photography-portrait-light-find-compare-mcp": {
+  "package": "@mrfentmen/photography-portrait-light-find-compare-mcp",
+  "version": "1.0.0"
+ },
+ "photography-portrait-light-find-cost-mcp": {
+  "package": "@mrfentmen/photography-portrait-light-find-cost-mcp",
+  "version": "1.0.0"
+ },
+ "photography-portrait-light-find-track-mcp": {
+  "package": "@mrfentmen/photography-portrait-light-find-track-mcp",
+  "version": "1.0.0"
+ },
+ "photography-print-framing-order-compare-mcp": {
+  "package": "@mrfentmen/photography-print-framing-order-compare-mcp",
+  "version": "1.0.0"
+ },
+ "photography-print-framing-order-cost-mcp": {
+  "package": "@mrfentmen/photography-print-framing-order-cost-mcp",
+  "version": "1.0.0"
+ },
+ "photography-print-framing-order-index-mcp": {
+  "package": "@mrfentmen/photography-print-framing-order-index-mcp",
+  "version": "1.0.0"
+ },
+ "photography-print-framing-order-match-mcp": {
+  "package": "@mrfentmen/photography-print-framing-order-match-mcp",
+  "version": "1.0.0"
+ },
+ "photography-print-framing-order-sim-mcp": {
+  "package": "@mrfentmen/photography-print-framing-order-sim-mcp",
+  "version": "1.0.0"
+ },
+ "photon-mcp": {
+  "package": "@mrfentmen/photon-mcp",
+  "version": "1.0.1"
+ },
+ "php-mcp": {
+  "package": "@mrfentmen/php-mcp",
+  "version": "1.0.0"
+ },
+ "phylip-mcp": {
+  "package": "@mrfentmen/phylip-mcp",
+  "version": "1.0.1"
+ },
+ "physical-therapy-audit-mcp": {
+  "package": "@mrfentmen/physical-therapy-audit-mcp",
+  "version": "1.0.0"
+ },
+ "physical-therapy-compare-mcp": {
+  "package": "@mrfentmen/physical-therapy-compare-mcp",
+  "version": "1.0.0"
+ },
+ "physical-therapy-tracker-mcp": {
+  "package": "@mrfentmen/physical-therapy-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "piano-lesson-audit-mcp": {
+  "package": "@mrfentmen/piano-lesson-audit-mcp",
+  "version": "1.0.0"
+ },
+ "piano-lesson-guide-mcp": {
+  "package": "@mrfentmen/piano-lesson-guide-mcp",
+  "version": "1.0.0"
+ },
+ "picolisp-mcp": {
+  "package": "@mrfentmen/picolisp-mcp",
+  "version": "1.0.0"
+ },
+ "picsum-mcp": {
+  "package": "picsum-mcp",
+  "version": "1.0.3"
+ },
+ "pie-crust-blind-bake-mcp": {
+  "package": "@mrfentmen/pie-crust-blind-bake-mcp",
+  "version": "1.0.0"
+ },
+ "pie-iron-recipe-mcp": {
+  "package": "@mrfentmen/pie-iron-recipe-mcp",
+  "version": "1.0.0"
+ },
+ "piglatin-mcp": {
+  "package": "@mrfentmen/piglatin-mcp",
+  "version": "1.0.0"
+ },
+ "pihole-mcp": {
+  "package": "pihole-mcp",
+  "version": "1.0.3"
+ },
+ "pike-mcp": {
+  "package": "@mrfentmen/pike-mcp",
+  "version": "1.0.0"
+ },
+ "pillow-camp-picker-mcp": {
+  "package": "@mrfentmen/pillow-camp-picker-mcp",
+  "version": "1.0.0"
+ },
+ "pilot-ground-school-prep-mcp": {
+  "package": "@mrfentmen/pilot-ground-school-prep-mcp",
+  "version": "1.0.0"
+ },
+ "pinata-mcp": {
+  "package": "@mrfentmen/pinata-mcp",
+  "version": "1.1.2"
+ },
+ "pine-nut-harvest-mcp": {
+  "package": "@mrfentmen/pine-nut-harvest-mcp",
+  "version": "1.0.0"
+ },
+ "pineapple-top-grow-mcp": {
+  "package": "@mrfentmen/pineapple-top-grow-mcp",
+  "version": "1.0.0"
+ },
+ "pingdom-mcp": {
+  "package": "pingdom-mcp",
+  "version": "1.1.2"
+ },
+ "pinterest-mcp": {
+  "package": "@mrfentmen/pinterest-mcp",
+  "version": "1.0.7"
+ },
+ "pirate-ship-compare-mcp": {
+  "package": "@mrfentmen/pirate-ship-compare-mcp",
+  "version": "1.0.0"
+ },
+ "pixel-sprite-scale-mcp": {
+  "package": "@mrfentmen/pixel-sprite-scale-mcp",
+  "version": "1.0.0"
+ },
+ "pixelfed-mcp": {
+  "package": "pixelfed-mcp",
+  "version": "1.0.2"
+ },
+ "pizza-dough-hydration-mcp": {
+  "package": "@mrfentmen/pizza-dough-hydration-mcp",
+  "version": "1.0.0"
+ },
+ "pizza-oven-guide-mcp": {
+  "package": "@mrfentmen/pizza-oven-guide-mcp",
+  "version": "1.0.0"
+ },
+ "pkg-config-mcp": {
+  "package": "@mrfentmen/pkg-config-mcp",
+  "version": "1.0.0"
+ },
+ "pkl-mcp": {
+  "package": "@mrfentmen/pkl-mcp",
+  "version": "1.0.0"
+ },
+ "placehold-mcp": {
+  "package": "placehold-mcp",
+  "version": "1.0.2"
+ },
+ "placeholder-images-mcp": {
+  "package": "placeholder-images-mcp",
+  "version": "1.0.2"
+ },
+ "plaid-mcp": {
+  "package": "plaid-mcp",
+  "version": "1.1.5"
+ },
+ "plain-mcp": {
+  "package": "plain-mcp",
+  "version": "1.1.3"
+ },
+ "planet-fitness-class-schedule-mcp": {
+  "package": "@mrfentmen/planet-fitness-class-schedule-mcp",
+  "version": "1.0.0"
+ },
+ "planet-fitness-guest-pass-tracker-mcp": {
+  "package": "@mrfentmen/planet-fitness-guest-pass-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "planet-fitness-membership-guide-mcp": {
+  "package": "@mrfentmen/planet-fitness-membership-guide-mcp",
+  "version": "1.0.0"
+ },
+ "planet-fitness-workout-plan-mcp": {
+  "package": "@mrfentmen/planet-fitness-workout-plan-mcp",
+  "version": "1.0.0"
+ },
+ "plant-sitter-note-mcp": {
+  "package": "@mrfentmen/plant-sitter-note-mcp",
+  "version": "1.0.0"
+ },
+ "plantation-shutter-guide-mcp": {
+  "package": "@mrfentmen/plantation-shutter-guide-mcp",
+  "version": "1.0.0"
+ },
+ "playcanvas-mcp": {
+  "package": "playcanvas-mcp",
+  "version": "1.1.2"
+ },
+ "player-eval-checklist-mcp": {
+  "package": "@mrfentmen/player-eval-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "player-eval-compare-mcp": {
+  "package": "@mrfentmen/player-eval-compare-mcp",
+  "version": "1.0.0"
  }
 }
