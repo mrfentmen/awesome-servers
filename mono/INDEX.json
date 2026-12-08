@@ -16598,5 +16598,205 @@
  "player-eval-compare-mcp": {
   "package": "@mrfentmen/player-eval-compare-mcp",
   "version": "1.0.0"
+ },
+ "player-eval-guide-mcp": {
+  "package": "@mrfentmen/player-eval-guide-mcp",
+  "version": "1.0.0"
+ },
+ "player-eval-tracker-mcp": {
+  "package": "@mrfentmen/player-eval-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-age-fit-structure-check-mcp": {
+  "package": "@mrfentmen/playgrounds-age-fit-structure-check-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-age-fit-structure-cost-mcp": {
+  "package": "@mrfentmen/playgrounds-age-fit-structure-cost-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-age-fit-structure-index-mcp": {
+  "package": "@mrfentmen/playgrounds-age-fit-structure-index-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-age-fit-structure-plan-mcp": {
+  "package": "@mrfentmen/playgrounds-age-fit-structure-plan-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-age-fit-structure-track-mcp": {
+  "package": "@mrfentmen/playgrounds-age-fit-structure-track-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-meetup-plan-saturday-cost-mcp": {
+  "package": "@mrfentmen/playgrounds-meetup-plan-saturday-cost-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-meetup-plan-saturday-index-mcp": {
+  "package": "@mrfentmen/playgrounds-meetup-plan-saturday-index-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-meetup-plan-saturday-match-mcp": {
+  "package": "@mrfentmen/playgrounds-meetup-plan-saturday-match-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-meetup-plan-saturday-plan-mcp": {
+  "package": "@mrfentmen/playgrounds-meetup-plan-saturday-plan-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-meetup-plan-saturday-sim-mcp": {
+  "package": "@mrfentmen/playgrounds-meetup-plan-saturday-sim-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-meetup-plan-saturday-track-mcp": {
+  "package": "@mrfentmen/playgrounds-meetup-plan-saturday-track-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-snack-pack-cooler-check-mcp": {
+  "package": "@mrfentmen/playgrounds-snack-pack-cooler-check-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-snack-pack-cooler-compare-mcp": {
+  "package": "@mrfentmen/playgrounds-snack-pack-cooler-compare-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-snack-pack-cooler-cost-mcp": {
+  "package": "@mrfentmen/playgrounds-snack-pack-cooler-cost-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-snack-pack-cooler-index-mcp": {
+  "package": "@mrfentmen/playgrounds-snack-pack-cooler-index-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-snack-pack-cooler-plan-mcp": {
+  "package": "@mrfentmen/playgrounds-snack-pack-cooler-plan-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-snack-pack-cooler-track-mcp": {
+  "package": "@mrfentmen/playgrounds-snack-pack-cooler-track-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-sun-shade-plan-check-mcp": {
+  "package": "@mrfentmen/playgrounds-sun-shade-plan-check-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-sun-shade-plan-compare-mcp": {
+  "package": "@mrfentmen/playgrounds-sun-shade-plan-compare-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-sun-shade-plan-index-mcp": {
+  "package": "@mrfentmen/playgrounds-sun-shade-plan-index-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-sun-shade-plan-plan-mcp": {
+  "package": "@mrfentmen/playgrounds-sun-shade-plan-plan-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-sun-shade-plan-sim-mcp": {
+  "package": "@mrfentmen/playgrounds-sun-shade-plan-sim-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-sun-shade-plan-track-mcp": {
+  "package": "@mrfentmen/playgrounds-sun-shade-plan-track-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-surface-check-mulch-check-mcp": {
+  "package": "@mrfentmen/playgrounds-surface-check-mulch-check-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-surface-check-mulch-cost-mcp": {
+  "package": "@mrfentmen/playgrounds-surface-check-mulch-cost-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-surface-check-mulch-match-mcp": {
+  "package": "@mrfentmen/playgrounds-surface-check-mulch-match-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-surface-check-mulch-plan-mcp": {
+  "package": "@mrfentmen/playgrounds-surface-check-mulch-plan-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-surface-check-mulch-sim-mcp": {
+  "package": "@mrfentmen/playgrounds-surface-check-mulch-sim-mcp",
+  "version": "1.0.0"
+ },
+ "playgrounds-surface-check-mulch-track-mcp": {
+  "package": "@mrfentmen/playgrounds-surface-check-mulch-track-mcp",
+  "version": "1.0.0"
+ },
+ "playlist-mood-board-mcp": {
+  "package": "@mrfentmen/playlist-mood-board-mcp",
+  "version": "1.0.0"
+ },
+ "playlist-must-play-list-mcp": {
+  "package": "@mrfentmen/playlist-must-play-list-mcp",
+  "version": "1.0.0"
+ },
+ "playset-anchor-guide-mcp": {
+  "package": "@mrfentmen/playset-anchor-guide-mcp",
+  "version": "1.0.0"
+ },
+ "plcopen-mcp": {
+  "package": "@mrfentmen/plcopen-mcp",
+  "version": "1.0.0"
+ },
+ "please-mcp": {
+  "package": "@mrfentmen/please-mcp",
+  "version": "1.0.0"
+ },
+ "plos-mcp": {
+  "package": "plos-mcp",
+  "version": "1.0.2"
+ },
+ "plpgsql-mcp": {
+  "package": "@mrfentmen/plpgsql-mcp",
+  "version": "1.0.0"
+ },
+ "plsql-mcp": {
+  "package": "@mrfentmen/plsql-mcp",
+  "version": "1.0.0"
+ },
+ "plumber-checklist-mcp": {
+  "package": "@mrfentmen/plumber-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "plumber-tracker-mcp": {
+  "package": "@mrfentmen/plumber-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-drain-clear-steps-cost-mcp": {
+  "package": "@mrfentmen/plumbing-diy-drain-clear-steps-cost-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-drain-clear-steps-index-mcp": {
+  "package": "@mrfentmen/plumbing-diy-drain-clear-steps-index-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-drain-clear-steps-match-mcp": {
+  "package": "@mrfentmen/plumbing-diy-drain-clear-steps-match-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-drain-clear-steps-plan-mcp": {
+  "package": "@mrfentmen/plumbing-diy-drain-clear-steps-plan-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-drain-clear-steps-sim-mcp": {
+  "package": "@mrfentmen/plumbing-diy-drain-clear-steps-sim-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-drain-clear-steps-track-mcp": {
+  "package": "@mrfentmen/plumbing-diy-drain-clear-steps-track-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-faucet-swap-guide-check-mcp": {
+  "package": "@mrfentmen/plumbing-diy-faucet-swap-guide-check-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-faucet-swap-guide-compare-mcp": {
+  "package": "@mrfentmen/plumbing-diy-faucet-swap-guide-compare-mcp",
+  "version": "1.0.0"
+ },
+ "plumbing-diy-faucet-swap-guide-cost-mcp": {
+  "package": "@mrfentmen/plumbing-diy-faucet-swap-guide-cost-mcp",
+  "version": "1.0.0"
  }
 }
