@@ -8798,5 +8798,205 @@
  "go-proxy-mcp": {
   "package": "go-proxy-mcp",
   "version": "1.0.5"
+ },
+ "goat-fence-guide-mcp": {
+  "package": "@mrfentmen/goat-fence-guide-mcp",
+  "version": "1.0.0"
+ },
+ "goatcounter-mcp": {
+  "package": "goatcounter-mcp",
+  "version": "1.0.1"
+ },
+ "gocardless-mcp": {
+  "package": "gocardless-mcp",
+  "version": "1.0.0"
+ },
+ "godot-mcp": {
+  "package": "@mrfentmen/godot-mcp",
+  "version": "1.0.2"
+ },
+ "gog-mcp": {
+  "package": "gog-mcp",
+  "version": "1.0.6"
+ },
+ "gold-pan-guide-mcp": {
+  "package": "@mrfentmen/gold-pan-guide-mcp",
+  "version": "1.0.0"
+ },
+ "gold-prices-mcp": {
+  "package": "gold-prices-mcp",
+  "version": "1.0.6"
+ },
+ "golf-lesson-finder-mcp": {
+  "package": "@mrfentmen/golf-lesson-finder-mcp",
+  "version": "1.0.0"
+ },
+ "golo-mcp": {
+  "package": "@mrfentmen/golo-mcp",
+  "version": "1.0.0"
+ },
+ "goodwill-donation-guide-mcp": {
+  "package": "@mrfentmen/goodwill-donation-guide-mcp",
+  "version": "1.0.0"
+ },
+ "google-autocomplete-mcp": {
+  "package": "google-autocomplete-mcp",
+  "version": "1.0.2"
+ },
+ "google-books-mcp": {
+  "package": "google-books-mcp",
+  "version": "1.1.3"
+ },
+ "google-fonts-mcp": {
+  "package": "google-fonts-mcp",
+  "version": "1.0.6"
+ },
+ "google-review-guide-mcp": {
+  "package": "@mrfentmen/google-review-guide-mcp",
+  "version": "1.0.0"
+ },
+ "googlenews-mcp": {
+  "package": "googlenews-mcp",
+  "version": "1.0.2"
+ },
+ "goose-decoy-spread-mcp": {
+  "package": "@mrfentmen/goose-decoy-spread-mcp",
+  "version": "1.0.0"
+ },
+ "goose-mcp": {
+  "package": "goose-mcp",
+  "version": "1.1.0"
+ },
+ "gopher-mcp": {
+  "package": "@mrfentmen/gopher-mcp",
+  "version": "1.0.3"
+ },
+ "gopro-video-guide-mcp": {
+  "package": "@mrfentmen/gopro-video-guide-mcp",
+  "version": "1.0.0"
+ },
+ "goproxy-mcp": {
+  "package": "@mrfentmen/goproxy-mcp",
+  "version": "1.0.0"
+ },
+ "gorjana-mcp": {
+  "package": "gorjana-mcp",
+  "version": "1.1.3"
+ },
+ "gosu-mcp": {
+  "package": "@mrfentmen/gosu-mcp",
+  "version": "1.0.0"
+ },
+ "got-junk-booking-mcp": {
+  "package": "@mrfentmen/got-junk-booking-mcp",
+  "version": "1.0.0"
+ },
+ "got-mcp": {
+  "package": "@mrfentmen/got-mcp",
+  "version": "1.0.4"
+ },
+ "gotify-mcp": {
+  "package": "gotify-mcp",
+  "version": "1.0.6"
+ },
+ "govinfo-mcp": {
+  "package": "govinfo-mcp",
+  "version": "1.0.3"
+ },
+ "govtrack-mcp": {
+  "package": "govtrack-mcp",
+  "version": "1.0.2"
+ },
+ "gpio-pin-audit-mcp": {
+  "package": "@mrfentmen/gpio-pin-audit-mcp",
+  "version": "1.0.0"
+ },
+ "gpio-pin-checklist-mcp": {
+  "package": "@mrfentmen/gpio-pin-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "gpio-pin-compare-mcp": {
+  "package": "@mrfentmen/gpio-pin-compare-mcp",
+  "version": "1.0.0"
+ },
+ "gpio-pin-tracker-mcp": {
+  "package": "@mrfentmen/gpio-pin-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "gpodder-mcp": {
+  "package": "gpodder-mcp",
+  "version": "1.0.2"
+ },
+ "gps-waypoint-guide-mcp": {
+  "package": "@mrfentmen/gps-waypoint-guide-mcp",
+  "version": "1.0.0"
+ },
+ "grace-mcp": {
+  "package": "@mrfentmen/grace-mcp",
+  "version": "1.0.0"
+ },
+ "grade-book-checklist-mcp": {
+  "package": "@mrfentmen/grade-book-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "grade-book-compare-mcp": {
+  "package": "@mrfentmen/grade-book-compare-mcp",
+  "version": "1.0.0"
+ },
+ "grade-book-planner-mcp": {
+  "package": "@mrfentmen/grade-book-planner-mcp",
+  "version": "1.0.0"
+ },
+ "graduation-party-checklist-mcp": {
+  "package": "@mrfentmen/graduation-party-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "graduation-party-guide-mcp": {
+  "package": "@mrfentmen/graduation-party-guide-mcp",
+  "version": "1.0.0"
+ },
+ "graduations-announcement-list-mail-plan-mcp": {
+  "package": "@mrfentmen/graduations-announcement-list-mail-plan-mcp",
+  "version": "1.0.0"
+ },
+ "graduations-gift-thanks-track-index-mcp": {
+  "package": "@mrfentmen/graduations-gift-thanks-track-index-mcp",
+  "version": "1.0.0"
+ },
+ "graduations-gift-thanks-track-match-mcp": {
+  "package": "@mrfentmen/graduations-gift-thanks-track-match-mcp",
+  "version": "1.0.0"
+ },
+ "graduations-gift-thanks-track-plan-mcp": {
+  "package": "@mrfentmen/graduations-gift-thanks-track-plan-mcp",
+  "version": "1.0.0"
+ },
+ "graduations-gift-thanks-track-sim-mcp": {
+  "package": "@mrfentmen/graduations-gift-thanks-track-sim-mcp",
+  "version": "1.0.0"
+ },
+ "graduations-open-house-hours-compare-mcp": {
+  "package": "@mrfentmen/graduations-open-house-hours-compare-mcp",
+  "version": "1.0.0"
+ },
+ "graduations-open-house-hours-index-mcp": {
+  "package": "@mrfentmen/graduations-open-house-hours-index-mcp",
+  "version": "1.0.0"
+ },
+ "graduations-open-house-hours-sim-mcp": {
+  "package": "@mrfentmen/graduations-open-house-hours-sim-mcp",
+  "version": "1.0.0"
+ },
+ "graduations-open-house-hours-track-mcp": {
+  "package": "@mrfentmen/graduations-open-house-hours-track-mcp",
+  "version": "1.0.0"
+ },
+ "graduations-party-plan-backyard-check-mcp": {
+  "package": "@mrfentmen/graduations-party-plan-backyard-check-mcp",
+  "version": "1.0.0"
+ },
+ "graduations-party-plan-backyard-plan-mcp": {
+  "package": "@mrfentmen/graduations-party-plan-backyard-plan-mcp",
+  "version": "1.0.0"
  }
 }
