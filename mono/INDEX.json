@@ -14398,5 +14398,205 @@
  "ninja-airfryer-cook-mcp": {
   "package": "@mrfentmen/ninja-airfryer-cook-mcp",
   "version": "1.0.0"
+ },
+ "ninja-build-mcp": {
+  "package": "@mrfentmen/ninja-build-mcp",
+  "version": "1.0.1"
+ },
+ "nintendo-eshop-mcp": {
+  "package": "@mrfentmen/nintendo-eshop-mcp",
+  "version": "1.0.0"
+ },
+ "nit-mcp": {
+  "package": "@mrfentmen/nit-mcp",
+  "version": "1.0.0"
+ },
+ "nix-mcp": {
+  "package": "@mrfentmen/nix-mcp",
+  "version": "1.0.0"
+ },
+ "nix-packages-mcp": {
+  "package": "nix-packages-mcp",
+  "version": "1.0.2"
+ },
+ "nmodl-mcp": {
+  "package": "@mrfentmen/nmodl-mcp",
+  "version": "1.0.0"
+ },
+ "no-show-track-audit-mcp": {
+  "package": "@mrfentmen/no-show-track-audit-mcp",
+  "version": "1.0.0"
+ },
+ "no-show-track-checklist-mcp": {
+  "package": "@mrfentmen/no-show-track-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "no-show-track-compare-mcp": {
+  "package": "@mrfentmen/no-show-track-compare-mcp",
+  "version": "1.0.0"
+ },
+ "no-show-track-guide-mcp": {
+  "package": "@mrfentmen/no-show-track-guide-mcp",
+  "version": "1.0.0"
+ },
+ "noaa-ncei-mcp": {
+  "package": "noaa-ncei-mcp",
+  "version": "1.0.2"
+ },
+ "noaa-space-weather-mcp": {
+  "package": "@mrfentmen/noaa-space-weather-mcp",
+  "version": "1.0.0"
+ },
+ "noaa-tides-mcp": {
+  "package": "@mrfentmen/noaa-tides-mcp",
+  "version": "1.0.0"
+ },
+ "noahny-mcp": {
+  "package": "noahny-mcp",
+  "version": "1.1.3"
+ },
+ "nobel-mcp": {
+  "package": "nobel-mcp",
+  "version": "1.0.3"
+ },
+ "noc-runbook-checklist-mcp": {
+  "package": "@mrfentmen/noc-runbook-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "noc-runbook-compare-mcp": {
+  "package": "@mrfentmen/noc-runbook-compare-mcp",
+  "version": "1.0.0"
+ },
+ "noc-runbook-guide-mcp": {
+  "package": "@mrfentmen/noc-runbook-guide-mcp",
+  "version": "1.0.0"
+ },
+ "noc-runbook-tracker-mcp": {
+  "package": "@mrfentmen/noc-runbook-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "node-validator-compare-mcp": {
+  "package": "@mrfentmen/node-validator-compare-mcp",
+  "version": "1.0.0"
+ },
+ "node-validator-tracker-mcp": {
+  "package": "@mrfentmen/node-validator-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "nodered-mcp": {
+  "package": "nodered-mcp",
+  "version": "1.0.3"
+ },
+ "nodeset-mcp": {
+  "package": "@mrfentmen/nodeset-mcp",
+  "version": "1.0.0"
+ },
+ "noir-mcp": {
+  "package": "@mrfentmen/noir-mcp",
+  "version": "1.0.0"
+ },
+ "nominatim-mcp": {
+  "package": "@mrfentmen/nominatim-mcp",
+  "version": "1.0.2"
+ },
+ "nonogram-mcp": {
+  "package": "@mrfentmen/nonogram-mcp",
+  "version": "1.0.1"
+ },
+ "nonprofit-mcp": {
+  "package": "nonprofit-mcp",
+  "version": "1.0.5"
+ },
+ "nonstop-tal-mcp": {
+  "package": "@mrfentmen/nonstop-tal-mcp",
+  "version": "1.0.1"
+ },
+ "noom-meal-tracker-mcp": {
+  "package": "@mrfentmen/noom-meal-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "notary-exam-prep-mcp": {
+  "package": "@mrfentmen/notary-exam-prep-mcp",
+  "version": "1.0.0"
+ },
+ "notary-log-audit-mcp": {
+  "package": "@mrfentmen/notary-log-audit-mcp",
+  "version": "1.0.0"
+ },
+ "notary-log-checklist-mcp": {
+  "package": "@mrfentmen/notary-log-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "notary-log-compare-mcp": {
+  "package": "@mrfentmen/notary-log-compare-mcp",
+  "version": "1.0.0"
+ },
+ "notary-public-guide-mcp": {
+  "package": "@mrfentmen/notary-public-guide-mcp",
+  "version": "1.0.0"
+ },
+ "notice-period-plan-mcp": {
+  "package": "@mrfentmen/notice-period-plan-mcp",
+  "version": "1.0.0"
+ },
+ "notion-mcp": {
+  "package": "@mrfentmen/notion-mcp",
+  "version": "1.1.6"
+ },
+ "novu-mcp": {
+  "package": "novu-mcp",
+  "version": "1.1.6"
+ },
+ "npi-registry-mcp": {
+  "package": "@mrfentmen/npi-registry-mcp",
+  "version": "1.0.3"
+ },
+ "npm-downloads-mcp": {
+  "package": "@mrfentmen/npm-downloads-mcp",
+  "version": "1.0.0"
+ },
+ "npm-registry-mcp": {
+  "package": "@mrfentmen/npm-registry-mcp",
+  "version": "1.0.1"
+ },
+ "npm-search-mcp": {
+  "package": "npm-search-mcp",
+  "version": "1.1.0"
+ },
+ "npms-mcp": {
+  "package": "npms-mcp",
+  "version": "1.0.3"
+ },
+ "nps-mcp": {
+  "package": "nps-mcp",
+  "version": "1.0.3"
+ },
+ "ns-mcp": {
+  "package": "@mrfentmen/ns-mcp",
+  "version": "1.0.2"
+ },
+ "nsis-mcp": {
+  "package": "@mrfentmen/nsis-mcp",
+  "version": "1.0.0"
+ },
+ "ntfy-mcp": {
+  "package": "@mrfentmen/ntfy-mcp",
+  "version": "1.1.6"
+ },
+ "ntrs-mcp": {
+  "package": "@mrfentmen/ntrs-mcp",
+  "version": "1.0.0"
+ },
+ "nu-mcp": {
+  "package": "@mrfentmen/nu-mcp",
+  "version": "1.0.0"
+ },
+ "nuget-mcp": {
+  "package": "@mrfentmen/nuget-mcp",
+  "version": "1.0.0"
+ },
+ "number-tools-mcp": {
+  "package": "number-tools-mcp",
+  "version": "1.0.2"
  }
 }
