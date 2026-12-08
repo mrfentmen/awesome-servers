@@ -7598,5 +7598,205 @@
  "fitness-sleep-debt-plan-mcp": {
   "package": "@mrfentmen/fitness-sleep-debt-plan-mcp",
   "version": "1.0.0"
+ },
+ "fitness-strength-progress-check-mcp": {
+  "package": "@mrfentmen/fitness-strength-progress-check-mcp",
+  "version": "1.0.0"
+ },
+ "fitness-strength-progress-cost-mcp": {
+  "package": "@mrfentmen/fitness-strength-progress-cost-mcp",
+  "version": "1.0.0"
+ },
+ "fitness-strength-progress-index-mcp": {
+  "package": "@mrfentmen/fitness-strength-progress-index-mcp",
+  "version": "1.0.0"
+ },
+ "fitness-strength-progress-match-mcp": {
+  "package": "@mrfentmen/fitness-strength-progress-match-mcp",
+  "version": "1.0.0"
+ },
+ "fitness-strength-progress-sim-mcp": {
+  "package": "@mrfentmen/fitness-strength-progress-sim-mcp",
+  "version": "1.0.0"
+ },
+ "fixml-mcp": {
+  "package": "@mrfentmen/fixml-mcp",
+  "version": "1.0.0"
+ },
+ "flag-day-guide-mcp": {
+  "package": "@mrfentmen/flag-day-guide-mcp",
+  "version": "1.0.0"
+ },
+ "flaky-history-mcp": {
+  "package": "flaky-history-mcp",
+  "version": "1.0.3"
+ },
+ "flashcard-compare-mcp": {
+  "package": "@mrfentmen/flashcard-compare-mcp",
+  "version": "1.0.0"
+ },
+ "flashlight-battery-guide-mcp": {
+  "package": "@mrfentmen/flashlight-battery-guide-mcp",
+  "version": "1.0.0"
+ },
+ "flatbuffers-mcp": {
+  "package": "@mrfentmen/flatbuffers-mcp",
+  "version": "1.0.0"
+ },
+ "flathub-mcp": {
+  "package": "flathub-mcp",
+  "version": "1.0.2"
+ },
+ "flea-market-finder-mcp": {
+  "package": "@mrfentmen/flea-market-finder-mcp",
+  "version": "1.0.0"
+ },
+ "flea-tick-calendar-mcp": {
+  "package": "@mrfentmen/flea-tick-calendar-mcp",
+  "version": "1.0.0"
+ },
+ "flex-spending-deadline-mcp": {
+  "package": "@mrfentmen/flex-spending-deadline-mcp",
+  "version": "1.0.0"
+ },
+ "flickr-mcp": {
+  "package": "@mrfentmen/flickr-mcp",
+  "version": "1.0.2"
+ },
+ "flight-alert-guide-mcp": {
+  "package": "@mrfentmen/flight-alert-guide-mcp",
+  "version": "1.0.0"
+ },
+ "flight-delay-rights-guide-mcp": {
+  "package": "@mrfentmen/flight-delay-rights-guide-mcp",
+  "version": "1.0.0"
+ },
+ "flint-strike-guide-mcp": {
+  "package": "@mrfentmen/flint-strike-guide-mcp",
+  "version": "1.0.0"
+ },
+ "flipside-mcp": {
+  "package": "flipside-mcp",
+  "version": "1.0.5"
+ },
+ "flix-mcp": {
+  "package": "@mrfentmen/flix-mcp",
+  "version": "1.0.0"
+ },
+ "float-mcp": {
+  "package": "@mrfentmen/float-mcp",
+  "version": "1.0.1"
+ },
+ "flood-basement-flood-check-mcp": {
+  "package": "@mrfentmen/flood-basement-flood-check-mcp",
+  "version": "1.0.0"
+ },
+ "flood-basement-flood-plan-mcp": {
+  "package": "@mrfentmen/flood-basement-flood-plan-mcp",
+  "version": "1.0.0"
+ },
+ "flood-flood-archive-check-mcp": {
+  "package": "@mrfentmen/flood-flood-archive-check-mcp",
+  "version": "1.0.0"
+ },
+ "flood-flood-archive-cost-mcp": {
+  "package": "@mrfentmen/flood-flood-archive-cost-mcp",
+  "version": "1.0.0"
+ },
+ "flood-flood-archive-index-mcp": {
+  "package": "@mrfentmen/flood-flood-archive-index-mcp",
+  "version": "1.0.0"
+ },
+ "flood-flood-archive-match-mcp": {
+  "package": "@mrfentmen/flood-flood-archive-match-mcp",
+  "version": "1.0.0"
+ },
+ "flood-flood-archive-plan-mcp": {
+  "package": "@mrfentmen/flood-flood-archive-plan-mcp",
+  "version": "1.0.0"
+ },
+ "flood-flood-insurance-check-mcp": {
+  "package": "@mrfentmen/flood-flood-insurance-check-mcp",
+  "version": "1.0.0"
+ },
+ "flood-flood-insurance-cost-mcp": {
+  "package": "@mrfentmen/flood-flood-insurance-cost-mcp",
+  "version": "1.0.0"
+ },
+ "flood-flood-insurance-index-mcp": {
+  "package": "@mrfentmen/flood-flood-insurance-index-mcp",
+  "version": "1.0.0"
+ },
+ "flood-flood-insurance-match-mcp": {
+  "package": "@mrfentmen/flood-flood-insurance-match-mcp",
+  "version": "1.0.0"
+ },
+ "flood-flood-route-cost-mcp": {
+  "package": "@mrfentmen/flood-flood-route-cost-mcp",
+  "version": "1.0.0"
+ },
+ "flood-flood-route-index-mcp": {
+  "package": "@mrfentmen/flood-flood-route-index-mcp",
+  "version": "1.0.0"
+ },
+ "flood-flood-route-match-mcp": {
+  "package": "@mrfentmen/flood-flood-route-match-mcp",
+  "version": "1.0.0"
+ },
+ "flood-insurance-guide-mcp": {
+  "package": "@mrfentmen/flood-insurance-guide-mcp",
+  "version": "1.0.0"
+ },
+ "flood-mcp": {
+  "package": "flood-mcp",
+  "version": "1.0.2"
+ },
+ "flood-risk-compare-mcp": {
+  "package": "@mrfentmen/flood-risk-compare-mcp",
+  "version": "1.0.0"
+ },
+ "flood-risk-guide-mcp": {
+  "package": "@mrfentmen/flood-risk-guide-mcp",
+  "version": "1.0.0"
+ },
+ "flood-risk-tracker-mcp": {
+  "package": "@mrfentmen/flood-risk-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "flood-sandbag-plan-check-mcp": {
+  "package": "@mrfentmen/flood-sandbag-plan-check-mcp",
+  "version": "1.0.0"
+ },
+ "flood-sandbag-plan-index-mcp": {
+  "package": "@mrfentmen/flood-sandbag-plan-index-mcp",
+  "version": "1.0.0"
+ },
+ "flood-sandbag-plan-match-mcp": {
+  "package": "@mrfentmen/flood-sandbag-plan-match-mcp",
+  "version": "1.0.0"
+ },
+ "flood-vent-guide-mcp": {
+  "package": "@mrfentmen/flood-vent-guide-mcp",
+  "version": "1.0.0"
+ },
+ "flood-zone-check-mcp": {
+  "package": "@mrfentmen/flood-zone-check-mcp",
+  "version": "1.0.0"
+ },
+ "floor-jack-safety-mcp": {
+  "package": "@mrfentmen/floor-jack-safety-mcp",
+  "version": "1.0.0"
+ },
+ "florist-quote-compare-mcp": {
+  "package": "@mrfentmen/florist-quote-compare-mcp",
+  "version": "1.0.0"
+ },
+ "fluent-mcp": {
+  "package": "@mrfentmen/fluent-mcp",
+  "version": "1.0.0"
+ },
+ "flux-mcp": {
+  "package": "@mrfentmen/flux-mcp",
+  "version": "1.0.0"
  }
 }
