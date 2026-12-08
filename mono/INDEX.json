@@ -6998,5 +6998,205 @@
  "fact-check-checklist-mcp": {
   "package": "@mrfentmen/fact-check-checklist-mcp",
   "version": "1.0.0"
+ },
+ "fact-check-guide-mcp": {
+  "package": "@mrfentmen/fact-check-guide-mcp",
+  "version": "1.0.0"
+ },
+ "fact-check-tracker-mcp": {
+  "package": "@mrfentmen/fact-check-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "factor-mcp": {
+  "package": "@mrfentmen/factor-mcp",
+  "version": "1.0.0"
+ },
+ "factorio-mods-mcp": {
+  "package": "@mrfentmen/factorio-mods-mcp",
+  "version": "1.0.0"
+ },
+ "fakestoreapi-mcp": {
+  "package": "fakestoreapi-mcp",
+  "version": "1.0.4"
+ },
+ "family-reunion-checklist-mcp": {
+  "package": "@mrfentmen/family-reunion-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "family-reunion-planner-mcp": {
+  "package": "@mrfentmen/family-reunion-planner-mcp",
+  "version": "1.0.0"
+ },
+ "family-reunion-tracker-mcp": {
+  "package": "@mrfentmen/family-reunion-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "fancy-mcp": {
+  "package": "@mrfentmen/fancy-mcp",
+  "version": "1.0.0"
+ },
+ "fandom-mcp": {
+  "package": "@mrfentmen/fandom-mcp",
+  "version": "1.0.0"
+ },
+ "fanduel-lineup-guide-mcp": {
+  "package": "@mrfentmen/fanduel-lineup-guide-mcp",
+  "version": "1.0.0"
+ },
+ "fantom-mcp": {
+  "package": "@mrfentmen/fantom-mcp",
+  "version": "1.0.0"
+ },
+ "farmers-market-audit-mcp": {
+  "package": "@mrfentmen/farmers-market-audit-mcp",
+  "version": "1.0.0"
+ },
+ "farmers-market-compare-mcp": {
+  "package": "@mrfentmen/farmers-market-compare-mcp",
+  "version": "1.0.0"
+ },
+ "farmers-market-finder-mcp": {
+  "package": "@mrfentmen/farmers-market-finder-mcp",
+  "version": "1.0.0"
+ },
+ "farmers-market-guide-mcp": {
+  "package": "@mrfentmen/farmers-market-guide-mcp",
+  "version": "1.0.0"
+ },
+ "fashion-capsule-wardrobe-index-mcp": {
+  "package": "@mrfentmen/fashion-capsule-wardrobe-index-mcp",
+  "version": "1.0.0"
+ },
+ "fashion-capsule-wardrobe-match-mcp": {
+  "package": "@mrfentmen/fashion-capsule-wardrobe-match-mcp",
+  "version": "1.0.0"
+ },
+ "fashion-capsule-wardrobe-plan-mcp": {
+  "package": "@mrfentmen/fashion-capsule-wardrobe-plan-mcp",
+  "version": "1.0.0"
+ },
+ "fashion-color-match-cost-mcp": {
+  "package": "@mrfentmen/fashion-color-match-cost-mcp",
+  "version": "1.0.0"
+ },
+ "fashion-color-match-match-mcp": {
+  "package": "@mrfentmen/fashion-color-match-match-mcp",
+  "version": "1.0.0"
+ },
+ "fashion-color-match-plan-mcp": {
+  "package": "@mrfentmen/fashion-color-match-plan-mcp",
+  "version": "1.0.0"
+ },
+ "fashion-color-match-sim-mcp": {
+  "package": "@mrfentmen/fashion-color-match-sim-mcp",
+  "version": "1.0.0"
+ },
+ "fashion-fabric-care-plan-mcp": {
+  "package": "@mrfentmen/fashion-fabric-care-plan-mcp",
+  "version": "1.0.0"
+ },
+ "fashion-fit-tailoring-check-mcp": {
+  "package": "@mrfentmen/fashion-fit-tailoring-check-mcp",
+  "version": "1.0.0"
+ },
+ "fashion-fit-tailoring-cost-mcp": {
+  "package": "@mrfentmen/fashion-fit-tailoring-cost-mcp",
+  "version": "1.0.0"
+ },
+ "fashion-fit-tailoring-match-mcp": {
+  "package": "@mrfentmen/fashion-fit-tailoring-match-mcp",
+  "version": "1.0.0"
+ },
+ "fashion-fit-tailoring-plan-mcp": {
+  "package": "@mrfentmen/fashion-fit-tailoring-plan-mcp",
+  "version": "1.0.0"
+ },
+ "fashion-fit-tailoring-sim-mcp": {
+  "package": "@mrfentmen/fashion-fit-tailoring-sim-mcp",
+  "version": "1.0.0"
+ },
+ "fashion-trend-cycle-check-mcp": {
+  "package": "@mrfentmen/fashion-trend-cycle-check-mcp",
+  "version": "1.0.0"
+ },
+ "fashion-trend-cycle-cost-mcp": {
+  "package": "@mrfentmen/fashion-trend-cycle-cost-mcp",
+  "version": "1.0.0"
+ },
+ "fashion-trend-cycle-index-mcp": {
+  "package": "@mrfentmen/fashion-trend-cycle-index-mcp",
+  "version": "1.0.0"
+ },
+ "fashion-trend-cycle-plan-mcp": {
+  "package": "@mrfentmen/fashion-trend-cycle-plan-mcp",
+  "version": "1.0.0"
+ },
+ "fathers-day-guide-mcp": {
+  "package": "@mrfentmen/fathers-day-guide-mcp",
+  "version": "1.0.0"
+ },
+ "faucet-cartridge-fix-mcp": {
+  "package": "@mrfentmen/faucet-cartridge-fix-mcp",
+  "version": "1.0.0"
+ },
+ "fauna-mcp": {
+  "package": "@mrfentmen/fauna-mcp",
+  "version": "1.0.5"
+ },
+ "faust-mcp": {
+  "package": "@mrfentmen/faust-mcp",
+  "version": "1.0.0"
+ },
+ "fbi-crime-mcp": {
+  "package": "fbi-crime-mcp",
+  "version": "1.0.5"
+ },
+ "fbi-wanted-mcp": {
+  "package": "fbi-wanted-mcp",
+  "version": "1.0.3"
+ },
+ "fcc-mcp": {
+  "package": "fcc-mcp",
+  "version": "1.1.0"
+ },
+ "fda-510k-mcp": {
+  "package": "@mrfentmen/fda-510k-mcp",
+  "version": "1.0.0"
+ },
+ "fdic-mcp": {
+  "package": "@mrfentmen/fdic-mcp",
+  "version": "1.0.3"
+ },
+ "fdx-mcp": {
+  "package": "@mrfentmen/fdx-mcp",
+  "version": "1.0.0"
+ },
+ "fea-mcp": {
+  "package": "@mrfentmen/fea-mcp",
+  "version": "1.0.0"
+ },
+ "fear-greed-mcp": {
+  "package": "fear-greed-mcp",
+  "version": "1.0.3"
+ },
+ "feature-flag-audit-mcp": {
+  "package": "@mrfentmen/feature-flag-audit-mcp",
+  "version": "1.0.0"
+ },
+ "feature-flag-checklist-mcp": {
+  "package": "@mrfentmen/feature-flag-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "feature-flag-guide-mcp": {
+  "package": "@mrfentmen/feature-flag-guide-mcp",
+  "version": "1.0.0"
+ },
+ "feature-store-audit-mcp": {
+  "package": "@mrfentmen/feature-store-audit-mcp",
+  "version": "1.0.0"
+ },
+ "feature-store-checklist-mcp": {
+  "package": "@mrfentmen/feature-store-checklist-mcp",
+  "version": "1.0.0"
  }
 }
