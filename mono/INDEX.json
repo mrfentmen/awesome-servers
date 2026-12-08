@@ -4998,5 +4998,205 @@
  "dataset-audit-guide-mcp": {
   "package": "@mrfentmen/dataset-audit-guide-mcp",
   "version": "1.0.0"
+ },
+ "dataset-clean-guide-mcp": {
+  "package": "@mrfentmen/dataset-clean-guide-mcp",
+  "version": "1.0.0"
+ },
+ "dataweave-mcp": {
+  "package": "@mrfentmen/dataweave-mcp",
+  "version": "1.0.0"
+ },
+ "date-math-mcp": {
+  "package": "@mrfentmen/date-math-mcp",
+  "version": "1.0.1"
+ },
+ "day-of-timeline-mcp": {
+  "package": "@mrfentmen/day-of-timeline-mcp",
+  "version": "1.0.0"
+ },
+ "daycare-compare-sheet-mcp": {
+  "package": "@mrfentmen/daycare-compare-sheet-mcp",
+  "version": "1.0.0"
+ },
+ "daycare-finder-mcp": {
+  "package": "@mrfentmen/daycare-finder-mcp",
+  "version": "1.0.0"
+ },
+ "db-ip-mcp": {
+  "package": "db-ip-mcp",
+  "version": "1.0.6"
+ },
+ "db-migrate-checklist-mcp": {
+  "package": "@mrfentmen/db-migrate-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "db-migrate-guide-mcp": {
+  "package": "@mrfentmen/db-migrate-guide-mcp",
+  "version": "1.0.0"
+ },
+ "dblp-mcp": {
+  "package": "dblp-mcp",
+  "version": "1.0.4"
+ },
+ "dbt-model-checklist-mcp": {
+  "package": "@mrfentmen/dbt-model-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "dbt-model-compare-mcp": {
+  "package": "@mrfentmen/dbt-model-compare-mcp",
+  "version": "1.0.0"
+ },
+ "dbt-model-guide-mcp": {
+  "package": "@mrfentmen/dbt-model-guide-mcp",
+  "version": "1.0.0"
+ },
+ "dbt-model-tracker-mcp": {
+  "package": "@mrfentmen/dbt-model-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "dcp-mcp": {
+  "package": "@mrfentmen/dcp-mcp",
+  "version": "1.0.1"
+ },
+ "debian-package-control-file-mcp": {
+  "package": "@mrfentmen/debian-package-control-file-mcp",
+  "version": "1.0.0"
+ },
+ "debt-auto-loan-refinance-check-mcp": {
+  "package": "@mrfentmen/debt-auto-loan-refinance-check-mcp",
+  "version": "1.0.0"
+ },
+ "debt-bankruptcy-prep-check-mcp": {
+  "package": "@mrfentmen/debt-bankruptcy-prep-check-mcp",
+  "version": "1.0.0"
+ },
+ "debt-debt-inventory-check-mcp": {
+  "package": "@mrfentmen/debt-debt-inventory-check-mcp",
+  "version": "1.0.0"
+ },
+ "debt-snowball-plan-mcp": {
+  "package": "@mrfentmen/debt-snowball-plan-mcp",
+  "version": "1.0.0"
+ },
+ "deck-of-cards-mcp": {
+  "package": "deck-of-cards-mcp",
+  "version": "1.0.6"
+ },
+ "deck-stain-guide-mcp": {
+  "package": "@mrfentmen/deck-stain-guide-mcp",
+  "version": "1.0.0"
+ },
+ "deepai-mcp": {
+  "package": "deepai-mcp",
+  "version": "1.0.0"
+ },
+ "deepgram-mcp": {
+  "package": "deepgram-mcp",
+  "version": "1.0.7"
+ },
+ "deezer-mcp": {
+  "package": "@mrfentmen/deezer-mcp",
+  "version": "1.0.0"
+ },
+ "defillama-mcp": {
+  "package": "@mrfentmen/defillama-mcp",
+  "version": "1.1.2"
+ },
+ "dehumidifier-size-guide-mcp": {
+  "package": "@mrfentmen/dehumidifier-size-guide-mcp",
+  "version": "1.0.0"
+ },
+ "dehydrator-jerky-guide-mcp": {
+  "package": "@mrfentmen/dehydrator-jerky-guide-mcp",
+  "version": "1.0.0"
+ },
+ "delinea-mcp": {
+  "package": "delinea-mcp",
+  "version": "1.0.3"
+ },
+ "deload-week-plan-mcp": {
+  "package": "@mrfentmen/deload-week-plan-mcp",
+  "version": "1.0.0"
+ },
+ "delonghi-coffee-guide-mcp": {
+  "package": "@mrfentmen/delonghi-coffee-guide-mcp",
+  "version": "1.0.0"
+ },
+ "demozoo-mcp": {
+  "package": "demozoo-mcp",
+  "version": "1.0.5"
+ },
+ "denizenscript-mcp": {
+  "package": "@mrfentmen/denizenscript-mcp",
+  "version": "1.0.0"
+ },
+ "dent-puller-guide-mcp": {
+  "package": "@mrfentmen/dent-puller-guide-mcp",
+  "version": "1.0.0"
+ },
+ "dental-chart-audit-mcp": {
+  "package": "@mrfentmen/dental-chart-audit-mcp",
+  "version": "1.0.0"
+ },
+ "dental-chart-checklist-mcp": {
+  "package": "@mrfentmen/dental-chart-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "denver-altitude-adjust-cost-mcp": {
+  "package": "@mrfentmen/denver-altitude-adjust-cost-mcp",
+  "version": "1.0.0"
+ },
+ "denver-altitude-adjust-match-mcp": {
+  "package": "@mrfentmen/denver-altitude-adjust-match-mcp",
+  "version": "1.0.0"
+ },
+ "denver-altitude-adjust-plan-mcp": {
+  "package": "@mrfentmen/denver-altitude-adjust-plan-mcp",
+  "version": "1.0.0"
+ },
+ "denver-bike-commute-route-check-mcp": {
+  "package": "@mrfentmen/denver-bike-commute-route-check-mcp",
+  "version": "1.0.0"
+ },
+ "denver-bike-commute-route-plan-mcp": {
+  "package": "@mrfentmen/denver-bike-commute-route-plan-mcp",
+  "version": "1.0.0"
+ },
+ "denver-bike-commute-route-track-mcp": {
+  "package": "@mrfentmen/denver-bike-commute-route-track-mcp",
+  "version": "1.0.0"
+ },
+ "denver-hail-roof-check-check-mcp": {
+  "package": "@mrfentmen/denver-hail-roof-check-check-mcp",
+  "version": "1.0.0"
+ },
+ "denver-hail-roof-check-cost-mcp": {
+  "package": "@mrfentmen/denver-hail-roof-check-cost-mcp",
+  "version": "1.0.0"
+ },
+ "denver-hail-roof-check-match-mcp": {
+  "package": "@mrfentmen/denver-hail-roof-check-match-mcp",
+  "version": "1.0.0"
+ },
+ "denver-hail-roof-check-plan-mcp": {
+  "package": "@mrfentmen/denver-hail-roof-check-plan-mcp",
+  "version": "1.0.0"
+ },
+ "denver-red-rocks-show-compare-mcp": {
+  "package": "@mrfentmen/denver-red-rocks-show-compare-mcp",
+  "version": "1.0.0"
+ },
+ "denver-red-rocks-show-cost-mcp": {
+  "package": "@mrfentmen/denver-red-rocks-show-cost-mcp",
+  "version": "1.0.0"
+ },
+ "denver-red-rocks-show-match-mcp": {
+  "package": "@mrfentmen/denver-red-rocks-show-match-mcp",
+  "version": "1.0.0"
+ },
+ "denver-red-rocks-show-plan-mcp": {
+  "package": "@mrfentmen/denver-red-rocks-show-plan-mcp",
+  "version": "1.0.0"
  }
 }
