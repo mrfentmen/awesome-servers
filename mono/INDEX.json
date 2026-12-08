@@ -23598,5 +23598,205 @@
  "volunteering-mentor-match-intake-track-mcp": {
   "package": "@mrfentmen/volunteering-mentor-match-intake-track-mcp",
   "version": "1.0.0"
+ },
+ "volunteering-park-cleanup-crew-check-mcp": {
+  "package": "@mrfentmen/volunteering-park-cleanup-crew-check-mcp",
+  "version": "1.0.0"
+ },
+ "volunteering-park-cleanup-crew-match-mcp": {
+  "package": "@mrfentmen/volunteering-park-cleanup-crew-match-mcp",
+  "version": "1.0.0"
+ },
+ "volunteering-park-cleanup-crew-track-mcp": {
+  "package": "@mrfentmen/volunteering-park-cleanup-crew-track-mcp",
+  "version": "1.0.0"
+ },
+ "volunteering-shift-signup-weekly-compare-mcp": {
+  "package": "@mrfentmen/volunteering-shift-signup-weekly-compare-mcp",
+  "version": "1.0.0"
+ },
+ "volunteering-shift-signup-weekly-match-mcp": {
+  "package": "@mrfentmen/volunteering-shift-signup-weekly-match-mcp",
+  "version": "1.0.0"
+ },
+ "volunteering-shift-signup-weekly-plan-mcp": {
+  "package": "@mrfentmen/volunteering-shift-signup-weekly-plan-mcp",
+  "version": "1.0.0"
+ },
+ "volunteering-shift-signup-weekly-track-mcp": {
+  "package": "@mrfentmen/volunteering-shift-signup-weekly-track-mcp",
+  "version": "1.0.0"
+ },
+ "votable-mcp": {
+  "package": "@mrfentmen/votable-mcp",
+  "version": "1.0.0"
+ },
+ "voter-info-compare-mcp": {
+  "package": "@mrfentmen/voter-info-compare-mcp",
+  "version": "1.0.0"
+ },
+ "voter-info-guide-mcp": {
+  "package": "@mrfentmen/voter-info-guide-mcp",
+  "version": "1.0.0"
+ },
+ "voter-registration-guide-mcp": {
+  "package": "@mrfentmen/voter-registration-guide-mcp",
+  "version": "1.0.0"
+ },
+ "vpic-mcp": {
+  "package": "@mrfentmen/vpic-mcp",
+  "version": "1.0.0"
+ },
+ "vsam-mcp": {
+  "package": "@mrfentmen/vsam-mcp",
+  "version": "1.0.1"
+ },
+ "vyper-mcp": {
+  "package": "@mrfentmen/vyper-mcp",
+  "version": "1.0.0"
+ },
+ "waf-mcp": {
+  "package": "@mrfentmen/waf-mcp",
+  "version": "1.0.1"
+ },
+ "wag-dog-walker-guide-mcp": {
+  "package": "@mrfentmen/wag-dog-walker-guide-mcp",
+  "version": "1.0.0"
+ },
+ "waiver-service-audit-mcp": {
+  "package": "@mrfentmen/waiver-service-audit-mcp",
+  "version": "1.0.0"
+ },
+ "walgreens-clinic-booking-mcp": {
+  "package": "@mrfentmen/walgreens-clinic-booking-mcp",
+  "version": "1.0.0"
+ },
+ "walker-height-fit-mcp": {
+  "package": "@mrfentmen/walker-height-fit-mcp",
+  "version": "1.0.0"
+ },
+ "walkthrough-mcp": {
+  "package": "@mrfentmen/walkthrough-mcp",
+  "version": "1.0.1"
+ },
+ "walkway-paver-guide-mcp": {
+  "package": "@mrfentmen/walkway-paver-guide-mcp",
+  "version": "1.0.0"
+ },
+ "wallet-check-tracker-mcp": {
+  "package": "@mrfentmen/wallet-check-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "walnut-husk-guide-mcp": {
+  "package": "@mrfentmen/walnut-husk-guide-mcp",
+  "version": "1.0.0"
+ },
+ "waqi-mcp": {
+  "package": "waqi-mcp",
+  "version": "1.0.3"
+ },
+ "wardrobe-closet-inventory-check-mcp": {
+  "package": "@mrfentmen/wardrobe-closet-inventory-check-mcp",
+  "version": "1.0.0"
+ },
+ "wardrobe-closet-inventory-match-mcp": {
+  "package": "@mrfentmen/wardrobe-closet-inventory-match-mcp",
+  "version": "1.0.0"
+ },
+ "wardrobe-closet-inventory-plan-mcp": {
+  "package": "@mrfentmen/wardrobe-closet-inventory-plan-mcp",
+  "version": "1.0.0"
+ },
+ "wardrobe-laundry-cycle-check-mcp": {
+  "package": "@mrfentmen/wardrobe-laundry-cycle-check-mcp",
+  "version": "1.0.0"
+ },
+ "wardrobe-laundry-cycle-index-mcp": {
+  "package": "@mrfentmen/wardrobe-laundry-cycle-index-mcp",
+  "version": "1.0.0"
+ },
+ "wardrobe-laundry-cycle-match-mcp": {
+  "package": "@mrfentmen/wardrobe-laundry-cycle-match-mcp",
+  "version": "1.0.0"
+ },
+ "wardrobe-repair-queue-cost-mcp": {
+  "package": "@mrfentmen/wardrobe-repair-queue-cost-mcp",
+  "version": "1.0.0"
+ },
+ "wardrobe-repair-queue-index-mcp": {
+  "package": "@mrfentmen/wardrobe-repair-queue-index-mcp",
+  "version": "1.0.0"
+ },
+ "wardrobe-repair-queue-match-mcp": {
+  "package": "@mrfentmen/wardrobe-repair-queue-match-mcp",
+  "version": "1.0.0"
+ },
+ "wardrobe-repair-queue-plan-mcp": {
+  "package": "@mrfentmen/wardrobe-repair-queue-plan-mcp",
+  "version": "1.0.0"
+ },
+ "wardrobe-repair-queue-sim-mcp": {
+  "package": "@mrfentmen/wardrobe-repair-queue-sim-mcp",
+  "version": "1.0.0"
+ },
+ "wardrobe-seasonal-storage-check-mcp": {
+  "package": "@mrfentmen/wardrobe-seasonal-storage-check-mcp",
+  "version": "1.0.0"
+ },
+ "wardrobe-seasonal-storage-cost-mcp": {
+  "package": "@mrfentmen/wardrobe-seasonal-storage-cost-mcp",
+  "version": "1.0.0"
+ },
+ "wardrobe-seasonal-storage-index-mcp": {
+  "package": "@mrfentmen/wardrobe-seasonal-storage-index-mcp",
+  "version": "1.0.0"
+ },
+ "wardrobe-seasonal-storage-match-mcp": {
+  "package": "@mrfentmen/wardrobe-seasonal-storage-match-mcp",
+  "version": "1.0.0"
+ },
+ "wardrobe-seasonal-storage-plan-mcp": {
+  "package": "@mrfentmen/wardrobe-seasonal-storage-plan-mcp",
+  "version": "1.0.0"
+ },
+ "wardrobe-seasonal-storage-sim-mcp": {
+  "package": "@mrfentmen/wardrobe-seasonal-storage-sim-mcp",
+  "version": "1.0.0"
+ },
+ "wardrobe-travel-capsule-cost-mcp": {
+  "package": "@mrfentmen/wardrobe-travel-capsule-cost-mcp",
+  "version": "1.0.0"
+ },
+ "wardrobe-travel-capsule-index-mcp": {
+  "package": "@mrfentmen/wardrobe-travel-capsule-index-mcp",
+  "version": "1.0.0"
+ },
+ "warehouse-bin-audit-mcp": {
+  "package": "@mrfentmen/warehouse-bin-audit-mcp",
+  "version": "1.0.0"
+ },
+ "warehouse-bin-guide-mcp": {
+  "package": "@mrfentmen/warehouse-bin-guide-mcp",
+  "version": "1.0.0"
+ },
+ "warehouse-bin-tracker-mcp": {
+  "package": "@mrfentmen/warehouse-bin-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "warehouse-shift-compare-mcp": {
+  "package": "@mrfentmen/warehouse-shift-compare-mcp",
+  "version": "1.0.0"
+ },
+ "warehouse-shift-guide-mcp": {
+  "package": "@mrfentmen/warehouse-shift-guide-mcp",
+  "version": "1.0.0"
+ },
+ "warframe-mcp": {
+  "package": "warframe-mcp",
+  "version": "1.0.3"
+ },
+ "warframe-status-mcp": {
+  "package": "@mrfentmen/warframe-status-mcp",
+  "version": "1.0.0"
  }
 }
