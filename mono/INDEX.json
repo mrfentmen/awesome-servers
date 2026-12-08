@@ -15598,5 +15598,205 @@
  "paramedic-skills-guide-audit-mcp": {
   "package": "@mrfentmen/paramedic-skills-guide-audit-mcp",
   "version": "1.0.0"
+ },
+ "paramedic-skills-guide-checklist-mcp": {
+  "package": "@mrfentmen/paramedic-skills-guide-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "paramedic-skills-guide-compare-mcp": {
+  "package": "@mrfentmen/paramedic-skills-guide-compare-mcp",
+  "version": "1.0.0"
+ },
+ "paramedic-skills-guide-plan-mcp": {
+  "package": "@mrfentmen/paramedic-skills-guide-plan-mcp",
+  "version": "1.0.0"
+ },
+ "parent-comms-audit-mcp": {
+  "package": "@mrfentmen/parent-comms-audit-mcp",
+  "version": "1.0.0"
+ },
+ "parent-comms-compare-mcp": {
+  "package": "@mrfentmen/parent-comms-compare-mcp",
+  "version": "1.0.0"
+ },
+ "parent-comms-guide-mcp": {
+  "package": "@mrfentmen/parent-comms-guide-mcp",
+  "version": "1.0.0"
+ },
+ "parent-comms-planner-mcp": {
+  "package": "@mrfentmen/parent-comms-planner-mcp",
+  "version": "1.0.0"
+ },
+ "paris-boulangerie-tour-check-mcp": {
+  "package": "@mrfentmen/paris-boulangerie-tour-check-mcp",
+  "version": "1.0.0"
+ },
+ "paris-boulangerie-tour-compare-mcp": {
+  "package": "@mrfentmen/paris-boulangerie-tour-compare-mcp",
+  "version": "1.0.0"
+ },
+ "paris-boulangerie-tour-index-mcp": {
+  "package": "@mrfentmen/paris-boulangerie-tour-index-mcp",
+  "version": "1.0.0"
+ },
+ "paris-boulangerie-tour-match-mcp": {
+  "package": "@mrfentmen/paris-boulangerie-tour-match-mcp",
+  "version": "1.0.0"
+ },
+ "paris-boulangerie-tour-plan-mcp": {
+  "package": "@mrfentmen/paris-boulangerie-tour-plan-mcp",
+  "version": "1.0.0"
+ },
+ "paris-boulangerie-tour-sim-mcp": {
+  "package": "@mrfentmen/paris-boulangerie-tour-sim-mcp",
+  "version": "1.0.0"
+ },
+ "paris-boulangerie-tour-track-mcp": {
+  "package": "@mrfentmen/paris-boulangerie-tour-track-mcp",
+  "version": "1.0.0"
+ },
+ "paris-metro-navigate-check-mcp": {
+  "package": "@mrfentmen/paris-metro-navigate-check-mcp",
+  "version": "1.0.0"
+ },
+ "paris-metro-navigate-compare-mcp": {
+  "package": "@mrfentmen/paris-metro-navigate-compare-mcp",
+  "version": "1.0.0"
+ },
+ "paris-metro-navigate-cost-mcp": {
+  "package": "@mrfentmen/paris-metro-navigate-cost-mcp",
+  "version": "1.0.0"
+ },
+ "paris-metro-navigate-match-mcp": {
+  "package": "@mrfentmen/paris-metro-navigate-match-mcp",
+  "version": "1.0.0"
+ },
+ "paris-metro-navigate-sim-mcp": {
+  "package": "@mrfentmen/paris-metro-navigate-sim-mcp",
+  "version": "1.0.0"
+ },
+ "paris-museum-day-plan-mcp": {
+  "package": "@mrfentmen/paris-museum-day-plan-mcp",
+  "version": "1.0.0"
+ },
+ "paris-seine-picnic-check-mcp": {
+  "package": "@mrfentmen/paris-seine-picnic-check-mcp",
+  "version": "1.0.0"
+ },
+ "paris-seine-picnic-match-mcp": {
+  "package": "@mrfentmen/paris-seine-picnic-match-mcp",
+  "version": "1.0.0"
+ },
+ "paris-seine-picnic-track-mcp": {
+  "package": "@mrfentmen/paris-seine-picnic-track-mcp",
+  "version": "1.0.0"
+ },
+ "paris-versailles-daytrip-plan-mcp": {
+  "package": "@mrfentmen/paris-versailles-daytrip-plan-mcp",
+  "version": "1.0.0"
+ },
+ "paris-versailles-daytrip-track-mcp": {
+  "package": "@mrfentmen/paris-versailles-daytrip-track-mcp",
+  "version": "1.0.0"
+ },
+ "parks-program-audit-mcp": {
+  "package": "@mrfentmen/parks-program-audit-mcp",
+  "version": "1.0.0"
+ },
+ "parlay-alternative-guide-mcp": {
+  "package": "@mrfentmen/parlay-alternative-guide-mcp",
+  "version": "1.0.0"
+ },
+ "parrot-assembly-mcp": {
+  "package": "@mrfentmen/parrot-assembly-mcp",
+  "version": "1.0.0"
+ },
+ "parrot-diet-guide-mcp": {
+  "package": "@mrfentmen/parrot-diet-guide-mcp",
+  "version": "1.0.0"
+ },
+ "parrot-internal-representation-mcp": {
+  "package": "@mrfentmen/parrot-internal-representation-mcp",
+  "version": "1.0.0"
+ },
+ "parrot-mcp": {
+  "package": "@mrfentmen/parrot-mcp",
+  "version": "1.0.0"
+ },
+ "parrot-pir-mcp": {
+  "package": "@mrfentmen/parrot-pir-mcp",
+  "version": "1.0.0"
+ },
+ "party-bus-guide-mcp": {
+  "package": "@mrfentmen/party-bus-guide-mcp",
+  "version": "1.0.0"
+ },
+ "party-voice-setup-mcp": {
+  "package": "@mrfentmen/party-voice-setup-mcp",
+  "version": "1.0.0"
+ },
+ "pascal-mcp": {
+  "package": "@mrfentmen/pascal-mcp",
+  "version": "1.0.0"
+ },
+ "passport-expiry-checklist-mcp": {
+  "package": "@mrfentmen/passport-expiry-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "passport-expiry-tracker-mcp": {
+  "package": "@mrfentmen/passport-expiry-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "passport-photo-guide-mcp": {
+  "package": "@mrfentmen/passport-photo-guide-mcp",
+  "version": "1.0.0"
+ },
+ "passport-renew-tracker-mcp": {
+  "package": "@mrfentmen/passport-renew-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "passport-renewal-guide-mcp": {
+  "package": "@mrfentmen/passport-renewal-guide-mcp",
+  "version": "1.0.0"
+ },
+ "passport-visa-compare-mcp": {
+  "package": "@mrfentmen/passport-visa-compare-mcp",
+  "version": "1.0.0"
+ },
+ "password-breach-check-mcp": {
+  "package": "password-breach-check-mcp",
+  "version": "1.0.2"
+ },
+ "password-generator-mcp": {
+  "package": "password-generator-mcp",
+  "version": "1.0.2"
+ },
+ "password-mcp": {
+  "package": "@mrfentmen/password-mcp",
+  "version": "1.0.1"
+ },
+ "password-strength-mcp": {
+  "package": "password-strength-mcp",
+  "version": "1.0.2"
+ },
+ "pasta-maker-guide-mcp": {
+  "package": "@mrfentmen/pasta-maker-guide-mcp",
+  "version": "1.0.0"
+ },
+ "patch-mcp": {
+  "package": "@mrfentmen/patch-mcp",
+  "version": "1.0.1"
+ },
+ "patents-mcp": {
+  "package": "patents-mcp",
+  "version": "1.0.2"
+ },
+ "pathway-commons-mcp": {
+  "package": "@mrfentmen/pathway-commons-mcp",
+  "version": "1.0.1"
+ },
+ "patient-advocate-guide-checklist-mcp": {
+  "package": "@mrfentmen/patient-advocate-guide-checklist-mcp",
+  "version": "1.0.0"
  }
 }
