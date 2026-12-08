@@ -1798,5 +1798,205 @@
  "bible-api-mcp": {
   "package": "@mrfentmen/bible-api-mcp",
   "version": "1.0.1"
+ },
+ "bible-mcp": {
+  "package": "bible-mcp",
+  "version": "1.0.5"
+ },
+ "bibtex-style-mcp": {
+  "package": "@mrfentmen/bibtex-style-mcp",
+  "version": "1.0.0"
+ },
+ "bicep-mcp": {
+  "package": "@mrfentmen/bicep-mcp",
+  "version": "1.0.0"
+ },
+ "big-brothers-guide-mcp": {
+  "package": "@mrfentmen/big-brothers-guide-mcp",
+  "version": "1.0.0"
+ },
+ "big-green-egg-cook-mcp": {
+  "package": "@mrfentmen/big-green-egg-cook-mcp",
+  "version": "1.0.0"
+ },
+ "bigcommerce-mcp": {
+  "package": "@mrfentmen/bigcommerce-mcp",
+  "version": "1.0.8"
+ },
+ "bigdatacloud-mcp": {
+  "package": "bigdatacloud-mcp",
+  "version": "1.0.5"
+ },
+ "bike-rack-install-mcp": {
+  "package": "@mrfentmen/bike-rack-install-mcp",
+  "version": "1.0.0"
+ },
+ "bike-tube-patch-mcp": {
+  "package": "@mrfentmen/bike-tube-patch-mcp",
+  "version": "1.0.0"
+ },
+ "bikeindex-mcp": {
+  "package": "bikeindex-mcp",
+  "version": "1.0.5"
+ },
+ "bikeshed-mcp": {
+  "package": "@mrfentmen/bikeshed-mcp",
+  "version": "1.0.0"
+ },
+ "billbee-mcp": {
+  "package": "billbee-mcp",
+  "version": "1.0.0"
+ },
+ "binance-market-mcp": {
+  "package": "binance-market-mcp",
+  "version": "1.1.1"
+ },
+ "bing-wallpaper-mcp": {
+  "package": "bing-wallpaper-mcp",
+  "version": "1.0.6"
+ },
+ "biopax-mcp": {
+  "package": "@mrfentmen/biopax-mcp",
+  "version": "1.0.0"
+ },
+ "biorxiv-mcp": {
+  "package": "@mrfentmen/biorxiv-mcp",
+  "version": "1.0.0"
+ },
+ "biostudies-mcp": {
+  "package": "@mrfentmen/biostudies-mcp",
+  "version": "1.0.1"
+ },
+ "bird-cage-clean-guide-mcp": {
+  "package": "@mrfentmen/bird-cage-clean-guide-mcp",
+  "version": "1.0.0"
+ },
+ "bird2-mcp": {
+  "package": "@mrfentmen/bird2-mcp",
+  "version": "1.0.0"
+ },
+ "birding-binocular-fit-find-cost-mcp": {
+  "package": "@mrfentmen/birding-binocular-fit-find-cost-mcp",
+  "version": "1.0.0"
+ },
+ "birding-binocular-fit-find-match-mcp": {
+  "package": "@mrfentmen/birding-binocular-fit-find-match-mcp",
+  "version": "1.0.0"
+ },
+ "birding-binocular-fit-find-plan-mcp": {
+  "package": "@mrfentmen/birding-binocular-fit-find-plan-mcp",
+  "version": "1.0.0"
+ },
+ "birding-binocular-fit-find-sim-mcp": {
+  "package": "@mrfentmen/birding-binocular-fit-find-sim-mcp",
+  "version": "1.0.0"
+ },
+ "birding-binocular-fit-find-track-mcp": {
+  "package": "@mrfentmen/birding-binocular-fit-find-track-mcp",
+  "version": "1.0.0"
+ },
+ "birding-bird-bath-care-check-mcp": {
+  "package": "@mrfentmen/birding-bird-bath-care-check-mcp",
+  "version": "1.0.0"
+ },
+ "birding-bird-bath-care-compare-mcp": {
+  "package": "@mrfentmen/birding-bird-bath-care-compare-mcp",
+  "version": "1.0.0"
+ },
+ "birding-bird-bath-care-cost-mcp": {
+  "package": "@mrfentmen/birding-bird-bath-care-cost-mcp",
+  "version": "1.0.0"
+ },
+ "birding-bird-bath-care-match-mcp": {
+  "package": "@mrfentmen/birding-bird-bath-care-match-mcp",
+  "version": "1.0.0"
+ },
+ "birding-bird-bath-care-plan-mcp": {
+  "package": "@mrfentmen/birding-bird-bath-care-plan-mcp",
+  "version": "1.0.0"
+ },
+ "birding-bird-bath-care-sim-mcp": {
+  "package": "@mrfentmen/birding-bird-bath-care-sim-mcp",
+  "version": "1.0.0"
+ },
+ "birding-bird-bath-care-track-mcp": {
+  "package": "@mrfentmen/birding-bird-bath-care-track-mcp",
+  "version": "1.0.0"
+ },
+ "birding-feeder-setup-mix-check-mcp": {
+  "package": "@mrfentmen/birding-feeder-setup-mix-check-mcp",
+  "version": "1.0.0"
+ },
+ "birding-feeder-setup-mix-compare-mcp": {
+  "package": "@mrfentmen/birding-feeder-setup-mix-compare-mcp",
+  "version": "1.0.0"
+ },
+ "birding-feeder-setup-mix-cost-mcp": {
+  "package": "@mrfentmen/birding-feeder-setup-mix-cost-mcp",
+  "version": "1.0.0"
+ },
+ "birding-feeder-setup-mix-index-mcp": {
+  "package": "@mrfentmen/birding-feeder-setup-mix-index-mcp",
+  "version": "1.0.0"
+ },
+ "birding-feeder-setup-mix-match-mcp": {
+  "package": "@mrfentmen/birding-feeder-setup-mix-match-mcp",
+  "version": "1.0.0"
+ },
+ "birding-feeder-setup-mix-track-mcp": {
+  "package": "@mrfentmen/birding-feeder-setup-mix-track-mcp",
+  "version": "1.0.0"
+ },
+ "birding-migration-calendar-compare-mcp": {
+  "package": "@mrfentmen/birding-migration-calendar-compare-mcp",
+  "version": "1.0.0"
+ },
+ "birding-migration-calendar-cost-mcp": {
+  "package": "@mrfentmen/birding-migration-calendar-cost-mcp",
+  "version": "1.0.0"
+ },
+ "birding-migration-calendar-index-mcp": {
+  "package": "@mrfentmen/birding-migration-calendar-index-mcp",
+  "version": "1.0.0"
+ },
+ "birding-migration-calendar-sim-mcp": {
+  "package": "@mrfentmen/birding-migration-calendar-sim-mcp",
+  "version": "1.0.0"
+ },
+ "birding-migration-calendar-track-mcp": {
+  "package": "@mrfentmen/birding-migration-calendar-track-mcp",
+  "version": "1.0.0"
+ },
+ "birding-warbler-id-spring-check-mcp": {
+  "package": "@mrfentmen/birding-warbler-id-spring-check-mcp",
+  "version": "1.0.0"
+ },
+ "birding-warbler-id-spring-compare-mcp": {
+  "package": "@mrfentmen/birding-warbler-id-spring-compare-mcp",
+  "version": "1.0.0"
+ },
+ "birding-warbler-id-spring-cost-mcp": {
+  "package": "@mrfentmen/birding-warbler-id-spring-cost-mcp",
+  "version": "1.0.0"
+ },
+ "birding-warbler-id-spring-index-mcp": {
+  "package": "@mrfentmen/birding-warbler-id-spring-index-mcp",
+  "version": "1.0.0"
+ },
+ "birding-warbler-id-spring-match-mcp": {
+  "package": "@mrfentmen/birding-warbler-id-spring-match-mcp",
+  "version": "1.0.0"
+ },
+ "birding-warbler-id-spring-plan-mcp": {
+  "package": "@mrfentmen/birding-warbler-id-spring-plan-mcp",
+  "version": "1.0.0"
+ },
+ "birding-warbler-id-spring-sim-mcp": {
+  "package": "@mrfentmen/birding-warbler-id-spring-sim-mcp",
+  "version": "1.0.0"
+ },
+ "birding-warbler-id-spring-track-mcp": {
+  "package": "@mrfentmen/birding-warbler-id-spring-track-mcp",
+  "version": "1.0.0"
  }
 }
