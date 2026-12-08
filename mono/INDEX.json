@@ -23798,5 +23798,205 @@
  "warframe-status-mcp": {
   "package": "@mrfentmen/warframe-status-mcp",
   "version": "1.0.0"
+ },
+ "warframe-world-mcp": {
+  "package": "@mrfentmen/warframe-world-mcp",
+  "version": "1.0.0"
+ },
+ "wargaming-mcp": {
+  "package": "wargaming-mcp",
+  "version": "1.0.1"
+ },
+ "wasabi-mcp": {
+  "package": "@mrfentmen/wasabi-mcp",
+  "version": "1.0.1"
+ },
+ "water-filter-backflush-mcp": {
+  "package": "@mrfentmen/water-filter-backflush-mcp",
+  "version": "1.0.0"
+ },
+ "water-filter-change-mcp": {
+  "package": "@mrfentmen/water-filter-change-mcp",
+  "version": "1.0.0"
+ },
+ "water-heater-flush-guide-mcp": {
+  "package": "@mrfentmen/water-heater-flush-guide-mcp",
+  "version": "1.0.0"
+ },
+ "water-heater-flush-mcp": {
+  "package": "@mrfentmen/water-heater-flush-mcp",
+  "version": "1.0.0"
+ },
+ "water-park-guide-mcp": {
+  "package": "@mrfentmen/water-park-guide-mcp",
+  "version": "1.0.0"
+ },
+ "water-quality-portal-mcp": {
+  "package": "@mrfentmen/water-quality-portal-mcp",
+  "version": "1.0.0"
+ },
+ "water-softener-guide-mcp": {
+  "package": "@mrfentmen/water-softener-guide-mcp",
+  "version": "1.0.0"
+ },
+ "water-storage-guide-mcp": {
+  "package": "@mrfentmen/water-storage-guide-mcp",
+  "version": "1.0.0"
+ },
+ "water-test-kit-guide-mcp": {
+  "package": "@mrfentmen/water-test-kit-guide-mcp",
+  "version": "1.0.0"
+ },
+ "water-use-audit-mcp": {
+  "package": "@mrfentmen/water-use-audit-mcp",
+  "version": "1.0.0"
+ },
+ "water-use-compare-mcp": {
+  "package": "@mrfentmen/water-use-compare-mcp",
+  "version": "1.0.0"
+ },
+ "water-use-guide-mcp": {
+  "package": "@mrfentmen/water-use-guide-mcp",
+  "version": "1.0.0"
+ },
+ "water-use-tracker-mcp": {
+  "package": "@mrfentmen/water-use-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "waterdata-mcp": {
+  "package": "waterdata-mcp",
+  "version": "1.0.1"
+ },
+ "waterfall-build-guide-mcp": {
+  "package": "@mrfentmen/waterfall-build-guide-mcp",
+  "version": "1.0.0"
+ },
+ "watershed-plan-audit-mcp": {
+  "package": "@mrfentmen/watershed-plan-audit-mcp",
+  "version": "1.0.0"
+ },
+ "watershed-plan-compare-mcp": {
+  "package": "@mrfentmen/watershed-plan-compare-mcp",
+  "version": "1.0.0"
+ },
+ "watershed-plan-guide-mcp": {
+  "package": "@mrfentmen/watershed-plan-guide-mcp",
+  "version": "1.0.0"
+ },
+ "watershed-plan-tracker-mcp": {
+  "package": "@mrfentmen/watershed-plan-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "wavefront-material-mcp": {
+  "package": "@mrfentmen/wavefront-material-mcp",
+  "version": "1.0.0"
+ },
+ "wavefront-object-mcp": {
+  "package": "@mrfentmen/wavefront-object-mcp",
+  "version": "1.0.0"
+ },
+ "wax-vs-ceramic-guide-mcp": {
+  "package": "@mrfentmen/wax-vs-ceramic-guide-mcp",
+  "version": "1.0.0"
+ },
+ "wayback-mcp": {
+  "package": "wayback-mcp",
+  "version": "1.0.5"
+ },
+ "wdl-mcp": {
+  "package": "@mrfentmen/wdl-mcp",
+  "version": "1.0.0"
+ },
+ "weather-fog-visibility-match-mcp": {
+  "package": "@mrfentmen/weather-fog-visibility-match-mcp",
+  "version": "1.0.0"
+ },
+ "weather-fog-visibility-plan-mcp": {
+  "package": "@mrfentmen/weather-fog-visibility-plan-mcp",
+  "version": "1.0.0"
+ },
+ "weather-gov-alerts-mcp": {
+  "package": "@mrfentmen/weather-gov-alerts-mcp",
+  "version": "1.0.0"
+ },
+ "weather-mcp": {
+  "package": "@mrfentmen/weather-mcp",
+  "version": "1.0.3"
+ },
+ "weather-microclimate-cost-mcp": {
+  "package": "@mrfentmen/weather-microclimate-cost-mcp",
+  "version": "1.0.0"
+ },
+ "weather-microclimate-index-mcp": {
+  "package": "@mrfentmen/weather-microclimate-index-mcp",
+  "version": "1.0.0"
+ },
+ "weather-microclimate-sim-mcp": {
+  "package": "@mrfentmen/weather-microclimate-sim-mcp",
+  "version": "1.0.0"
+ },
+ "weather-pollen-burst-check-mcp": {
+  "package": "@mrfentmen/weather-pollen-burst-check-mcp",
+  "version": "1.0.0"
+ },
+ "weather-pollen-burst-cost-mcp": {
+  "package": "@mrfentmen/weather-pollen-burst-cost-mcp",
+  "version": "1.0.0"
+ },
+ "weather-pollen-burst-match-mcp": {
+  "package": "@mrfentmen/weather-pollen-burst-match-mcp",
+  "version": "1.0.0"
+ },
+ "weather-pollen-burst-sim-mcp": {
+  "package": "@mrfentmen/weather-pollen-burst-sim-mcp",
+  "version": "1.0.0"
+ },
+ "weather-radio-guide-mcp": {
+  "package": "@mrfentmen/weather-radio-guide-mcp",
+  "version": "1.0.0"
+ },
+ "weather-storm-window-check-mcp": {
+  "package": "@mrfentmen/weather-storm-window-check-mcp",
+  "version": "1.0.0"
+ },
+ "weather-storm-window-cost-mcp": {
+  "package": "@mrfentmen/weather-storm-window-cost-mcp",
+  "version": "1.0.0"
+ },
+ "weather-storm-window-plan-mcp": {
+  "package": "@mrfentmen/weather-storm-window-plan-mcp",
+  "version": "1.0.0"
+ },
+ "weather-storm-window-sim-mcp": {
+  "package": "@mrfentmen/weather-storm-window-sim-mcp",
+  "version": "1.0.0"
+ },
+ "weather-wind-corridor-check-mcp": {
+  "package": "@mrfentmen/weather-wind-corridor-check-mcp",
+  "version": "1.0.0"
+ },
+ "weather-wind-corridor-cost-mcp": {
+  "package": "@mrfentmen/weather-wind-corridor-cost-mcp",
+  "version": "1.0.0"
+ },
+ "weather-wind-corridor-index-mcp": {
+  "package": "@mrfentmen/weather-wind-corridor-index-mcp",
+  "version": "1.0.0"
+ },
+ "weather-wind-corridor-match-mcp": {
+  "package": "@mrfentmen/weather-wind-corridor-match-mcp",
+  "version": "1.0.0"
+ },
+ "weather-wind-corridor-plan-mcp": {
+  "package": "@mrfentmen/weather-wind-corridor-plan-mcp",
+  "version": "1.0.0"
+ },
+ "weather-wind-corridor-sim-mcp": {
+  "package": "@mrfentmen/weather-wind-corridor-sim-mcp",
+  "version": "1.0.0"
+ },
+ "weatherbit-mcp": {
+  "package": "weatherbit-mcp",
+  "version": "1.0.3"
  }
 }
