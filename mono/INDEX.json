@@ -1598,5 +1598,205 @@
  "barber-chair-guide-mcp": {
   "package": "@mrfentmen/barber-chair-guide-mcp",
   "version": "1.0.0"
+ },
+ "barber-chair-tracker-mcp": {
+  "package": "@mrfentmen/barber-chair-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "barcode-mcp": {
+  "package": "barcode-mcp",
+  "version": "1.0.5"
+ },
+ "barn-door-hang-guide-mcp": {
+  "package": "@mrfentmen/barn-door-hang-guide-mcp",
+  "version": "1.0.0"
+ },
+ "bart-mcp": {
+  "package": "@mrfentmen/bart-mcp",
+  "version": "1.0.0"
+ },
+ "base58-mcp": {
+  "package": "@mrfentmen/base58-mcp",
+  "version": "1.0.1"
+ },
+ "baseboard-install-guide-mcp": {
+  "package": "@mrfentmen/baseboard-install-guide-mcp",
+  "version": "1.0.0"
+ },
+ "baserow-mcp": {
+  "package": "baserow-mcp",
+  "version": "1.0.6"
+ },
+ "basic-mcp": {
+  "package": "@mrfentmen/basic-mcp",
+  "version": "1.0.0"
+ },
+ "basketball-camp-tracker-mcp": {
+  "package": "@mrfentmen/basketball-camp-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "bass-trap-corner-guide-mcp": {
+  "package": "@mrfentmen/bass-trap-corner-guide-mcp",
+  "version": "1.0.0"
+ },
+ "batchfile-mcp": {
+  "package": "@mrfentmen/batchfile-mcp",
+  "version": "1.0.0"
+ },
+ "bath-bomb-recipe-mcp": {
+  "package": "@mrfentmen/bath-bomb-recipe-mcp",
+  "version": "1.0.0"
+ },
+ "bathroom-fan-size-mcp": {
+  "package": "@mrfentmen/bathroom-fan-size-mcp",
+  "version": "1.0.0"
+ },
+ "baywheels-mcp": {
+  "package": "baywheels-mcp",
+  "version": "1.0.5"
+ },
+ "bbb-complaint-guide-mcp": {
+  "package": "@mrfentmen/bbb-complaint-guide-mcp",
+  "version": "1.0.0"
+ },
+ "bbq-brisket-timer-mcp": {
+  "package": "@mrfentmen/bbq-brisket-timer-mcp",
+  "version": "1.0.0"
+ },
+ "beaconchain-mcp": {
+  "package": "beaconchain-mcp",
+  "version": "1.0.3"
+ },
+ "bean-storage-guide-mcp": {
+  "package": "@mrfentmen/bean-storage-guide-mcp",
+  "version": "1.0.0"
+ },
+ "bear-bag-hang-guide-mcp": {
+  "package": "@mrfentmen/bear-bag-hang-guide-mcp",
+  "version": "1.0.0"
+ },
+ "bear-bag-hang-mcp": {
+  "package": "@mrfentmen/bear-bag-hang-mcp",
+  "version": "1.0.0"
+ },
+ "bear-canister-guide-mcp": {
+  "package": "@mrfentmen/bear-canister-guide-mcp",
+  "version": "1.0.0"
+ },
+ "beard-fade-guide-mcp": {
+  "package": "@mrfentmen/beard-fade-guide-mcp",
+  "version": "1.0.0"
+ },
+ "beatsaver-mcp": {
+  "package": "@mrfentmen/beatsaver-mcp",
+  "version": "1.0.0"
+ },
+ "beef-mcp": {
+  "package": "@mrfentmen/beef-mcp",
+  "version": "1.0.0"
+ },
+ "beehiiv-mcp": {
+  "package": "@mrfentmen/beehiiv-mcp",
+  "version": "1.0.7"
+ },
+ "beehive-starter-guide-mcp": {
+  "package": "@mrfentmen/beehive-starter-guide-mcp",
+  "version": "1.0.0"
+ },
+ "befunge-mcp": {
+  "package": "@mrfentmen/befunge-mcp",
+  "version": "1.0.0"
+ },
+ "behr-paint-calculator-mcp": {
+  "package": "@mrfentmen/behr-paint-calculator-mcp",
+  "version": "1.0.0"
+ },
+ "beis-mcp": {
+  "package": "beis-mcp",
+  "version": "1.1.3"
+ },
+ "beluga-mcp": {
+  "package": "@mrfentmen/beluga-mcp",
+  "version": "1.0.0"
+ },
+ "bench-arch-setup-mcp": {
+  "package": "@mrfentmen/bench-arch-setup-mcp",
+  "version": "1.0.0"
+ },
+ "bend-mcp": {
+  "package": "@mrfentmen/bend-mcp",
+  "version": "1.0.0"
+ },
+ "benefits-enroll-guide-mcp": {
+  "package": "@mrfentmen/benefits-enroll-guide-mcp",
+  "version": "1.0.0"
+ },
+ "benefits-enroll-tracker-mcp": {
+  "package": "@mrfentmen/benefits-enroll-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "benefits-medicaid-application-check-mcp": {
+  "package": "@mrfentmen/benefits-medicaid-application-check-mcp",
+  "version": "1.0.0"
+ },
+ "benefits-open-enrollment-check-mcp": {
+  "package": "@mrfentmen/benefits-open-enrollment-check-mcp",
+  "version": "1.0.0"
+ },
+ "benefits-prescription-assistance-check-mcp": {
+  "package": "@mrfentmen/benefits-prescription-assistance-check-mcp",
+  "version": "1.0.0"
+ },
+ "benefits-social-security-timing-check-mcp": {
+  "package": "@mrfentmen/benefits-social-security-timing-check-mcp",
+  "version": "1.0.0"
+ },
+ "benefits-unemployment-claim-check-mcp": {
+  "package": "@mrfentmen/benefits-unemployment-claim-check-mcp",
+  "version": "1.0.0"
+ },
+ "benjamin-franklin-plumbing-mcp": {
+  "package": "@mrfentmen/benjamin-franklin-plumbing-mcp",
+  "version": "1.0.0"
+ },
+ "benjamin-moore-color-mcp": {
+  "package": "@mrfentmen/benjamin-moore-color-mcp",
+  "version": "1.0.0"
+ },
+ "berlin-bvg-mcp": {
+  "package": "berlin-bvg-mcp",
+  "version": "1.0.5"
+ },
+ "berry-id-safety-mcp": {
+  "package": "@mrfentmen/berry-id-safety-mcp",
+  "version": "1.0.0"
+ },
+ "berry-mcp": {
+  "package": "@mrfentmen/berry-mcp",
+  "version": "1.0.0"
+ },
+ "best-buy-deals-tracker-mcp": {
+  "package": "@mrfentmen/best-buy-deals-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "best-buy-recycling-guide-mcp": {
+  "package": "@mrfentmen/best-buy-recycling-guide-mcp",
+  "version": "1.0.0"
+ },
+ "best-buy-tv-mount-guide-mcp": {
+  "package": "@mrfentmen/best-buy-tv-mount-guide-mcp",
+  "version": "1.0.0"
+ },
+ "betterstack-mcp": {
+  "package": "betterstack-mcp",
+  "version": "1.1.1"
+ },
+ "bf-mcp": {
+  "package": "@mrfentmen/bf-mcp",
+  "version": "1.0.0"
+ },
+ "bible-api-mcp": {
+  "package": "@mrfentmen/bible-api-mcp",
+  "version": "1.0.1"
  }
 }
