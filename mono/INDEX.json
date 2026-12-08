@@ -20598,5 +20598,205 @@
  "stargazing-moon-phase-log-match-mcp": {
   "package": "@mrfentmen/stargazing-moon-phase-log-match-mcp",
   "version": "1.0.0"
+ },
+ "stargazing-moon-phase-log-plan-mcp": {
+  "package": "@mrfentmen/stargazing-moon-phase-log-plan-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-telescope-setup-first-check-mcp": {
+  "package": "@mrfentmen/stargazing-telescope-setup-first-check-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-telescope-setup-first-compare-mcp": {
+  "package": "@mrfentmen/stargazing-telescope-setup-first-compare-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-telescope-setup-first-cost-mcp": {
+  "package": "@mrfentmen/stargazing-telescope-setup-first-cost-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-telescope-setup-first-index-mcp": {
+  "package": "@mrfentmen/stargazing-telescope-setup-first-index-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-telescope-setup-first-plan-mcp": {
+  "package": "@mrfentmen/stargazing-telescope-setup-first-plan-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-telescope-setup-first-sim-mcp": {
+  "package": "@mrfentmen/stargazing-telescope-setup-first-sim-mcp",
+  "version": "1.0.0"
+ },
+ "stargazing-telescope-setup-first-track-mcp": {
+  "package": "@mrfentmen/stargazing-telescope-setup-first-track-mcp",
+  "version": "1.0.0"
+ },
+ "starlark-mcp": {
+  "package": "@mrfentmen/starlark-mcp",
+  "version": "1.0.0"
+ },
+ "stat-sheet-audit-mcp": {
+  "package": "@mrfentmen/stat-sheet-audit-mcp",
+  "version": "1.0.0"
+ },
+ "stat-sheet-compare-mcp": {
+  "package": "@mrfentmen/stat-sheet-compare-mcp",
+  "version": "1.0.0"
+ },
+ "stat-sheet-tracker-mcp": {
+  "package": "@mrfentmen/stat-sheet-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "stata-mcp": {
+  "package": "@mrfentmen/stata-mcp",
+  "version": "1.0.0"
+ },
+ "state-dept-travel-advisory-mcp": {
+  "package": "@mrfentmen/state-dept-travel-advisory-mcp",
+  "version": "1.0.0"
+ },
+ "state-farm-agent-finder-mcp": {
+  "package": "@mrfentmen/state-farm-agent-finder-mcp",
+  "version": "1.0.0"
+ },
+ "state-park-pass-guide-mcp": {
+  "package": "@mrfentmen/state-park-pass-guide-mcp",
+  "version": "1.0.0"
+ },
+ "statistics-mcp": {
+  "package": "@mrfentmen/statistics-mcp",
+  "version": "1.0.1"
+ },
+ "statping-mcp": {
+  "package": "statping-mcp",
+  "version": "1.1.2"
+ },
+ "statuscake-mcp": {
+  "package": "statuscake-mcp",
+  "version": "1.1.2"
+ },
+ "statuspage-mcp": {
+  "package": "statuspage-mcp",
+  "version": "1.1.2"
+ },
+ "steam-appdetails-mcp": {
+  "package": "@mrfentmen/steam-appdetails-mcp",
+  "version": "1.0.0"
+ },
+ "steam-coming-soon-mcp": {
+  "package": "@mrfentmen/steam-coming-soon-mcp",
+  "version": "1.0.0"
+ },
+ "steam-deals-mcp": {
+  "package": "@mrfentmen/steam-deals-mcp",
+  "version": "1.0.0"
+ },
+ "steam-inventory-mcp": {
+  "package": "@mrfentmen/steam-inventory-mcp",
+  "version": "1.0.0"
+ },
+ "steam-market-mcp": {
+  "package": "@mrfentmen/steam-market-mcp",
+  "version": "1.0.0"
+ },
+ "steam-mcp": {
+  "package": "@mrfentmen/steam-mcp",
+  "version": "1.0.6"
+ },
+ "steam-mop-guide-mcp": {
+  "package": "@mrfentmen/steam-mop-guide-mcp",
+  "version": "1.0.0"
+ },
+ "steam-new-releases-mcp": {
+  "package": "@mrfentmen/steam-new-releases-mcp",
+  "version": "1.0.0"
+ },
+ "steam-news-mcp": {
+  "package": "@mrfentmen/steam-news-mcp",
+  "version": "1.0.0"
+ },
+ "steam-players-mcp": {
+  "package": "@mrfentmen/steam-players-mcp",
+  "version": "1.0.0"
+ },
+ "steam-screenshots-mcp": {
+  "package": "@mrfentmen/steam-screenshots-mcp",
+  "version": "1.0.0"
+ },
+ "steam-tags-mcp": {
+  "package": "@mrfentmen/steam-tags-mcp",
+  "version": "1.0.0"
+ },
+ "steam-top-sellers-mcp": {
+  "package": "@mrfentmen/steam-top-sellers-mcp",
+  "version": "1.0.0"
+ },
+ "steam-trailers-mcp": {
+  "package": "@mrfentmen/steam-trailers-mcp",
+  "version": "1.0.0"
+ },
+ "steamcharts-mcp": {
+  "package": "@mrfentmen/steamcharts-mcp",
+  "version": "1.0.1"
+ },
+ "steamspy-mcp": {
+  "package": "@mrfentmen/steamspy-mcp",
+  "version": "1.0.0"
+ },
+ "steelseries-audio-mcp": {
+  "package": "@mrfentmen/steelseries-audio-mcp",
+  "version": "1.0.0"
+ },
+ "stellar-mcp": {
+  "package": "@mrfentmen/stellar-mcp",
+  "version": "1.0.4"
+ },
+ "step-ap242-mcp": {
+  "package": "@mrfentmen/step-ap242-mcp",
+  "version": "1.0.1"
+ },
+ "stick-vacuum-compare-mcp": {
+  "package": "@mrfentmen/stick-vacuum-compare-mcp",
+  "version": "1.0.0"
+ },
+ "sticky-bun-flip-timing-mcp": {
+  "package": "@mrfentmen/sticky-bun-flip-timing-mcp",
+  "version": "1.0.0"
+ },
+ "stir-fry-sauce-ratio-mcp": {
+  "package": "@mrfentmen/stir-fry-sauce-ratio-mcp",
+  "version": "1.0.0"
+ },
+ "storage-unit-inventory-cost-mcp": {
+  "package": "@mrfentmen/storage-unit-inventory-cost-mcp",
+  "version": "1.0.0"
+ },
+ "storage-unit-tracker-mcp": {
+  "package": "@mrfentmen/storage-unit-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "storj-mcp": {
+  "package": "storj-mcp",
+  "version": "1.0.3"
+ },
+ "storm-door-install-mcp": {
+  "package": "@mrfentmen/storm-door-install-mcp",
+  "version": "1.0.0"
+ },
+ "storm-drain-audit-mcp": {
+  "package": "@mrfentmen/storm-drain-audit-mcp",
+  "version": "1.0.0"
+ },
+ "storm-drain-guide-mcp": {
+  "package": "@mrfentmen/storm-drain-guide-mcp",
+  "version": "1.0.0"
+ },
+ "storm-drain-tracker-mcp": {
+  "package": "@mrfentmen/storm-drain-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "storm-prep-compare-mcp": {
+  "package": "@mrfentmen/storm-prep-compare-mcp",
+  "version": "1.0.0"
  }
 }

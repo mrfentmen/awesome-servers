@@ -1,0 +1,20 @@
+import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
+import { z } from "zod";
+import { formatTopSellers, topSellers } from "./api.js";
+const text = (value) => ({ content: [{ type: "text", text: value }] });
+const failed = (error) => text(`Error: ${error instanceof Error ? error.message : String(error)}`);
+export function createServer() {
+    const server = new McpServer({ name: "steam-top-sellers-mcp", version: "1.0.0" });
+    server.tool("get_top_sellers", "Steam top sellers for a store country.", {
+        country: z.string().min(1).default("us").describe("Store country code, e.g. us or gb"),
+        limit: z.number().int().min(1).max(50).default(10),
+    }, async ({ country, limit }) => {
+        try {
+            return text(formatTopSellers(country, await topSellers(country, limit)));
+        }
+        catch (error) {
+            return failed(error);
+        }
+    });
+    return server;
+}
