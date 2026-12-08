@@ -9798,5 +9798,205 @@
  "hose-lay-basics-guide-mcp": {
   "package": "@mrfentmen/hose-lay-basics-guide-mcp",
   "version": "1.0.0"
+ },
+ "hose-lay-basics-plan-mcp": {
+  "package": "@mrfentmen/hose-lay-basics-plan-mcp",
+  "version": "1.0.0"
+ },
+ "hose-lay-basics-tracker-mcp": {
+  "package": "@mrfentmen/hose-lay-basics-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "hospital-bag-pack-audit-mcp": {
+  "package": "@mrfentmen/hospital-bag-pack-audit-mcp",
+  "version": "1.0.0"
+ },
+ "hospital-bag-pack-guide-mcp": {
+  "package": "@mrfentmen/hospital-bag-pack-guide-mcp",
+  "version": "1.0.0"
+ },
+ "hospital-bag-pack-tracker-mcp": {
+  "package": "@mrfentmen/hospital-bag-pack-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "hospital-bill-review-checklist-mcp": {
+  "package": "@mrfentmen/hospital-bill-review-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "hospital-bill-review-guide-mcp": {
+  "package": "@mrfentmen/hospital-bill-review-guide-mcp",
+  "version": "1.0.0"
+ },
+ "hospital-bill-review-plan-mcp": {
+  "package": "@mrfentmen/hospital-bill-review-plan-mcp",
+  "version": "1.0.0"
+ },
+ "hospital-bill-review-tracker-mcp": {
+  "package": "@mrfentmen/hospital-bill-review-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "hostel-safety-check-mcp": {
+  "package": "@mrfentmen/hostel-safety-check-mcp",
+  "version": "1.0.0"
+ },
+ "hosts-file-mcp": {
+  "package": "@mrfentmen/hosts-file-mcp",
+  "version": "1.0.0"
+ },
+ "hot-air-balloon-guide-mcp": {
+  "package": "@mrfentmen/hot-air-balloon-guide-mcp",
+  "version": "1.0.0"
+ },
+ "hot-smoker-guide-mcp": {
+  "package": "@mrfentmen/hot-smoker-guide-mcp",
+  "version": "1.0.0"
+ },
+ "hotel-stay-guide-mcp": {
+  "package": "@mrfentmen/hotel-stay-guide-mcp",
+  "version": "1.0.0"
+ },
+ "house-cleaning-compare-mcp": {
+  "package": "@mrfentmen/house-cleaning-compare-mcp",
+  "version": "1.0.0"
+ },
+ "house-cleaning-tracker-mcp": {
+  "package": "@mrfentmen/house-cleaning-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "houseplant-care-guide-mcp": {
+  "package": "@mrfentmen/houseplant-care-guide-mcp",
+  "version": "1.0.0"
+ },
+ "houseplant-repot-guide-mcp": {
+  "package": "@mrfentmen/houseplant-repot-guide-mcp",
+  "version": "1.0.0"
+ },
+ "houston-astros-outing-check-mcp": {
+  "package": "@mrfentmen/houston-astros-outing-check-mcp",
+  "version": "1.0.0"
+ },
+ "houston-astros-outing-compare-mcp": {
+  "package": "@mrfentmen/houston-astros-outing-compare-mcp",
+  "version": "1.0.0"
+ },
+ "houston-astros-outing-cost-mcp": {
+  "package": "@mrfentmen/houston-astros-outing-cost-mcp",
+  "version": "1.0.0"
+ },
+ "houston-astros-outing-index-mcp": {
+  "package": "@mrfentmen/houston-astros-outing-index-mcp",
+  "version": "1.0.0"
+ },
+ "houston-astros-outing-plan-mcp": {
+  "package": "@mrfentmen/houston-astros-outing-plan-mcp",
+  "version": "1.0.0"
+ },
+ "houston-astros-outing-sim-mcp": {
+  "package": "@mrfentmen/houston-astros-outing-sim-mcp",
+  "version": "1.0.0"
+ },
+ "houston-astros-outing-track-mcp": {
+  "package": "@mrfentmen/houston-astros-outing-track-mcp",
+  "version": "1.0.0"
+ },
+ "houston-bayou-trails-check-mcp": {
+  "package": "@mrfentmen/houston-bayou-trails-check-mcp",
+  "version": "1.0.0"
+ },
+ "houston-bayou-trails-compare-mcp": {
+  "package": "@mrfentmen/houston-bayou-trails-compare-mcp",
+  "version": "1.0.0"
+ },
+ "houston-bayou-trails-track-mcp": {
+  "package": "@mrfentmen/houston-bayou-trails-track-mcp",
+  "version": "1.0.0"
+ },
+ "houston-hurricane-shutters-check-mcp": {
+  "package": "@mrfentmen/houston-hurricane-shutters-check-mcp",
+  "version": "1.0.0"
+ },
+ "houston-hurricane-shutters-compare-mcp": {
+  "package": "@mrfentmen/houston-hurricane-shutters-compare-mcp",
+  "version": "1.0.0"
+ },
+ "houston-hurricane-shutters-plan-mcp": {
+  "package": "@mrfentmen/houston-hurricane-shutters-plan-mcp",
+  "version": "1.0.0"
+ },
+ "houston-rodeo-plan-cost-mcp": {
+  "package": "@mrfentmen/houston-rodeo-plan-cost-mcp",
+  "version": "1.0.0"
+ },
+ "houston-rodeo-plan-match-mcp": {
+  "package": "@mrfentmen/houston-rodeo-plan-match-mcp",
+  "version": "1.0.0"
+ },
+ "houston-tex-mex-tour-compare-mcp": {
+  "package": "@mrfentmen/houston-tex-mex-tour-compare-mcp",
+  "version": "1.0.0"
+ },
+ "houston-tex-mex-tour-cost-mcp": {
+  "package": "@mrfentmen/houston-tex-mex-tour-cost-mcp",
+  "version": "1.0.0"
+ },
+ "houston-tex-mex-tour-match-mcp": {
+  "package": "@mrfentmen/houston-tex-mex-tour-match-mcp",
+  "version": "1.0.0"
+ },
+ "houston-tex-mex-tour-sim-mcp": {
+  "package": "@mrfentmen/houston-tex-mex-tour-sim-mcp",
+  "version": "1.0.0"
+ },
+ "hp-printer-ink-mcp": {
+  "package": "@mrfentmen/hp-printer-ink-mcp",
+  "version": "1.0.0"
+ },
+ "hpo-mcp": {
+  "package": "@mrfentmen/hpo-mcp",
+  "version": "1.0.1"
+ },
+ "hr-block-deduction-finder-mcp": {
+  "package": "@mrfentmen/hr-block-deduction-finder-mcp",
+  "version": "1.0.0"
+ },
+ "hr-block-refund-tracker-mcp": {
+  "package": "@mrfentmen/hr-block-refund-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "hr-block-tax-filing-guide-mcp": {
+  "package": "@mrfentmen/hr-block-tax-filing-guide-mcp",
+  "version": "1.0.0"
+ },
+ "hsa-account-audit-mcp": {
+  "package": "@mrfentmen/hsa-account-audit-mcp",
+  "version": "1.0.0"
+ },
+ "hsa-account-checklist-mcp": {
+  "package": "@mrfentmen/hsa-account-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "hsa-spend-tracker-mcp": {
+  "package": "@mrfentmen/hsa-spend-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "html-meta-mcp": {
+  "package": "html-meta-mcp",
+  "version": "1.0.2"
+ },
+ "html-plusecr-mcp": {
+  "package": "@mrfentmen/html-plusecr-mcp",
+  "version": "1.0.0"
+ },
+ "html-pluseex-mcp": {
+  "package": "@mrfentmen/html-pluseex-mcp",
+  "version": "1.0.0"
+ },
+ "html-pluserb-mcp": {
+  "package": "@mrfentmen/html-pluserb-mcp",
+  "version": "1.0.0"
+ },
+ "html-plusphp-mcp": {
+  "package": "@mrfentmen/html-plusphp-mcp",
+  "version": "1.0.0"
  }
 }
