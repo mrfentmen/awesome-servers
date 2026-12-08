@@ -10798,5 +10798,205 @@
  "itis-mcp": {
   "package": "itis-mcp",
   "version": "1.0.3"
+ },
+ "itunes-mcp": {
+  "package": "@mrfentmen/itunes-mcp",
+  "version": "1.0.1"
+ },
+ "itunes-search-api-mcp": {
+  "package": "@mrfentmen/itunes-search-api-mcp",
+  "version": "1.0.0"
+ },
+ "itunes-search-mcp": {
+  "package": "@mrfentmen/itunes-search-mcp",
+  "version": "1.0.0"
+ },
+ "j-mcp": {
+  "package": "@mrfentmen/j-mcp",
+  "version": "1.0.0"
+ },
+ "jac-mcp": {
+  "package": "@mrfentmen/jac-mcp",
+  "version": "1.0.0"
+ },
+ "jacquesmariemage-mcp": {
+  "package": "jacquesmariemage-mcp",
+  "version": "1.1.3"
+ },
+ "jai-mcp": {
+  "package": "@mrfentmen/jai-mcp",
+  "version": "1.0.0"
+ },
+ "janet-mcp": {
+  "package": "@mrfentmen/janet-mcp",
+  "version": "1.0.0"
+ },
+ "jasmin-mcp": {
+  "package": "@mrfentmen/jasmin-mcp",
+  "version": "1.0.0"
+ },
+ "jass-mcp": {
+  "package": "@mrfentmen/jass-mcp",
+  "version": "1.0.0"
+ },
+ "java-mcp": {
+  "package": "@mrfentmen/java-mcp",
+  "version": "1.0.0"
+ },
+ "java-properties-mcp": {
+  "package": "@mrfentmen/java-properties-mcp",
+  "version": "1.0.0"
+ },
+ "java-server-pages-mcp": {
+  "package": "@mrfentmen/java-server-pages-mcp",
+  "version": "1.0.0"
+ },
+ "javascript-erb-mcp": {
+  "package": "@mrfentmen/javascript-erb-mcp",
+  "version": "1.0.0"
+ },
+ "javascript-mcp": {
+  "package": "@mrfentmen/javascript-mcp",
+  "version": "1.0.0"
+ },
+ "javascript-pluserb-mcp": {
+  "package": "@mrfentmen/javascript-pluserb-mcp",
+  "version": "1.0.0"
+ },
+ "jcl-mcp": {
+  "package": "@mrfentmen/jcl-mcp",
+  "version": "1.0.0"
+ },
+ "jd-edwards-mcp": {
+  "package": "@mrfentmen/jd-edwards-mcp",
+  "version": "1.0.2"
+ },
+ "jeep-trail-guide-mcp": {
+  "package": "@mrfentmen/jeep-trail-guide-mcp",
+  "version": "1.0.0"
+ },
+ "jellyfin-mcp": {
+  "package": "@mrfentmen/jellyfin-mcp",
+  "version": "1.0.2"
+ },
+ "jet-lag-plan-mcp": {
+  "package": "@mrfentmen/jet-lag-plan-mcp",
+  "version": "1.0.0"
+ },
+ "jet-ski-winterize-mcp": {
+  "package": "@mrfentmen/jet-ski-winterize-mcp",
+  "version": "1.0.0"
+ },
+ "jetbrains-mcp": {
+  "package": "jetbrains-mcp",
+  "version": "1.0.6"
+ },
+ "jetbrains-mps-mcp": {
+  "package": "@mrfentmen/jetbrains-mps-mcp",
+  "version": "1.0.0"
+ },
+ "jflex-mcp": {
+  "package": "@mrfentmen/jflex-mcp",
+  "version": "1.0.0"
+ },
+ "jiffy-lube-service-reminder-mcp": {
+  "package": "@mrfentmen/jiffy-lube-service-reminder-mcp",
+  "version": "1.0.0"
+ },
+ "jikan-mcp": {
+  "package": "jikan-mcp",
+  "version": "1.1.0"
+ },
+ "jisho-mcp": {
+  "package": "jisho-mcp",
+  "version": "1.0.3"
+ },
+ "jison-lex-mcp": {
+  "package": "@mrfentmen/jison-lex-mcp",
+  "version": "1.0.0"
+ },
+ "jison-mcp": {
+  "package": "@mrfentmen/jison-mcp",
+  "version": "1.0.0"
+ },
+ "job-freelance-rate-check-mcp": {
+  "package": "@mrfentmen/job-freelance-rate-check-mcp",
+  "version": "1.0.0"
+ },
+ "job-layoff-plan-check-mcp": {
+  "package": "@mrfentmen/job-layoff-plan-check-mcp",
+  "version": "1.0.0"
+ },
+ "job-offer-compare-sheet-mcp": {
+  "package": "@mrfentmen/job-offer-compare-sheet-mcp",
+  "version": "1.0.0"
+ },
+ "job-onboarding-plan-check-mcp": {
+  "package": "@mrfentmen/job-onboarding-plan-check-mcp",
+  "version": "1.0.0"
+ },
+ "job-post-audit-mcp": {
+  "package": "@mrfentmen/job-post-audit-mcp",
+  "version": "1.0.0"
+ },
+ "job-post-tracker-mcp": {
+  "package": "@mrfentmen/job-post-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "job-salary-benchmark-check-mcp": {
+  "package": "@mrfentmen/job-salary-benchmark-check-mcp",
+  "version": "1.0.0"
+ },
+ "job-search-checklist-mcp": {
+  "package": "@mrfentmen/job-search-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "job-search-mcp": {
+  "package": "@mrfentmen/job-search-mcp",
+  "version": "1.0.6"
+ },
+ "job-site-audit-mcp": {
+  "package": "@mrfentmen/job-site-audit-mcp",
+  "version": "1.0.0"
+ },
+ "job-site-checklist-mcp": {
+  "package": "@mrfentmen/job-site-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "job-site-compare-mcp": {
+  "package": "@mrfentmen/job-site-compare-mcp",
+  "version": "1.0.0"
+ },
+ "job-site-guide-mcp": {
+  "package": "@mrfentmen/job-site-guide-mcp",
+  "version": "1.0.0"
+ },
+ "job-skills-gap-check-mcp": {
+  "package": "@mrfentmen/job-skills-gap-check-mcp",
+  "version": "1.0.0"
+ },
+ "jobicy-mcp": {
+  "package": "jobicy-mcp",
+  "version": "1.0.6"
+ },
+ "jokeapi-mcp": {
+  "package": "@mrfentmen/jokeapi-mcp",
+  "version": "1.0.2"
+ },
+ "jokes-mcp": {
+  "package": "jokes-mcp",
+  "version": "1.0.2"
+ },
+ "jolie-mcp": {
+  "package": "@mrfentmen/jolie-mcp",
+  "version": "1.0.0"
+ },
+ "jolpica-mcp": {
+  "package": "jolpica-mcp",
+  "version": "1.1.3"
+ },
+ "joy-mcp": {
+  "package": "@mrfentmen/joy-mcp",
+  "version": "1.0.0"
  }
 }
