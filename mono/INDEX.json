@@ -6398,5 +6398,205 @@
  "electrical-diy-smoke-alarm-network-track-mcp": {
   "package": "@mrfentmen/electrical-diy-smoke-alarm-network-track-mcp",
   "version": "1.0.0"
+ },
+ "electrician-checklist-mcp": {
+  "package": "@mrfentmen/electrician-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "electricitymap-mcp": {
+  "package": "electricitymap-mcp",
+  "version": "1.0.5"
+ },
+ "electronics-board-corrosion-cost-mcp": {
+  "package": "@mrfentmen/electronics-board-corrosion-cost-mcp",
+  "version": "1.0.0"
+ },
+ "electronics-board-corrosion-index-mcp": {
+  "package": "@mrfentmen/electronics-board-corrosion-index-mcp",
+  "version": "1.0.0"
+ },
+ "electronics-board-corrosion-match-mcp": {
+  "package": "@mrfentmen/electronics-board-corrosion-match-mcp",
+  "version": "1.0.0"
+ },
+ "electronics-board-corrosion-plan-mcp": {
+  "package": "@mrfentmen/electronics-board-corrosion-plan-mcp",
+  "version": "1.0.0"
+ },
+ "electronics-board-corrosion-sim-mcp": {
+  "package": "@mrfentmen/electronics-board-corrosion-sim-mcp",
+  "version": "1.0.0"
+ },
+ "electronics-cable-test-check-mcp": {
+  "package": "@mrfentmen/electronics-cable-test-check-mcp",
+  "version": "1.0.0"
+ },
+ "electronics-cable-test-cost-mcp": {
+  "package": "@mrfentmen/electronics-cable-test-cost-mcp",
+  "version": "1.0.0"
+ },
+ "electronics-cable-test-index-mcp": {
+  "package": "@mrfentmen/electronics-cable-test-index-mcp",
+  "version": "1.0.0"
+ },
+ "electronics-cable-test-plan-mcp": {
+  "package": "@mrfentmen/electronics-cable-test-plan-mcp",
+  "version": "1.0.0"
+ },
+ "electronics-laptop-thermal-check-mcp": {
+  "package": "@mrfentmen/electronics-laptop-thermal-check-mcp",
+  "version": "1.0.0"
+ },
+ "electronics-laptop-thermal-cost-mcp": {
+  "package": "@mrfentmen/electronics-laptop-thermal-cost-mcp",
+  "version": "1.0.0"
+ },
+ "electronics-laptop-thermal-index-mcp": {
+  "package": "@mrfentmen/electronics-laptop-thermal-index-mcp",
+  "version": "1.0.0"
+ },
+ "electronics-laptop-thermal-plan-mcp": {
+  "package": "@mrfentmen/electronics-laptop-thermal-plan-mcp",
+  "version": "1.0.0"
+ },
+ "electronics-laptop-thermal-sim-mcp": {
+  "package": "@mrfentmen/electronics-laptop-thermal-sim-mcp",
+  "version": "1.0.0"
+ },
+ "electronics-phone-battery-check-mcp": {
+  "package": "@mrfentmen/electronics-phone-battery-check-mcp",
+  "version": "1.0.0"
+ },
+ "electronics-phone-battery-cost-mcp": {
+  "package": "@mrfentmen/electronics-phone-battery-cost-mcp",
+  "version": "1.0.0"
+ },
+ "electronics-phone-battery-match-mcp": {
+  "package": "@mrfentmen/electronics-phone-battery-match-mcp",
+  "version": "1.0.0"
+ },
+ "electronics-phone-battery-plan-mcp": {
+  "package": "@mrfentmen/electronics-phone-battery-plan-mcp",
+  "version": "1.0.0"
+ },
+ "electronics-phone-battery-sim-mcp": {
+  "package": "@mrfentmen/electronics-phone-battery-sim-mcp",
+  "version": "1.0.0"
+ },
+ "electronics-repair-parts-cost-mcp": {
+  "package": "@mrfentmen/electronics-repair-parts-cost-mcp",
+  "version": "1.0.0"
+ },
+ "electronics-repair-parts-index-mcp": {
+  "package": "@mrfentmen/electronics-repair-parts-index-mcp",
+  "version": "1.0.0"
+ },
+ "electronics-repair-parts-sim-mcp": {
+  "package": "@mrfentmen/electronics-repair-parts-sim-mcp",
+  "version": "1.0.0"
+ },
+ "elgato-stream-setup-mcp": {
+  "package": "@mrfentmen/elgato-stream-setup-mcp",
+  "version": "1.0.0"
+ },
+ "elixir-mcp": {
+  "package": "@mrfentmen/elixir-mcp",
+  "version": "1.0.0"
+ },
+ "elk-call-guide-mcp": {
+  "package": "@mrfentmen/elk-call-guide-mcp",
+  "version": "1.0.0"
+ },
+ "elm-mcp": {
+  "package": "@mrfentmen/elm-mcp",
+  "version": "1.0.0"
+ },
+ "elvish-mcp": {
+  "package": "@mrfentmen/elvish-mcp",
+  "version": "1.0.0"
+ },
+ "elvish-transcript-mcp": {
+  "package": "@mrfentmen/elvish-transcript-mcp",
+  "version": "1.0.0"
+ },
+ "emacs-lisp-mcp": {
+  "package": "@mrfentmen/emacs-lisp-mcp",
+  "version": "1.0.0"
+ },
+ "email-drip-checklist-mcp": {
+  "package": "@mrfentmen/email-drip-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "email-drip-compare-mcp": {
+  "package": "@mrfentmen/email-drip-compare-mcp",
+  "version": "1.0.0"
+ },
+ "email-drip-tracker-mcp": {
+  "package": "@mrfentmen/email-drip-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "email-validator-mcp": {
+  "package": "email-validator-mcp",
+  "version": "1.2.1"
+ },
+ "embassy-appt-checklist-mcp": {
+  "package": "@mrfentmen/embassy-appt-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "embassy-appt-tracker-mcp": {
+  "package": "@mrfentmen/embassy-appt-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "emberscript-mcp": {
+  "package": "@mrfentmen/emberscript-mcp",
+  "version": "1.0.0"
+ },
+ "embroidery-machine-guide-mcp": {
+  "package": "@mrfentmen/embroidery-machine-guide-mcp",
+  "version": "1.0.0"
+ },
+ "emby-mcp": {
+  "package": "emby-mcp",
+  "version": "1.0.2"
+ },
+ "emdb-mcp": {
+  "package": "@mrfentmen/emdb-mcp",
+  "version": "1.0.1"
+ },
+ "emergency-contact-card-mcp": {
+  "package": "@mrfentmen/emergency-contact-card-mcp",
+  "version": "1.0.0"
+ },
+ "emergency-fund-checklist-mcp": {
+  "package": "@mrfentmen/emergency-fund-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "emergency-fund-compare-mcp": {
+  "package": "@mrfentmen/emergency-fund-compare-mcp",
+  "version": "1.0.0"
+ },
+ "emergency-fund-size-mcp": {
+  "package": "@mrfentmen/emergency-fund-size-mcp",
+  "version": "1.0.0"
+ },
+ "emergency-kit-expiry-audit-mcp": {
+  "package": "@mrfentmen/emergency-kit-expiry-audit-mcp",
+  "version": "1.0.0"
+ },
+ "emoji-mcp": {
+  "package": "emoji-mcp",
+  "version": "1.0.4"
+ },
+ "ems-dispatch-basics-plan-mcp": {
+  "package": "@mrfentmen/ems-dispatch-basics-plan-mcp",
+  "version": "1.0.0"
+ },
+ "emt-basic-review-mcp": {
+  "package": "@mrfentmen/emt-basic-review-mcp",
+  "version": "1.0.0"
+ },
+ "emt-exam-prep-guide-mcp": {
+  "package": "@mrfentmen/emt-exam-prep-guide-mcp",
+  "version": "1.0.0"
  }
 }
