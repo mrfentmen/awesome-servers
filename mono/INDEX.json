@@ -4398,5 +4398,205 @@
  "contact-lens-replace-mcp": {
   "package": "@mrfentmen/contact-lens-replace-mcp",
   "version": "1.0.0"
+ },
+ "container-registry-mcp": {
+  "package": "container-registry-mcp",
+  "version": "1.0.2"
+ },
+ "content-calendar-audit-mcp": {
+  "package": "@mrfentmen/content-calendar-audit-mcp",
+  "version": "1.0.0"
+ },
+ "content-calendar-checklist-mcp": {
+  "package": "@mrfentmen/content-calendar-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "content-calendar-tracker-mcp": {
+  "package": "@mrfentmen/content-calendar-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "contract-diff-mcp": {
+  "package": "contract-diff-mcp",
+  "version": "1.0.6"
+ },
+ "contract-red-flag-scan-mcp": {
+  "package": "@mrfentmen/contract-red-flag-scan-mcp",
+  "version": "1.0.0"
+ },
+ "contract-review-compare-mcp": {
+  "package": "@mrfentmen/contract-review-compare-mcp",
+  "version": "1.0.0"
+ },
+ "contractor-bid-compare-mcp": {
+  "package": "@mrfentmen/contractor-bid-compare-mcp",
+  "version": "1.0.0"
+ },
+ "contractor-bid-tracker-mcp": {
+  "package": "@mrfentmen/contractor-bid-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "controller-remap-guide-mcp": {
+  "package": "@mrfentmen/controller-remap-guide-mcp",
+  "version": "1.0.0"
+ },
+ "convertkit-mcp": {
+  "package": "convertkit-mcp",
+  "version": "1.0.8"
+ },
+ "cool-mcp": {
+  "package": "@mrfentmen/cool-mcp",
+  "version": "1.0.0"
+ },
+ "coolant-flush-guide-mcp": {
+  "package": "@mrfentmen/coolant-flush-guide-mcp",
+  "version": "1.0.0"
+ },
+ "cooler-pack-guide-mcp": {
+  "package": "@mrfentmen/cooler-pack-guide-mcp",
+  "version": "1.0.0"
+ },
+ "cord-cutting-audit-mcp": {
+  "package": "@mrfentmen/cord-cutting-audit-mcp",
+  "version": "1.0.0"
+ },
+ "core-mcp": {
+  "package": "@mrfentmen/core-mcp",
+  "version": "1.0.4"
+ },
+ "corn-maze-finder-mcp": {
+  "package": "@mrfentmen/corn-maze-finder-mcp",
+  "version": "1.0.0"
+ },
+ "corporate-event-audit-mcp": {
+  "package": "@mrfentmen/corporate-event-audit-mcp",
+  "version": "1.0.0"
+ },
+ "corporate-event-checklist-mcp": {
+  "package": "@mrfentmen/corporate-event-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "corporate-event-tracker-mcp": {
+  "package": "@mrfentmen/corporate-event-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "corsair-build-picker-mcp": {
+  "package": "@mrfentmen/corsair-build-picker-mcp",
+  "version": "1.0.0"
+ },
+ "cost-guardrail-compare-mcp": {
+  "package": "@mrfentmen/cost-guardrail-compare-mcp",
+  "version": "1.0.0"
+ },
+ "cost-guardrail-guide-mcp": {
+  "package": "@mrfentmen/cost-guardrail-guide-mcp",
+  "version": "1.0.0"
+ },
+ "couch-5k-plan-mcp": {
+  "package": "@mrfentmen/couch-5k-plan-mcp",
+  "version": "1.0.0"
+ },
+ "countriesnow-mcp": {
+  "package": "countriesnow-mcp",
+  "version": "1.0.6"
+ },
+ "countryflags-mcp": {
+  "package": "countryflags-mcp",
+  "version": "1.0.6"
+ },
+ "course-catalog-guide-mcp": {
+  "package": "@mrfentmen/course-catalog-guide-mcp",
+  "version": "1.0.0"
+ },
+ "court-filing-compare-mcp": {
+  "package": "@mrfentmen/court-filing-compare-mcp",
+  "version": "1.0.0"
+ },
+ "court-records-mcp": {
+  "package": "@mrfentmen/court-records-mcp",
+  "version": "1.1.0"
+ },
+ "courtlistener-mcp": {
+  "package": "courtlistener-mcp",
+  "version": "1.1.0"
+ },
+ "cover-letter-tailor-mcp": {
+  "package": "@mrfentmen/cover-letter-tailor-mcp",
+  "version": "1.0.0"
+ },
+ "coverartarchive-mcp": {
+  "package": "@mrfentmen/coverartarchive-mcp",
+  "version": "1.0.0"
+ },
+ "covid-data-mcp": {
+  "package": "covid-data-mcp",
+  "version": "1.0.6"
+ },
+ "cox-internet-setup-mcp": {
+  "package": "@mrfentmen/cox-internet-setup-mcp",
+  "version": "1.0.0"
+ },
+ "cpa-exam-prep-mcp": {
+  "package": "@mrfentmen/cpa-exam-prep-mcp",
+  "version": "1.0.0"
+ },
+ "cpa-far-review-mcp": {
+  "package": "@mrfentmen/cpa-far-review-mcp",
+  "version": "1.0.0"
+ },
+ "cpp-mcp": {
+  "package": "@mrfentmen/cpp-mcp",
+  "version": "1.0.0"
+ },
+ "cpr-refresher-plan-audit-mcp": {
+  "package": "@mrfentmen/cpr-refresher-plan-audit-mcp",
+  "version": "1.0.0"
+ },
+ "cpr-refresher-plan-guide-mcp": {
+  "package": "@mrfentmen/cpr-refresher-plan-guide-mcp",
+  "version": "1.0.0"
+ },
+ "cpr-refresher-plan-tracker-mcp": {
+  "package": "@mrfentmen/cpr-refresher-plan-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "cpt-mcp": {
+  "package": "@mrfentmen/cpt-mcp",
+  "version": "1.0.0"
+ },
+ "cql-mcp": {
+  "package": "@mrfentmen/cql-mcp",
+  "version": "1.0.0"
+ },
+ "crab-pot-rig-guide-mcp": {
+  "package": "@mrfentmen/crab-pot-rig-guide-mcp",
+  "version": "1.0.0"
+ },
+ "crabapple-jelly-guide-mcp": {
+  "package": "@mrfentmen/crabapple-jelly-guide-mcp",
+  "version": "1.0.0"
+ },
+ "craft-fair-finder-mcp": {
+  "package": "@mrfentmen/craft-fair-finder-mcp",
+  "version": "1.0.0"
+ },
+ "crampon-fit-guide-mcp": {
+  "package": "@mrfentmen/crampon-fit-guide-mcp",
+  "version": "1.0.0"
+ },
+ "crandb-mcp": {
+  "package": "@mrfentmen/crandb-mcp",
+  "version": "1.0.0"
+ },
+ "crates-io-mcp": {
+  "package": "crates-io-mcp",
+  "version": "1.0.8"
+ },
+ "crawlspace-vapor-guide-mcp": {
+  "package": "@mrfentmen/crawlspace-vapor-guide-mcp",
+  "version": "1.0.0"
+ },
+ "crc-mcp": {
+  "package": "@mrfentmen/crc-mcp",
+  "version": "1.0.1"
  }
 }
