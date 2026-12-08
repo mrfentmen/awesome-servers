@@ -3398,5 +3398,205 @@
  "cats-cat-enrichment-cost-mcp": {
   "package": "@mrfentmen/cats-cat-enrichment-cost-mcp",
   "version": "1.0.0"
+ },
+ "cats-cat-enrichment-match-mcp": {
+  "package": "@mrfentmen/cats-cat-enrichment-match-mcp",
+  "version": "1.0.0"
+ },
+ "cats-cat-enrichment-plan-mcp": {
+  "package": "@mrfentmen/cats-cat-enrichment-plan-mcp",
+  "version": "1.0.0"
+ },
+ "cats-cat-enrichment-sim-mcp": {
+  "package": "@mrfentmen/cats-cat-enrichment-sim-mcp",
+  "version": "1.0.0"
+ },
+ "cats-litter-box-cost-mcp": {
+  "package": "@mrfentmen/cats-litter-box-cost-mcp",
+  "version": "1.0.0"
+ },
+ "cats-litter-box-index-mcp": {
+  "package": "@mrfentmen/cats-litter-box-index-mcp",
+  "version": "1.0.0"
+ },
+ "cats-litter-box-sim-mcp": {
+  "package": "@mrfentmen/cats-litter-box-sim-mcp",
+  "version": "1.0.0"
+ },
+ "cats-multi-cat-cost-mcp": {
+  "package": "@mrfentmen/cats-multi-cat-cost-mcp",
+  "version": "1.0.0"
+ },
+ "cats-multi-cat-plan-mcp": {
+  "package": "@mrfentmen/cats-multi-cat-plan-mcp",
+  "version": "1.0.0"
+ },
+ "cats-senior-cat-check-mcp": {
+  "package": "@mrfentmen/cats-senior-cat-check-mcp",
+  "version": "1.0.0"
+ },
+ "cats-senior-cat-index-mcp": {
+  "package": "@mrfentmen/cats-senior-cat-index-mcp",
+  "version": "1.0.0"
+ },
+ "cats-senior-cat-plan-mcp": {
+  "package": "@mrfentmen/cats-senior-cat-plan-mcp",
+  "version": "1.0.0"
+ },
+ "cattail-eat-guide-mcp": {
+  "package": "@mrfentmen/cattail-eat-guide-mcp",
+  "version": "1.0.0"
+ },
+ "caulk-line-guide-mcp": {
+  "package": "@mrfentmen/caulk-line-guide-mcp",
+  "version": "1.0.0"
+ },
+ "cave-pack-guide-mcp": {
+  "package": "@mrfentmen/cave-pack-guide-mcp",
+  "version": "1.0.0"
+ },
+ "cbioportal-mcp": {
+  "package": "@mrfentmen/cbioportal-mcp",
+  "version": "1.0.1"
+ },
+ "cbr-mcp": {
+  "package": "cbr-mcp",
+  "version": "1.0.5"
+ },
+ "cd-ladder-builder-mcp": {
+  "package": "@mrfentmen/cd-ladder-builder-mcp",
+  "version": "1.0.0"
+ },
+ "cdc-data-mcp": {
+  "package": "cdc-data-mcp",
+  "version": "1.0.5"
+ },
+ "cdl-license-prep-mcp": {
+  "package": "@mrfentmen/cdl-license-prep-mcp",
+  "version": "1.0.0"
+ },
+ "cdnjs-mcp": {
+  "package": "cdnjs-mcp",
+  "version": "1.0.5"
+ },
+ "cecil-mcp": {
+  "package": "@mrfentmen/cecil-mcp",
+  "version": "1.0.0"
+ },
+ "ceiling-fan-direction-guide-mcp": {
+  "package": "@mrfentmen/ceiling-fan-direction-guide-mcp",
+  "version": "1.0.0"
+ },
+ "celestrak-mcp": {
+  "package": "@mrfentmen/celestrak-mcp",
+  "version": "1.0.0"
+ },
+ "cellml-mcp": {
+  "package": "@mrfentmen/cellml-mcp",
+  "version": "1.0.1"
+ },
+ "cemetery-record-audit-mcp": {
+  "package": "@mrfentmen/cemetery-record-audit-mcp",
+  "version": "1.0.0"
+ },
+ "cemetery-record-guide-mcp": {
+  "package": "@mrfentmen/cemetery-record-guide-mcp",
+  "version": "1.0.0"
+ },
+ "cemetery-record-tracker-mcp": {
+  "package": "@mrfentmen/cemetery-record-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "census-data-guide-mcp": {
+  "package": "@mrfentmen/census-data-guide-mcp",
+  "version": "1.0.0"
+ },
+ "census-geo-mcp": {
+  "package": "census-geo-mcp",
+  "version": "1.0.5"
+ },
+ "census-geocode-mcp": {
+  "package": "@mrfentmen/census-geocode-mcp",
+  "version": "1.0.1"
+ },
+ "census-mcp": {
+  "package": "census-mcp",
+  "version": "1.1.0"
+ },
+ "censys-mcp": {
+  "package": "censys-mcp",
+  "version": "1.0.7"
+ },
+ "cern-mcp": {
+  "package": "cern-mcp",
+  "version": "1.0.6"
+ },
+ "certspotter-mcp": {
+  "package": "certspotter-mcp",
+  "version": "1.0.5"
+ },
+ "cex-mcp": {
+  "package": "cex-mcp",
+  "version": "1.0.5"
+ },
+ "ceylon-mcp": {
+  "package": "@mrfentmen/ceylon-mcp",
+  "version": "1.0.0"
+ },
+ "cfpb-mcp": {
+  "package": "cfpb-mcp",
+  "version": "1.0.5"
+ },
+ "cftc-mcp": {
+  "package": "@mrfentmen/cftc-mcp",
+  "version": "1.0.2"
+ },
+ "cgtrader-mcp": {
+  "package": "cgtrader-mcp",
+  "version": "1.1.2"
+ },
+ "chai-spice-blend-mcp": {
+  "package": "@mrfentmen/chai-spice-blend-mcp",
+  "version": "1.0.0"
+ },
+ "chain-link-fix-guide-mcp": {
+  "package": "@mrfentmen/chain-link-fix-guide-mcp",
+  "version": "1.0.0"
+ },
+ "chain-lube-schedule-mcp": {
+  "package": "@mrfentmen/chain-lube-schedule-mcp",
+  "version": "1.0.0"
+ },
+ "chainsaw-sharpen-guide-mcp": {
+  "package": "@mrfentmen/chainsaw-sharpen-guide-mcp",
+  "version": "1.0.0"
+ },
+ "chalk-paint-guide-mcp": {
+  "package": "@mrfentmen/chalk-paint-guide-mcp",
+  "version": "1.0.0"
+ },
+ "chalk-vs-straps-guide-mcp": {
+  "package": "@mrfentmen/chalk-vs-straps-guide-mcp",
+  "version": "1.0.0"
+ },
+ "chanel-mcp": {
+  "package": "chanel-mcp",
+  "version": "1.1.1"
+ },
+ "change-order-audit-mcp": {
+  "package": "@mrfentmen/change-order-audit-mcp",
+  "version": "1.0.0"
+ },
+ "change-order-checklist-mcp": {
+  "package": "@mrfentmen/change-order-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "change-order-compare-mcp": {
+  "package": "@mrfentmen/change-order-compare-mcp",
+  "version": "1.0.0"
+ },
+ "change-order-guide-mcp": {
+  "package": "@mrfentmen/change-order-guide-mcp",
+  "version": "1.0.0"
  }
 }
