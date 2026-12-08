@@ -12798,5 +12798,205 @@
  "material-takeoff-compare-mcp": {
   "package": "@mrfentmen/material-takeoff-compare-mcp",
   "version": "1.0.0"
+ },
+ "materialx-mcp": {
+  "package": "@mrfentmen/materialx-mcp",
+  "version": "1.0.1"
+ },
+ "math-tools-mcp": {
+  "package": "math-tools-mcp",
+  "version": "1.0.2"
+ },
+ "mathematical-programming-system-mcp": {
+  "package": "@mrfentmen/mathematical-programming-system-mcp",
+  "version": "1.0.0"
+ },
+ "mathjs-mcp": {
+  "package": "@mrfentmen/mathjs-mcp",
+  "version": "1.0.0"
+ },
+ "matlab-mcp": {
+  "package": "@mrfentmen/matlab-mcp",
+  "version": "1.0.0"
+ },
+ "matrix-mcp": {
+  "package": "@mrfentmen/matrix-mcp",
+  "version": "1.0.1"
+ },
+ "mattel-toy-picker-mcp": {
+  "package": "@mrfentmen/mattel-toy-picker-mcp",
+  "version": "1.0.0"
+ },
+ "maul-vs-axe-guide-mcp": {
+  "package": "@mrfentmen/maul-vs-axe-guide-mcp",
+  "version": "1.0.0"
+ },
+ "maven-central-mcp": {
+  "package": "@mrfentmen/maven-central-mcp",
+  "version": "1.0.2"
+ },
+ "maven-info-mcp": {
+  "package": "maven-info-mcp",
+  "version": "1.0.2"
+ },
+ "maxscript-mcp": {
+  "package": "@mrfentmen/maxscript-mcp",
+  "version": "1.0.0"
+ },
+ "maze-mcp": {
+  "package": "@mrfentmen/maze-mcp",
+  "version": "1.0.1"
+ },
+ "mbta-mcp": {
+  "package": "mbta-mcp",
+  "version": "1.0.2"
+ },
+ "mcat-flash-plan-mcp": {
+  "package": "@mrfentmen/mcat-flash-plan-mcp",
+  "version": "1.0.0"
+ },
+ "mcat-prep-guide-mcp": {
+  "package": "@mrfentmen/mcat-prep-guide-mcp",
+  "version": "1.0.0"
+ },
+ "mcdonalds-deals-tracker-mcp": {
+  "package": "@mrfentmen/mcdonalds-deals-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "mcdonalds-menu-nutrition-mcp": {
+  "package": "@mrfentmen/mcdonalds-menu-nutrition-mcp",
+  "version": "1.0.0"
+ },
+ "mcdonalds-order-tracker-mcp": {
+  "package": "@mrfentmen/mcdonalds-order-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "mcdonalds-store-finder-mcp": {
+  "package": "@mrfentmen/mcdonalds-store-finder-mcp",
+  "version": "1.0.0"
+ },
+ "mcfunction-mcp": {
+  "package": "@mrfentmen/mcfunction-mcp",
+  "version": "1.0.0"
+ },
+ "mcp-auditor-mcp": {
+  "package": "mcp-auditor-mcp",
+  "version": "1.0.5"
+ },
+ "mcstatus-mcp": {
+  "package": "mcstatus-mcp",
+  "version": "1.0.2"
+ },
+ "mdn-search-mcp": {
+  "package": "mdn-search-mcp",
+  "version": "1.0.2"
+ },
+ "mdsvex-mcp": {
+  "package": "@mrfentmen/mdsvex-mcp",
+  "version": "1.0.0"
+ },
+ "meal-plan-audit-mcp": {
+  "package": "@mrfentmen/meal-plan-audit-mcp",
+  "version": "1.0.0"
+ },
+ "meal-plan-compare-mcp": {
+  "package": "@mrfentmen/meal-plan-compare-mcp",
+  "version": "1.0.0"
+ },
+ "meal-plan-guide-mcp": {
+  "package": "@mrfentmen/meal-plan-guide-mcp",
+  "version": "1.0.0"
+ },
+ "meals-on-wheels-guide-mcp": {
+  "package": "@mrfentmen/meals-on-wheels-guide-mcp",
+  "version": "1.0.0"
+ },
+ "med-list-tracker-audit-mcp": {
+  "package": "@mrfentmen/med-list-tracker-audit-mcp",
+  "version": "1.0.0"
+ },
+ "med-list-tracker-compare-mcp": {
+  "package": "@mrfentmen/med-list-tracker-compare-mcp",
+  "version": "1.0.0"
+ },
+ "meddra-mcp": {
+  "package": "@mrfentmen/meddra-mcp",
+  "version": "1.0.0"
+ },
+ "media-list-audit-mcp": {
+  "package": "@mrfentmen/media-list-audit-mcp",
+  "version": "1.0.0"
+ },
+ "media-list-guide-mcp": {
+  "package": "@mrfentmen/media-list-guide-mcp",
+  "version": "1.0.0"
+ },
+ "medical-bills-coding-error-check-check-mcp": {
+  "package": "@mrfentmen/medical-bills-coding-error-check-check-mcp",
+  "version": "1.0.0"
+ },
+ "medical-bills-eob-reconciliation-check-mcp": {
+  "package": "@mrfentmen/medical-bills-eob-reconciliation-check-mcp",
+  "version": "1.0.0"
+ },
+ "medical-bills-hsa-fsa-check-check-mcp": {
+  "package": "@mrfentmen/medical-bills-hsa-fsa-check-check-mcp",
+  "version": "1.0.0"
+ },
+ "medical-bills-medical-debt-negotiation-check-mcp": {
+  "package": "@mrfentmen/medical-bills-medical-debt-negotiation-check-mcp",
+  "version": "1.0.0"
+ },
+ "medical-bills-payment-plan-compare-check-mcp": {
+  "package": "@mrfentmen/medical-bills-payment-plan-compare-check-mcp",
+  "version": "1.0.0"
+ },
+ "medical-bills-prior-auth-tracker-check-mcp": {
+  "package": "@mrfentmen/medical-bills-prior-auth-tracker-check-mcp",
+  "version": "1.0.0"
+ },
+ "medical-bills-provider-price-compare-check-mcp": {
+  "package": "@mrfentmen/medical-bills-provider-price-compare-check-mcp",
+  "version": "1.0.0"
+ },
+ "medicare-plan-compare-mcp": {
+  "package": "@mrfentmen/medicare-plan-compare-mcp",
+  "version": "1.0.0"
+ },
+ "mediterranean-diet-guide-mcp": {
+  "package": "@mrfentmen/mediterranean-diet-guide-mcp",
+  "version": "1.0.0"
+ },
+ "medrxiv-mcp": {
+  "package": "medrxiv-mcp",
+  "version": "1.0.2"
+ },
+ "megabus-ticket-guide-mcp": {
+  "package": "@mrfentmen/megabus-ticket-guide-mcp",
+  "version": "1.0.0"
+ },
+ "mei-mcp": {
+  "package": "@mrfentmen/mei-mcp",
+  "version": "1.0.0"
+ },
+ "meilisearch-mcp": {
+  "package": "@mrfentmen/meilisearch-mcp",
+  "version": "1.0.2"
+ },
+ "member-care-tracker-mcp": {
+  "package": "@mrfentmen/member-care-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "meme-generator-mcp": {
+  "package": "@mrfentmen/meme-generator-mcp",
+  "version": "1.0.2"
+ },
+ "meme-reference-mcp": {
+  "package": "meme-reference-mcp",
+  "version": "1.0.1"
+ },
+ "memegen-mcp": {
+  "package": "memegen-mcp",
+  "version": "1.0.3"
  }
 }
