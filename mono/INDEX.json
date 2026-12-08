@@ -24598,5 +24598,205 @@
  "woodworking-shop-safety-setup-plan-mcp": {
   "package": "@mrfentmen/woodworking-shop-safety-setup-plan-mcp",
   "version": "1.0.0"
+ },
+ "woodworking-shop-safety-setup-sim-mcp": {
+  "package": "@mrfentmen/woodworking-shop-safety-setup-sim-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-shop-safety-setup-track-mcp": {
+  "package": "@mrfentmen/woodworking-shop-safety-setup-track-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-tool-sharpening-station-compare-mcp": {
+  "package": "@mrfentmen/woodworking-tool-sharpening-station-compare-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-tool-sharpening-station-cost-mcp": {
+  "package": "@mrfentmen/woodworking-tool-sharpening-station-cost-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-tool-sharpening-station-index-mcp": {
+  "package": "@mrfentmen/woodworking-tool-sharpening-station-index-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-tool-sharpening-station-match-mcp": {
+  "package": "@mrfentmen/woodworking-tool-sharpening-station-match-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-tool-sharpening-station-plan-mcp": {
+  "package": "@mrfentmen/woodworking-tool-sharpening-station-plan-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-tool-sharpening-station-sim-mcp": {
+  "package": "@mrfentmen/woodworking-tool-sharpening-station-sim-mcp",
+  "version": "1.0.0"
+ },
+ "wool-dryer-ball-guide-mcp": {
+  "package": "@mrfentmen/wool-dryer-ball-guide-mcp",
+  "version": "1.0.0"
+ },
+ "wordle-helper-mcp": {
+  "package": "wordle-helper-mcp",
+  "version": "1.0.3"
+ },
+ "wordpress-mcp": {
+  "package": "@mrfentmen/wordpress-mcp",
+  "version": "1.0.4"
+ },
+ "workable-mcp": {
+  "package": "workable-mcp",
+  "version": "1.0.5"
+ },
+ "workbench-build-plan-mcp": {
+  "package": "@mrfentmen/workbench-build-plan-mcp",
+  "version": "1.0.0"
+ },
+ "worktree-orbit-mcp": {
+  "package": "worktree-orbit-mcp",
+  "version": "1.0.2"
+ },
+ "world-cup-schedule-mcp": {
+  "package": "@mrfentmen/world-cup-schedule-mcp",
+  "version": "1.0.0"
+ },
+ "worldbank-mcp": {
+  "package": "@mrfentmen/worldbank-mcp",
+  "version": "1.0.6"
+ },
+ "worms-mcp": {
+  "package": "@mrfentmen/worms-mcp",
+  "version": "1.0.1"
+ },
+ "wpengine-mcp": {
+  "package": "wpengine-mcp",
+  "version": "1.0.2"
+ },
+ "wren-mcp": {
+  "package": "@mrfentmen/wren-mcp",
+  "version": "1.0.0"
+ },
+ "wsj-market-brief-mcp": {
+  "package": "@mrfentmen/wsj-market-brief-mcp",
+  "version": "1.0.0"
+ },
+ "wttr-mcp": {
+  "package": "wttr-mcp",
+  "version": "1.0.3"
+ },
+ "wusthof-knife-picker-mcp": {
+  "package": "@mrfentmen/wusthof-knife-picker-mcp",
+  "version": "1.0.0"
+ },
+ "wynncraft-mcp": {
+  "package": "wynncraft-mcp",
+  "version": "1.0.4"
+ },
+ "wyze-cam-guide-mcp": {
+  "package": "@mrfentmen/wyze-cam-guide-mcp",
+  "version": "1.0.0"
+ },
+ "x-bitmap-mcp": {
+  "package": "@mrfentmen/x-bitmap-mcp",
+  "version": "1.0.0"
+ },
+ "x-pixmap-mcp": {
+  "package": "@mrfentmen/x-pixmap-mcp",
+  "version": "1.0.0"
+ },
+ "x10-mcp": {
+  "package": "@mrfentmen/x10-mcp",
+  "version": "1.0.0"
+ },
+ "x12-837-mcp": {
+  "package": "@mrfentmen/x12-837-mcp",
+  "version": "1.0.0"
+ },
+ "x509-mcp": {
+  "package": "@mrfentmen/x509-mcp",
+  "version": "1.0.1"
+ },
+ "xbase-mcp": {
+  "package": "@mrfentmen/xbase-mcp",
+  "version": "1.0.0"
+ },
+ "xc-mcp": {
+  "package": "@mrfentmen/xc-mcp",
+  "version": "1.0.0"
+ },
+ "xcompose-mcp": {
+  "package": "@mrfentmen/xcompose-mcp",
+  "version": "1.0.0"
+ },
+ "xkcd-mcp": {
+  "package": "xkcd-mcp",
+  "version": "1.0.3"
+ },
+ "xmake-mcp": {
+  "package": "@mrfentmen/xmake-mcp",
+  "version": "1.0.0"
+ },
+ "xml-mcp": {
+  "package": "@mrfentmen/xml-mcp",
+  "version": "1.0.1"
+ },
+ "xml-property-list-mcp": {
+  "package": "@mrfentmen/xml-property-list-mcp",
+  "version": "1.0.0"
+ },
+ "xojo-mcp": {
+  "package": "@mrfentmen/xojo-mcp",
+  "version": "1.0.0"
+ },
+ "xonsh-mcp": {
+  "package": "@mrfentmen/xonsh-mcp",
+  "version": "1.0.0"
+ },
+ "xpages-mcp": {
+  "package": "@mrfentmen/xpages-mcp",
+  "version": "1.0.0"
+ },
+ "xproc-mcp": {
+  "package": "@mrfentmen/xproc-mcp",
+  "version": "1.0.0"
+ },
+ "xquery-mcp": {
+  "package": "@mrfentmen/xquery-mcp",
+  "version": "1.0.0"
+ },
+ "xs-mcp": {
+  "package": "@mrfentmen/xs-mcp",
+  "version": "1.0.0"
+ },
+ "xslt-mcp": {
+  "package": "@mrfentmen/xslt-mcp",
+  "version": "1.0.0"
+ },
+ "xtend-mcp": {
+  "package": "@mrfentmen/xtend-mcp",
+  "version": "1.0.0"
+ },
+ "xyz-mcp": {
+  "package": "@mrfentmen/xyz-mcp",
+  "version": "1.0.0"
+ },
+ "yacc-mcp": {
+  "package": "@mrfentmen/yacc-mcp",
+  "version": "1.0.0"
+ },
+ "yahoo-fantasy-guide-mcp": {
+  "package": "@mrfentmen/yahoo-fantasy-guide-mcp",
+  "version": "1.0.0"
+ },
+ "yaml-mcp": {
+  "package": "yaml-mcp",
+  "version": "1.0.2"
+ },
+ "yara-mcp": {
+  "package": "@mrfentmen/yara-mcp",
+  "version": "1.0.0"
+ },
+ "yard-service-season-log-mcp": {
+  "package": "@mrfentmen/yard-service-season-log-mcp",
+  "version": "1.0.0"
  }
 }
