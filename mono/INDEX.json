@@ -2398,5 +2398,205 @@
  "boston-historic-walk-compare-mcp": {
   "package": "@mrfentmen/boston-historic-walk-compare-mcp",
   "version": "1.0.0"
+ },
+ "boston-historic-walk-cost-mcp": {
+  "package": "@mrfentmen/boston-historic-walk-cost-mcp",
+  "version": "1.0.0"
+ },
+ "boston-historic-walk-plan-mcp": {
+  "package": "@mrfentmen/boston-historic-walk-plan-mcp",
+  "version": "1.0.0"
+ },
+ "boston-historic-walk-sim-mcp": {
+  "package": "@mrfentmen/boston-historic-walk-sim-mcp",
+  "version": "1.0.0"
+ },
+ "boston-marathon-training-cost-mcp": {
+  "package": "@mrfentmen/boston-marathon-training-cost-mcp",
+  "version": "1.0.0"
+ },
+ "boston-marathon-training-index-mcp": {
+  "package": "@mrfentmen/boston-marathon-training-index-mcp",
+  "version": "1.0.0"
+ },
+ "boston-marathon-training-plan-mcp": {
+  "package": "@mrfentmen/boston-marathon-training-plan-mcp",
+  "version": "1.0.0"
+ },
+ "boston-marathon-training-sim-mcp": {
+  "package": "@mrfentmen/boston-marathon-training-sim-mcp",
+  "version": "1.0.0"
+ },
+ "boston-snow-parking-space-compare-mcp": {
+  "package": "@mrfentmen/boston-snow-parking-space-compare-mcp",
+  "version": "1.0.0"
+ },
+ "boston-snow-parking-space-plan-mcp": {
+  "package": "@mrfentmen/boston-snow-parking-space-plan-mcp",
+  "version": "1.0.0"
+ },
+ "boston-snow-parking-space-sim-mcp": {
+  "package": "@mrfentmen/boston-snow-parking-space-sim-mcp",
+  "version": "1.0.0"
+ },
+ "boston-t-commute-match-mcp": {
+  "package": "@mrfentmen/boston-t-commute-match-mcp",
+  "version": "1.0.0"
+ },
+ "bottegaveneta-mcp": {
+  "package": "bottegaveneta-mcp",
+  "version": "1.1.1"
+ },
+ "bottle-sterilize-guide-mcp": {
+  "package": "@mrfentmen/bottle-sterilize-guide-mcp",
+  "version": "1.0.0"
+ },
+ "bow-drill-fire-guide-mcp": {
+  "package": "@mrfentmen/bow-drill-fire-guide-mcp",
+  "version": "1.0.0"
+ },
+ "bowfish-guide-mcp": {
+  "package": "@mrfentmen/bowfish-guide-mcp",
+  "version": "1.0.0"
+ },
+ "box-truck-convert-mcp": {
+  "package": "@mrfentmen/box-truck-convert-mcp",
+  "version": "1.0.0"
+ },
+ "boy-scouts-guide-mcp": {
+  "package": "@mrfentmen/boy-scouts-guide-mcp",
+  "version": "1.0.0"
+ },
+ "bqn-mcp": {
+  "package": "bqn-mcp",
+  "version": "1.0.0"
+ },
+ "braille-format-guide-mcp": {
+  "package": "@mrfentmen/braille-format-guide-mcp",
+  "version": "1.0.0"
+ },
+ "brainrot-mcp": {
+  "package": "@mrfentmen/brainrot-mcp",
+  "version": "1.0.6"
+ },
+ "brake-pad-replace-mcp": {
+  "package": "@mrfentmen/brake-pad-replace-mcp",
+  "version": "1.0.0"
+ },
+ "brake-rotor-check-mcp": {
+  "package": "@mrfentmen/brake-rotor-check-mcp",
+  "version": "1.0.0"
+ },
+ "brave-mcp": {
+  "package": "@mrfentmen/brave-mcp",
+  "version": "1.1.4"
+ },
+ "brawl-stars-mcp": {
+  "package": "@mrfentmen/brawl-stars-mcp",
+  "version": "1.0.5"
+ },
+ "breaker-panel-guide-mcp": {
+  "package": "@mrfentmen/breaker-panel-guide-mcp",
+  "version": "1.0.0"
+ },
+ "breast-pump-clean-guide-mcp": {
+  "package": "@mrfentmen/breast-pump-clean-guide-mcp",
+  "version": "1.0.0"
+ },
+ "breville-espresso-guide-mcp": {
+  "package": "@mrfentmen/breville-espresso-guide-mcp",
+  "version": "1.0.0"
+ },
+ "brevo-mcp": {
+  "package": "brevo-mcp",
+  "version": "1.0.7"
+ },
+ "brewery-mcp": {
+  "package": "@mrfentmen/brewery-mcp",
+  "version": "1.0.1"
+ },
+ "brewery-tour-guide-mcp": {
+  "package": "@mrfentmen/brewery-tour-guide-mcp",
+  "version": "1.0.0"
+ },
+ "bridal-dress-guide-mcp": {
+  "package": "@mrfentmen/bridal-dress-guide-mcp",
+  "version": "1.0.0"
+ },
+ "bridal-shower-guide-mcp": {
+  "package": "@mrfentmen/bridal-shower-guide-mcp",
+  "version": "1.0.0"
+ },
+ "bridge-risk-audit-mcp": {
+  "package": "@mrfentmen/bridge-risk-audit-mcp",
+  "version": "1.0.0"
+ },
+ "bridge-risk-guide-mcp": {
+  "package": "@mrfentmen/bridge-risk-guide-mcp",
+  "version": "1.0.0"
+ },
+ "bridges-mcp": {
+  "package": "@mrfentmen/bridges-mcp",
+  "version": "1.0.0"
+ },
+ "brighterscript-mcp": {
+  "package": "@mrfentmen/brighterscript-mcp",
+  "version": "1.0.0"
+ },
+ "brightscript-mcp": {
+  "package": "@mrfentmen/brightscript-mcp",
+  "version": "1.0.0"
+ },
+ "brightsky-mcp": {
+  "package": "brightsky-mcp",
+  "version": "1.0.5"
+ },
+ "brioche-butter-temp-mcp": {
+  "package": "@mrfentmen/brioche-butter-temp-mcp",
+  "version": "1.0.0"
+ },
+ "brother-printer-setup-mcp": {
+  "package": "@mrfentmen/brother-printer-setup-mcp",
+  "version": "1.0.0"
+ },
+ "browser-mcp": {
+  "package": "@mrfentmen/browser-mcp",
+  "version": "1.0.7"
+ },
+ "brreg-mcp": {
+  "package": "@mrfentmen/brreg-mcp",
+  "version": "1.0.1"
+ },
+ "brunch-spot-finder-mcp": {
+  "package": "@mrfentmen/brunch-spot-finder-mcp",
+  "version": "1.0.0"
+ },
+ "btc-address-mcp": {
+  "package": "@mrfentmen/btc-address-mcp",
+  "version": "1.0.1"
+ },
+ "btcturk-mcp": {
+  "package": "btcturk-mcp",
+  "version": "1.0.0"
+ },
+ "buck-mcp": {
+  "package": "@mrfentmen/buck-mcp",
+  "version": "1.0.0"
+ },
+ "buck2-mcp": {
+  "package": "@mrfentmen/buck2-mcp",
+  "version": "1.0.1"
+ },
+ "budget-variance-compare-mcp": {
+  "package": "@mrfentmen/budget-variance-compare-mcp",
+  "version": "1.0.0"
+ },
+ "budget-variance-guide-mcp": {
+  "package": "@mrfentmen/budget-variance-guide-mcp",
+  "version": "1.0.0"
+ },
+ "budget-variance-tracker-mcp": {
+  "package": "@mrfentmen/budget-variance-tracker-mcp",
+  "version": "1.0.0"
  }
 }
