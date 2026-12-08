@@ -8598,5 +8598,205 @@
  "genie-mcp": {
   "package": "@mrfentmen/genie-mcp",
   "version": "1.0.0"
+ },
+ "genius-mcp": {
+  "package": "genius-mcp",
+  "version": "1.1.0"
+ },
+ "genrenator-mcp": {
+  "package": "genrenator-mcp",
+  "version": "1.0.2"
+ },
+ "genshi-mcp": {
+  "package": "@mrfentmen/genshi-mcp",
+  "version": "1.0.0"
+ },
+ "gentoo-ebuild-mcp": {
+  "package": "@mrfentmen/gentoo-ebuild-mcp",
+  "version": "1.0.0"
+ },
+ "gentoo-eclass-mcp": {
+  "package": "@mrfentmen/gentoo-eclass-mcp",
+  "version": "1.0.0"
+ },
+ "geo-mcp": {
+  "package": "@mrfentmen/geo-mcp",
+  "version": "1.0.1"
+ },
+ "geode-crack-guide-mcp": {
+  "package": "@mrfentmen/geode-crack-guide-mcp",
+  "version": "1.0.0"
+ },
+ "geojs-mcp": {
+  "package": "geojs-mcp",
+  "version": "1.0.2"
+ },
+ "geolocation-db-mcp": {
+  "package": "geolocation-db-mcp",
+  "version": "1.0.2"
+ },
+ "gerber-image-mcp": {
+  "package": "@mrfentmen/gerber-image-mcp",
+  "version": "1.0.0"
+ },
+ "gff3-mcp": {
+  "package": "@mrfentmen/gff3-mcp",
+  "version": "1.0.0"
+ },
+ "ghcn-mcp": {
+  "package": "@mrfentmen/ghcn-mcp",
+  "version": "1.0.1"
+ },
+ "gherkin-mcp": {
+  "package": "@mrfentmen/gherkin-mcp",
+  "version": "1.0.0"
+ },
+ "ghibli-mcp": {
+  "package": "ghibli-mcp",
+  "version": "1.0.2"
+ },
+ "gi-bill-school-pick-audit-mcp": {
+  "package": "@mrfentmen/gi-bill-school-pick-audit-mcp",
+  "version": "1.0.0"
+ },
+ "gi-bill-school-pick-checklist-mcp": {
+  "package": "@mrfentmen/gi-bill-school-pick-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "gi-bill-school-pick-guide-mcp": {
+  "package": "@mrfentmen/gi-bill-school-pick-guide-mcp",
+  "version": "1.0.0"
+ },
+ "gimp-mcp": {
+  "package": "@mrfentmen/gimp-mcp",
+  "version": "1.0.3"
+ },
+ "ginger-pickle-quick-mcp": {
+  "package": "@mrfentmen/ginger-pickle-quick-mcp",
+  "version": "1.0.0"
+ },
+ "girl-scouts-cookie-mcp": {
+  "package": "@mrfentmen/girl-scouts-cookie-mcp",
+  "version": "1.0.0"
+ },
+ "git-config-mcp": {
+  "package": "@mrfentmen/git-config-mcp",
+  "version": "1.0.0"
+ },
+ "git-reflog-archaeologist-mcp": {
+  "package": "git-reflog-archaeologist-mcp",
+  "version": "1.0.3"
+ },
+ "git-workflow-compare-mcp": {
+  "package": "@mrfentmen/git-workflow-compare-mcp",
+  "version": "1.0.0"
+ },
+ "gitea-mcp": {
+  "package": "@mrfentmen/gitea-mcp",
+  "version": "1.0.3"
+ },
+ "github-intel-mcp": {
+  "package": "github-intel-mcp",
+  "version": "1.0.2"
+ },
+ "github-mcp": {
+  "package": "@mrfentmen/github-mcp",
+  "version": "1.1.6"
+ },
+ "github-status-mcp": {
+  "package": "github-status-mcp",
+  "version": "1.1.0"
+ },
+ "gitignore-mcp": {
+  "package": "gitignore-mcp",
+  "version": "1.0.2"
+ },
+ "gitlab-mcp": {
+  "package": "@mrfentmen/gitlab-mcp",
+  "version": "1.2.2"
+ },
+ "glacier-travel-basics-mcp": {
+  "package": "@mrfentmen/glacier-travel-basics-mcp",
+  "version": "1.0.0"
+ },
+ "glasses-fit-check-mcp": {
+  "package": "@mrfentmen/glasses-fit-check-mcp",
+  "version": "1.0.0"
+ },
+ "gleam-mcp": {
+  "package": "@mrfentmen/gleam-mcp",
+  "version": "1.0.0"
+ },
+ "gleif-mcp": {
+  "package": "@mrfentmen/gleif-mcp",
+  "version": "1.0.0"
+ },
+ "glimmer-js-mcp": {
+  "package": "@mrfentmen/glimmer-js-mcp",
+  "version": "1.0.0"
+ },
+ "glimmer-ts-mcp": {
+  "package": "@mrfentmen/glimmer-ts-mcp",
+  "version": "1.0.0"
+ },
+ "global-entry-guide-mcp": {
+  "package": "@mrfentmen/global-entry-guide-mcp",
+  "version": "1.0.0"
+ },
+ "glossier-mcp": {
+  "package": "glossier-mcp",
+  "version": "1.0.6"
+ },
+ "glsl-mcp": {
+  "package": "@mrfentmen/glsl-mcp",
+  "version": "1.0.0"
+ },
+ "gluten-free-baking-mcp": {
+  "package": "@mrfentmen/gluten-free-baking-mcp",
+  "version": "1.0.0"
+ },
+ "glyph-bitmap-distribution-format-mcp": {
+  "package": "@mrfentmen/glyph-bitmap-distribution-format-mcp",
+  "version": "1.0.0"
+ },
+ "glyph-mcp": {
+  "package": "@mrfentmen/glyph-mcp",
+  "version": "1.0.0"
+ },
+ "gmat-data-sufficiency-mcp": {
+  "package": "@mrfentmen/gmat-data-sufficiency-mcp",
+  "version": "1.0.0"
+ },
+ "gmat-prep-guide-mcp": {
+  "package": "@mrfentmen/gmat-prep-guide-mcp",
+  "version": "1.0.0"
+ },
+ "gn-mcp": {
+  "package": "@mrfentmen/gn-mcp",
+  "version": "1.0.0"
+ },
+ "gno-mcp": {
+  "package": "@mrfentmen/gno-mcp",
+  "version": "1.0.0"
+ },
+ "gnuplot-mcp": {
+  "package": "@mrfentmen/gnuplot-mcp",
+  "version": "1.0.0"
+ },
+ "go-bag-checklist-mcp": {
+  "package": "@mrfentmen/go-bag-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "go-kart-track-finder-mcp": {
+  "package": "@mrfentmen/go-kart-track-finder-mcp",
+  "version": "1.0.0"
+ },
+ "go-mcp": {
+  "package": "@mrfentmen/go-mcp",
+  "version": "1.0.0"
+ },
+ "go-proxy-mcp": {
+  "package": "go-proxy-mcp",
+  "version": "1.0.5"
  }
 }
