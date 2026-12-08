@@ -598,5 +598,205 @@
  "angelscript-mcp": {
   "package": "@mrfentmen/angelscript-mcp",
   "version": "1.0.0"
+ },
+ "anilist-mcp": {
+  "package": "@mrfentmen/anilist-mcp",
+  "version": "1.1.0"
+ },
+ "animal-shelter-planner-mcp": {
+  "package": "@mrfentmen/animal-shelter-planner-mcp",
+  "version": "1.0.0"
+ },
+ "animal-shelter-tracker-mcp": {
+  "package": "@mrfentmen/animal-shelter-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "animals-amphibian-pond-index-mcp": {
+  "package": "@mrfentmen/animals-amphibian-pond-index-mcp",
+  "version": "1.0.0"
+ },
+ "animals-amphibian-pond-match-mcp": {
+  "package": "@mrfentmen/animals-amphibian-pond-match-mcp",
+  "version": "1.0.0"
+ },
+ "animals-amphibian-pond-plan-mcp": {
+  "package": "@mrfentmen/animals-amphibian-pond-plan-mcp",
+  "version": "1.0.0"
+ },
+ "animals-amphibian-pond-sim-mcp": {
+  "package": "@mrfentmen/animals-amphibian-pond-sim-mcp",
+  "version": "1.0.0"
+ },
+ "animals-backyard-habitat-index-mcp": {
+  "package": "@mrfentmen/animals-backyard-habitat-index-mcp",
+  "version": "1.0.0"
+ },
+ "animals-backyard-habitat-match-mcp": {
+  "package": "@mrfentmen/animals-backyard-habitat-match-mcp",
+  "version": "1.0.0"
+ },
+ "animals-backyard-habitat-sim-mcp": {
+  "package": "@mrfentmen/animals-backyard-habitat-sim-mcp",
+  "version": "1.0.0"
+ },
+ "animals-bird-strike-match-mcp": {
+  "package": "@mrfentmen/animals-bird-strike-match-mcp",
+  "version": "1.0.0"
+ },
+ "animals-bird-strike-plan-mcp": {
+  "package": "@mrfentmen/animals-bird-strike-plan-mcp",
+  "version": "1.0.0"
+ },
+ "animals-pollinator-corridor-index-mcp": {
+  "package": "@mrfentmen/animals-pollinator-corridor-index-mcp",
+  "version": "1.0.0"
+ },
+ "animals-pollinator-corridor-match-mcp": {
+  "package": "@mrfentmen/animals-pollinator-corridor-match-mcp",
+  "version": "1.0.0"
+ },
+ "animals-pollinator-corridor-sim-mcp": {
+  "package": "@mrfentmen/animals-pollinator-corridor-sim-mcp",
+  "version": "1.0.0"
+ },
+ "animals-track-id-cost-mcp": {
+  "package": "@mrfentmen/animals-track-id-cost-mcp",
+  "version": "1.0.0"
+ },
+ "animals-track-id-index-mcp": {
+  "package": "@mrfentmen/animals-track-id-index-mcp",
+  "version": "1.0.0"
+ },
+ "animals-track-id-match-mcp": {
+  "package": "@mrfentmen/animals-track-id-match-mcp",
+  "version": "1.0.0"
+ },
+ "animals-track-id-plan-mcp": {
+  "package": "@mrfentmen/animals-track-id-plan-mcp",
+  "version": "1.0.0"
+ },
+ "anime-filler-mcp": {
+  "package": "anime-filler-mcp",
+  "version": "1.0.5"
+ },
+ "ansible-galaxy-mcp": {
+  "package": "ansible-galaxy-mcp",
+  "version": "1.0.6"
+ },
+ "answer-set-programming-mcp": {
+  "package": "@mrfentmen/answer-set-programming-mcp",
+  "version": "1.0.0"
+ },
+ "ant-build-system-mcp": {
+  "package": "@mrfentmen/ant-build-system-mcp",
+  "version": "1.0.0"
+ },
+ "anthem-claim-tracker-mcp": {
+  "package": "@mrfentmen/anthem-claim-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "antique-shop-guide-mcp": {
+  "package": "@mrfentmen/antique-shop-guide-mcp",
+  "version": "1.0.0"
+ },
+ "antler-shed-hunt-mcp": {
+  "package": "@mrfentmen/antler-shed-hunt-mcp",
+  "version": "1.0.0"
+ },
+ "antlr-mcp": {
+  "package": "@mrfentmen/antlr-mcp",
+  "version": "1.0.0"
+ },
+ "ap-calc-bc-review-mcp": {
+  "package": "@mrfentmen/ap-calc-bc-review-mcp",
+  "version": "1.0.0"
+ },
+ "apacheconf-mcp": {
+  "package": "@mrfentmen/apacheconf-mcp",
+  "version": "1.0.0"
+ },
+ "apacta-mcp": {
+  "package": "apacta-mcp",
+  "version": "1.0.0"
+ },
+ "apartments-rent-tracker-mcp": {
+  "package": "@mrfentmen/apartments-rent-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "apex-mcp": {
+  "package": "@mrfentmen/apex-mcp",
+  "version": "1.0.0"
+ },
+ "apexlegends-mcp": {
+  "package": "apexlegends-mcp",
+  "version": "1.0.3"
+ },
+ "api-deprecation-radar-mcp": {
+  "package": "api-deprecation-radar-mcp",
+  "version": "1.0.7"
+ },
+ "api-test-compare-mcp": {
+  "package": "@mrfentmen/api-test-compare-mcp",
+  "version": "1.0.0"
+ },
+ "api-test-guide-mcp": {
+  "package": "@mrfentmen/api-test-guide-mcp",
+  "version": "1.0.0"
+ },
+ "api-test-tracker-mcp": {
+  "package": "@mrfentmen/api-test-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "apis-guru-mcp": {
+  "package": "apis-guru-mcp",
+  "version": "1.0.5"
+ },
+ "apkbuild-mcp": {
+  "package": "@mrfentmen/apkbuild-mcp",
+  "version": "1.0.0"
+ },
+ "apl-mcp": {
+  "package": "@mrfentmen/apl-mcp",
+  "version": "1.0.0"
+ },
+ "apollo-guidance-computer-mcp": {
+  "package": "@mrfentmen/apollo-guidance-computer-mcp",
+  "version": "1.0.0"
+ },
+ "apollo-mcp": {
+  "package": "@mrfentmen/apollo-mcp",
+  "version": "1.1.3"
+ },
+ "apostille-tracker-mcp": {
+  "package": "@mrfentmen/apostille-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "apparmor-mcp": {
+  "package": "@mrfentmen/apparmor-mcp",
+  "version": "1.0.0"
+ },
+ "apple-media-search-mcp": {
+  "package": "apple-media-search-mcp",
+  "version": "1.0.2"
+ },
+ "apple-tree-prune-guide-mcp": {
+  "package": "@mrfentmen/apple-tree-prune-guide-mcp",
+  "version": "1.0.0"
+ },
+ "apple-tree-spray-plan-mcp": {
+  "package": "@mrfentmen/apple-tree-spray-plan-mcp",
+  "version": "1.0.0"
+ },
+ "applescript-mcp": {
+  "package": "@mrfentmen/applescript-mcp",
+  "version": "1.0.0"
+ },
+ "appliance-repair-audit-mcp": {
+  "package": "@mrfentmen/appliance-repair-audit-mcp",
+  "version": "1.0.0"
+ },
+ "appraisal-gap-plan-mcp": {
+  "package": "@mrfentmen/appraisal-gap-plan-mcp",
+  "version": "1.0.0"
  }
 }
