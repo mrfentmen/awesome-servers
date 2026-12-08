@@ -2198,5 +2198,205 @@
  "board-games-game-night-picks-cost-mcp": {
   "package": "@mrfentmen/board-games-game-night-picks-cost-mcp",
   "version": "1.0.0"
+ },
+ "board-games-game-night-picks-index-mcp": {
+  "package": "@mrfentmen/board-games-game-night-picks-index-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-game-night-picks-match-mcp": {
+  "package": "@mrfentmen/board-games-game-night-picks-match-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-game-night-picks-sim-mcp": {
+  "package": "@mrfentmen/board-games-game-night-picks-sim-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-game-night-picks-track-mcp": {
+  "package": "@mrfentmen/board-games-game-night-picks-track-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-game-shelf-audit-compare-mcp": {
+  "package": "@mrfentmen/board-games-game-shelf-audit-compare-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-game-shelf-audit-cost-mcp": {
+  "package": "@mrfentmen/board-games-game-shelf-audit-cost-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-game-shelf-audit-index-mcp": {
+  "package": "@mrfentmen/board-games-game-shelf-audit-index-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-game-shelf-audit-match-mcp": {
+  "package": "@mrfentmen/board-games-game-shelf-audit-match-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-game-shelf-audit-plan-mcp": {
+  "package": "@mrfentmen/board-games-game-shelf-audit-plan-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-game-shelf-audit-sim-mcp": {
+  "package": "@mrfentmen/board-games-game-shelf-audit-sim-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-party-game-stack-check-mcp": {
+  "package": "@mrfentmen/board-games-party-game-stack-check-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-party-game-stack-compare-mcp": {
+  "package": "@mrfentmen/board-games-party-game-stack-compare-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-party-game-stack-cost-mcp": {
+  "package": "@mrfentmen/board-games-party-game-stack-cost-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-party-game-stack-index-mcp": {
+  "package": "@mrfentmen/board-games-party-game-stack-index-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-party-game-stack-match-mcp": {
+  "package": "@mrfentmen/board-games-party-game-stack-match-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-party-game-stack-plan-mcp": {
+  "package": "@mrfentmen/board-games-party-game-stack-plan-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-party-game-stack-sim-mcp": {
+  "package": "@mrfentmen/board-games-party-game-stack-sim-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-party-game-stack-track-mcp": {
+  "package": "@mrfentmen/board-games-party-game-stack-track-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-rule-teach-script-check-mcp": {
+  "package": "@mrfentmen/board-games-rule-teach-script-check-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-rule-teach-script-cost-mcp": {
+  "package": "@mrfentmen/board-games-rule-teach-script-cost-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-rule-teach-script-index-mcp": {
+  "package": "@mrfentmen/board-games-rule-teach-script-index-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-rule-teach-script-match-mcp": {
+  "package": "@mrfentmen/board-games-rule-teach-script-match-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-rule-teach-script-plan-mcp": {
+  "package": "@mrfentmen/board-games-rule-teach-script-plan-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-two-player-duels-compare-mcp": {
+  "package": "@mrfentmen/board-games-two-player-duels-compare-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-two-player-duels-match-mcp": {
+  "package": "@mrfentmen/board-games-two-player-duels-match-mcp",
+  "version": "1.0.0"
+ },
+ "board-games-two-player-duels-plan-mcp": {
+  "package": "@mrfentmen/board-games-two-player-duels-plan-mcp",
+  "version": "1.0.0"
+ },
+ "boardgamegeek-mcp": {
+  "package": "boardgamegeek-mcp",
+  "version": "1.1.0"
+ },
+ "boat-license-guide-mcp": {
+  "package": "@mrfentmen/boat-license-guide-mcp",
+  "version": "1.0.0"
+ },
+ "boat-registration-guide-mcp": {
+  "package": "@mrfentmen/boat-registration-guide-mcp",
+  "version": "1.0.0"
+ },
+ "boba-kombucha-check-mcp": {
+  "package": "@mrfentmen/boba-kombucha-check-mcp",
+  "version": "1.0.0"
+ },
+ "bom-mcp": {
+  "package": "bom-mcp",
+  "version": "1.0.5"
+ },
+ "boo-mcp": {
+  "package": "@mrfentmen/boo-mcp",
+  "version": "1.0.0"
+ },
+ "boogie-mcp": {
+  "package": "@mrfentmen/boogie-mcp",
+  "version": "1.0.0"
+ },
+ "bookkeeping-audit-mcp": {
+  "package": "@mrfentmen/bookkeeping-audit-mcp",
+  "version": "1.0.0"
+ },
+ "bookkeeping-checklist-mcp": {
+  "package": "@mrfentmen/bookkeeping-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "bookkeeping-compare-mcp": {
+  "package": "@mrfentmen/bookkeeping-compare-mcp",
+  "version": "1.0.0"
+ },
+ "bookkeeping-guide-mcp": {
+  "package": "@mrfentmen/bookkeeping-guide-mcp",
+  "version": "1.0.0"
+ },
+ "bookkeeping-tracker-mcp": {
+  "package": "@mrfentmen/bookkeeping-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "books-mcp": {
+  "package": "books-mcp",
+  "version": "1.0.4"
+ },
+ "bookstore-finder-mcp": {
+  "package": "@mrfentmen/bookstore-finder-mcp",
+  "version": "1.0.0"
+ },
+ "bored-mcp": {
+  "package": "bored-mcp",
+  "version": "1.0.5"
+ },
+ "bose-sound-picker-mcp": {
+  "package": "@mrfentmen/bose-sound-picker-mcp",
+  "version": "1.0.0"
+ },
+ "bosque-mcp": {
+  "package": "@mrfentmen/bosque-mcp",
+  "version": "1.0.0"
+ },
+ "boss-fight-loadout-mcp": {
+  "package": "@mrfentmen/boss-fight-loadout-mcp",
+  "version": "1.0.0"
+ },
+ "boston-harbor-trip-check-mcp": {
+  "package": "@mrfentmen/boston-harbor-trip-check-mcp",
+  "version": "1.0.0"
+ },
+ "boston-harbor-trip-compare-mcp": {
+  "package": "@mrfentmen/boston-harbor-trip-compare-mcp",
+  "version": "1.0.0"
+ },
+ "boston-harbor-trip-cost-mcp": {
+  "package": "@mrfentmen/boston-harbor-trip-cost-mcp",
+  "version": "1.0.0"
+ },
+ "boston-harbor-trip-plan-mcp": {
+  "package": "@mrfentmen/boston-harbor-trip-plan-mcp",
+  "version": "1.0.0"
+ },
+ "boston-harbor-trip-track-mcp": {
+  "package": "@mrfentmen/boston-harbor-trip-track-mcp",
+  "version": "1.0.0"
+ },
+ "boston-historic-walk-compare-mcp": {
+  "package": "@mrfentmen/boston-historic-walk-compare-mcp",
+  "version": "1.0.0"
  }
 }
