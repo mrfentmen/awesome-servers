@@ -14598,5 +14598,205 @@
  "number-tools-mcp": {
   "package": "number-tools-mcp",
   "version": "1.0.2"
+ },
+ "numbers-mcp": {
+  "package": "@mrfentmen/numbers-mcp",
+  "version": "1.0.2"
+ },
+ "numpy-mcp": {
+  "package": "@mrfentmen/numpy-mcp",
+  "version": "1.0.0"
+ },
+ "nunjucks-mcp": {
+  "package": "@mrfentmen/nunjucks-mcp",
+  "version": "1.0.0"
+ },
+ "nursery-humidity-guide-mcp": {
+  "package": "@mrfentmen/nursery-humidity-guide-mcp",
+  "version": "1.0.0"
+ },
+ "nurses-week-guide-mcp": {
+  "package": "@mrfentmen/nurses-week-guide-mcp",
+  "version": "1.0.0"
+ },
+ "nursing-nclex-prep-mcp": {
+  "package": "@mrfentmen/nursing-nclex-prep-mcp",
+  "version": "1.0.0"
+ },
+ "nushell-mcp": {
+  "package": "@mrfentmen/nushell-mcp",
+  "version": "1.0.0"
+ },
+ "nusmv-mcp": {
+  "package": "@mrfentmen/nusmv-mcp",
+  "version": "1.0.0"
+ },
+ "nut-free-snack-guide-mcp": {
+  "package": "@mrfentmen/nut-free-snack-guide-mcp",
+  "version": "1.0.0"
+ },
+ "nutritionix-mcp": {
+  "package": "nutritionix-mcp",
+  "version": "1.0.3"
+ },
+ "nvd-cve-mcp": {
+  "package": "nvd-cve-mcp",
+  "version": "1.1.0"
+ },
+ "nvd-mcp": {
+  "package": "@mrfentmen/nvd-mcp",
+  "version": "1.0.0"
+ },
+ "nwchem-mcp": {
+  "package": "@mrfentmen/nwchem-mcp",
+  "version": "1.0.1"
+ },
+ "nws-alerts-mcp": {
+  "package": "@mrfentmen/nws-alerts-mcp",
+  "version": "1.0.0"
+ },
+ "nws-mcp": {
+  "package": "nws-mcp",
+  "version": "1.0.1"
+ },
+ "nws-weather-mcp": {
+  "package": "@mrfentmen/nws-weather-mcp",
+  "version": "1.0.0"
+ },
+ "nwscript-mcp": {
+  "package": "@mrfentmen/nwscript-mcp",
+  "version": "1.0.0"
+ },
+ "nyc-apartment-noise-check-mcp": {
+  "package": "@mrfentmen/nyc-apartment-noise-check-mcp",
+  "version": "1.0.0"
+ },
+ "nyc-apartment-noise-cost-mcp": {
+  "package": "@mrfentmen/nyc-apartment-noise-cost-mcp",
+  "version": "1.0.0"
+ },
+ "nyc-apartment-noise-sim-mcp": {
+  "package": "@mrfentmen/nyc-apartment-noise-sim-mcp",
+  "version": "1.0.0"
+ },
+ "nyc-arrests-mcp": {
+  "package": "nyc-arrests-mcp",
+  "version": "1.0.5"
+ },
+ "nyc-bagel-route-check-mcp": {
+  "package": "@mrfentmen/nyc-bagel-route-check-mcp",
+  "version": "1.0.0"
+ },
+ "nyc-bagel-route-plan-mcp": {
+  "package": "@mrfentmen/nyc-bagel-route-plan-mcp",
+  "version": "1.0.0"
+ },
+ "nyc-rent-commute-check-mcp": {
+  "package": "@mrfentmen/nyc-rent-commute-check-mcp",
+  "version": "1.0.0"
+ },
+ "nyc-rent-commute-cost-mcp": {
+  "package": "@mrfentmen/nyc-rent-commute-cost-mcp",
+  "version": "1.0.0"
+ },
+ "nyc-rent-commute-plan-mcp": {
+  "package": "@mrfentmen/nyc-rent-commute-plan-mcp",
+  "version": "1.0.0"
+ },
+ "nyc-street-parking-cost-mcp": {
+  "package": "@mrfentmen/nyc-street-parking-cost-mcp",
+  "version": "1.0.0"
+ },
+ "nyc-street-parking-index-mcp": {
+  "package": "@mrfentmen/nyc-street-parking-index-mcp",
+  "version": "1.0.0"
+ },
+ "nyc-street-parking-match-mcp": {
+  "package": "@mrfentmen/nyc-street-parking-match-mcp",
+  "version": "1.0.0"
+ },
+ "nyc-street-parking-plan-mcp": {
+  "package": "@mrfentmen/nyc-street-parking-plan-mcp",
+  "version": "1.0.0"
+ },
+ "nyc-street-parking-sim-mcp": {
+  "package": "@mrfentmen/nyc-street-parking-sim-mcp",
+  "version": "1.0.0"
+ },
+ "nyc-subway-access-index-mcp": {
+  "package": "@mrfentmen/nyc-subway-access-index-mcp",
+  "version": "1.0.0"
+ },
+ "nyc-subway-access-match-mcp": {
+  "package": "@mrfentmen/nyc-subway-access-match-mcp",
+  "version": "1.0.0"
+ },
+ "nyc-subway-access-sim-mcp": {
+  "package": "@mrfentmen/nyc-subway-access-sim-mcp",
+  "version": "1.0.0"
+ },
+ "nyc311-mcp": {
+  "package": "nyc311-mcp",
+  "version": "1.0.6"
+ },
+ "nylas-mcp": {
+  "package": "nylas-mcp",
+  "version": "1.0.5"
+ },
+ "nzxt-pc-builder-mcp": {
+  "package": "@mrfentmen/nzxt-pc-builder-mcp",
+  "version": "1.0.0"
+ },
+ "oberon-2-mcp": {
+  "package": "@mrfentmen/oberon-2-mcp",
+  "version": "1.0.0"
+ },
+ "oberon-mcp": {
+  "package": "@mrfentmen/oberon-mcp",
+  "version": "1.0.0"
+ },
+ "obis-mcp": {
+  "package": "@mrfentmen/obis-mcp",
+  "version": "1.0.1"
+ },
+ "obituary-writer-mcp": {
+  "package": "@mrfentmen/obituary-writer-mcp",
+  "version": "1.0.0"
+ },
+ "object-data-instance-notation-mcp": {
+  "package": "@mrfentmen/object-data-instance-notation-mcp",
+  "version": "1.0.0"
+ },
+ "objective-c-mcp": {
+  "package": "@mrfentmen/objective-c-mcp",
+  "version": "1.0.0"
+ },
+ "objective-j-mcp": {
+  "package": "@mrfentmen/objective-j-mcp",
+  "version": "1.0.0"
+ },
+ "objectscript-mcp": {
+  "package": "@mrfentmen/objectscript-mcp",
+  "version": "1.0.0"
+ },
+ "ocaml-mcp": {
+  "package": "@mrfentmen/ocaml-mcp",
+  "version": "1.0.0"
+ },
+ "ocrspace-mcp": {
+  "package": "ocrspace-mcp",
+  "version": "1.0.5"
+ },
+ "octave-mcp": {
+  "package": "@mrfentmen/octave-mcp",
+  "version": "1.0.0"
+ },
+ "odin-mcp": {
+  "package": "@mrfentmen/odin-mcp",
+  "version": "1.0.0"
+ },
+ "odx-mcp": {
+  "package": "@mrfentmen/odx-mcp",
+  "version": "1.0.0"
  }
 }
