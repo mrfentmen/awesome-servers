@@ -19798,5 +19798,205 @@
  "smart-home-energy-schedule-match-mcp": {
   "package": "@mrfentmen/smart-home-energy-schedule-match-mcp",
   "version": "1.0.0"
+ },
+ "smart-home-energy-schedule-plan-mcp": {
+  "package": "@mrfentmen/smart-home-energy-schedule-plan-mcp",
+  "version": "1.0.0"
+ },
+ "smart-home-network-congestion-check-mcp": {
+  "package": "@mrfentmen/smart-home-network-congestion-check-mcp",
+  "version": "1.0.0"
+ },
+ "smart-home-network-congestion-cost-mcp": {
+  "package": "@mrfentmen/smart-home-network-congestion-cost-mcp",
+  "version": "1.0.0"
+ },
+ "smart-home-network-congestion-index-mcp": {
+  "package": "@mrfentmen/smart-home-network-congestion-index-mcp",
+  "version": "1.0.0"
+ },
+ "smart-home-privacy-audit-plan-mcp": {
+  "package": "@mrfentmen/smart-home-privacy-audit-plan-mcp",
+  "version": "1.0.0"
+ },
+ "smart-home-privacy-audit-sim-mcp": {
+  "package": "@mrfentmen/smart-home-privacy-audit-sim-mcp",
+  "version": "1.0.0"
+ },
+ "smart-lock-setup-mcp": {
+  "package": "@mrfentmen/smart-lock-setup-mcp",
+  "version": "1.0.0"
+ },
+ "smartrecruiters-mcp": {
+  "package": "smartrecruiters-mcp",
+  "version": "1.0.6"
+ },
+ "smarty-mcp": {
+  "package": "@mrfentmen/smarty-mcp",
+  "version": "1.0.0"
+ },
+ "smithsonian-mcp": {
+  "package": "smithsonian-mcp",
+  "version": "1.0.3"
+ },
+ "smithy-mcp": {
+  "package": "@mrfentmen/smithy-mcp",
+  "version": "1.0.0"
+ },
+ "smk-mcp": {
+  "package": "@mrfentmen/smk-mcp",
+  "version": "1.0.1"
+ },
+ "smogon-mcp": {
+  "package": "smogon-mcp",
+  "version": "1.0.2"
+ },
+ "smoke-alarm-check-audit-mcp": {
+  "package": "@mrfentmen/smoke-alarm-check-audit-mcp",
+  "version": "1.0.0"
+ },
+ "smoke-alarm-check-guide-mcp": {
+  "package": "@mrfentmen/smoke-alarm-check-guide-mcp",
+  "version": "1.0.0"
+ },
+ "smoke-alarm-check-plan-mcp": {
+  "package": "@mrfentmen/smoke-alarm-check-plan-mcp",
+  "version": "1.0.0"
+ },
+ "smoke-detector-swap-mcp": {
+  "package": "@mrfentmen/smoke-detector-swap-mcp",
+  "version": "1.0.0"
+ },
+ "smpl-mcp": {
+  "package": "@mrfentmen/smpl-mcp",
+  "version": "1.0.0"
+ },
+ "smt-mcp": {
+  "package": "@mrfentmen/smt-mcp",
+  "version": "1.0.0"
+ },
+ "snakemake-mcp": {
+  "package": "@mrfentmen/snakemake-mcp",
+  "version": "1.0.0"
+ },
+ "snapfish-print-order-mcp": {
+  "package": "@mrfentmen/snapfish-print-order-mcp",
+  "version": "1.0.0"
+ },
+ "snomed-ct-mcp": {
+  "package": "@mrfentmen/snomed-ct-mcp",
+  "version": "1.0.0"
+ },
+ "snort-mcp": {
+  "package": "@mrfentmen/snort-mcp",
+  "version": "1.0.0"
+ },
+ "snotel-mcp": {
+  "package": "@mrfentmen/snotel-mcp",
+  "version": "1.0.3"
+ },
+ "snow-driveway-clear-check-mcp": {
+  "package": "@mrfentmen/snow-driveway-clear-check-mcp",
+  "version": "1.0.0"
+ },
+ "snow-driveway-clear-plan-mcp": {
+  "package": "@mrfentmen/snow-driveway-clear-plan-mcp",
+  "version": "1.0.0"
+ },
+ "snow-driveway-clear-sim-mcp": {
+  "package": "@mrfentmen/snow-driveway-clear-sim-mcp",
+  "version": "1.0.0"
+ },
+ "snow-freeze-pipes-cost-mcp": {
+  "package": "@mrfentmen/snow-freeze-pipes-cost-mcp",
+  "version": "1.0.0"
+ },
+ "snow-freeze-pipes-match-mcp": {
+  "package": "@mrfentmen/snow-freeze-pipes-match-mcp",
+  "version": "1.0.0"
+ },
+ "snow-freeze-pipes-plan-mcp": {
+  "package": "@mrfentmen/snow-freeze-pipes-plan-mcp",
+  "version": "1.0.0"
+ },
+ "snow-freeze-pipes-sim-mcp": {
+  "package": "@mrfentmen/snow-freeze-pipes-sim-mcp",
+  "version": "1.0.0"
+ },
+ "snow-roof-snow-load-check-mcp": {
+  "package": "@mrfentmen/snow-roof-snow-load-check-mcp",
+  "version": "1.0.0"
+ },
+ "snow-roof-snow-load-plan-mcp": {
+  "package": "@mrfentmen/snow-roof-snow-load-plan-mcp",
+  "version": "1.0.0"
+ },
+ "snow-roof-snow-load-sim-mcp": {
+  "package": "@mrfentmen/snow-roof-snow-load-sim-mcp",
+  "version": "1.0.0"
+ },
+ "snow-shovel-compare-mcp": {
+  "package": "@mrfentmen/snow-shovel-compare-mcp",
+  "version": "1.0.0"
+ },
+ "snow-ski-wax-cost-mcp": {
+  "package": "@mrfentmen/snow-ski-wax-cost-mcp",
+  "version": "1.0.0"
+ },
+ "snow-ski-wax-match-mcp": {
+  "package": "@mrfentmen/snow-ski-wax-match-mcp",
+  "version": "1.0.0"
+ },
+ "snow-trench-guide-mcp": {
+  "package": "@mrfentmen/snow-trench-guide-mcp",
+  "version": "1.0.0"
+ },
+ "snow-winter-travel-check-mcp": {
+  "package": "@mrfentmen/snow-winter-travel-check-mcp",
+  "version": "1.0.0"
+ },
+ "snow-winter-travel-index-mcp": {
+  "package": "@mrfentmen/snow-winter-travel-index-mcp",
+  "version": "1.0.0"
+ },
+ "snow-winter-travel-match-mcp": {
+  "package": "@mrfentmen/snow-winter-travel-match-mcp",
+  "version": "1.0.0"
+ },
+ "snow-winter-travel-plan-mcp": {
+  "package": "@mrfentmen/snow-winter-travel-plan-mcp",
+  "version": "1.0.0"
+ },
+ "snowboard-guide-mcp": {
+  "package": "@mrfentmen/snowboard-guide-mcp",
+  "version": "1.0.0"
+ },
+ "snowboard-wax-guide-mcp": {
+  "package": "@mrfentmen/snowboard-wax-guide-mcp",
+  "version": "1.0.0"
+ },
+ "soap-cure-tracker-mcp": {
+  "package": "@mrfentmen/soap-cure-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "soap-making-guide-mcp": {
+  "package": "@mrfentmen/soap-making-guide-mcp",
+  "version": "1.0.0"
+ },
+ "soccer-league-finder-mcp": {
+  "package": "@mrfentmen/soccer-league-finder-mcp",
+  "version": "1.0.0"
+ },
+ "social-calendar-audit-mcp": {
+  "package": "@mrfentmen/social-calendar-audit-mcp",
+  "version": "1.0.0"
+ },
+ "social-calendar-guide-mcp": {
+  "package": "@mrfentmen/social-calendar-guide-mcp",
+  "version": "1.0.0"
+ },
+ "social-calendar-tracker-mcp": {
+  "package": "@mrfentmen/social-calendar-tracker-mcp",
+  "version": "1.0.0"
  }
 }
