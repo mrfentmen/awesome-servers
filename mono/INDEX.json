@@ -798,5 +798,205 @@
  "appraisal-gap-plan-mcp": {
   "package": "@mrfentmen/appraisal-gap-plan-mcp",
   "version": "1.0.0"
+ },
+ "appraisal-guide-mcp": {
+  "package": "@mrfentmen/appraisal-guide-mcp",
+  "version": "1.0.0"
+ },
+ "appveyor-mcp": {
+  "package": "appveyor-mcp",
+  "version": "1.0.8"
+ },
+ "appwrite-mcp": {
+  "package": "appwrite-mcp",
+  "version": "1.0.6"
+ },
+ "aquarium-care-compare-mcp": {
+  "package": "@mrfentmen/aquarium-care-compare-mcp",
+  "version": "1.0.0"
+ },
+ "aquarium-care-planner-mcp": {
+  "package": "@mrfentmen/aquarium-care-planner-mcp",
+  "version": "1.0.0"
+ },
+ "aquarium-cycle-tracker-mcp": {
+  "package": "@mrfentmen/aquarium-cycle-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "arbeitnow-mcp": {
+  "package": "arbeitnow-mcp",
+  "version": "1.1.1"
+ },
+ "arbor-day-guide-mcp": {
+  "package": "@mrfentmen/arbor-day-guide-mcp",
+  "version": "1.0.0"
+ },
+ "arbors-tree-service-mcp": {
+  "package": "@mrfentmen/arbors-tree-service-mcp",
+  "version": "1.0.0"
+ },
+ "arc-mcp": {
+  "package": "@mrfentmen/arc-mcp",
+  "version": "1.0.0"
+ },
+ "arcade-bar-finder-mcp": {
+  "package": "@mrfentmen/arcade-bar-finder-mcp",
+  "version": "1.0.0"
+ },
+ "archive-index-compare-mcp": {
+  "package": "@mrfentmen/archive-index-compare-mcp",
+  "version": "1.0.0"
+ },
+ "archive-org-mcp": {
+  "package": "archive-org-mcp",
+  "version": "1.0.6"
+ },
+ "archlinux-mcp": {
+  "package": "archlinux-mcp",
+  "version": "1.0.5"
+ },
+ "arinc429-mcp": {
+  "package": "@mrfentmen/arinc429-mcp",
+  "version": "1.0.1"
+ },
+ "arkts-mcp": {
+  "package": "@mrfentmen/arkts-mcp",
+  "version": "1.0.0"
+ },
+ "arlo-camera-setup-mcp": {
+  "package": "@mrfentmen/arlo-camera-setup-mcp",
+  "version": "1.0.0"
+ },
+ "arm-assembly-mcp": {
+  "package": "@mrfentmen/arm-assembly-mcp",
+  "version": "1.0.0"
+ },
+ "art-institute-mcp": {
+  "package": "@mrfentmen/art-institute-mcp",
+  "version": "1.0.0"
+ },
+ "artic-mcp": {
+  "package": "@mrfentmen/artic-mcp",
+  "version": "1.0.0"
+ },
+ "artifact-gauge-mcp": {
+  "package": "artifact-gauge-mcp",
+  "version": "1.0.7"
+ },
+ "artifact-hub-mcp": {
+  "package": "@mrfentmen/artifact-hub-mcp",
+  "version": "1.0.6"
+ },
+ "arweave-mcp": {
+  "package": "arweave-mcp",
+  "version": "1.1.2"
+ },
+ "arxiv-mcp": {
+  "package": "@mrfentmen/arxiv-mcp",
+  "version": "1.0.1"
+ },
+ "asbestos-tile-guide-mcp": {
+  "package": "@mrfentmen/asbestos-tile-guide-mcp",
+  "version": "1.0.0"
+ },
+ "ashby-mcp": {
+  "package": "@mrfentmen/ashby-mcp",
+  "version": "1.1.1"
+ },
+ "asl-mcp": {
+  "package": "@mrfentmen/asl-mcp",
+  "version": "1.0.0"
+ },
+ "asn1-mcp": {
+  "package": "@mrfentmen/asn1-mcp",
+  "version": "1.0.1"
+ },
+ "aspectj-mcp": {
+  "package": "@mrfentmen/aspectj-mcp",
+  "version": "1.0.0"
+ },
+ "aspnet-mcp": {
+  "package": "@mrfentmen/aspnet-mcp",
+  "version": "1.0.0"
+ },
+ "assembly-mcp": {
+  "package": "@mrfentmen/assembly-mcp",
+  "version": "1.0.0"
+ },
+ "assemblyai-mcp": {
+  "package": "@mrfentmen/assemblyai-mcp",
+  "version": "1.0.6"
+ },
+ "astronomy-mcp": {
+  "package": "@mrfentmen/astronomy-mcp",
+  "version": "1.0.1"
+ },
+ "asus-router-setup-mcp": {
+  "package": "@mrfentmen/asus-router-setup-mcp",
+  "version": "1.0.0"
+ },
+ "asvab-study-audit-mcp": {
+  "package": "@mrfentmen/asvab-study-audit-mcp",
+  "version": "1.0.0"
+ },
+ "asvab-study-checklist-mcp": {
+  "package": "@mrfentmen/asvab-study-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "asvab-study-compare-mcp": {
+  "package": "@mrfentmen/asvab-study-compare-mcp",
+  "version": "1.0.0"
+ },
+ "asvab-study-guide-mcp": {
+  "package": "@mrfentmen/asvab-study-guide-mcp",
+  "version": "1.0.0"
+ },
+ "asvab-study-plan-mcp": {
+  "package": "@mrfentmen/asvab-study-plan-mcp",
+  "version": "1.0.0"
+ },
+ "asvab-study-tracker-mcp": {
+  "package": "@mrfentmen/asvab-study-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "asymptote-mcp": {
+  "package": "@mrfentmen/asymptote-mcp",
+  "version": "1.0.0"
+ },
+ "atml-mcp": {
+  "package": "@mrfentmen/atml-mcp",
+  "version": "1.0.0"
+ },
+ "ats-mcp": {
+  "package": "@mrfentmen/ats-mcp",
+  "version": "1.0.0"
+ },
+ "attendance-audit-mcp": {
+  "package": "@mrfentmen/attendance-audit-mcp",
+  "version": "1.0.0"
+ },
+ "attendance-checklist-mcp": {
+  "package": "@mrfentmen/attendance-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "attendance-compare-mcp": {
+  "package": "@mrfentmen/attendance-compare-mcp",
+  "version": "1.0.0"
+ },
+ "attendance-guide-mcp": {
+  "package": "@mrfentmen/attendance-guide-mcp",
+  "version": "1.0.0"
+ },
+ "attendance-planner-mcp": {
+  "package": "@mrfentmen/attendance-planner-mcp",
+  "version": "1.0.0"
+ },
+ "attendance-tracker-mcp": {
+  "package": "@mrfentmen/attendance-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "attic-fan-guide-mcp": {
+  "package": "@mrfentmen/attic-fan-guide-mcp",
+  "version": "1.0.0"
  }
 }
