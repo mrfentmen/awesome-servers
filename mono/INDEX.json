@@ -13598,5 +13598,205 @@
  "moving-diy-address-change-list-match-mcp": {
   "package": "@mrfentmen/moving-diy-address-change-list-match-mcp",
   "version": "1.0.0"
+ },
+ "moving-diy-address-change-list-plan-mcp": {
+  "package": "@mrfentmen/moving-diy-address-change-list-plan-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-address-change-list-sim-mcp": {
+  "package": "@mrfentmen/moving-diy-address-change-list-sim-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-furniture-wrap-pads-compare-mcp": {
+  "package": "@mrfentmen/moving-diy-furniture-wrap-pads-compare-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-furniture-wrap-pads-index-mcp": {
+  "package": "@mrfentmen/moving-diy-furniture-wrap-pads-index-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-furniture-wrap-pads-match-mcp": {
+  "package": "@mrfentmen/moving-diy-furniture-wrap-pads-match-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-furniture-wrap-pads-plan-mcp": {
+  "package": "@mrfentmen/moving-diy-furniture-wrap-pads-plan-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-furniture-wrap-pads-sim-mcp": {
+  "package": "@mrfentmen/moving-diy-furniture-wrap-pads-sim-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-furniture-wrap-pads-track-mcp": {
+  "package": "@mrfentmen/moving-diy-furniture-wrap-pads-track-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-stair-carry-plan-check-mcp": {
+  "package": "@mrfentmen/moving-diy-stair-carry-plan-check-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-stair-carry-plan-compare-mcp": {
+  "package": "@mrfentmen/moving-diy-stair-carry-plan-compare-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-stair-carry-plan-cost-mcp": {
+  "package": "@mrfentmen/moving-diy-stair-carry-plan-cost-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-stair-carry-plan-index-mcp": {
+  "package": "@mrfentmen/moving-diy-stair-carry-plan-index-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-stair-carry-plan-sim-mcp": {
+  "package": "@mrfentmen/moving-diy-stair-carry-plan-sim-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-truck-size-estimate-check-mcp": {
+  "package": "@mrfentmen/moving-diy-truck-size-estimate-check-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-truck-size-estimate-compare-mcp": {
+  "package": "@mrfentmen/moving-diy-truck-size-estimate-compare-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-truck-size-estimate-cost-mcp": {
+  "package": "@mrfentmen/moving-diy-truck-size-estimate-cost-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-truck-size-estimate-index-mcp": {
+  "package": "@mrfentmen/moving-diy-truck-size-estimate-index-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-truck-size-estimate-match-mcp": {
+  "package": "@mrfentmen/moving-diy-truck-size-estimate-match-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-truck-size-estimate-plan-mcp": {
+  "package": "@mrfentmen/moving-diy-truck-size-estimate-plan-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-truck-size-estimate-sim-mcp": {
+  "package": "@mrfentmen/moving-diy-truck-size-estimate-sim-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-utility-transfer-dates-check-mcp": {
+  "package": "@mrfentmen/moving-diy-utility-transfer-dates-check-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-utility-transfer-dates-compare-mcp": {
+  "package": "@mrfentmen/moving-diy-utility-transfer-dates-compare-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-utility-transfer-dates-cost-mcp": {
+  "package": "@mrfentmen/moving-diy-utility-transfer-dates-cost-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-utility-transfer-dates-index-mcp": {
+  "package": "@mrfentmen/moving-diy-utility-transfer-dates-index-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-utility-transfer-dates-plan-mcp": {
+  "package": "@mrfentmen/moving-diy-utility-transfer-dates-plan-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-utility-transfer-dates-sim-mcp": {
+  "package": "@mrfentmen/moving-diy-utility-transfer-dates-sim-mcp",
+  "version": "1.0.0"
+ },
+ "moving-diy-utility-transfer-dates-track-mcp": {
+  "package": "@mrfentmen/moving-diy-utility-transfer-dates-track-mcp",
+  "version": "1.0.0"
+ },
+ "moving-truck-size-mcp": {
+  "package": "@mrfentmen/moving-truck-size-mcp",
+  "version": "1.0.0"
+ },
+ "mps-mcp": {
+  "package": "@mrfentmen/mps-mcp",
+  "version": "1.0.0"
+ },
+ "mql4-mcp": {
+  "package": "@mrfentmen/mql4-mcp",
+  "version": "1.0.0"
+ },
+ "mql5-mcp": {
+  "package": "@mrfentmen/mql5-mcp",
+  "version": "1.0.0"
+ },
+ "mt535-mcp": {
+  "package": "@mrfentmen/mt535-mcp",
+  "version": "1.0.0"
+ },
+ "mt564-mcp": {
+  "package": "@mrfentmen/mt564-mcp",
+  "version": "1.0.0"
+ },
+ "mtconnect-mcp": {
+  "package": "@mrfentmen/mtconnect-mcp",
+  "version": "1.0.0"
+ },
+ "mtg-mcp": {
+  "package": "mtg-mcp",
+  "version": "1.0.2"
+ },
+ "mtg-scryfall-mcp": {
+  "package": "@mrfentmen/mtg-scryfall-mcp",
+  "version": "1.0.0"
+ },
+ "mtml-mcp": {
+  "package": "@mrfentmen/mtml-mcp",
+  "version": "1.0.0"
+ },
+ "muf-mcp": {
+  "package": "@mrfentmen/muf-mcp",
+  "version": "1.0.0"
+ },
+ "muffinlabs-mcp": {
+  "package": "muffinlabs-mcp",
+  "version": "1.0.2"
+ },
+ "mulch-depth-guide-mcp": {
+  "package": "@mrfentmen/mulch-depth-guide-mcp",
+  "version": "1.0.0"
+ },
+ "mupad-mcp": {
+  "package": "@mrfentmen/mupad-mcp",
+  "version": "1.0.0"
+ },
+ "murex-mcp": {
+  "package": "@mrfentmen/murex-mcp",
+  "version": "1.0.1"
+ },
+ "museum-label-audit-mcp": {
+  "package": "@mrfentmen/museum-label-audit-mcp",
+  "version": "1.0.0"
+ },
+ "museum-label-checklist-mcp": {
+  "package": "@mrfentmen/museum-label-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "museum-label-compare-mcp": {
+  "package": "@mrfentmen/museum-label-compare-mcp",
+  "version": "1.0.0"
+ },
+ "museum-label-tracker-mcp": {
+  "package": "@mrfentmen/museum-label-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "museum-pass-guide-mcp": {
+  "package": "@mrfentmen/museum-pass-guide-mcp",
+  "version": "1.0.0"
+ },
+ "mushroom-log-guide-mcp": {
+  "package": "@mrfentmen/mushroom-log-guide-mcp",
+  "version": "1.0.0"
+ },
+ "music-lesson-checklist-mcp": {
+  "package": "@mrfentmen/music-lesson-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "music-lesson-finder-mcp": {
+  "package": "@mrfentmen/music-lesson-finder-mcp",
+  "version": "1.0.0"
  }
 }
