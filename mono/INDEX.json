@@ -18198,5 +18198,205 @@
  "resumes-portfolio-link-audit-plan-mcp": {
   "package": "@mrfentmen/resumes-portfolio-link-audit-plan-mcp",
   "version": "1.0.0"
+ },
+ "resumes-portfolio-link-audit-sim-mcp": {
+  "package": "@mrfentmen/resumes-portfolio-link-audit-sim-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-portfolio-link-audit-track-mcp": {
+  "package": "@mrfentmen/resumes-portfolio-link-audit-track-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-reference-list-ready-check-mcp": {
+  "package": "@mrfentmen/resumes-reference-list-ready-check-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-reference-list-ready-compare-mcp": {
+  "package": "@mrfentmen/resumes-reference-list-ready-compare-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-reference-list-ready-index-mcp": {
+  "package": "@mrfentmen/resumes-reference-list-ready-index-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-reference-list-ready-match-mcp": {
+  "package": "@mrfentmen/resumes-reference-list-ready-match-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-reference-list-ready-sim-mcp": {
+  "package": "@mrfentmen/resumes-reference-list-ready-sim-mcp",
+  "version": "1.0.0"
+ },
+ "resumes-reference-list-ready-track-mcp": {
+  "package": "@mrfentmen/resumes-reference-list-ready-track-mcp",
+  "version": "1.0.0"
+ },
+ "retainer-billing-checklist-mcp": {
+  "package": "@mrfentmen/retainer-billing-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "retainer-billing-guide-mcp": {
+  "package": "@mrfentmen/retainer-billing-guide-mcp",
+  "version": "1.0.0"
+ },
+ "retainer-billing-tracker-mcp": {
+  "package": "@mrfentmen/retainer-billing-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "retention-schedule-checklist-mcp": {
+  "package": "@mrfentmen/retention-schedule-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "retention-schedule-compare-mcp": {
+  "package": "@mrfentmen/retention-schedule-compare-mcp",
+  "version": "1.0.0"
+ },
+ "retention-schedule-guide-mcp": {
+  "package": "@mrfentmen/retention-schedule-guide-mcp",
+  "version": "1.0.0"
+ },
+ "retention-schedule-tracker-mcp": {
+  "package": "@mrfentmen/retention-schedule-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "retirement-party-guide-mcp": {
+  "package": "@mrfentmen/retirement-party-guide-mcp",
+  "version": "1.0.0"
+ },
+ "retrogachievements-mcp": {
+  "package": "retrogachievements-mcp",
+  "version": "1.0.3"
+ },
+ "reunions-guest-list-collect-match-mcp": {
+  "package": "@mrfentmen/reunions-guest-list-collect-match-mcp",
+  "version": "1.0.0"
+ },
+ "reunions-guest-list-collect-plan-mcp": {
+  "package": "@mrfentmen/reunions-guest-list-collect-plan-mcp",
+  "version": "1.0.0"
+ },
+ "reunions-memory-book-pages-check-mcp": {
+  "package": "@mrfentmen/reunions-memory-book-pages-check-mcp",
+  "version": "1.0.0"
+ },
+ "reunions-memory-book-pages-cost-mcp": {
+  "package": "@mrfentmen/reunions-memory-book-pages-cost-mcp",
+  "version": "1.0.0"
+ },
+ "reunions-memory-book-pages-match-mcp": {
+  "package": "@mrfentmen/reunions-memory-book-pages-match-mcp",
+  "version": "1.0.0"
+ },
+ "reunions-memory-book-pages-sim-mcp": {
+  "package": "@mrfentmen/reunions-memory-book-pages-sim-mcp",
+  "version": "1.0.0"
+ },
+ "reunions-memory-book-pages-track-mcp": {
+  "package": "@mrfentmen/reunions-memory-book-pages-track-mcp",
+  "version": "1.0.0"
+ },
+ "reunions-photo-share-album-cost-mcp": {
+  "package": "@mrfentmen/reunions-photo-share-album-cost-mcp",
+  "version": "1.0.0"
+ },
+ "reunions-photo-share-album-match-mcp": {
+  "package": "@mrfentmen/reunions-photo-share-album-match-mcp",
+  "version": "1.0.0"
+ },
+ "reunions-potluck-assign-dishes-check-mcp": {
+  "package": "@mrfentmen/reunions-potluck-assign-dishes-check-mcp",
+  "version": "1.0.0"
+ },
+ "reunions-potluck-assign-dishes-track-mcp": {
+  "package": "@mrfentmen/reunions-potluck-assign-dishes-track-mcp",
+  "version": "1.0.0"
+ },
+ "reunions-venue-picnic-shelter-compare-mcp": {
+  "package": "@mrfentmen/reunions-venue-picnic-shelter-compare-mcp",
+  "version": "1.0.0"
+ },
+ "reunions-venue-picnic-shelter-match-mcp": {
+  "package": "@mrfentmen/reunions-venue-picnic-shelter-match-mcp",
+  "version": "1.0.0"
+ },
+ "reunions-venue-picnic-shelter-track-mcp": {
+  "package": "@mrfentmen/reunions-venue-picnic-shelter-track-mcp",
+  "version": "1.0.0"
+ },
+ "reverse-mortgage-guide-mcp": {
+  "package": "@mrfentmen/reverse-mortgage-guide-mcp",
+  "version": "1.0.0"
+ },
+ "rexx-mcp": {
+  "package": "@mrfentmen/rexx-mcp",
+  "version": "1.0.0"
+ },
+ "rez-mcp": {
+  "package": "@mrfentmen/rez-mcp",
+  "version": "1.0.0"
+ },
+ "rhai-mcp": {
+  "package": "@mrfentmen/rhai-mcp",
+  "version": "1.0.0"
+ },
+ "rholang-mcp": {
+  "package": "@mrfentmen/rholang-mcp",
+  "version": "1.0.0"
+ },
+ "rhymebrain-mcp": {
+  "package": "rhymebrain-mcp",
+  "version": "1.0.2"
+ },
+ "rice-cooker-timing-mcp": {
+  "package": "@mrfentmen/rice-cooker-timing-mcp",
+  "version": "1.0.0"
+ },
+ "rich-text-format-mcp": {
+  "package": "@mrfentmen/rich-text-format-mcp",
+  "version": "1.0.0"
+ },
+ "rick-and-morty-mcp": {
+  "package": "@mrfentmen/rick-and-morty-mcp",
+  "version": "1.0.1"
+ },
+ "rickandmorty-mcp": {
+  "package": "@mrfentmen/rickandmorty-mcp",
+  "version": "1.0.2"
+ },
+ "riddles-mcp": {
+  "package": "riddles-mcp",
+  "version": "1.0.4"
+ },
+ "ride-to-clinic-plan-mcp": {
+  "package": "@mrfentmen/ride-to-clinic-plan-mcp",
+  "version": "1.0.0"
+ },
+ "rights-clearance-audit-mcp": {
+  "package": "@mrfentmen/rights-clearance-audit-mcp",
+  "version": "1.0.0"
+ },
+ "rights-clearance-checklist-mcp": {
+  "package": "@mrfentmen/rights-clearance-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "rights-clearance-compare-mcp": {
+  "package": "@mrfentmen/rights-clearance-compare-mcp",
+  "version": "1.0.0"
+ },
+ "rights-clearance-tracker-mcp": {
+  "package": "@mrfentmen/rights-clearance-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "rinex-mcp": {
+  "package": "@mrfentmen/rinex-mcp",
+  "version": "1.0.0"
+ },
+ "ring-doorbell-setup-mcp": {
+  "package": "@mrfentmen/ring-doorbell-setup-mcp",
+  "version": "1.0.0"
+ },
+ "ring-mcp": {
+  "package": "@mrfentmen/ring-mcp",
+  "version": "1.0.0"
  }
 }
