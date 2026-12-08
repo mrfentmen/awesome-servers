@@ -22798,5 +22798,205 @@
  "tvdb-mcp": {
   "package": "@mrfentmen/tvdb-mcp",
   "version": "1.0.1"
+ },
+ "tvmaze-mcp": {
+  "package": "@mrfentmen/tvmaze-mcp",
+  "version": "1.0.0"
+ },
+ "twelf-mcp": {
+  "package": "@mrfentmen/twelf-mcp",
+  "version": "1.0.0"
+ },
+ "twelvedata-mcp": {
+  "package": "twelvedata-mcp",
+  "version": "1.1.2"
+ },
+ "twilio-mcp-server": {
+  "package": "twilio-mcp-server",
+  "version": "1.0.8"
+ },
+ "twitch-mcp": {
+  "package": "@mrfentmen/twitch-mcp",
+  "version": "1.1.2"
+ },
+ "two-factor-compare-mcp": {
+  "package": "@mrfentmen/two-factor-compare-mcp",
+  "version": "1.0.0"
+ },
+ "two-factor-tracker-mcp": {
+  "package": "@mrfentmen/two-factor-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "two-way-radio-guide-mcp": {
+  "package": "@mrfentmen/two-way-radio-guide-mcp",
+  "version": "1.0.0"
+ },
+ "txl-mcp": {
+  "package": "@mrfentmen/txl-mcp",
+  "version": "1.0.0"
+ },
+ "type-language-mcp": {
+  "package": "@mrfentmen/type-language-mcp",
+  "version": "1.0.0"
+ },
+ "typeform-mcp": {
+  "package": "typeform-mcp",
+  "version": "1.1.6"
+ },
+ "typescript-mcp": {
+  "package": "@mrfentmen/typescript-mcp",
+  "version": "1.0.0"
+ },
+ "typespec-mcp": {
+  "package": "@mrfentmen/typespec-mcp",
+  "version": "1.0.0"
+ },
+ "uber-driver-guide-mcp": {
+  "package": "@mrfentmen/uber-driver-guide-mcp",
+  "version": "1.0.0"
+ },
+ "ucode-mcp": {
+  "package": "@mrfentmen/ucode-mcp",
+  "version": "1.0.0"
+ },
+ "ucsc-genome-mcp": {
+  "package": "@mrfentmen/ucsc-genome-mcp",
+  "version": "1.0.1"
+ },
+ "udon-broth-guide-mcp": {
+  "package": "@mrfentmen/udon-broth-guide-mcp",
+  "version": "1.0.0"
+ },
+ "ufc-fight-card-mcp": {
+  "package": "@mrfentmen/ufc-fight-card-mcp",
+  "version": "1.0.0"
+ },
+ "ufo-font-mcp": {
+  "package": "@mrfentmen/ufo-font-mcp",
+  "version": "1.0.1"
+ },
+ "uhaul-box-picker-mcp": {
+  "package": "@mrfentmen/uhaul-box-picker-mcp",
+  "version": "1.0.0"
+ },
+ "uhaul-moving-checklist-mcp": {
+  "package": "@mrfentmen/uhaul-moving-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "ui-avatars-mcp": {
+  "package": "ui-avatars-mcp",
+  "version": "1.0.3"
+ },
+ "uiua-mcp": {
+  "package": "@mrfentmen/uiua-mcp",
+  "version": "1.0.0"
+ },
+ "uk-parliament-mcp": {
+  "package": "@mrfentmen/uk-parliament-mcp",
+  "version": "1.0.2"
+ },
+ "uk-police-mcp": {
+  "package": "@mrfentmen/uk-police-mcp",
+  "version": "1.0.0"
+ },
+ "ukg-kronos-mcp": {
+  "package": "@mrfentmen/ukg-kronos-mcp",
+  "version": "1.0.1"
+ },
+ "ukparliament-mcp": {
+  "package": "@mrfentmen/ukparliament-mcp",
+  "version": "1.0.4"
+ },
+ "ukpolice-mcp": {
+  "package": "@mrfentmen/ukpolice-mcp",
+  "version": "1.0.3"
+ },
+ "ulid-mcp": {
+  "package": "@mrfentmen/ulid-mcp",
+  "version": "1.0.1"
+ },
+ "ulta-rewards-tracker-mcp": {
+  "package": "@mrfentmen/ulta-rewards-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "un-sdg-mcp": {
+  "package": "un-sdg-mcp",
+  "version": "1.0.2"
+ },
+ "uncomtrade-mcp": {
+  "package": "uncomtrade-mcp",
+  "version": "1.0.2"
+ },
+ "under-bed-store-guide-mcp": {
+  "package": "@mrfentmen/under-bed-store-guide-mcp",
+  "version": "1.0.0"
+ },
+ "underwriting-file-audit-mcp": {
+  "package": "@mrfentmen/underwriting-file-audit-mcp",
+  "version": "1.0.0"
+ },
+ "underwriting-file-checklist-mcp": {
+  "package": "@mrfentmen/underwriting-file-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "unhcr-mcp": {
+  "package": "@mrfentmen/unhcr-mcp",
+  "version": "1.0.2"
+ },
+ "unibasic-pick-mcp": {
+  "package": "@mrfentmen/unibasic-pick-mcp",
+  "version": "1.0.1"
+ },
+ "unicode-mcp": {
+  "package": "unicode-mcp",
+  "version": "1.0.3"
+ },
+ "unicode-security-mcp": {
+  "package": "unicode-security-mcp",
+  "version": "1.0.2"
+ },
+ "unicycle-learn-guide-mcp": {
+  "package": "@mrfentmen/unicycle-learn-guide-mcp",
+  "version": "1.0.0"
+ },
+ "unified-parallel-c-mcp": {
+  "package": "@mrfentmen/unified-parallel-c-mcp",
+  "version": "1.0.0"
+ },
+ "uniprot-mcp": {
+  "package": "@mrfentmen/uniprot-mcp",
+  "version": "1.0.0"
+ },
+ "uniqlo-size-guide-mcp": {
+  "package": "@mrfentmen/uniqlo-size-guide-mcp",
+  "version": "1.0.0"
+ },
+ "unison-mcp": {
+  "package": "@mrfentmen/unison-mcp",
+  "version": "1.0.0"
+ },
+ "unit-convert-mcp": {
+  "package": "@mrfentmen/unit-convert-mcp",
+  "version": "1.0.1"
+ },
+ "unit-converter-mcp": {
+  "package": "@mrfentmen/unit-converter-mcp",
+  "version": "1.0.3"
+ },
+ "unit-turn-audit-mcp": {
+  "package": "@mrfentmen/unit-turn-audit-mcp",
+  "version": "1.0.0"
+ },
+ "unit-turn-checklist-mcp": {
+  "package": "@mrfentmen/unit-turn-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "unit-turn-guide-mcp": {
+  "package": "@mrfentmen/unit-turn-guide-mcp",
+  "version": "1.0.0"
+ },
+ "unit-turn-tracker-mcp": {
+  "package": "@mrfentmen/unit-turn-tracker-mcp",
+  "version": "1.0.0"
  }
 }
