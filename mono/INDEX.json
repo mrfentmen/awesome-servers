@@ -18598,5 +18598,205 @@
  "rsvp-chase-list-mcp": {
   "package": "@mrfentmen/rsvp-chase-list-mcp",
   "version": "1.0.0"
+ },
+ "ruby-mcp": {
+  "package": "@mrfentmen/ruby-mcp",
+  "version": "1.0.0"
+ },
+ "rubygems-mcp": {
+  "package": "rubygems-mcp",
+  "version": "1.0.4"
+ },
+ "ruck-march-train-checklist-mcp": {
+  "package": "@mrfentmen/ruck-march-train-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "ruck-march-train-compare-mcp": {
+  "package": "@mrfentmen/ruck-march-train-compare-mcp",
+  "version": "1.0.0"
+ },
+ "ruck-march-train-plan-mcp": {
+  "package": "@mrfentmen/ruck-march-train-plan-mcp",
+  "version": "1.0.0"
+ },
+ "ruck-march-train-tracker-mcp": {
+  "package": "@mrfentmen/ruck-march-train-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "runbook-drill-checklist-mcp": {
+  "package": "@mrfentmen/runbook-drill-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "runbook-drill-compare-mcp": {
+  "package": "@mrfentmen/runbook-drill-compare-mcp",
+  "version": "1.0.0"
+ },
+ "runbook-drill-tracker-mcp": {
+  "package": "@mrfentmen/runbook-drill-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "runescape-mcp": {
+  "package": "runescape-mcp",
+  "version": "1.0.2"
+ },
+ "running-marathon-build-index-mcp": {
+  "package": "@mrfentmen/running-marathon-build-index-mcp",
+  "version": "1.0.0"
+ },
+ "running-marathon-build-plan-mcp": {
+  "package": "@mrfentmen/running-marathon-build-plan-mcp",
+  "version": "1.0.0"
+ },
+ "running-marathon-build-track-mcp": {
+  "package": "@mrfentmen/running-marathon-build-track-mcp",
+  "version": "1.0.0"
+ },
+ "running-race-day-pack-check-mcp": {
+  "package": "@mrfentmen/running-race-day-pack-check-mcp",
+  "version": "1.0.0"
+ },
+ "running-race-day-pack-compare-mcp": {
+  "package": "@mrfentmen/running-race-day-pack-compare-mcp",
+  "version": "1.0.0"
+ },
+ "running-race-day-pack-cost-mcp": {
+  "package": "@mrfentmen/running-race-day-pack-cost-mcp",
+  "version": "1.0.0"
+ },
+ "running-race-day-pack-plan-mcp": {
+  "package": "@mrfentmen/running-race-day-pack-plan-mcp",
+  "version": "1.0.0"
+ },
+ "running-race-day-pack-sim-mcp": {
+  "package": "@mrfentmen/running-race-day-pack-sim-mcp",
+  "version": "1.0.0"
+ },
+ "running-shoe-rotation-check-mcp": {
+  "package": "@mrfentmen/running-shoe-rotation-check-mcp",
+  "version": "1.0.0"
+ },
+ "running-shoe-rotation-compare-mcp": {
+  "package": "@mrfentmen/running-shoe-rotation-compare-mcp",
+  "version": "1.0.0"
+ },
+ "running-shoe-rotation-cost-mcp": {
+  "package": "@mrfentmen/running-shoe-rotation-cost-mcp",
+  "version": "1.0.0"
+ },
+ "running-shoe-rotation-plan-mcp": {
+  "package": "@mrfentmen/running-shoe-rotation-plan-mcp",
+  "version": "1.0.0"
+ },
+ "running-shoe-rotation-track-mcp": {
+  "package": "@mrfentmen/running-shoe-rotation-track-mcp",
+  "version": "1.0.0"
+ },
+ "running-winter-running-kit-compare-mcp": {
+  "package": "@mrfentmen/running-winter-running-kit-compare-mcp",
+  "version": "1.0.0"
+ },
+ "running-winter-running-kit-cost-mcp": {
+  "package": "@mrfentmen/running-winter-running-kit-cost-mcp",
+  "version": "1.0.0"
+ },
+ "running-winter-running-kit-plan-mcp": {
+  "package": "@mrfentmen/running-winter-running-kit-plan-mcp",
+  "version": "1.0.0"
+ },
+ "running-winter-running-kit-track-mcp": {
+  "package": "@mrfentmen/running-winter-running-kit-track-mcp",
+  "version": "1.0.0"
+ },
+ "runoff-mcp": {
+  "package": "@mrfentmen/runoff-mcp",
+  "version": "1.0.0"
+ },
+ "runtime-support-mcp": {
+  "package": "runtime-support-mcp",
+  "version": "1.0.2"
+ },
+ "rust-mcp": {
+  "package": "@mrfentmen/rust-mcp",
+  "version": "1.0.0"
+ },
+ "rv-driving-guide-mcp": {
+  "package": "@mrfentmen/rv-driving-guide-mcp",
+  "version": "1.0.0"
+ },
+ "rv-park-finder-mcp": {
+  "package": "@mrfentmen/rv-park-finder-mcp",
+  "version": "1.0.0"
+ },
+ "rv-park-planner-mcp": {
+  "package": "@mrfentmen/rv-park-planner-mcp",
+  "version": "1.0.0"
+ },
+ "rv-sewer-hose-guide-mcp": {
+  "package": "@mrfentmen/rv-sewer-hose-guide-mcp",
+  "version": "1.0.0"
+ },
+ "rv-winterize-guide-mcp": {
+  "package": "@mrfentmen/rv-winterize-guide-mcp",
+  "version": "1.0.0"
+ },
+ "rxnav-mcp": {
+  "package": "rxnav-mcp",
+  "version": "1.0.2"
+ },
+ "rxnorm-mcp": {
+  "package": "rxnorm-mcp",
+  "version": "1.0.1"
+ },
+ "rybbit-mcp": {
+  "package": "rybbit-mcp",
+  "version": "1.0.5"
+ },
+ "ryobi-tool-guide-mcp": {
+  "package": "@mrfentmen/ryobi-tool-guide-mcp",
+  "version": "1.0.0"
+ },
+ "saddle-height-fit-mcp": {
+  "package": "@mrfentmen/saddle-height-fit-mcp",
+  "version": "1.0.0"
+ },
+ "safelite-windshield-booking-mcp": {
+  "package": "@mrfentmen/safelite-windshield-booking-mcp",
+  "version": "1.0.0"
+ },
+ "safety-redteam-compare-mcp": {
+  "package": "@mrfentmen/safety-redteam-compare-mcp",
+  "version": "1.0.0"
+ },
+ "sag-setup-calc-mcp": {
+  "package": "@mrfentmen/sag-setup-calc-mcp",
+  "version": "1.0.0"
+ },
+ "sage-accounting-mcp": {
+  "package": "@mrfentmen/sage-accounting-mcp",
+  "version": "1.0.1"
+ },
+ "sage-mcp": {
+  "package": "@mrfentmen/sage-mcp",
+  "version": "1.0.0"
+ },
+ "sagemath-mcp": {
+  "package": "@mrfentmen/sagemath-mcp",
+  "version": "1.0.0"
+ },
+ "sail-mcp": {
+  "package": "@mrfentmen/sail-mcp",
+  "version": "1.0.0"
+ },
+ "sailing-day-charter-compare-check-mcp": {
+  "package": "@mrfentmen/sailing-day-charter-compare-check-mcp",
+  "version": "1.0.0"
+ },
+ "sailing-day-charter-compare-match-mcp": {
+  "package": "@mrfentmen/sailing-day-charter-compare-match-mcp",
+  "version": "1.0.0"
+ },
+ "sailing-day-charter-compare-plan-mcp": {
+  "package": "@mrfentmen/sailing-day-charter-compare-plan-mcp",
+  "version": "1.0.0"
  }
 }
