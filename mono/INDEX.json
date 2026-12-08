@@ -5398,5 +5398,205 @@
  "disaster-family-reunify-plan-mcp": {
   "package": "@mrfentmen/disaster-family-reunify-plan-mcp",
   "version": "1.0.0"
+ },
+ "disaster-family-reunify-sim-mcp": {
+  "package": "@mrfentmen/disaster-family-reunify-sim-mcp",
+  "version": "1.0.0"
+ },
+ "disaster-go-bag-index-mcp": {
+  "package": "@mrfentmen/disaster-go-bag-index-mcp",
+  "version": "1.0.0"
+ },
+ "disaster-go-bag-match-mcp": {
+  "package": "@mrfentmen/disaster-go-bag-match-mcp",
+  "version": "1.0.0"
+ },
+ "disaster-go-bag-plan-mcp": {
+  "package": "@mrfentmen/disaster-go-bag-plan-mcp",
+  "version": "1.0.0"
+ },
+ "disaster-go-bag-sim-mcp": {
+  "package": "@mrfentmen/disaster-go-bag-sim-mcp",
+  "version": "1.0.0"
+ },
+ "disaster-power-outage-check-mcp": {
+  "package": "@mrfentmen/disaster-power-outage-check-mcp",
+  "version": "1.0.0"
+ },
+ "disaster-relief-audit-mcp": {
+  "package": "@mrfentmen/disaster-relief-audit-mcp",
+  "version": "1.0.0"
+ },
+ "disaster-relief-checklist-mcp": {
+  "package": "@mrfentmen/disaster-relief-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "disaster-relief-tracker-mcp": {
+  "package": "@mrfentmen/disaster-relief-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "disaster-shelter-route-index-mcp": {
+  "package": "@mrfentmen/disaster-shelter-route-index-mcp",
+  "version": "1.0.0"
+ },
+ "disaster-shelter-route-plan-mcp": {
+  "package": "@mrfentmen/disaster-shelter-route-plan-mcp",
+  "version": "1.0.0"
+ },
+ "disaster-shelter-route-sim-mcp": {
+  "package": "@mrfentmen/disaster-shelter-route-sim-mcp",
+  "version": "1.0.0"
+ },
+ "disc-brake-bed-in-mcp": {
+  "package": "@mrfentmen/disc-brake-bed-in-mcp",
+  "version": "1.0.0"
+ },
+ "discharge-plan-check-audit-mcp": {
+  "package": "@mrfentmen/discharge-plan-check-audit-mcp",
+  "version": "1.0.0"
+ },
+ "discharge-plan-check-plan-mcp": {
+  "package": "@mrfentmen/discharge-plan-check-plan-mcp",
+  "version": "1.0.0"
+ },
+ "discogs-mcp": {
+  "package": "@mrfentmen/discogs-mcp",
+  "version": "1.0.6"
+ },
+ "discord-mcp": {
+  "package": "@mrfentmen/discord-mcp",
+  "version": "1.1.0"
+ },
+ "discovery-set-checklist-mcp": {
+  "package": "@mrfentmen/discovery-set-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "dish-network-guide-mcp": {
+  "package": "@mrfentmen/dish-network-guide-mcp",
+  "version": "1.0.0"
+ },
+ "disify-mcp": {
+  "package": "disify-mcp",
+  "version": "1.1.1"
+ },
+ "disney-mcp": {
+  "package": "disney-mcp",
+  "version": "1.0.5"
+ },
+ "disney-plus-kids-guide-mcp": {
+  "package": "@mrfentmen/disney-plus-kids-guide-mcp",
+  "version": "1.0.0"
+ },
+ "dm-mcp": {
+  "package": "@mrfentmen/dm-mcp",
+  "version": "1.0.0"
+ },
+ "dnd5e-mcp": {
+  "package": "dnd5e-mcp",
+  "version": "1.0.5"
+ },
+ "dns-lookup-mcp": {
+  "package": "dns-lookup-mcp",
+  "version": "1.0.5"
+ },
+ "dns-mcp": {
+  "package": "@mrfentmen/dns-mcp",
+  "version": "1.0.1"
+ },
+ "dns-zone-mcp": {
+  "package": "@mrfentmen/dns-zone-mcp",
+  "version": "1.0.0"
+ },
+ "dnstwister-mcp": {
+  "package": "dnstwister-mcp",
+  "version": "1.0.5"
+ },
+ "doab-mcp": {
+  "package": "doab-mcp",
+  "version": "1.0.6"
+ },
+ "doaj-mcp": {
+  "package": "@mrfentmen/doaj-mcp",
+  "version": "1.0.0"
+ },
+ "doc-site-tracker-mcp": {
+  "package": "@mrfentmen/doc-site-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "doc-translate-checklist-mcp": {
+  "package": "@mrfentmen/doc-translate-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "doc-translate-guide-mcp": {
+  "package": "@mrfentmen/doc-translate-guide-mcp",
+  "version": "1.0.0"
+ },
+ "docker-hub-mcp": {
+  "package": "docker-hub-mcp",
+  "version": "1.0.5"
+ },
+ "dockerfile-mcp": {
+  "package": "@mrfentmen/dockerfile-mcp",
+  "version": "1.0.0"
+ },
+ "dockerhub-mcp": {
+  "package": "@mrfentmen/dockerhub-mcp",
+  "version": "1.0.0"
+ },
+ "docket-track-audit-mcp": {
+  "package": "@mrfentmen/docket-track-audit-mcp",
+  "version": "1.0.0"
+ },
+ "docraptor-mcp": {
+  "package": "docraptor-mcp",
+  "version": "1.0.0"
+ },
+ "docspell-mcp": {
+  "package": "docspell-mcp",
+  "version": "1.0.3"
+ },
+ "documenso-mcp": {
+  "package": "documenso-mcp",
+  "version": "1.0.5"
+ },
+ "document-generator-mcp": {
+  "package": "@mrfentmen/document-generator-mcp",
+  "version": "1.0.6"
+ },
+ "dog-mcp": {
+  "package": "dog-mcp",
+  "version": "1.0.5"
+ },
+ "dog-park-finder-mcp": {
+  "package": "@mrfentmen/dog-park-finder-mcp",
+  "version": "1.0.0"
+ },
+ "dog-training-audit-mcp": {
+  "package": "@mrfentmen/dog-training-audit-mcp",
+  "version": "1.0.0"
+ },
+ "dog-training-guide-mcp": {
+  "package": "@mrfentmen/dog-training-guide-mcp",
+  "version": "1.0.0"
+ },
+ "dogapi-mcp": {
+  "package": "@mrfentmen/dogapi-mcp",
+  "version": "1.0.0"
+ },
+ "dogceo-mcp": {
+  "package": "@mrfentmen/dogceo-mcp",
+  "version": "1.0.1"
+ },
+ "dogescript-mcp": {
+  "package": "@mrfentmen/dogescript-mcp",
+  "version": "1.0.0"
+ },
+ "dogs-dog-adoption-check-mcp": {
+  "package": "@mrfentmen/dogs-dog-adoption-check-mcp",
+  "version": "1.0.0"
+ },
+ "dogs-dog-adoption-index-mcp": {
+  "package": "@mrfentmen/dogs-dog-adoption-index-mcp",
+  "version": "1.0.0"
  }
 }
