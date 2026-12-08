@@ -24398,5 +24398,205 @@
  "wine-glass-care-polish-plan-mcp": {
   "package": "@mrfentmen/wine-glass-care-polish-plan-mcp",
   "version": "1.0.0"
+ },
+ "wine-glass-care-polish-sim-mcp": {
+  "package": "@mrfentmen/wine-glass-care-polish-sim-mcp",
+  "version": "1.0.0"
+ },
+ "wine-glass-care-polish-track-mcp": {
+  "package": "@mrfentmen/wine-glass-care-polish-track-mcp",
+  "version": "1.0.0"
+ },
+ "wine-pairing-guide-mcp": {
+  "package": "@mrfentmen/wine-pairing-guide-mcp",
+  "version": "1.0.0"
+ },
+ "wine-rack-temp-guide-mcp": {
+  "package": "@mrfentmen/wine-rack-temp-guide-mcp",
+  "version": "1.0.0"
+ },
+ "wine-tasting-notes-log-cost-mcp": {
+  "package": "@mrfentmen/wine-tasting-notes-log-cost-mcp",
+  "version": "1.0.0"
+ },
+ "wine-tasting-notes-log-index-mcp": {
+  "package": "@mrfentmen/wine-tasting-notes-log-index-mcp",
+  "version": "1.0.0"
+ },
+ "wine-tasting-notes-log-sim-mcp": {
+  "package": "@mrfentmen/wine-tasting-notes-log-sim-mcp",
+  "version": "1.0.0"
+ },
+ "wine-tour-guide-mcp": {
+  "package": "@mrfentmen/wine-tour-guide-mcp",
+  "version": "1.0.0"
+ },
+ "wine-winery-trip-plan-check-mcp": {
+  "package": "@mrfentmen/wine-winery-trip-plan-check-mcp",
+  "version": "1.0.0"
+ },
+ "wine-winery-trip-plan-compare-mcp": {
+  "package": "@mrfentmen/wine-winery-trip-plan-compare-mcp",
+  "version": "1.0.0"
+ },
+ "wine-winery-trip-plan-cost-mcp": {
+  "package": "@mrfentmen/wine-winery-trip-plan-cost-mcp",
+  "version": "1.0.0"
+ },
+ "wine-winery-trip-plan-index-mcp": {
+  "package": "@mrfentmen/wine-winery-trip-plan-index-mcp",
+  "version": "1.0.0"
+ },
+ "wine-winery-trip-plan-match-mcp": {
+  "package": "@mrfentmen/wine-winery-trip-plan-match-mcp",
+  "version": "1.0.0"
+ },
+ "wine-winery-trip-plan-plan-mcp": {
+  "package": "@mrfentmen/wine-winery-trip-plan-plan-mcp",
+  "version": "1.0.0"
+ },
+ "wine-winery-trip-plan-sim-mcp": {
+  "package": "@mrfentmen/wine-winery-trip-plan-sim-mcp",
+  "version": "1.0.0"
+ },
+ "wing-mcp": {
+  "package": "@mrfentmen/wing-mcp",
+  "version": "1.0.0"
+ },
+ "wise-mcp": {
+  "package": "@mrfentmen/wise-mcp",
+  "version": "1.1.2"
+ },
+ "wisp-mcp": {
+  "package": "@mrfentmen/wisp-mcp",
+  "version": "1.0.0"
+ },
+ "witcher-script-mcp": {
+  "package": "@mrfentmen/witcher-script-mcp",
+  "version": "1.0.0"
+ },
+ "wolfram-mcp": {
+  "package": "@mrfentmen/wolfram-mcp",
+  "version": "1.0.0"
+ },
+ "wollok-mcp": {
+  "package": "@mrfentmen/wollok-mcp",
+  "version": "1.0.0"
+ },
+ "wonton-soup-broth-mcp": {
+  "package": "@mrfentmen/wonton-soup-broth-mcp",
+  "version": "1.0.0"
+ },
+ "wood-glue-guide-mcp": {
+  "package": "@mrfentmen/wood-glue-guide-mcp",
+  "version": "1.0.0"
+ },
+ "wood-stain-guide-mcp": {
+  "package": "@mrfentmen/wood-stain-guide-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-finish-oil-coats-check-mcp": {
+  "package": "@mrfentmen/woodworking-finish-oil-coats-check-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-finish-oil-coats-compare-mcp": {
+  "package": "@mrfentmen/woodworking-finish-oil-coats-compare-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-finish-oil-coats-cost-mcp": {
+  "package": "@mrfentmen/woodworking-finish-oil-coats-cost-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-finish-oil-coats-index-mcp": {
+  "package": "@mrfentmen/woodworking-finish-oil-coats-index-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-finish-oil-coats-match-mcp": {
+  "package": "@mrfentmen/woodworking-finish-oil-coats-match-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-finish-oil-coats-plan-mcp": {
+  "package": "@mrfentmen/woodworking-finish-oil-coats-plan-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-finish-oil-coats-sim-mcp": {
+  "package": "@mrfentmen/woodworking-finish-oil-coats-sim-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-finish-oil-coats-track-mcp": {
+  "package": "@mrfentmen/woodworking-finish-oil-coats-track-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-lumber-buying-guide-compare-mcp": {
+  "package": "@mrfentmen/woodworking-lumber-buying-guide-compare-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-lumber-buying-guide-cost-mcp": {
+  "package": "@mrfentmen/woodworking-lumber-buying-guide-cost-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-lumber-buying-guide-index-mcp": {
+  "package": "@mrfentmen/woodworking-lumber-buying-guide-index-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-lumber-buying-guide-match-mcp": {
+  "package": "@mrfentmen/woodworking-lumber-buying-guide-match-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-lumber-buying-guide-sim-mcp": {
+  "package": "@mrfentmen/woodworking-lumber-buying-guide-sim-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-lumber-buying-guide-track-mcp": {
+  "package": "@mrfentmen/woodworking-lumber-buying-guide-track-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-shelf-build-plan-compare-mcp": {
+  "package": "@mrfentmen/woodworking-shelf-build-plan-compare-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-shelf-build-plan-cost-mcp": {
+  "package": "@mrfentmen/woodworking-shelf-build-plan-cost-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-shelf-build-plan-index-mcp": {
+  "package": "@mrfentmen/woodworking-shelf-build-plan-index-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-shelf-build-plan-plan-mcp": {
+  "package": "@mrfentmen/woodworking-shelf-build-plan-plan-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-shelf-build-plan-sim-mcp": {
+  "package": "@mrfentmen/woodworking-shelf-build-plan-sim-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-shelf-build-plan-track-mcp": {
+  "package": "@mrfentmen/woodworking-shelf-build-plan-track-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-shop-safety-setup-check-mcp": {
+  "package": "@mrfentmen/woodworking-shop-safety-setup-check-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-shop-safety-setup-compare-mcp": {
+  "package": "@mrfentmen/woodworking-shop-safety-setup-compare-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-shop-safety-setup-cost-mcp": {
+  "package": "@mrfentmen/woodworking-shop-safety-setup-cost-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-shop-safety-setup-index-mcp": {
+  "package": "@mrfentmen/woodworking-shop-safety-setup-index-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-shop-safety-setup-match-mcp": {
+  "package": "@mrfentmen/woodworking-shop-safety-setup-match-mcp",
+  "version": "1.0.0"
+ },
+ "woodworking-shop-safety-setup-plan-mcp": {
+  "package": "@mrfentmen/woodworking-shop-safety-setup-plan-mcp",
+  "version": "1.0.0"
  }
 }
