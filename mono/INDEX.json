@@ -2998,5 +2998,205 @@
  "capn-proto-mcp": {
   "package": "@mrfentmen/capn-proto-mcp",
   "version": "1.0.0"
+ },
+ "caption-file-checklist-mcp": {
+  "package": "@mrfentmen/caption-file-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "caption-file-tracker-mcp": {
+  "package": "@mrfentmen/caption-file-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "car-buying-insurance-quote-check-mcp": {
+  "package": "@mrfentmen/car-buying-insurance-quote-check-mcp",
+  "version": "1.0.0"
+ },
+ "car-buying-insurance-quote-cost-mcp": {
+  "package": "@mrfentmen/car-buying-insurance-quote-cost-mcp",
+  "version": "1.0.0"
+ },
+ "car-buying-insurance-quote-index-mcp": {
+  "package": "@mrfentmen/car-buying-insurance-quote-index-mcp",
+  "version": "1.0.0"
+ },
+ "car-buying-insurance-quote-sim-mcp": {
+  "package": "@mrfentmen/car-buying-insurance-quote-sim-mcp",
+  "version": "1.0.0"
+ },
+ "car-buying-lease-vs-buy-match-mcp": {
+  "package": "@mrfentmen/car-buying-lease-vs-buy-match-mcp",
+  "version": "1.0.0"
+ },
+ "car-buying-lease-vs-buy-plan-mcp": {
+  "package": "@mrfentmen/car-buying-lease-vs-buy-plan-mcp",
+  "version": "1.0.0"
+ },
+ "car-buying-lease-vs-buy-sim-mcp": {
+  "package": "@mrfentmen/car-buying-lease-vs-buy-sim-mcp",
+  "version": "1.0.0"
+ },
+ "car-buying-test-drive-check-mcp": {
+  "package": "@mrfentmen/car-buying-test-drive-check-mcp",
+  "version": "1.0.0"
+ },
+ "car-buying-test-drive-cost-mcp": {
+  "package": "@mrfentmen/car-buying-test-drive-cost-mcp",
+  "version": "1.0.0"
+ },
+ "car-buying-test-drive-index-mcp": {
+  "package": "@mrfentmen/car-buying-test-drive-index-mcp",
+  "version": "1.0.0"
+ },
+ "car-buying-test-drive-sim-mcp": {
+  "package": "@mrfentmen/car-buying-test-drive-sim-mcp",
+  "version": "1.0.0"
+ },
+ "car-buying-trade-in-check-mcp": {
+  "package": "@mrfentmen/car-buying-trade-in-check-mcp",
+  "version": "1.0.0"
+ },
+ "car-buying-trade-in-index-mcp": {
+  "package": "@mrfentmen/car-buying-trade-in-index-mcp",
+  "version": "1.0.0"
+ },
+ "car-buying-trade-in-sim-mcp": {
+  "package": "@mrfentmen/car-buying-trade-in-sim-mcp",
+  "version": "1.0.0"
+ },
+ "car-buying-used-listing-check-mcp": {
+  "package": "@mrfentmen/car-buying-used-listing-check-mcp",
+  "version": "1.0.0"
+ },
+ "car-buying-used-listing-cost-mcp": {
+  "package": "@mrfentmen/car-buying-used-listing-cost-mcp",
+  "version": "1.0.0"
+ },
+ "car-buying-used-listing-index-mcp": {
+  "package": "@mrfentmen/car-buying-used-listing-index-mcp",
+  "version": "1.0.0"
+ },
+ "car-buying-used-listing-match-mcp": {
+  "package": "@mrfentmen/car-buying-used-listing-match-mcp",
+  "version": "1.0.0"
+ },
+ "car-buying-used-listing-sim-mcp": {
+  "package": "@mrfentmen/car-buying-used-listing-sim-mcp",
+  "version": "1.0.0"
+ },
+ "car-recalls-mcp": {
+  "package": "car-recalls-mcp",
+  "version": "1.0.5"
+ },
+ "car-seat-install-guide-mcp": {
+  "package": "@mrfentmen/car-seat-install-guide-mcp",
+  "version": "1.0.0"
+ },
+ "car-seat-safety-mcp": {
+  "package": "@mrfentmen/car-seat-safety-mcp",
+  "version": "1.0.0"
+ },
+ "carbon-footprint-checklist-mcp": {
+  "package": "@mrfentmen/carbon-footprint-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "carbon-intensity-mcp": {
+  "package": "@mrfentmen/carbon-intensity-mcp",
+  "version": "1.0.1"
+ },
+ "carbon-mcp": {
+  "package": "@mrfentmen/carbon-mcp",
+  "version": "1.0.0"
+ },
+ "care-label-mcp": {
+  "package": "@mrfentmen/care-label-mcp",
+  "version": "1.0.0"
+ },
+ "care-plan-audit-mcp": {
+  "package": "@mrfentmen/care-plan-audit-mcp",
+  "version": "1.0.0"
+ },
+ "caregiver-shift-rota-mcp": {
+  "package": "@mrfentmen/caregiver-shift-rota-mcp",
+  "version": "1.0.0"
+ },
+ "caregiving-caregiver-task-calendar-check-mcp": {
+  "package": "@mrfentmen/caregiving-caregiver-task-calendar-check-mcp",
+  "version": "1.0.0"
+ },
+ "caregiving-doctor-visit-prep-check-mcp": {
+  "package": "@mrfentmen/caregiving-doctor-visit-prep-check-mcp",
+  "version": "1.0.0"
+ },
+ "caregiving-mobility-equipment-fit-check-mcp": {
+  "package": "@mrfentmen/caregiving-mobility-equipment-fit-check-mcp",
+  "version": "1.0.0"
+ },
+ "cargo-bike-guide-mcp": {
+  "package": "@mrfentmen/cargo-bike-guide-mcp",
+  "version": "1.0.0"
+ },
+ "carmax-appraisal-guide-mcp": {
+  "package": "@mrfentmen/carmax-appraisal-guide-mcp",
+  "version": "1.0.0"
+ },
+ "carpet-cleaner-guide-mcp": {
+  "package": "@mrfentmen/carpet-cleaner-guide-mcp",
+  "version": "1.0.0"
+ },
+ "carrier-hvac-guide-mcp": {
+  "package": "@mrfentmen/carrier-hvac-guide-mcp",
+  "version": "1.0.0"
+ },
+ "cars-car-maintenance-index-mcp": {
+  "package": "@mrfentmen/cars-car-maintenance-index-mcp",
+  "version": "1.0.0"
+ },
+ "cars-car-maintenance-sim-mcp": {
+  "package": "@mrfentmen/cars-car-maintenance-sim-mcp",
+  "version": "1.0.0"
+ },
+ "cars-car-resale-check-mcp": {
+  "package": "@mrfentmen/cars-car-resale-check-mcp",
+  "version": "1.0.0"
+ },
+ "cars-car-resale-match-mcp": {
+  "package": "@mrfentmen/cars-car-resale-match-mcp",
+  "version": "1.0.0"
+ },
+ "cars-car-resale-plan-mcp": {
+  "package": "@mrfentmen/cars-car-resale-plan-mcp",
+  "version": "1.0.0"
+ },
+ "cars-car-wash-match-mcp": {
+  "package": "@mrfentmen/cars-car-wash-match-mcp",
+  "version": "1.0.0"
+ },
+ "cars-car-wash-plan-mcp": {
+  "package": "@mrfentmen/cars-car-wash-plan-mcp",
+  "version": "1.0.0"
+ },
+ "cars-road-trip-pack-check-mcp": {
+  "package": "@mrfentmen/cars-road-trip-pack-check-mcp",
+  "version": "1.0.0"
+ },
+ "cars-road-trip-pack-cost-mcp": {
+  "package": "@mrfentmen/cars-road-trip-pack-cost-mcp",
+  "version": "1.0.0"
+ },
+ "cars-road-trip-pack-index-mcp": {
+  "package": "@mrfentmen/cars-road-trip-pack-index-mcp",
+  "version": "1.0.0"
+ },
+ "cars-road-trip-pack-plan-mcp": {
+  "package": "@mrfentmen/cars-road-trip-pack-plan-mcp",
+  "version": "1.0.0"
+ },
+ "cars-tire-wear-check-mcp": {
+  "package": "@mrfentmen/cars-tire-wear-check-mcp",
+  "version": "1.0.0"
+ },
+ "cars-tire-wear-index-mcp": {
+  "package": "@mrfentmen/cars-tire-wear-index-mcp",
+  "version": "1.0.0"
  }
 }
