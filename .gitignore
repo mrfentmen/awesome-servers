@@ -35,6 +35,9 @@ package-lock.json
 # are the record, not a build artifact.
 !published/*/dist/
 !published/*/dist/**
+# Same for the npm mono mirror: dist/ is the registry copy, not a build artifact.
+!mono/*/dist/
+!mono/*/dist/**
 *.db
 *.db-journal
 # Scratch files left by batch runs

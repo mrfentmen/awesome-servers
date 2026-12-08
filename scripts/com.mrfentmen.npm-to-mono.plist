@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>Label</key>
+  <string>com.mrfentmen.npm-to-mono</string>
+  <key>ProgramArguments</key>
+  <array>
+    <string>/bin/bash</string>
+    <string>/Users/dtaxk/Desktop/mcp-recover/repo/scripts/npm-to-mono.sh</string>
+    <string>50</string>
+    <string>1</string>
+  </array>
+  <key>StartInterval</key>
+  <integer>1800</integer>
+  <key>RunAtLoad</key>
+  <false/>
+  <key>WorkingDirectory</key>
+  <string>/Users/dtaxk/Desktop/mcp-recover/repo</string>
+  <key>StandardOutPath</key>
+  <string>/Users/dtaxk/Desktop/mcp-recover/repo/logs/npm-to-mono.launchd.out.log</string>
+  <key>StandardErrorPath</key>
+  <string>/Users/dtaxk/Desktop/mcp-recover/repo/logs/npm-to-mono.launchd.err.log</string>
+  <key>ProcessType</key>
+  <string>Background</string>
+  <key>LowPriorityIO</key>
+  <true/>
+  <key>Nice</key>
+  <integer>10</integer>
+</dict>
+</plist>
