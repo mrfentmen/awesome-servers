@@ -2798,5 +2798,205 @@
  "california-quake-kit-plan-mcp": {
   "package": "@mrfentmen/california-quake-kit-plan-mcp",
   "version": "1.0.0"
+ },
+ "california-state-park-match-mcp": {
+  "package": "@mrfentmen/california-state-park-match-mcp",
+  "version": "1.0.0"
+ },
+ "california-state-park-sim-mcp": {
+  "package": "@mrfentmen/california-state-park-sim-mcp",
+  "version": "1.0.0"
+ },
+ "california-water-district-check-mcp": {
+  "package": "@mrfentmen/california-water-district-check-mcp",
+  "version": "1.0.0"
+ },
+ "california-water-district-index-mcp": {
+  "package": "@mrfentmen/california-water-district-index-mcp",
+  "version": "1.0.0"
+ },
+ "california-water-district-match-mcp": {
+  "package": "@mrfentmen/california-water-district-match-mcp",
+  "version": "1.0.0"
+ },
+ "california-water-district-plan-mcp": {
+  "package": "@mrfentmen/california-water-district-plan-mcp",
+  "version": "1.0.0"
+ },
+ "calorie-counter-guide-mcp": {
+  "package": "@mrfentmen/calorie-counter-guide-mcp",
+  "version": "1.0.0"
+ },
+ "calphalon-set-picker-mcp": {
+  "package": "@mrfentmen/calphalon-set-picker-mcp",
+  "version": "1.0.0"
+ },
+ "calypso-mcp": {
+  "package": "@mrfentmen/calypso-mcp",
+  "version": "1.0.1"
+ },
+ "cameligo-mcp": {
+  "package": "@mrfentmen/cameligo-mcp",
+  "version": "1.0.0"
+ },
+ "camp-coffee-percolator-mcp": {
+  "package": "@mrfentmen/camp-coffee-percolator-mcp",
+  "version": "1.0.0"
+ },
+ "camp-pie-guide-mcp": {
+  "package": "@mrfentmen/camp-pie-guide-mcp",
+  "version": "1.0.0"
+ },
+ "camp-shower-setup-mcp": {
+  "package": "@mrfentmen/camp-shower-setup-mcp",
+  "version": "1.0.0"
+ },
+ "camp-stove-fuel-guide-mcp": {
+  "package": "@mrfentmen/camp-stove-fuel-guide-mcp",
+  "version": "1.0.0"
+ },
+ "camp-stove-simmer-guide-mcp": {
+  "package": "@mrfentmen/camp-stove-simmer-guide-mcp",
+  "version": "1.0.0"
+ },
+ "campground-compare-mcp": {
+  "package": "@mrfentmen/campground-compare-mcp",
+  "version": "1.0.0"
+ },
+ "campground-planner-mcp": {
+  "package": "@mrfentmen/campground-planner-mcp",
+  "version": "1.0.0"
+ },
+ "campground-tracker-mcp": {
+  "package": "@mrfentmen/campground-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "camping-camp-kitchen-box-check-mcp": {
+  "package": "@mrfentmen/camping-camp-kitchen-box-check-mcp",
+  "version": "1.0.0"
+ },
+ "camping-camp-kitchen-box-compare-mcp": {
+  "package": "@mrfentmen/camping-camp-kitchen-box-compare-mcp",
+  "version": "1.0.0"
+ },
+ "camping-campfire-safety-cost-mcp": {
+  "package": "@mrfentmen/camping-campfire-safety-cost-mcp",
+  "version": "1.0.0"
+ },
+ "camping-campfire-safety-sim-mcp": {
+  "package": "@mrfentmen/camping-campfire-safety-sim-mcp",
+  "version": "1.0.0"
+ },
+ "camping-campsite-booking-check-mcp": {
+  "package": "@mrfentmen/camping-campsite-booking-check-mcp",
+  "version": "1.0.0"
+ },
+ "camping-campsite-booking-match-mcp": {
+  "package": "@mrfentmen/camping-campsite-booking-match-mcp",
+  "version": "1.0.0"
+ },
+ "camping-sleep-warm-system-index-mcp": {
+  "package": "@mrfentmen/camping-sleep-warm-system-index-mcp",
+  "version": "1.0.0"
+ },
+ "camping-sleep-warm-system-sim-mcp": {
+  "package": "@mrfentmen/camping-sleep-warm-system-sim-mcp",
+  "version": "1.0.0"
+ },
+ "campus-safety-audit-mcp": {
+  "package": "@mrfentmen/campus-safety-audit-mcp",
+  "version": "1.0.0"
+ },
+ "campus-safety-guide-mcp": {
+  "package": "@mrfentmen/campus-safety-guide-mcp",
+  "version": "1.0.0"
+ },
+ "campus-safety-tracker-mcp": {
+  "package": "@mrfentmen/campus-safety-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "can-dbc-mcp": {
+  "package": "@mrfentmen/can-dbc-mcp",
+  "version": "1.0.1"
+ },
+ "canadapost-mcp": {
+  "package": "canadapost-mcp",
+  "version": "1.0.0"
+ },
+ "candle-making-guide-mcp": {
+  "package": "@mrfentmen/candle-making-guide-mcp",
+  "version": "1.0.0"
+ },
+ "candle-safety-guide-mcp": {
+  "package": "@mrfentmen/candle-safety-guide-mcp",
+  "version": "1.0.0"
+ },
+ "candle-wick-size-mcp": {
+  "package": "@mrfentmen/candle-wick-size-mcp",
+  "version": "1.0.0"
+ },
+ "cangjie-mcp": {
+  "package": "@mrfentmen/cangjie-mcp",
+  "version": "1.0.0"
+ },
+ "canning-dill-pickles-match-mcp": {
+  "package": "@mrfentmen/canning-dill-pickles-match-mcp",
+  "version": "1.0.0"
+ },
+ "canning-jar-storage-audit-check-mcp": {
+  "package": "@mrfentmen/canning-jar-storage-audit-check-mcp",
+  "version": "1.0.0"
+ },
+ "canning-jar-storage-audit-compare-mcp": {
+  "package": "@mrfentmen/canning-jar-storage-audit-compare-mcp",
+  "version": "1.0.0"
+ },
+ "canning-jar-storage-audit-index-mcp": {
+  "package": "@mrfentmen/canning-jar-storage-audit-index-mcp",
+  "version": "1.0.0"
+ },
+ "canning-jar-storage-audit-plan-mcp": {
+  "package": "@mrfentmen/canning-jar-storage-audit-plan-mcp",
+  "version": "1.0.0"
+ },
+ "canning-jar-storage-audit-track-mcp": {
+  "package": "@mrfentmen/canning-jar-storage-audit-track-mcp",
+  "version": "1.0.0"
+ },
+ "canning-safety-guide-mcp": {
+  "package": "@mrfentmen/canning-safety-guide-mcp",
+  "version": "1.0.0"
+ },
+ "canning-tomato-sauce-can-check-mcp": {
+  "package": "@mrfentmen/canning-tomato-sauce-can-check-mcp",
+  "version": "1.0.0"
+ },
+ "canning-tomato-sauce-can-track-mcp": {
+  "package": "@mrfentmen/canning-tomato-sauce-can-track-mcp",
+  "version": "1.0.0"
+ },
+ "canning-water-bath-basics-track-mcp": {
+  "package": "@mrfentmen/canning-water-bath-basics-track-mcp",
+  "version": "1.0.0"
+ },
+ "canon-camera-picker-mcp": {
+  "package": "@mrfentmen/canon-camera-picker-mcp",
+  "version": "1.0.0"
+ },
+ "canon-printer-setup-mcp": {
+  "package": "@mrfentmen/canon-printer-setup-mcp",
+  "version": "1.0.0"
+ },
+ "canyoneer-anchor-guide-mcp": {
+  "package": "@mrfentmen/canyoneer-anchor-guide-mcp",
+  "version": "1.0.0"
+ },
+ "cap-cds-mcp": {
+  "package": "@mrfentmen/cap-cds-mcp",
+  "version": "1.0.0"
+ },
+ "capn-proto-mcp": {
+  "package": "@mrfentmen/capn-proto-mcp",
+  "version": "1.0.0"
  }
 }
