@@ -13998,5 +13998,205 @@
  "nasa-epic-mcp": {
   "package": "nasa-epic-mcp",
   "version": "1.0.2"
+ },
+ "nasa-images-mcp": {
+  "package": "nasa-images-mcp",
+  "version": "1.0.4"
+ },
+ "nasa-launch-window-index-mcp": {
+  "package": "@mrfentmen/nasa-launch-window-index-mcp",
+  "version": "1.0.0"
+ },
+ "nasa-mcp": {
+  "package": "@mrfentmen/nasa-mcp",
+  "version": "1.1.0"
+ },
+ "nasa-meteor-shower-index-mcp": {
+  "package": "@mrfentmen/nasa-meteor-shower-index-mcp",
+  "version": "1.0.0"
+ },
+ "nasa-meteor-shower-match-mcp": {
+  "package": "@mrfentmen/nasa-meteor-shower-match-mcp",
+  "version": "1.0.0"
+ },
+ "nasa-meteor-shower-plan-mcp": {
+  "package": "@mrfentmen/nasa-meteor-shower-plan-mcp",
+  "version": "1.0.0"
+ },
+ "nasa-moon-phase-check-mcp": {
+  "package": "@mrfentmen/nasa-moon-phase-check-mcp",
+  "version": "1.0.0"
+ },
+ "nasa-moon-phase-plan-mcp": {
+  "package": "@mrfentmen/nasa-moon-phase-plan-mcp",
+  "version": "1.0.0"
+ },
+ "nasa-neo-mcp": {
+  "package": "@mrfentmen/nasa-neo-mcp",
+  "version": "1.0.2"
+ },
+ "nasa-power-mcp": {
+  "package": "@mrfentmen/nasa-power-mcp",
+  "version": "1.0.2"
+ },
+ "nasa-satellite-pass-check-mcp": {
+  "package": "@mrfentmen/nasa-satellite-pass-check-mcp",
+  "version": "1.0.0"
+ },
+ "nasa-satellite-pass-cost-mcp": {
+  "package": "@mrfentmen/nasa-satellite-pass-cost-mcp",
+  "version": "1.0.0"
+ },
+ "nasa-satellite-pass-index-mcp": {
+  "package": "@mrfentmen/nasa-satellite-pass-index-mcp",
+  "version": "1.0.0"
+ },
+ "nasa-satellite-pass-match-mcp": {
+  "package": "@mrfentmen/nasa-satellite-pass-match-mcp",
+  "version": "1.0.0"
+ },
+ "nasa-sbdb-mcp": {
+  "package": "@mrfentmen/nasa-sbdb-mcp",
+  "version": "1.0.0"
+ },
+ "nasa-tle-mcp": {
+  "package": "nasa-tle-mcp",
+  "version": "1.0.2"
+ },
+ "nasal-mcp": {
+  "package": "@mrfentmen/nasal-mcp",
+  "version": "1.0.0"
+ },
+ "nascar-race-schedule-mcp": {
+  "package": "@mrfentmen/nascar-race-schedule-mcp",
+  "version": "1.0.0"
+ },
+ "nascar-schedule-mcp": {
+  "package": "@mrfentmen/nascar-schedule-mcp",
+  "version": "1.0.0"
+ },
+ "nasdaq-mcp": {
+  "package": "@mrfentmen/nasdaq-mcp",
+  "version": "1.0.1"
+ },
+ "nasl-mcp": {
+  "package": "@mrfentmen/nasl-mcp",
+  "version": "1.0.0"
+ },
+ "nasm-mcp": {
+  "package": "@mrfentmen/nasm-mcp",
+  "version": "1.0.0"
+ },
+ "nastran-bdf-mcp": {
+  "package": "@mrfentmen/nastran-bdf-mcp",
+  "version": "1.0.1"
+ },
+ "nationalize-mcp": {
+  "package": "nationalize-mcp",
+  "version": "1.0.2"
+ },
+ "navidrome-mcp": {
+  "package": "@mrfentmen/navidrome-mcp",
+  "version": "1.0.1"
+ },
+ "nba-score-tracker-mcp": {
+  "package": "@mrfentmen/nba-score-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "nbp-mcp": {
+  "package": "nbp-mcp",
+  "version": "1.0.3"
+ },
+ "ncbi-datasets-mcp": {
+  "package": "@mrfentmen/ncbi-datasets-mcp",
+  "version": "1.0.1"
+ },
+ "ncbi-gene-mcp": {
+  "package": "@mrfentmen/ncbi-gene-mcp",
+  "version": "1.0.2"
+ },
+ "ncbi-taxonomy-mcp": {
+  "package": "@mrfentmen/ncbi-taxonomy-mcp",
+  "version": "1.0.1"
+ },
+ "ncl-mcp": {
+  "package": "@mrfentmen/ncl-mcp",
+  "version": "1.0.0"
+ },
+ "ncpdp-mcp": {
+  "package": "@mrfentmen/ncpdp-mcp",
+  "version": "1.0.1"
+ },
+ "ndbc-buoy-mcp": {
+  "package": "ndbc-buoy-mcp",
+  "version": "1.0.2"
+ },
+ "ndbc-mcp": {
+  "package": "@mrfentmen/ndbc-mcp",
+  "version": "1.0.2"
+ },
+ "ndc-mcp": {
+  "package": "@mrfentmen/ndc-mcp",
+  "version": "1.0.0"
+ },
+ "nearley-mcp": {
+  "package": "@mrfentmen/nearley-mcp",
+  "version": "1.0.0"
+ },
+ "neighbor-issue-log-mcp": {
+  "package": "@mrfentmen/neighbor-issue-log-mcp",
+  "version": "1.0.0"
+ },
+ "neighborhood-watch-audit-mcp": {
+  "package": "@mrfentmen/neighborhood-watch-audit-mcp",
+  "version": "1.0.0"
+ },
+ "neighborhood-watch-guide-mcp": {
+  "package": "@mrfentmen/neighborhood-watch-guide-mcp",
+  "version": "1.0.0"
+ },
+ "neighborhood-watch-planner-mcp": {
+  "package": "@mrfentmen/neighborhood-watch-planner-mcp",
+  "version": "1.0.0"
+ },
+ "neighborhood-watch-tracker-mcp": {
+  "package": "@mrfentmen/neighborhood-watch-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "nemerle-mcp": {
+  "package": "@mrfentmen/nemerle-mcp",
+  "version": "1.0.0"
+ },
+ "nesc-mcp": {
+  "package": "@mrfentmen/nesc-mcp",
+  "version": "1.0.0"
+ },
+ "nespresso-pod-tracker-mcp": {
+  "package": "@mrfentmen/nespresso-pod-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "nessus-mcp": {
+  "package": "@mrfentmen/nessus-mcp",
+  "version": "1.0.0"
+ },
+ "net-worth-tracker-mcp": {
+  "package": "@mrfentmen/net-worth-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "netatmo-mcp": {
+  "package": "netatmo-mcp",
+  "version": "1.0.1"
+ },
+ "netdata-mcp": {
+  "package": "netdata-mcp",
+  "version": "1.0.5"
+ },
+ "netflix-new-releases-mcp": {
+  "package": "@mrfentmen/netflix-new-releases-mcp",
+  "version": "1.0.0"
+ },
+ "netflix-watchlist-picker-mcp": {
+  "package": "@mrfentmen/netflix-watchlist-picker-mcp",
+  "version": "1.0.0"
  }
 }
