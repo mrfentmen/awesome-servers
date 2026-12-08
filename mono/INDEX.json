@@ -3198,5 +3198,205 @@
  "cars-tire-wear-index-mcp": {
   "package": "@mrfentmen/cars-tire-wear-index-mcp",
   "version": "1.0.0"
+ },
+ "cars-tire-wear-sim-mcp": {
+  "package": "@mrfentmen/cars-tire-wear-sim-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-expiration-track-date-check-mcp": {
+  "package": "@mrfentmen/carseats-expiration-track-date-check-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-expiration-track-date-compare-mcp": {
+  "package": "@mrfentmen/carseats-expiration-track-date-compare-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-expiration-track-date-cost-mcp": {
+  "package": "@mrfentmen/carseats-expiration-track-date-cost-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-expiration-track-date-sim-mcp": {
+  "package": "@mrfentmen/carseats-expiration-track-date-sim-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-fit-by-age-stage-compare-mcp": {
+  "package": "@mrfentmen/carseats-fit-by-age-stage-compare-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-fit-by-age-stage-index-mcp": {
+  "package": "@mrfentmen/carseats-fit-by-age-stage-index-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-fit-by-age-stage-match-mcp": {
+  "package": "@mrfentmen/carseats-fit-by-age-stage-match-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-fit-by-age-stage-plan-mcp": {
+  "package": "@mrfentmen/carseats-fit-by-age-stage-plan-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-fit-by-age-stage-sim-mcp": {
+  "package": "@mrfentmen/carseats-fit-by-age-stage-sim-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-fit-by-age-stage-track-mcp": {
+  "package": "@mrfentmen/carseats-fit-by-age-stage-track-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-install-angle-check-check-mcp": {
+  "package": "@mrfentmen/carseats-install-angle-check-check-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-install-angle-check-compare-mcp": {
+  "package": "@mrfentmen/carseats-install-angle-check-compare-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-install-angle-check-index-mcp": {
+  "package": "@mrfentmen/carseats-install-angle-check-index-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-install-angle-check-track-mcp": {
+  "package": "@mrfentmen/carseats-install-angle-check-track-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-second-hand-screen-check-mcp": {
+  "package": "@mrfentmen/carseats-second-hand-screen-check-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-second-hand-screen-compare-mcp": {
+  "package": "@mrfentmen/carseats-second-hand-screen-compare-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-second-hand-screen-index-mcp": {
+  "package": "@mrfentmen/carseats-second-hand-screen-index-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-second-hand-screen-match-mcp": {
+  "package": "@mrfentmen/carseats-second-hand-screen-match-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-second-hand-screen-plan-mcp": {
+  "package": "@mrfentmen/carseats-second-hand-screen-plan-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-second-hand-screen-track-mcp": {
+  "package": "@mrfentmen/carseats-second-hand-screen-track-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-travel-seat-pick-compare-mcp": {
+  "package": "@mrfentmen/carseats-travel-seat-pick-compare-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-travel-seat-pick-cost-mcp": {
+  "package": "@mrfentmen/carseats-travel-seat-pick-cost-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-travel-seat-pick-match-mcp": {
+  "package": "@mrfentmen/carseats-travel-seat-pick-match-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-travel-seat-pick-plan-mcp": {
+  "package": "@mrfentmen/carseats-travel-seat-pick-plan-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-travel-seat-pick-sim-mcp": {
+  "package": "@mrfentmen/carseats-travel-seat-pick-sim-mcp",
+  "version": "1.0.0"
+ },
+ "carseats-travel-seat-pick-track-mcp": {
+  "package": "@mrfentmen/carseats-travel-seat-pick-track-mcp",
+  "version": "1.0.0"
+ },
+ "cartesia-mcp": {
+  "package": "cartesia-mcp",
+  "version": "1.0.7"
+ },
+ "cartier-mcp": {
+  "package": "cartier-mcp",
+  "version": "1.1.1"
+ },
+ "cartocss-mcp": {
+  "package": "@mrfentmen/cartocss-mcp",
+  "version": "1.0.0"
+ },
+ "carvana-car-finder-mcp": {
+  "package": "@mrfentmen/carvana-car-finder-mcp",
+  "version": "1.0.0"
+ },
+ "cash-flow-compare-mcp": {
+  "package": "@mrfentmen/cash-flow-compare-mcp",
+  "version": "1.0.0"
+ },
+ "cash-flow-tracker-mcp": {
+  "package": "@mrfentmen/cash-flow-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "cashapp-payment-tracker-mcp": {
+  "package": "@mrfentmen/cashapp-payment-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "cashapp-stock-bitcoin-guide-mcp": {
+  "package": "@mrfentmen/cashapp-stock-bitcoin-guide-mcp",
+  "version": "1.0.0"
+ },
+ "cast-iron-restore-guide-mcp": {
+  "package": "@mrfentmen/cast-iron-restore-guide-mcp",
+  "version": "1.0.0"
+ },
+ "cast-iron-rust-fix-mcp": {
+  "package": "@mrfentmen/cast-iron-rust-fix-mcp",
+  "version": "1.0.0"
+ },
+ "cat-care-guide-mcp": {
+  "package": "@mrfentmen/cat-care-guide-mcp",
+  "version": "1.0.0"
+ },
+ "cat-mcp": {
+  "package": "cat-mcp",
+  "version": "1.0.5"
+ },
+ "cat-tree-placement-mcp": {
+  "package": "@mrfentmen/cat-tree-placement-mcp",
+  "version": "1.0.0"
+ },
+ "catering-order-compare-mcp": {
+  "package": "@mrfentmen/catering-order-compare-mcp",
+  "version": "1.0.0"
+ },
+ "catering-order-guide-mcp": {
+  "package": "@mrfentmen/catering-order-guide-mcp",
+  "version": "1.0.0"
+ },
+ "catfact-mcp": {
+  "package": "@mrfentmen/catfact-mcp",
+  "version": "1.0.1"
+ },
+ "cats-cat-adoption-check-mcp": {
+  "package": "@mrfentmen/cats-cat-adoption-check-mcp",
+  "version": "1.0.0"
+ },
+ "cats-cat-adoption-cost-mcp": {
+  "package": "@mrfentmen/cats-cat-adoption-cost-mcp",
+  "version": "1.0.0"
+ },
+ "cats-cat-adoption-index-mcp": {
+  "package": "@mrfentmen/cats-cat-adoption-index-mcp",
+  "version": "1.0.0"
+ },
+ "cats-cat-adoption-match-mcp": {
+  "package": "@mrfentmen/cats-cat-adoption-match-mcp",
+  "version": "1.0.0"
+ },
+ "cats-cat-adoption-sim-mcp": {
+  "package": "@mrfentmen/cats-cat-adoption-sim-mcp",
+  "version": "1.0.0"
+ },
+ "cats-cat-enrichment-check-mcp": {
+  "package": "@mrfentmen/cats-cat-enrichment-check-mcp",
+  "version": "1.0.0"
+ },
+ "cats-cat-enrichment-cost-mcp": {
+  "package": "@mrfentmen/cats-cat-enrichment-cost-mcp",
+  "version": "1.0.0"
  }
 }
