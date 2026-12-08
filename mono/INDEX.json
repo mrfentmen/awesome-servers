@@ -23198,5 +23198,205 @@
  "va-benefits-claim-audit-mcp": {
   "package": "@mrfentmen/va-benefits-claim-audit-mcp",
   "version": "1.0.0"
+ },
+ "vacation-rental-tracker-mcp": {
+  "package": "@mrfentmen/vacation-rental-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "vala-mcp": {
+  "package": "@mrfentmen/vala-mcp",
+  "version": "1.0.0"
+ },
+ "valorant-api-mcp": {
+  "package": "@mrfentmen/valorant-api-mcp",
+  "version": "1.0.0"
+ },
+ "valorant-mcp": {
+  "package": "@mrfentmen/valorant-mcp",
+  "version": "1.0.2"
+ },
+ "valorant-skins-mcp": {
+  "package": "@mrfentmen/valorant-skins-mcp",
+  "version": "1.0.0"
+ },
+ "valve-data-format-mcp": {
+  "package": "@mrfentmen/valve-data-format-mcp",
+  "version": "1.0.0"
+ },
+ "vam-mcp": {
+  "package": "vam-mcp",
+  "version": "1.0.4"
+ },
+ "van-build-layout-mcp": {
+  "package": "@mrfentmen/van-build-layout-mcp",
+  "version": "1.0.0"
+ },
+ "vapi-mcp": {
+  "package": "vapi-mcp",
+  "version": "1.0.5"
+ },
+ "vatcomply-mcp": {
+  "package": "@mrfentmen/vatcomply-mcp",
+  "version": "1.0.0"
+ },
+ "vatsim-mcp": {
+  "package": "vatsim-mcp",
+  "version": "1.0.2"
+ },
+ "vb6-mcp": {
+  "package": "@mrfentmen/vb6-mcp",
+  "version": "1.0.0"
+ },
+ "vba-mcp": {
+  "package": "@mrfentmen/vba-mcp",
+  "version": "1.0.0"
+ },
+ "vbnet-mcp": {
+  "package": "@mrfentmen/vbnet-mcp",
+  "version": "1.0.0"
+ },
+ "vbscript-mcp": {
+  "package": "@mrfentmen/vbscript-mcp",
+  "version": "1.0.0"
+ },
+ "vcard-mcp": {
+  "package": "@mrfentmen/vcard-mcp",
+  "version": "1.0.1"
+ },
+ "vcf-variants-mcp": {
+  "package": "@mrfentmen/vcf-variants-mcp",
+  "version": "1.0.1"
+ },
+ "vcl-mcp": {
+  "package": "@mrfentmen/vcl-mcp",
+  "version": "1.0.0"
+ },
+ "vdm-mcp": {
+  "package": "@mrfentmen/vdm-mcp",
+  "version": "1.0.0"
+ },
+ "vdm-sl-mcp": {
+  "package": "@mrfentmen/vdm-sl-mcp",
+  "version": "1.0.0"
+ },
+ "vector-index-audit-mcp": {
+  "package": "@mrfentmen/vector-index-audit-mcp",
+  "version": "1.0.0"
+ },
+ "vector-index-checklist-mcp": {
+  "package": "@mrfentmen/vector-index-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "vector-index-compare-mcp": {
+  "package": "@mrfentmen/vector-index-compare-mcp",
+  "version": "1.0.0"
+ },
+ "vector-index-guide-mcp": {
+  "package": "@mrfentmen/vector-index-guide-mcp",
+  "version": "1.0.0"
+ },
+ "vector-index-tracker-mcp": {
+  "package": "@mrfentmen/vector-index-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "veg-nutrition-plan-mcp": {
+  "package": "@mrfentmen/veg-nutrition-plan-mcp",
+  "version": "1.0.0"
+ },
+ "veg-yield-budget-mcp": {
+  "package": "@mrfentmen/veg-yield-budget-mcp",
+  "version": "1.0.0"
+ },
+ "vegan-meal-plan-mcp": {
+  "package": "@mrfentmen/vegan-meal-plan-mcp",
+  "version": "1.0.0"
+ },
+ "vegetable-garden-plan-mcp": {
+  "package": "@mrfentmen/vegetable-garden-plan-mcp",
+  "version": "1.0.0"
+ },
+ "velocity-template-language-mcp": {
+  "package": "@mrfentmen/velocity-template-language-mcp",
+  "version": "1.0.0"
+ },
+ "vendor-compare-sheet-mcp": {
+  "package": "@mrfentmen/vendor-compare-sheet-mcp",
+  "version": "1.0.0"
+ },
+ "vendor-payment-audit-mcp": {
+  "package": "@mrfentmen/vendor-payment-audit-mcp",
+  "version": "1.0.0"
+ },
+ "vendor-payment-guide-mcp": {
+  "package": "@mrfentmen/vendor-payment-guide-mcp",
+  "version": "1.0.0"
+ },
+ "vendor-payment-tracker-mcp": {
+  "package": "@mrfentmen/vendor-payment-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "venmo-business-guide-mcp": {
+  "package": "@mrfentmen/venmo-business-guide-mcp",
+  "version": "1.0.0"
+ },
+ "venmo-payment-tracker-mcp": {
+  "package": "@mrfentmen/venmo-payment-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "venmo-split-bill-mcp": {
+  "package": "@mrfentmen/venmo-split-bill-mcp",
+  "version": "1.0.0"
+ },
+ "vercel-mcp": {
+  "package": "@mrfentmen/vercel-mcp",
+  "version": "1.1.6"
+ },
+ "verilog-mcp": {
+  "package": "@mrfentmen/verilog-mcp",
+  "version": "1.0.0"
+ },
+ "verizon-plan-compare-mcp": {
+  "package": "@mrfentmen/verizon-plan-compare-mcp",
+  "version": "1.0.0"
+ },
+ "verse-mcp": {
+  "package": "@mrfentmen/verse-mcp",
+  "version": "1.0.0"
+ },
+ "vespa-schema-definition-mcp": {
+  "package": "@mrfentmen/vespa-schema-definition-mcp",
+  "version": "1.0.0"
+ },
+ "vet-appointment-checklist-mcp": {
+  "package": "@mrfentmen/vet-appointment-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "vet-record-audit-mcp": {
+  "package": "@mrfentmen/vet-record-audit-mcp",
+  "version": "1.0.0"
+ },
+ "vet-record-guide-mcp": {
+  "package": "@mrfentmen/vet-record-guide-mcp",
+  "version": "1.0.0"
+ },
+ "veteran-job-search-checklist-mcp": {
+  "package": "@mrfentmen/veteran-job-search-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "veteran-job-search-plan-mcp": {
+  "package": "@mrfentmen/veteran-job-search-plan-mcp",
+  "version": "1.0.0"
+ },
+ "veterans-day-guide-mcp": {
+  "package": "@mrfentmen/veterans-day-guide-mcp",
+  "version": "1.0.0"
+ },
+ "vg-resource-mcp": {
+  "package": "@mrfentmen/vg-resource-mcp",
+  "version": "1.0.4"
+ },
+ "vgmdb-mcp": {
+  "package": "vgmdb-mcp",
+  "version": "1.0.3"
  }
 }
