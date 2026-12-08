@@ -4198,5 +4198,205 @@
  "colab-gpu-mcp": {
   "package": "colab-gpu-mcp",
   "version": "1.0.0"
+ },
+ "cold-brew-ratio-guide-mcp": {
+  "package": "@mrfentmen/cold-brew-ratio-guide-mcp",
+  "version": "1.0.0"
+ },
+ "cold-brew-steep-guide-mcp": {
+  "package": "@mrfentmen/cold-brew-steep-guide-mcp",
+  "version": "1.0.0"
+ },
+ "coldfusion-cfc-mcp": {
+  "package": "@mrfentmen/coldfusion-cfc-mcp",
+  "version": "1.0.0"
+ },
+ "coldfusion-mcp": {
+  "package": "@mrfentmen/coldfusion-mcp",
+  "version": "1.0.0"
+ },
+ "collada-mcp": {
+  "package": "@mrfentmen/collada-mcp",
+  "version": "1.0.0"
+ },
+ "college-dorm-budget-check-mcp": {
+  "package": "@mrfentmen/college-dorm-budget-check-mcp",
+  "version": "1.0.0"
+ },
+ "college-graduation-audit-check-mcp": {
+  "package": "@mrfentmen/college-graduation-audit-check-mcp",
+  "version": "1.0.0"
+ },
+ "college-scholarship-fit-check-mcp": {
+  "package": "@mrfentmen/college-scholarship-fit-check-mcp",
+  "version": "1.0.0"
+ },
+ "college-school-compare-check-mcp": {
+  "package": "@mrfentmen/college-school-compare-check-mcp",
+  "version": "1.0.0"
+ },
+ "college-scorecard-mcp": {
+  "package": "college-scorecard-mcp",
+  "version": "1.1.0"
+ },
+ "college-study-abroad-budget-check-mcp": {
+  "package": "@mrfentmen/college-study-abroad-budget-check-mcp",
+  "version": "1.0.0"
+ },
+ "collegefootballdata-mcp": {
+  "package": "collegefootballdata-mcp",
+  "version": "1.0.0"
+ },
+ "cologne-spray-count-mcp": {
+  "package": "@mrfentmen/cologne-spray-count-mcp",
+  "version": "1.0.0"
+ },
+ "color-contrast-mcp": {
+  "package": "@mrfentmen/color-contrast-mcp",
+  "version": "1.0.1"
+ },
+ "color-formula-audit-mcp": {
+  "package": "@mrfentmen/color-formula-audit-mcp",
+  "version": "1.0.0"
+ },
+ "color-formula-checklist-mcp": {
+  "package": "@mrfentmen/color-formula-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "color-formula-guide-mcp": {
+  "package": "@mrfentmen/color-formula-guide-mcp",
+  "version": "1.0.0"
+ },
+ "color-mcp": {
+  "package": "color-mcp",
+  "version": "1.0.5"
+ },
+ "colorblind-mcp": {
+  "package": "@mrfentmen/colorblind-mcp",
+  "version": "1.0.1"
+ },
+ "columbus-day-guide-mcp": {
+  "package": "@mrfentmen/columbus-day-guide-mcp",
+  "version": "1.0.0"
+ },
+ "combinatorics-mcp": {
+  "package": "@mrfentmen/combinatorics-mcp",
+  "version": "1.0.1"
+ },
+ "comedy-club-finder-mcp": {
+  "package": "@mrfentmen/comedy-club-finder-mcp",
+  "version": "1.0.0"
+ },
+ "comic-shop-finder-mcp": {
+  "package": "@mrfentmen/comic-shop-finder-mcp",
+  "version": "1.0.0"
+ },
+ "commafeed-mcp": {
+  "package": "commafeed-mcp",
+  "version": "1.0.3"
+ },
+ "common-lisp-mcp": {
+  "package": "@mrfentmen/common-lisp-mcp",
+  "version": "1.0.0"
+ },
+ "commoncrawl-mcp": {
+  "package": "commoncrawl-mcp",
+  "version": "1.0.5"
+ },
+ "community-fridge-stock-board-mcp": {
+  "package": "@mrfentmen/community-fridge-stock-board-mcp",
+  "version": "1.0.0"
+ },
+ "community-garden-audit-mcp": {
+  "package": "@mrfentmen/community-garden-audit-mcp",
+  "version": "1.0.0"
+ },
+ "community-garden-planner-mcp": {
+  "package": "@mrfentmen/community-garden-planner-mcp",
+  "version": "1.0.0"
+ },
+ "community-policing-plan-checklist-mcp": {
+  "package": "@mrfentmen/community-policing-plan-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "component-pascal-mcp": {
+  "package": "@mrfentmen/component-pascal-mcp",
+  "version": "1.0.0"
+ },
+ "compost-bin-guide-mcp": {
+  "package": "@mrfentmen/compost-bin-guide-mcp",
+  "version": "1.0.0"
+ },
+ "compost-program-audit-mcp": {
+  "package": "@mrfentmen/compost-program-audit-mcp",
+  "version": "1.0.0"
+ },
+ "compost-program-checklist-mcp": {
+  "package": "@mrfentmen/compost-program-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "compost-program-guide-mcp": {
+  "package": "@mrfentmen/compost-program-guide-mcp",
+  "version": "1.0.0"
+ },
+ "compost-tea-brew-mcp": {
+  "package": "@mrfentmen/compost-tea-brew-mcp",
+  "version": "1.0.0"
+ },
+ "comptia-security-plus-prep-mcp": {
+  "package": "@mrfentmen/comptia-security-plus-prep-mcp",
+  "version": "1.0.0"
+ },
+ "comtrade-mcp": {
+  "package": "@mrfentmen/comtrade-mcp",
+  "version": "1.0.0"
+ },
+ "concert-setup-audit-mcp": {
+  "package": "@mrfentmen/concert-setup-audit-mcp",
+  "version": "1.0.0"
+ },
+ "concert-tailgate-audit-mcp": {
+  "package": "@mrfentmen/concert-tailgate-audit-mcp",
+  "version": "1.0.0"
+ },
+ "concert-ticket-guide-mcp": {
+  "package": "@mrfentmen/concert-ticket-guide-mcp",
+  "version": "1.0.0"
+ },
+ "conference-talk-pitch-mcp": {
+  "package": "@mrfentmen/conference-talk-pitch-mcp",
+  "version": "1.0.0"
+ },
+ "config-weather-mcp": {
+  "package": "config-weather-mcp",
+  "version": "1.0.5"
+ },
+ "conflict-check-guide-mcp": {
+  "package": "@mrfentmen/conflict-check-guide-mcp",
+  "version": "1.0.0"
+ },
+ "confluent-mcp": {
+  "package": "confluent-mcp",
+  "version": "1.0.7"
+ },
+ "congress-gov-mcp": {
+  "package": "congress-gov-mcp",
+  "version": "1.1.0"
+ },
+ "conll-u-mcp": {
+  "package": "@mrfentmen/conll-u-mcp",
+  "version": "1.0.0"
+ },
+ "consent-form-compare-mcp": {
+  "package": "@mrfentmen/consent-form-compare-mcp",
+  "version": "1.0.0"
+ },
+ "consignment-shop-guide-mcp": {
+  "package": "@mrfentmen/consignment-shop-guide-mcp",
+  "version": "1.0.0"
+ },
+ "contact-lens-replace-mcp": {
+  "package": "@mrfentmen/contact-lens-replace-mcp",
+  "version": "1.0.0"
  }
 }
