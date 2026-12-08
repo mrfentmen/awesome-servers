@@ -7398,5 +7398,205 @@
  "fire-extinguisher-check-mcp": {
   "package": "@mrfentmen/fire-extinguisher-check-mcp",
   "version": "1.0.0"
+ },
+ "fire-inspection-check-plan-mcp": {
+  "package": "@mrfentmen/fire-inspection-check-plan-mcp",
+  "version": "1.0.0"
+ },
+ "fire-pan-setup-mcp": {
+  "package": "@mrfentmen/fire-pan-setup-mcp",
+  "version": "1.0.0"
+ },
+ "fire-pit-build-guide-mcp": {
+  "package": "@mrfentmen/fire-pit-build-guide-mcp",
+  "version": "1.0.0"
+ },
+ "fire-prevention-week-mcp": {
+  "package": "@mrfentmen/fire-prevention-week-mcp",
+  "version": "1.0.0"
+ },
+ "fire-station-rota-audit-mcp": {
+  "package": "@mrfentmen/fire-station-rota-audit-mcp",
+  "version": "1.0.0"
+ },
+ "fire-station-rota-checklist-mcp": {
+  "package": "@mrfentmen/fire-station-rota-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "fire-truck-party-guide-mcp": {
+  "package": "@mrfentmen/fire-truck-party-guide-mcp",
+  "version": "1.0.0"
+ },
+ "firefighter-fitness-prep-audit-mcp": {
+  "package": "@mrfentmen/firefighter-fitness-prep-audit-mcp",
+  "version": "1.0.0"
+ },
+ "firefighter-fitness-prep-checklist-mcp": {
+  "package": "@mrfentmen/firefighter-fitness-prep-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "firefighter-fitness-prep-tracker-mcp": {
+  "package": "@mrfentmen/firefighter-fitness-prep-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "firefox-addons-mcp": {
+  "package": "firefox-addons-mcp",
+  "version": "1.0.2"
+ },
+ "firmware-flash-audit-mcp": {
+  "package": "@mrfentmen/firmware-flash-audit-mcp",
+  "version": "1.0.0"
+ },
+ "firmware-flash-checklist-mcp": {
+  "package": "@mrfentmen/firmware-flash-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "firmware-flash-guide-mcp": {
+  "package": "@mrfentmen/firmware-flash-guide-mcp",
+  "version": "1.0.0"
+ },
+ "firrtl-mcp": {
+  "package": "@mrfentmen/firrtl-mcp",
+  "version": "1.0.0"
+ },
+ "first-aid-kit-expiry-mcp": {
+  "package": "@mrfentmen/first-aid-kit-expiry-mcp",
+  "version": "1.0.0"
+ },
+ "first-home-buyer-doc-pack-mcp": {
+  "package": "@mrfentmen/first-home-buyer-doc-pack-mcp",
+  "version": "1.0.0"
+ },
+ "first-week-fix-list-mcp": {
+  "package": "@mrfentmen/first-week-fix-list-mcp",
+  "version": "1.0.0"
+ },
+ "fiscaldata-mcp": {
+  "package": "@mrfentmen/fiscaldata-mcp",
+  "version": "1.0.1"
+ },
+ "fish-mcp": {
+  "package": "@mrfentmen/fish-mcp",
+  "version": "1.0.0"
+ },
+ "fish-trap-build-mcp": {
+  "package": "@mrfentmen/fish-trap-build-mcp",
+  "version": "1.0.0"
+ },
+ "fishing-catch-clean-cook-match-mcp": {
+  "package": "@mrfentmen/fishing-catch-clean-cook-match-mcp",
+  "version": "1.0.0"
+ },
+ "fishing-ice-fishing-kit-check-mcp": {
+  "package": "@mrfentmen/fishing-ice-fishing-kit-check-mcp",
+  "version": "1.0.0"
+ },
+ "fishing-ice-fishing-kit-compare-mcp": {
+  "package": "@mrfentmen/fishing-ice-fishing-kit-compare-mcp",
+  "version": "1.0.0"
+ },
+ "fishing-ice-fishing-kit-cost-mcp": {
+  "package": "@mrfentmen/fishing-ice-fishing-kit-cost-mcp",
+  "version": "1.0.0"
+ },
+ "fishing-ice-fishing-kit-index-mcp": {
+  "package": "@mrfentmen/fishing-ice-fishing-kit-index-mcp",
+  "version": "1.0.0"
+ },
+ "fishing-ice-fishing-kit-match-mcp": {
+  "package": "@mrfentmen/fishing-ice-fishing-kit-match-mcp",
+  "version": "1.0.0"
+ },
+ "fishing-knot-tying-practice-check-mcp": {
+  "package": "@mrfentmen/fishing-knot-tying-practice-check-mcp",
+  "version": "1.0.0"
+ },
+ "fishing-knot-tying-practice-compare-mcp": {
+  "package": "@mrfentmen/fishing-knot-tying-practice-compare-mcp",
+  "version": "1.0.0"
+ },
+ "fishing-knot-tying-practice-track-mcp": {
+  "package": "@mrfentmen/fishing-knot-tying-practice-track-mcp",
+  "version": "1.0.0"
+ },
+ "fishing-lake-access-map-check-mcp": {
+  "package": "@mrfentmen/fishing-lake-access-map-check-mcp",
+  "version": "1.0.0"
+ },
+ "fishing-lake-access-map-compare-mcp": {
+  "package": "@mrfentmen/fishing-lake-access-map-compare-mcp",
+  "version": "1.0.0"
+ },
+ "fishing-lake-access-map-sim-mcp": {
+  "package": "@mrfentmen/fishing-lake-access-map-sim-mcp",
+  "version": "1.0.0"
+ },
+ "fishing-lake-access-map-track-mcp": {
+  "package": "@mrfentmen/fishing-lake-access-map-track-mcp",
+  "version": "1.0.0"
+ },
+ "fishing-tackle-box-audit-index-mcp": {
+  "package": "@mrfentmen/fishing-tackle-box-audit-index-mcp",
+  "version": "1.0.0"
+ },
+ "fishing-tackle-box-audit-match-mcp": {
+  "package": "@mrfentmen/fishing-tackle-box-audit-match-mcp",
+  "version": "1.0.0"
+ },
+ "fitness-hydration-cost-mcp": {
+  "package": "@mrfentmen/fitness-hydration-cost-mcp",
+  "version": "1.0.0"
+ },
+ "fitness-hydration-index-mcp": {
+  "package": "@mrfentmen/fitness-hydration-index-mcp",
+  "version": "1.0.0"
+ },
+ "fitness-hydration-sim-mcp": {
+  "package": "@mrfentmen/fitness-hydration-sim-mcp",
+  "version": "1.0.0"
+ },
+ "fitness-mobility-check-mcp": {
+  "package": "@mrfentmen/fitness-mobility-check-mcp",
+  "version": "1.0.0"
+ },
+ "fitness-mobility-index-mcp": {
+  "package": "@mrfentmen/fitness-mobility-index-mcp",
+  "version": "1.0.0"
+ },
+ "fitness-mobility-sim-mcp": {
+  "package": "@mrfentmen/fitness-mobility-sim-mcp",
+  "version": "1.0.0"
+ },
+ "fitness-running-load-cost-mcp": {
+  "package": "@mrfentmen/fitness-running-load-cost-mcp",
+  "version": "1.0.0"
+ },
+ "fitness-running-load-match-mcp": {
+  "package": "@mrfentmen/fitness-running-load-match-mcp",
+  "version": "1.0.0"
+ },
+ "fitness-running-load-plan-mcp": {
+  "package": "@mrfentmen/fitness-running-load-plan-mcp",
+  "version": "1.0.0"
+ },
+ "fitness-running-load-sim-mcp": {
+  "package": "@mrfentmen/fitness-running-load-sim-mcp",
+  "version": "1.0.0"
+ },
+ "fitness-sleep-debt-cost-mcp": {
+  "package": "@mrfentmen/fitness-sleep-debt-cost-mcp",
+  "version": "1.0.0"
+ },
+ "fitness-sleep-debt-index-mcp": {
+  "package": "@mrfentmen/fitness-sleep-debt-index-mcp",
+  "version": "1.0.0"
+ },
+ "fitness-sleep-debt-match-mcp": {
+  "package": "@mrfentmen/fitness-sleep-debt-match-mcp",
+  "version": "1.0.0"
+ },
+ "fitness-sleep-debt-plan-mcp": {
+  "package": "@mrfentmen/fitness-sleep-debt-plan-mcp",
+  "version": "1.0.0"
  }
 }
