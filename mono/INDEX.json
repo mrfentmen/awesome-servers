@@ -24798,5 +24798,173 @@
  "yard-service-season-log-mcp": {
   "package": "@mrfentmen/yard-service-season-log-mcp",
   "version": "1.0.0"
+ },
+ "yarn-sub-compare-mcp": {
+  "package": "@mrfentmen/yarn-sub-compare-mcp",
+  "version": "1.0.0"
+ },
+ "yesno-mcp": {
+  "package": "yesno-mcp",
+  "version": "1.0.4"
+ },
+ "yeti-cooler-picker-mcp": {
+  "package": "@mrfentmen/yeti-cooler-picker-mcp",
+  "version": "1.0.0"
+ },
+ "yfinance-mcp": {
+  "package": "@mrfentmen/yfinance-mcp",
+  "version": "1.0.6"
+ },
+ "ygoprodeck-mcp": {
+  "package": "@mrfentmen/ygoprodeck-mcp",
+  "version": "1.0.0"
+ },
+ "ymca-class-schedule-mcp": {
+  "package": "@mrfentmen/ymca-class-schedule-mcp",
+  "version": "1.0.0"
+ },
+ "yocto-recipe-mcp": {
+  "package": "@mrfentmen/yocto-recipe-mcp",
+  "version": "1.0.2"
+ },
+ "yoga-pose-guide-mcp": {
+  "package": "@mrfentmen/yoga-pose-guide-mcp",
+  "version": "1.0.0"
+ },
+ "yogurt-maker-guide-mcp": {
+  "package": "@mrfentmen/yogurt-maker-guide-mcp",
+  "version": "1.0.0"
+ },
+ "youth-group-tracker-mcp": {
+  "package": "@mrfentmen/youth-group-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "youth-league-snack-plan-mcp": {
+  "package": "@mrfentmen/youth-league-snack-plan-mcp",
+  "version": "1.0.0"
+ },
+ "youtrack-mcp": {
+  "package": "@mrfentmen/youtrack-mcp",
+  "version": "1.0.5"
+ },
+ "youtube-mcp": {
+  "package": "@mrfentmen/youtube-mcp",
+  "version": "1.1.7"
+ },
+ "youtube-plan-checklist-mcp": {
+  "package": "@mrfentmen/youtube-plan-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "youtube-plan-compare-mcp": {
+  "package": "@mrfentmen/youtube-plan-compare-mcp",
+  "version": "1.0.0"
+ },
+ "youtube-plan-tracker-mcp": {
+  "package": "@mrfentmen/youtube-plan-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "yr-metno-mcp": {
+  "package": "yr-metno-mcp",
+  "version": "1.0.4"
+ },
+ "yugioh-cards-mcp": {
+  "package": "@mrfentmen/yugioh-cards-mcp",
+  "version": "1.0.0"
+ },
+ "yugioh-mcp": {
+  "package": "yugioh-mcp",
+  "version": "1.0.3"
+ },
+ "yul-mcp": {
+  "package": "@mrfentmen/yul-mcp",
+  "version": "1.0.0"
+ },
+ "z-mcp": {
+  "package": "@mrfentmen/z-mcp",
+  "version": "1.0.0"
+ },
+ "z-wave-mcp": {
+  "package": "@mrfentmen/z-wave-mcp",
+  "version": "1.0.1"
+ },
+ "zap-mcp": {
+  "package": "@mrfentmen/zap-mcp",
+  "version": "1.0.0"
+ },
+ "zeek-mcp": {
+  "package": "@mrfentmen/zeek-mcp",
+  "version": "1.0.0"
+ },
+ "zelle-scam-safety-mcp": {
+  "package": "@mrfentmen/zelle-scam-safety-mcp",
+  "version": "1.0.0"
+ },
+ "zelle-transfer-guide-mcp": {
+  "package": "@mrfentmen/zelle-transfer-guide-mcp",
+  "version": "1.0.0"
+ },
+ "zenodo-mcp": {
+  "package": "@mrfentmen/zenodo-mcp",
+  "version": "1.0.0"
+ },
+ "zenscript-mcp": {
+  "package": "@mrfentmen/zenscript-mcp",
+  "version": "1.0.0"
+ },
+ "zephir-mcp": {
+  "package": "@mrfentmen/zephir-mcp",
+  "version": "1.0.0"
+ },
+ "zil-mcp": {
+  "package": "@mrfentmen/zil-mcp",
+  "version": "1.0.0"
+ },
+ "zillow-home-value-mcp": {
+  "package": "@mrfentmen/zillow-home-value-mcp",
+  "version": "1.0.0"
+ },
+ "zimpl-mcp": {
+  "package": "@mrfentmen/zimpl-mcp",
+  "version": "1.0.0"
+ },
+ "zip-codes-mcp": {
+  "package": "zip-codes-mcp",
+  "version": "1.0.3"
+ },
+ "zipper-install-guide-mcp": {
+  "package": "@mrfentmen/zipper-install-guide-mcp",
+  "version": "1.0.0"
+ },
+ "zippopotam-mcp": {
+  "package": "@mrfentmen/zippopotam-mcp",
+  "version": "1.0.2"
+ },
+ "zitadel-mcp": {
+  "package": "zitadel-mcp",
+  "version": "1.0.2"
+ },
+ "zmodel-mcp": {
+  "package": "@mrfentmen/zmodel-mcp",
+  "version": "1.0.0"
+ },
+ "zocdoc-appointment-finder-mcp": {
+  "package": "@mrfentmen/zocdoc-appointment-finder-mcp",
+  "version": "1.0.0"
+ },
+ "zone2-cardio-plan-mcp": {
+  "package": "@mrfentmen/zone2-cardio-plan-mcp",
+  "version": "1.0.0"
+ },
+ "zonnon-mcp": {
+  "package": "@mrfentmen/zonnon-mcp",
+  "version": "1.0.0"
+ },
+ "zoo-ticket-guide-mcp": {
+  "package": "@mrfentmen/zoo-ticket-guide-mcp",
+  "version": "1.0.0"
+ },
+ "zork-mcp": {
+  "package": "zork-mcp",
+  "version": "1.0.3"
  }
 }
