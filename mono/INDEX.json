@@ -20998,5 +20998,205 @@
  "sump-pump-test-mcp": {
   "package": "@mrfentmen/sump-pump-test-mcp",
   "version": "1.0.0"
+ },
+ "sunrise-sunset-mcp": {
+  "package": "sunrise-sunset-mcp",
+  "version": "1.0.2"
+ },
+ "sunrisesunset-mcp": {
+  "package": "@mrfentmen/sunrisesunset-mcp",
+  "version": "1.0.0"
+ },
+ "sunrun-solar-guide-mcp": {
+  "package": "@mrfentmen/sunrun-solar-guide-mcp",
+  "version": "1.0.0"
+ },
+ "supabase-mcp": {
+  "package": "@mrfentmen/supabase-mcp",
+  "version": "1.1.6"
+ },
+ "super-bowl-party-guide-mcp": {
+  "package": "@mrfentmen/super-bowl-party-guide-mcp",
+  "version": "1.0.0"
+ },
+ "supercell-mcp": {
+  "package": "supercell-mcp",
+  "version": "1.0.1"
+ },
+ "supercollider-mcp": {
+  "package": "@mrfentmen/supercollider-mcp",
+  "version": "1.0.0"
+ },
+ "supernotes-mcp": {
+  "package": "supernotes-mcp",
+  "version": "1.0.1"
+ },
+ "supply-order-audit-mcp": {
+  "package": "@mrfentmen/supply-order-audit-mcp",
+  "version": "1.0.0"
+ },
+ "supply-order-guide-mcp": {
+  "package": "@mrfentmen/supply-order-guide-mcp",
+  "version": "1.0.0"
+ },
+ "supply-order-tracker-mcp": {
+  "package": "@mrfentmen/supply-order-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "support-plan-tracker-mcp": {
+  "package": "@mrfentmen/support-plan-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "surf-lesson-finder-mcp": {
+  "package": "@mrfentmen/surf-lesson-finder-mcp",
+  "version": "1.0.0"
+ },
+ "surge-protector-guide-mcp": {
+  "package": "@mrfentmen/surge-protector-guide-mcp",
+  "version": "1.0.0"
+ },
+ "surgery-prep-checklist-tracker-mcp": {
+  "package": "@mrfentmen/surgery-prep-checklist-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "surrealdb-mcp": {
+  "package": "surrealdb-mcp",
+  "version": "1.0.2"
+ },
+ "surrealql-mcp": {
+  "package": "@mrfentmen/surrealql-mcp",
+  "version": "1.0.0"
+ },
+ "survex-data-mcp": {
+  "package": "@mrfentmen/survex-data-mcp",
+  "version": "1.0.0"
+ },
+ "survey-design-guide-mcp": {
+  "package": "@mrfentmen/survey-design-guide-mcp",
+  "version": "1.0.0"
+ },
+ "survey-design-tracker-mcp": {
+  "package": "@mrfentmen/survey-design-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "survivor-pool-picker-mcp": {
+  "package": "@mrfentmen/survivor-pool-picker-mcp",
+  "version": "1.0.0"
+ },
+ "sushi-grade-fish-guide-mcp": {
+  "package": "@mrfentmen/sushi-grade-fish-guide-mcp",
+  "version": "1.0.0"
+ },
+ "sushi-rice-season-guide-mcp": {
+  "package": "@mrfentmen/sushi-rice-season-guide-mcp",
+  "version": "1.0.0"
+ },
+ "suunto-mcp": {
+  "package": "@mrfentmen/suunto-mcp",
+  "version": "1.0.1"
+ },
+ "svgl-mcp": {
+  "package": "svgl-mcp",
+  "version": "1.0.2"
+ },
+ "svix-mcp": {
+  "package": "svix-mcp",
+  "version": "1.0.0"
+ },
+ "swaggerhub-mcp": {
+  "package": "swaggerhub-mcp",
+  "version": "1.0.2"
+ },
+ "swap-free-stuff-log-mcp": {
+  "package": "@mrfentmen/swap-free-stuff-log-mcp",
+  "version": "1.0.0"
+ },
+ "swapi-mcp": {
+  "package": "swapi-mcp",
+  "version": "1.0.1"
+ },
+ "sway-mcp": {
+  "package": "@mrfentmen/sway-mcp",
+  "version": "1.0.0"
+ },
+ "sweet-potato-slip-guide-mcp": {
+  "package": "@mrfentmen/sweet-potato-slip-guide-mcp",
+  "version": "1.0.0"
+ },
+ "swetrix-mcp": {
+  "package": "swetrix-mcp",
+  "version": "1.1.2"
+ },
+ "swift-bic-mcp": {
+  "package": "swift-bic-mcp",
+  "version": "1.0.3"
+ },
+ "swift-mcp": {
+  "package": "@mrfentmen/swift-mcp",
+  "version": "1.0.0"
+ },
+ "swift-mt-mcp": {
+  "package": "@mrfentmen/swift-mt-mcp",
+  "version": "1.0.1"
+ },
+ "swig-mcp": {
+  "package": "@mrfentmen/swig-mcp",
+  "version": "1.0.0"
+ },
+ "swim-lesson-finder-mcp": {
+  "package": "@mrfentmen/swim-lesson-finder-mcp",
+  "version": "1.0.0"
+ },
+ "swim-lesson-progress-log-mcp": {
+  "package": "@mrfentmen/swim-lesson-progress-log-mcp",
+  "version": "1.0.0"
+ },
+ "swim-team-audit-mcp": {
+  "package": "@mrfentmen/swim-team-audit-mcp",
+  "version": "1.0.0"
+ },
+ "swim-team-checklist-mcp": {
+  "package": "@mrfentmen/swim-team-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "swim-team-guide-mcp": {
+  "package": "@mrfentmen/swim-team-guide-mcp",
+  "version": "1.0.0"
+ },
+ "swim-team-planner-mcp": {
+  "package": "@mrfentmen/swim-team-planner-mcp",
+  "version": "1.0.0"
+ },
+ "swim-team-tracker-mcp": {
+  "package": "@mrfentmen/swim-team-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "swimming-goggle-fit-find-compare-mcp": {
+  "package": "@mrfentmen/swimming-goggle-fit-find-compare-mcp",
+  "version": "1.0.0"
+ },
+ "swimming-goggle-fit-find-plan-mcp": {
+  "package": "@mrfentmen/swimming-goggle-fit-find-plan-mcp",
+  "version": "1.0.0"
+ },
+ "swimming-goggle-fit-find-track-mcp": {
+  "package": "@mrfentmen/swimming-goggle-fit-find-track-mcp",
+  "version": "1.0.0"
+ },
+ "swimming-lap-workout-plan-check-mcp": {
+  "package": "@mrfentmen/swimming-lap-workout-plan-check-mcp",
+  "version": "1.0.0"
+ },
+ "swimming-lap-workout-plan-compare-mcp": {
+  "package": "@mrfentmen/swimming-lap-workout-plan-compare-mcp",
+  "version": "1.0.0"
+ },
+ "swimming-lap-workout-plan-cost-mcp": {
+  "package": "@mrfentmen/swimming-lap-workout-plan-cost-mcp",
+  "version": "1.0.0"
+ },
+ "swimming-lap-workout-plan-index-mcp": {
+  "package": "@mrfentmen/swimming-lap-workout-plan-index-mcp",
+  "version": "1.0.0"
  }
 }
