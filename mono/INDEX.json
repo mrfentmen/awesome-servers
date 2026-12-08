@@ -11198,5 +11198,205 @@
  "keyword-map-audit-mcp": {
   "package": "@mrfentmen/keyword-map-audit-mcp",
   "version": "1.0.0"
+ },
+ "keyword-map-compare-mcp": {
+  "package": "@mrfentmen/keyword-map-compare-mcp",
+  "version": "1.0.0"
+ },
+ "keyword-map-guide-mcp": {
+  "package": "@mrfentmen/keyword-map-guide-mcp",
+  "version": "1.0.0"
+ },
+ "keyword-map-tracker-mcp": {
+  "package": "@mrfentmen/keyword-map-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "kframework-mcp": {
+  "package": "@mrfentmen/kframework-mcp",
+  "version": "1.0.0"
+ },
+ "kgml-mcp": {
+  "package": "@mrfentmen/kgml-mcp",
+  "version": "1.0.0"
+ },
+ "kids-party-vendor-compare-mcp": {
+  "package": "@mrfentmen/kids-party-vendor-compare-mcp",
+  "version": "1.0.0"
+ },
+ "kindle-reading-list-mcp": {
+  "package": "@mrfentmen/kindle-reading-list-mcp",
+  "version": "1.0.0"
+ },
+ "kith-mcp": {
+  "package": "kith-mcp",
+  "version": "1.0.5"
+ },
+ "kitsu-mcp": {
+  "package": "@mrfentmen/kitsu-mcp",
+  "version": "1.0.0"
+ },
+ "kitten-litter-picker-mcp": {
+  "package": "@mrfentmen/kitten-litter-picker-mcp",
+  "version": "1.0.0"
+ },
+ "kiwi-mcp": {
+  "package": "kiwi-mcp",
+  "version": "1.0.5"
+ },
+ "kkbox-mcp": {
+  "package": "kkbox-mcp",
+  "version": "1.0.0"
+ },
+ "klaviyo-mcp": {
+  "package": "@mrfentmen/klaviyo-mcp",
+  "version": "1.1.6"
+ },
+ "kma-mcp": {
+  "package": "kma-mcp",
+  "version": "1.0.1"
+ },
+ "knife-sharpen-guide-mcp": {
+  "package": "@mrfentmen/knife-sharpen-guide-mcp",
+  "version": "1.0.0"
+ },
+ "knit-gauge-calc-mcp": {
+  "package": "@mrfentmen/knit-gauge-calc-mcp",
+  "version": "1.0.0"
+ },
+ "knitting-needle-types-guide-cost-mcp": {
+  "package": "@mrfentmen/knitting-needle-types-guide-cost-mcp",
+  "version": "1.0.0"
+ },
+ "knitting-needle-types-guide-match-mcp": {
+  "package": "@mrfentmen/knitting-needle-types-guide-match-mcp",
+  "version": "1.0.0"
+ },
+ "knitting-needle-types-guide-plan-mcp": {
+  "package": "@mrfentmen/knitting-needle-types-guide-plan-mcp",
+  "version": "1.0.0"
+ },
+ "knitting-pattern-reading-basics-match-mcp": {
+  "package": "@mrfentmen/knitting-pattern-reading-basics-match-mcp",
+  "version": "1.0.0"
+ },
+ "knitting-pattern-reading-basics-plan-mcp": {
+  "package": "@mrfentmen/knitting-pattern-reading-basics-plan-mcp",
+  "version": "1.0.0"
+ },
+ "knitting-scarf-first-project-match-mcp": {
+  "package": "@mrfentmen/knitting-scarf-first-project-match-mcp",
+  "version": "1.0.0"
+ },
+ "knitting-scarf-first-project-sim-mcp": {
+  "package": "@mrfentmen/knitting-scarf-first-project-sim-mcp",
+  "version": "1.0.0"
+ },
+ "knitting-sweater-fit-math-index-mcp": {
+  "package": "@mrfentmen/knitting-sweater-fit-math-index-mcp",
+  "version": "1.0.0"
+ },
+ "knitting-sweater-fit-math-match-mcp": {
+  "package": "@mrfentmen/knitting-sweater-fit-math-match-mcp",
+  "version": "1.0.0"
+ },
+ "knitting-sweater-fit-math-sim-mcp": {
+  "package": "@mrfentmen/knitting-sweater-fit-math-sim-mcp",
+  "version": "1.0.0"
+ },
+ "knitting-yarn-stash-audit-check-mcp": {
+  "package": "@mrfentmen/knitting-yarn-stash-audit-check-mcp",
+  "version": "1.0.0"
+ },
+ "knitting-yarn-stash-audit-cost-mcp": {
+  "package": "@mrfentmen/knitting-yarn-stash-audit-cost-mcp",
+  "version": "1.0.0"
+ },
+ "knitting-yarn-stash-audit-track-mcp": {
+  "package": "@mrfentmen/knitting-yarn-stash-audit-track-mcp",
+  "version": "1.0.0"
+ },
+ "knmi-mcp": {
+  "package": "knmi-mcp",
+  "version": "1.0.1"
+ },
+ "knot-clove-hitch-mcp": {
+  "package": "@mrfentmen/knot-clove-hitch-mcp",
+  "version": "1.0.0"
+ },
+ "knot-trucker-hitch-mcp": {
+  "package": "@mrfentmen/knot-trucker-hitch-mcp",
+  "version": "1.0.0"
+ },
+ "kohler-toilet-picker-mcp": {
+  "package": "@mrfentmen/kohler-toilet-picker-mcp",
+  "version": "1.0.0"
+ },
+ "koka-mcp": {
+  "package": "@mrfentmen/koka-mcp",
+  "version": "1.0.0"
+ },
+ "kolmafia-ash-mcp": {
+  "package": "@mrfentmen/kolmafia-ash-mcp",
+  "version": "1.0.0"
+ },
+ "kombucha-brew-guide-mcp": {
+  "package": "@mrfentmen/kombucha-brew-guide-mcp",
+  "version": "1.0.0"
+ },
+ "kong-mcp": {
+  "package": "kong-mcp",
+  "version": "1.0.5"
+ },
+ "kopia-mcp": {
+  "package": "kopia-mcp",
+  "version": "1.0.1"
+ },
+ "kotlin-mcp": {
+  "package": "@mrfentmen/kotlin-mcp",
+  "version": "1.0.0"
+ },
+ "kraken-mcp": {
+  "package": "kraken-mcp",
+  "version": "1.0.6"
+ },
+ "kraus-faucet-picker-mcp": {
+  "package": "@mrfentmen/kraus-faucet-picker-mcp",
+  "version": "1.0.0"
+ },
+ "krl-mcp": {
+  "package": "@mrfentmen/krl-mcp",
+  "version": "1.0.0"
+ },
+ "kroger-coupon-finder-mcp": {
+  "package": "@mrfentmen/kroger-coupon-finder-mcp",
+  "version": "1.0.0"
+ },
+ "kroger-fuel-points-tracker-mcp": {
+  "package": "@mrfentmen/kroger-fuel-points-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "kucoin-mcp": {
+  "package": "kucoin-mcp",
+  "version": "1.0.1"
+ },
+ "kvlang-mcp": {
+  "package": "@mrfentmen/kvlang-mcp",
+  "version": "1.0.0"
+ },
+ "kwanzaa-guide-mcp": {
+  "package": "@mrfentmen/kwanzaa-guide-mcp",
+  "version": "1.0.0"
+ },
+ "la-beach-water-check-mcp": {
+  "package": "@mrfentmen/la-beach-water-check-mcp",
+  "version": "1.0.0"
+ },
+ "la-beach-water-cost-mcp": {
+  "package": "@mrfentmen/la-beach-water-cost-mcp",
+  "version": "1.0.0"
+ },
+ "la-beach-water-index-mcp": {
+  "package": "@mrfentmen/la-beach-water-index-mcp",
+  "version": "1.0.0"
  }
 }
