@@ -18798,5 +18798,205 @@
  "sailing-day-charter-compare-plan-mcp": {
   "package": "@mrfentmen/sailing-day-charter-compare-plan-mcp",
   "version": "1.0.0"
+ },
+ "sailing-knot-skills-drill-check-mcp": {
+  "package": "@mrfentmen/sailing-knot-skills-drill-check-mcp",
+  "version": "1.0.0"
+ },
+ "sailing-knot-skills-drill-cost-mcp": {
+  "package": "@mrfentmen/sailing-knot-skills-drill-cost-mcp",
+  "version": "1.0.0"
+ },
+ "sailing-knot-skills-drill-plan-mcp": {
+  "package": "@mrfentmen/sailing-knot-skills-drill-plan-mcp",
+  "version": "1.0.0"
+ },
+ "sailing-knot-skills-drill-track-mcp": {
+  "package": "@mrfentmen/sailing-knot-skills-drill-track-mcp",
+  "version": "1.0.0"
+ },
+ "sailing-life-jacket-fit-check-mcp": {
+  "package": "@mrfentmen/sailing-life-jacket-fit-check-mcp",
+  "version": "1.0.0"
+ },
+ "sailing-marina-cost-compare-check-mcp": {
+  "package": "@mrfentmen/sailing-marina-cost-compare-check-mcp",
+  "version": "1.0.0"
+ },
+ "sailing-marina-cost-compare-match-mcp": {
+  "package": "@mrfentmen/sailing-marina-cost-compare-match-mcp",
+  "version": "1.0.0"
+ },
+ "sailing-marina-cost-compare-sim-mcp": {
+  "package": "@mrfentmen/sailing-marina-cost-compare-sim-mcp",
+  "version": "1.0.0"
+ },
+ "sailing-trailer-launch-steps-check-mcp": {
+  "package": "@mrfentmen/sailing-trailer-launch-steps-check-mcp",
+  "version": "1.0.0"
+ },
+ "sailing-trailer-launch-steps-cost-mcp": {
+  "package": "@mrfentmen/sailing-trailer-launch-steps-cost-mcp",
+  "version": "1.0.0"
+ },
+ "sailing-trailer-launch-steps-plan-mcp": {
+  "package": "@mrfentmen/sailing-trailer-launch-steps-plan-mcp",
+  "version": "1.0.0"
+ },
+ "sailing-trailer-launch-steps-sim-mcp": {
+  "package": "@mrfentmen/sailing-trailer-launch-steps-sim-mcp",
+  "version": "1.0.0"
+ },
+ "sailing-trailer-launch-steps-track-mcp": {
+  "package": "@mrfentmen/sailing-trailer-launch-steps-track-mcp",
+  "version": "1.0.0"
+ },
+ "saintlaurent-mcp": {
+  "package": "saintlaurent-mcp",
+  "version": "1.0.6"
+ },
+ "sales-tax-audit-mcp": {
+  "package": "@mrfentmen/sales-tax-audit-mcp",
+  "version": "1.0.0"
+ },
+ "sales-tax-checklist-mcp": {
+  "package": "@mrfentmen/sales-tax-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "sales-tax-tracker-mcp": {
+  "package": "@mrfentmen/sales-tax-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "salon-booking-audit-mcp": {
+  "package": "@mrfentmen/salon-booking-audit-mcp",
+  "version": "1.0.0"
+ },
+ "salon-booking-compare-mcp": {
+  "package": "@mrfentmen/salon-booking-compare-mcp",
+  "version": "1.0.0"
+ },
+ "salon-booking-guide-mcp": {
+  "package": "@mrfentmen/salon-booking-guide-mcp",
+  "version": "1.0.0"
+ },
+ "salt-mcp": {
+  "package": "@mrfentmen/salt-mcp",
+  "version": "1.0.0"
+ },
+ "salt-pool-convert-guide-mcp": {
+  "package": "@mrfentmen/salt-pool-convert-guide-mcp",
+  "version": "1.0.0"
+ },
+ "sam-bam-mcp": {
+  "package": "@mrfentmen/sam-bam-mcp",
+  "version": "1.0.1"
+ },
+ "sample-pack-compare-mcp": {
+  "package": "@mrfentmen/sample-pack-compare-mcp",
+  "version": "1.0.0"
+ },
+ "sample-pack-guide-mcp": {
+  "package": "@mrfentmen/sample-pack-guide-mcp",
+  "version": "1.0.0"
+ },
+ "sample-pack-tracker-mcp": {
+  "package": "@mrfentmen/sample-pack-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "sandpaper-grit-guide-mcp": {
+  "package": "@mrfentmen/sandpaper-grit-guide-mcp",
+  "version": "1.0.0"
+ },
+ "sanitation-log-compare-mcp": {
+  "package": "@mrfentmen/sanitation-log-compare-mcp",
+  "version": "1.0.0"
+ },
+ "sanitation-log-tracker-mcp": {
+  "package": "@mrfentmen/sanitation-log-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "sas-mcp": {
+  "package": "@mrfentmen/sas-mcp",
+  "version": "1.0.0"
+ },
+ "sat-math-sprint-mcp": {
+  "package": "@mrfentmen/sat-math-sprint-mcp",
+  "version": "1.0.0"
+ },
+ "sat-prep-guide-mcp": {
+  "package": "@mrfentmen/sat-prep-guide-mcp",
+  "version": "1.0.0"
+ },
+ "sather-mcp": {
+  "package": "@mrfentmen/sather-mcp",
+  "version": "1.0.0"
+ },
+ "satnogs-mcp": {
+  "package": "satnogs-mcp",
+  "version": "1.0.3"
+ },
+ "sauerkraut-ferment-guide-mcp": {
+  "package": "@mrfentmen/sauerkraut-ferment-guide-mcp",
+  "version": "1.0.0"
+ },
+ "save-backup-plan-mcp": {
+  "package": "@mrfentmen/save-backup-plan-mcp",
+  "version": "1.0.0"
+ },
+ "savvycal-mcp": {
+  "package": "savvycal-mcp",
+  "version": "1.1.2"
+ },
+ "sbml-mcp": {
+  "package": "@mrfentmen/sbml-mcp",
+  "version": "1.0.0"
+ },
+ "scala-mcp": {
+  "package": "@mrfentmen/scala-mcp",
+  "version": "1.0.0"
+ },
+ "scale-calibration-check-mcp": {
+  "package": "@mrfentmen/scale-calibration-check-mcp",
+  "version": "1.0.0"
+ },
+ "scaml-mcp": {
+  "package": "@mrfentmen/scaml-mcp",
+  "version": "1.0.0"
+ },
+ "scenic-mcp": {
+  "package": "@mrfentmen/scenic-mcp",
+  "version": "1.0.0"
+ },
+ "scent-control-guide-mcp": {
+  "package": "@mrfentmen/scent-control-guide-mcp",
+  "version": "1.0.0"
+ },
+ "schema-compatibility-mcp": {
+  "package": "schema-compatibility-mcp",
+  "version": "1.0.2"
+ },
+ "schema-drift-checklist-mcp": {
+  "package": "@mrfentmen/schema-drift-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "schema-drift-compare-mcp": {
+  "package": "@mrfentmen/schema-drift-compare-mcp",
+  "version": "1.0.0"
+ },
+ "schema-drift-tracker-mcp": {
+  "package": "@mrfentmen/schema-drift-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "schema-sieve-mcp": {
+  "package": "schema-sieve-mcp",
+  "version": "1.0.3"
+ },
+ "scheme-mcp": {
+  "package": "@mrfentmen/scheme-mcp",
+  "version": "1.0.0"
+ },
+ "school-bus-convert-mcp": {
+  "package": "@mrfentmen/school-bus-convert-mcp",
+  "version": "1.0.0"
  }
 }
