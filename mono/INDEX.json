@@ -19998,5 +19998,205 @@
  "social-calendar-tracker-mcp": {
   "package": "@mrfentmen/social-calendar-tracker-mcp",
   "version": "1.0.0"
+ },
+ "socrata-mcp": {
+  "package": "@mrfentmen/socrata-mcp",
+  "version": "1.0.0"
+ },
+ "sofi-loan-compare-mcp": {
+  "package": "@mrfentmen/sofi-loan-compare-mcp",
+  "version": "1.0.0"
+ },
+ "soil-moisture-meter-mcp": {
+  "package": "@mrfentmen/soil-moisture-meter-mcp",
+  "version": "1.0.0"
+ },
+ "soilgrids-mcp": {
+  "package": "@mrfentmen/soilgrids-mcp",
+  "version": "1.0.1"
+ },
+ "solana-mcp": {
+  "package": "@mrfentmen/solana-mcp",
+  "version": "1.0.2"
+ },
+ "solar-battery-size-mcp": {
+  "package": "@mrfentmen/solar-battery-size-mcp",
+  "version": "1.0.0"
+ },
+ "solar-panel-audit-mcp": {
+  "package": "@mrfentmen/solar-panel-audit-mcp",
+  "version": "1.0.0"
+ },
+ "solar-panel-clean-guide-mcp": {
+  "package": "@mrfentmen/solar-panel-clean-guide-mcp",
+  "version": "1.0.0"
+ },
+ "solar-panel-tracker-mcp": {
+  "package": "@mrfentmen/solar-panel-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "solar-still-build-mcp": {
+  "package": "@mrfentmen/solar-still-build-mcp",
+  "version": "1.0.0"
+ },
+ "solidity-mcp": {
+  "package": "@mrfentmen/solidity-mcp",
+  "version": "1.0.0"
+ },
+ "somafm-mcp": {
+  "package": "somafm-mcp",
+  "version": "1.0.2"
+ },
+ "song-write-guide-mcp": {
+  "package": "@mrfentmen/song-write-guide-mcp",
+  "version": "1.0.0"
+ },
+ "song-write-tracker-mcp": {
+  "package": "@mrfentmen/song-write-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "sonos-setup-guide-mcp": {
+  "package": "@mrfentmen/sonos-setup-guide-mcp",
+  "version": "1.0.0"
+ },
+ "sophia-mcp": {
+  "package": "@mrfentmen/sophia-mcp",
+  "version": "1.0.0"
+ },
+ "sos-beacon-check-mcp": {
+  "package": "@mrfentmen/sos-beacon-check-mcp",
+  "version": "1.0.0"
+ },
+ "souffle-mcp": {
+  "package": "@mrfentmen/souffle-mcp",
+  "version": "1.0.0"
+ },
+ "soup-kitchen-checklist-mcp": {
+  "package": "@mrfentmen/soup-kitchen-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "soup-kitchen-compare-mcp": {
+  "package": "@mrfentmen/soup-kitchen-compare-mcp",
+  "version": "1.0.0"
+ },
+ "soup-kitchen-guide-mcp": {
+  "package": "@mrfentmen/soup-kitchen-guide-mcp",
+  "version": "1.0.0"
+ },
+ "soup-kitchen-rota-mcp": {
+  "package": "@mrfentmen/soup-kitchen-rota-mcp",
+  "version": "1.0.0"
+ },
+ "source-list-checklist-mcp": {
+  "package": "@mrfentmen/source-list-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "source-list-guide-mcp": {
+  "package": "@mrfentmen/source-list-guide-mcp",
+  "version": "1.0.0"
+ },
+ "source-list-tracker-mcp": {
+  "package": "@mrfentmen/source-list-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "sourceforge-mcp": {
+  "package": "sourceforge-mcp",
+  "version": "1.0.3"
+ },
+ "sourcegraph-mcp": {
+  "package": "sourcegraph-mcp",
+  "version": "1.0.2"
+ },
+ "sourcepawn-mcp": {
+  "package": "@mrfentmen/sourcepawn-mcp",
+  "version": "1.0.0"
+ },
+ "sourdough-starter-guide-mcp": {
+  "package": "@mrfentmen/sourdough-starter-guide-mcp",
+  "version": "1.0.0"
+ },
+ "sous-vide-time-chart-mcp": {
+  "package": "@mrfentmen/sous-vide-time-chart-mcp",
+  "version": "1.0.0"
+ },
+ "soy-sauce-compare-mcp": {
+  "package": "@mrfentmen/soy-sauce-compare-mcp",
+  "version": "1.0.0"
+ },
+ "spa-menu-checklist-mcp": {
+  "package": "@mrfentmen/spa-menu-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "spa-menu-compare-mcp": {
+  "package": "@mrfentmen/spa-menu-compare-mcp",
+  "version": "1.0.0"
+ },
+ "spa-menu-guide-mcp": {
+  "package": "@mrfentmen/spa-menu-guide-mcp",
+  "version": "1.0.0"
+ },
+ "spa-menu-tracker-mcp": {
+  "package": "@mrfentmen/spa-menu-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "space-heater-safety-mcp": {
+  "package": "@mrfentmen/space-heater-safety-mcp",
+  "version": "1.0.0"
+ },
+ "space-launches-mcp": {
+  "package": "space-launches-mcp",
+  "version": "1.0.3"
+ },
+ "space-weather-mcp": {
+  "package": "space-weather-mcp",
+  "version": "1.0.2"
+ },
+ "spacedevs-mcp": {
+  "package": "spacedevs-mcp",
+  "version": "1.1.5"
+ },
+ "spaceflight-news-api-mcp": {
+  "package": "spaceflight-news-api-mcp",
+  "version": "1.0.1"
+ },
+ "spaceflight-news-mcp": {
+  "package": "spaceflight-news-mcp",
+  "version": "1.0.2"
+ },
+ "spaceweather-mcp": {
+  "package": "@mrfentmen/spaceweather-mcp",
+  "version": "1.0.1"
+ },
+ "spare-tire-change-mcp": {
+  "package": "@mrfentmen/spare-tire-change-mcp",
+  "version": "1.0.0"
+ },
+ "spark-plug-gap-guide-mcp": {
+  "package": "@mrfentmen/spark-plug-gap-guide-mcp",
+  "version": "1.0.0"
+ },
+ "sparql-mcp": {
+  "package": "@mrfentmen/sparql-mcp",
+  "version": "1.0.0"
+ },
+ "spdx-mcp": {
+  "package": "spdx-mcp",
+  "version": "1.0.2"
+ },
+ "speaker-placement-mcp": {
+  "package": "@mrfentmen/speaker-placement-mcp",
+  "version": "1.0.0"
+ },
+ "spectrum-bill-explainer-mcp": {
+  "package": "@mrfentmen/spectrum-bill-explainer-mcp",
+  "version": "1.0.0"
+ },
+ "spectrum-license-checklist-mcp": {
+  "package": "@mrfentmen/spectrum-license-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "spectrum-license-guide-mcp": {
+  "package": "@mrfentmen/spectrum-license-guide-mcp",
+  "version": "1.0.0"
  }
 }
