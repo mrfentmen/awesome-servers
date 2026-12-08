@@ -17798,5 +17798,205 @@
  "randomuser-mcp": {
   "package": "@mrfentmen/randomuser-mcp",
   "version": "1.0.2"
+ },
+ "range-hood-duct-guide-mcp": {
+  "package": "@mrfentmen/range-hood-duct-guide-mcp",
+  "version": "1.0.0"
+ },
+ "rappel-setup-guide-mcp": {
+  "package": "@mrfentmen/rappel-setup-guide-mcp",
+  "version": "1.0.0"
+ },
+ "rascal-mcp": {
+  "package": "@mrfentmen/rascal-mcp",
+  "version": "1.0.0"
+ },
+ "rascript-mcp": {
+  "package": "@mrfentmen/rascript-mcp",
+  "version": "1.0.0"
+ },
+ "raw-diet-portion-mcp": {
+  "package": "@mrfentmen/raw-diet-portion-mcp",
+  "version": "1.0.0"
+ },
+ "rawg-mcp": {
+  "package": "rawg-mcp",
+  "version": "1.1.3"
+ },
+ "razor-blade-swap-mcp": {
+  "package": "@mrfentmen/razor-blade-swap-mcp",
+  "version": "1.0.0"
+ },
+ "rcl-mcp": {
+  "package": "@mrfentmen/rcl-mcp",
+  "version": "1.0.0"
+ },
+ "rcsb-pdb-mcp": {
+  "package": "@mrfentmen/rcsb-pdb-mcp",
+  "version": "1.0.0"
+ },
+ "rdap-mcp": {
+  "package": "@mrfentmen/rdap-mcp",
+  "version": "1.0.0"
+ },
+ "reactome-mcp": {
+  "package": "reactome-mcp",
+  "version": "1.0.3"
+ },
+ "readwise-mcp": {
+  "package": "@mrfentmen/readwise-mcp",
+  "version": "1.0.5"
+ },
+ "real-estate-exam-prep-mcp": {
+  "package": "@mrfentmen/real-estate-exam-prep-mcp",
+  "version": "1.0.0"
+ },
+ "real-estate-license-prep-mcp": {
+  "package": "@mrfentmen/real-estate-license-prep-mcp",
+  "version": "1.0.0"
+ },
+ "realbasic-mcp": {
+  "package": "@mrfentmen/realbasic-mcp",
+  "version": "1.0.0"
+ },
+ "reason-mcp": {
+  "package": "@mrfentmen/reason-mcp",
+  "version": "1.0.0"
+ },
+ "reasonligo-mcp": {
+  "package": "@mrfentmen/reasonligo-mcp",
+  "version": "1.0.0"
+ },
+ "reasonml-mcp": {
+  "package": "@mrfentmen/reasonml-mcp",
+  "version": "1.0.0"
+ },
+ "rebol-mcp": {
+  "package": "@mrfentmen/rebol-mcp",
+  "version": "1.0.0"
+ },
+ "rebrickable-mcp": {
+  "package": "rebrickable-mcp",
+  "version": "1.0.3"
+ },
+ "record-store-finder-mcp": {
+  "package": "@mrfentmen/record-store-finder-mcp",
+  "version": "1.0.0"
+ },
+ "records-request-audit-mcp": {
+  "package": "@mrfentmen/records-request-audit-mcp",
+  "version": "1.0.0"
+ },
+ "records-request-checklist-mcp": {
+  "package": "@mrfentmen/records-request-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "records-request-compare-mcp": {
+  "package": "@mrfentmen/records-request-compare-mcp",
+  "version": "1.0.0"
+ },
+ "records-request-tracker-mcp": {
+  "package": "@mrfentmen/records-request-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "recruiting-board-guide-mcp": {
+  "package": "@mrfentmen/recruiting-board-guide-mcp",
+  "version": "1.0.0"
+ },
+ "recycling-route-tracker-mcp": {
+  "package": "@mrfentmen/recycling-route-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "red-cross-blood-drive-mcp": {
+  "package": "@mrfentmen/red-cross-blood-drive-mcp",
+  "version": "1.0.0"
+ },
+ "red-mcp": {
+  "package": "@mrfentmen/red-mcp",
+  "version": "1.0.0"
+ },
+ "redcode-mcp": {
+  "package": "@mrfentmen/redcode-mcp",
+  "version": "1.0.0"
+ },
+ "reddit-mcp": {
+  "package": "@mrfentmen/reddit-mcp",
+  "version": "1.1.0"
+ },
+ "redfin-tour-scheduler-mcp": {
+  "package": "@mrfentmen/redfin-tour-scheduler-mcp",
+  "version": "1.0.0"
+ },
+ "redirection-mcp": {
+  "package": "redirection-mcp",
+  "version": "1.0.0"
+ },
+ "redscript-mcp": {
+  "package": "@mrfentmen/redscript-mcp",
+  "version": "1.0.0"
+ },
+ "referee-log-audit-mcp": {
+  "package": "@mrfentmen/referee-log-audit-mcp",
+  "version": "1.0.0"
+ },
+ "referee-log-guide-mcp": {
+  "package": "@mrfentmen/referee-log-guide-mcp",
+  "version": "1.0.0"
+ },
+ "referee-log-tracker-mcp": {
+  "package": "@mrfentmen/referee-log-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "referee-schedule-planner-mcp": {
+  "package": "@mrfentmen/referee-schedule-planner-mcp",
+  "version": "1.0.0"
+ },
+ "referral-program-checklist-mcp": {
+  "package": "@mrfentmen/referral-program-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "referral-program-tracker-mcp": {
+  "package": "@mrfentmen/referral-program-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "referral-track-checklist-mcp": {
+  "package": "@mrfentmen/referral-track-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "refinance-break-even-mcp": {
+  "package": "@mrfentmen/refinance-break-even-mcp",
+  "version": "1.0.0"
+ },
+ "regex-mcp": {
+  "package": "@mrfentmen/regex-mcp",
+  "version": "1.0.2"
+ },
+ "registrar-checklist-mcp": {
+  "package": "@mrfentmen/registrar-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "registrar-guide-mcp": {
+  "package": "@mrfentmen/registrar-guide-mcp",
+  "version": "1.0.0"
+ },
+ "registrar-planner-mcp": {
+  "package": "@mrfentmen/registrar-planner-mcp",
+  "version": "1.0.0"
+ },
+ "registrar-tracker-mcp": {
+  "package": "@mrfentmen/registrar-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "rehearsal-dinner-plan-mcp": {
+  "package": "@mrfentmen/rehearsal-dinner-plan-mcp",
+  "version": "1.0.0"
+ },
+ "release-notes-audit-mcp": {
+  "package": "@mrfentmen/release-notes-audit-mcp",
+  "version": "1.0.0"
+ },
+ "release-notes-forge-mcp": {
+  "package": "release-notes-forge-mcp",
+  "version": "1.0.2"
  }
 }
