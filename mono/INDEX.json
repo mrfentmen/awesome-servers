@@ -10198,5 +10198,205 @@
  "ice-axe-length-mcp": {
   "package": "@mrfentmen/ice-axe-length-mcp",
   "version": "1.0.0"
+ },
+ "ice-cream-maker-guide-mcp": {
+  "package": "@mrfentmen/ice-cream-maker-guide-mcp",
+  "version": "1.0.0"
+ },
+ "ice-fishing-guide-mcp": {
+  "package": "@mrfentmen/ice-fishing-guide-mcp",
+  "version": "1.0.0"
+ },
+ "ice-maker-clean-guide-mcp": {
+  "package": "@mrfentmen/ice-maker-clean-guide-mcp",
+  "version": "1.0.0"
+ },
+ "ice-melt-compare-mcp": {
+  "package": "@mrfentmen/ice-melt-compare-mcp",
+  "version": "1.0.0"
+ },
+ "ice-shelter-setup-mcp": {
+  "package": "@mrfentmen/ice-shelter-setup-mcp",
+  "version": "1.0.0"
+ },
+ "icebox-mcp": {
+  "package": "icebox-mcp",
+  "version": "1.0.6"
+ },
+ "ics-generator-mcp": {
+  "package": "ics-generator-mcp",
+  "version": "1.0.3"
+ },
+ "id-guard-audit-mcp": {
+  "package": "@mrfentmen/id-guard-audit-mcp",
+  "version": "1.0.0"
+ },
+ "id-guard-compare-mcp": {
+  "package": "@mrfentmen/id-guard-compare-mcp",
+  "version": "1.0.0"
+ },
+ "id-guard-guide-mcp": {
+  "package": "@mrfentmen/id-guard-guide-mcp",
+  "version": "1.0.0"
+ },
+ "identity-theft-audit-mcp": {
+  "package": "@mrfentmen/identity-theft-audit-mcp",
+  "version": "1.0.0"
+ },
+ "identity-theft-checklist-mcp": {
+  "package": "@mrfentmen/identity-theft-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "identity-theft-guide-mcp": {
+  "package": "@mrfentmen/identity-theft-guide-mcp",
+  "version": "1.0.0"
+ },
+ "identity-theft-tracker-mcp": {
+  "package": "@mrfentmen/identity-theft-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "idl-mcp": {
+  "package": "@mrfentmen/idl-mcp",
+  "version": "1.0.0"
+ },
+ "idris-mcp": {
+  "package": "@mrfentmen/idris-mcp",
+  "version": "1.0.0"
+ },
+ "iec61970-cim-mcp": {
+  "package": "@mrfentmen/iec61970-cim-mcp",
+  "version": "1.0.0"
+ },
+ "ieee2030-5-mcp": {
+  "package": "@mrfentmen/ieee2030-5-mcp",
+  "version": "1.0.0"
+ },
+ "ielts-band-check-mcp": {
+  "package": "@mrfentmen/ielts-band-check-mcp",
+  "version": "1.0.0"
+ },
+ "iep-plan-compare-mcp": {
+  "package": "@mrfentmen/iep-plan-compare-mcp",
+  "version": "1.0.0"
+ },
+ "iep-tracker-checklist-mcp": {
+  "package": "@mrfentmen/iep-tracker-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "iep-tracker-guide-mcp": {
+  "package": "@mrfentmen/iep-tracker-guide-mcp",
+  "version": "1.0.0"
+ },
+ "ietf-mcp": {
+  "package": "ietf-mcp",
+  "version": "1.0.2"
+ },
+ "ifandco-mcp": {
+  "package": "ifandco-mcp",
+  "version": "1.0.7"
+ },
+ "ifdb-mcp-server": {
+  "package": "ifdb-mcp-server",
+  "version": "1.0.0"
+ },
+ "igloo-block-guide-mcp": {
+  "package": "@mrfentmen/igloo-block-guide-mcp",
+  "version": "1.0.0"
+ },
+ "igor-pro-mcp": {
+  "package": "@mrfentmen/igor-pro-mcp",
+  "version": "1.0.0"
+ },
+ "ikea-room-planner-mcp": {
+  "package": "@mrfentmen/ikea-room-planner-mcp",
+  "version": "1.0.0"
+ },
+ "ikea-stock-checker-mcp": {
+  "package": "@mrfentmen/ikea-stock-checker-mcp",
+  "version": "1.0.0"
+ },
+ "il-assembly-mcp": {
+  "package": "@mrfentmen/il-assembly-mcp",
+  "version": "1.0.0"
+ },
+ "image-tools-mcp": {
+  "package": "@mrfentmen/image-tools-mcp",
+  "version": "1.0.4"
+ },
+ "imagej-macro-mcp": {
+  "package": "@mrfentmen/imagej-macro-mcp",
+  "version": "1.0.0"
+ },
+ "imba-mcp": {
+  "package": "@mrfentmen/imba-mcp",
+  "version": "1.0.0"
+ },
+ "imf-mcp": {
+  "package": "@mrfentmen/imf-mcp",
+  "version": "1.0.0"
+ },
+ "imhex-pattern-mcp": {
+  "package": "@mrfentmen/imhex-pattern-mcp",
+  "version": "1.0.0"
+ },
+ "immigration-form-audit-mcp": {
+  "package": "@mrfentmen/immigration-form-audit-mcp",
+  "version": "1.0.0"
+ },
+ "ims-db-mcp": {
+  "package": "@mrfentmen/ims-db-mcp",
+  "version": "1.0.1"
+ },
+ "inaturalist-mcp": {
+  "package": "@mrfentmen/inaturalist-mcp",
+  "version": "1.0.4"
+ },
+ "inci-mcp": {
+  "package": "@mrfentmen/inci-mcp",
+  "version": "1.0.1"
+ },
+ "incident-timeline-mcp": {
+  "package": "incident-timeline-mcp",
+  "version": "1.0.2"
+ },
+ "increase-mcp": {
+  "package": "increase-mcp",
+  "version": "1.0.0"
+ },
+ "independent-cafe-drink-estimate-mcp": {
+  "package": "@mrfentmen/independent-cafe-drink-estimate-mcp",
+  "version": "1.0.0"
+ },
+ "independent-reserve-mcp": {
+  "package": "independent-reserve-mcp",
+  "version": "1.0.2"
+ },
+ "inference-cost-audit-mcp": {
+  "package": "@mrfentmen/inference-cost-audit-mcp",
+  "version": "1.0.0"
+ },
+ "inference-cost-tracker-mcp": {
+  "package": "@mrfentmen/inference-cost-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "infisical-mcp": {
+  "package": "infisical-mcp",
+  "version": "1.0.3"
+ },
+ "inform7-mcp": {
+  "package": "@mrfentmen/inform7-mcp",
+  "version": "1.0.0"
+ },
+ "ini-mcp": {
+  "package": "@mrfentmen/ini-mcp",
+  "version": "1.0.1"
+ },
+ "injury-log-checklist-mcp": {
+  "package": "@mrfentmen/injury-log-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "ink-mcp": {
+  "package": "@mrfentmen/ink-mcp",
+  "version": "1.0.0"
  }
 }
