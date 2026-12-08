@@ -5198,5 +5198,205 @@
  "denver-red-rocks-show-plan-mcp": {
   "package": "@mrfentmen/denver-red-rocks-show-plan-mcp",
   "version": "1.0.0"
+ },
+ "denver-red-rocks-show-sim-mcp": {
+  "package": "@mrfentmen/denver-red-rocks-show-sim-mcp",
+  "version": "1.0.0"
+ },
+ "denver-ski-day-trip-plan-mcp": {
+  "package": "@mrfentmen/denver-ski-day-trip-plan-mcp",
+  "version": "1.0.0"
+ },
+ "denver-ski-day-trip-track-mcp": {
+  "package": "@mrfentmen/denver-ski-day-trip-track-mcp",
+  "version": "1.0.0"
+ },
+ "dependency-drift-mcp": {
+  "package": "dependency-drift-mcp",
+  "version": "1.0.6"
+ },
+ "dependency-license-change-mcp": {
+  "package": "dependency-license-change-mcp",
+  "version": "1.0.5"
+ },
+ "deploy-pipeline-audit-mcp": {
+  "package": "@mrfentmen/deploy-pipeline-audit-mcp",
+  "version": "1.0.0"
+ },
+ "deploy-pipeline-compare-mcp": {
+  "package": "@mrfentmen/deploy-pipeline-compare-mcp",
+  "version": "1.0.0"
+ },
+ "deploy-pipeline-tracker-mcp": {
+  "package": "@mrfentmen/deploy-pipeline-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "deployment-pack-list-checklist-mcp": {
+  "package": "@mrfentmen/deployment-pack-list-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "deployment-pack-list-compare-mcp": {
+  "package": "@mrfentmen/deployment-pack-list-compare-mcp",
+  "version": "1.0.0"
+ },
+ "deployment-pack-list-guide-mcp": {
+  "package": "@mrfentmen/deployment-pack-list-guide-mcp",
+  "version": "1.0.0"
+ },
+ "deployment-pack-list-tracker-mcp": {
+  "package": "@mrfentmen/deployment-pack-list-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "deposition-prep-guide-mcp": {
+  "package": "@mrfentmen/deposition-prep-guide-mcp",
+  "version": "1.0.0"
+ },
+ "deps-dev-mcp": {
+  "package": "@mrfentmen/deps-dev-mcp",
+  "version": "1.0.0"
+ },
+ "deribit-mcp": {
+  "package": "@mrfentmen/deribit-mcp",
+  "version": "1.0.0"
+ },
+ "dermatology-checklist-mcp": {
+  "package": "@mrfentmen/dermatology-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "dermatology-tracker-mcp": {
+  "package": "@mrfentmen/dermatology-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "destiny2-mcp": {
+  "package": "destiny2-mcp",
+  "version": "1.0.3"
+ },
+ "detective-case-basics-audit-mcp": {
+  "package": "@mrfentmen/detective-case-basics-audit-mcp",
+  "version": "1.0.0"
+ },
+ "detective-case-basics-plan-mcp": {
+  "package": "@mrfentmen/detective-case-basics-plan-mcp",
+  "version": "1.0.0"
+ },
+ "deviantart-mcp": {
+  "package": "deviantart-mcp",
+  "version": "1.0.3"
+ },
+ "devrant-mcp": {
+  "package": "devrant-mcp",
+  "version": "1.0.6"
+ },
+ "devto-mcp": {
+  "package": "@mrfentmen/devto-mcp",
+  "version": "1.1.0"
+ },
+ "dewalt-battery-picker-mcp": {
+  "package": "@mrfentmen/dewalt-battery-picker-mcp",
+  "version": "1.0.0"
+ },
+ "dexscreener-mcp": {
+  "package": "@mrfentmen/dexscreener-mcp",
+  "version": "1.1.0"
+ },
+ "dhall-mcp": {
+  "package": "@mrfentmen/dhall-mcp",
+  "version": "1.0.0"
+ },
+ "dhl-express-tracker-mcp": {
+  "package": "@mrfentmen/dhl-express-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "diaper-bag-pack-list-mcp": {
+  "package": "@mrfentmen/diaper-bag-pack-list-mcp",
+  "version": "1.0.0"
+ },
+ "diaper-size-chart-mcp": {
+  "package": "@mrfentmen/diaper-size-chart-mcp",
+  "version": "1.0.0"
+ },
+ "dicebear-mcp": {
+  "package": "@mrfentmen/dicebear-mcp",
+  "version": "1.0.0"
+ },
+ "dictionary-mcp": {
+  "package": "@mrfentmen/dictionary-mcp",
+  "version": "1.0.1"
+ },
+ "diesel-mcp": {
+  "package": "@mrfentmen/diesel-mcp",
+  "version": "1.0.0"
+ },
+ "diff-mcp": {
+  "package": "@mrfentmen/diff-mcp",
+  "version": "1.0.5"
+ },
+ "digikey-mcp": {
+  "package": "digikey-mcp",
+  "version": "1.0.0"
+ },
+ "digimon-mcp": {
+  "package": "digimon-mcp",
+  "version": "1.0.6"
+ },
+ "digital-command-language-mcp": {
+  "package": "@mrfentmen/digital-command-language-mcp",
+  "version": "1.0.0"
+ },
+ "digitalnz-mcp": {
+  "package": "digitalnz-mcp",
+  "version": "1.0.5"
+ },
+ "dim-sum-guide-mcp": {
+  "package": "@mrfentmen/dim-sum-guide-mcp",
+  "version": "1.0.0"
+ },
+ "dior-mcp": {
+  "package": "dior-mcp",
+  "version": "1.1.1"
+ },
+ "directus-mcp": {
+  "package": "directus-mcp",
+  "version": "1.0.7"
+ },
+ "directv-stream-picker-mcp": {
+  "package": "@mrfentmen/directv-stream-picker-mcp",
+  "version": "1.0.0"
+ },
+ "directx-3d-file-mcp": {
+  "package": "@mrfentmen/directx-3d-file-mcp",
+  "version": "1.0.0"
+ },
+ "dirt-bike-mix-ratio-mcp": {
+  "package": "@mrfentmen/dirt-bike-mix-ratio-mcp",
+  "version": "1.0.0"
+ },
+ "disaster-disaster-supplies-index-mcp": {
+  "package": "@mrfentmen/disaster-disaster-supplies-index-mcp",
+  "version": "1.0.0"
+ },
+ "disaster-disaster-supplies-plan-mcp": {
+  "package": "@mrfentmen/disaster-disaster-supplies-plan-mcp",
+  "version": "1.0.0"
+ },
+ "disaster-disaster-supplies-sim-mcp": {
+  "package": "@mrfentmen/disaster-disaster-supplies-sim-mcp",
+  "version": "1.0.0"
+ },
+ "disaster-family-reunify-check-mcp": {
+  "package": "@mrfentmen/disaster-family-reunify-check-mcp",
+  "version": "1.0.0"
+ },
+ "disaster-family-reunify-index-mcp": {
+  "package": "@mrfentmen/disaster-family-reunify-index-mcp",
+  "version": "1.0.0"
+ },
+ "disaster-family-reunify-match-mcp": {
+  "package": "@mrfentmen/disaster-family-reunify-match-mcp",
+  "version": "1.0.0"
+ },
+ "disaster-family-reunify-plan-mcp": {
+  "package": "@mrfentmen/disaster-family-reunify-plan-mcp",
+  "version": "1.0.0"
  }
 }
