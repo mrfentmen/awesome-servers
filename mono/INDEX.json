@@ -15998,5 +15998,205 @@
  "peloton-class-schedule-mcp": {
   "package": "@mrfentmen/peloton-class-schedule-mcp",
   "version": "1.0.0"
+ },
+ "peloton-workout-picker-mcp": {
+  "package": "@mrfentmen/peloton-workout-picker-mcp",
+  "version": "1.0.0"
+ },
+ "peony-support-guide-mcp": {
+  "package": "@mrfentmen/peony-support-guide-mcp",
+  "version": "1.0.0"
+ },
+ "pep8-mcp": {
+  "package": "@mrfentmen/pep8-mcp",
+  "version": "1.0.0"
+ },
+ "pepper-cage-support-mcp": {
+  "package": "@mrfentmen/pepper-cage-support-mcp",
+  "version": "1.0.0"
+ },
+ "pepper-grow-guide-mcp": {
+  "package": "@mrfentmen/pepper-grow-guide-mcp",
+  "version": "1.0.0"
+ },
+ "pepxml-mcp": {
+  "package": "@mrfentmen/pepxml-mcp",
+  "version": "1.0.0"
+ },
+ "performance-review-audit-mcp": {
+  "package": "@mrfentmen/performance-review-audit-mcp",
+  "version": "1.0.0"
+ },
+ "performance-review-checklist-mcp": {
+  "package": "@mrfentmen/performance-review-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "performance-review-compare-mcp": {
+  "package": "@mrfentmen/performance-review-compare-mcp",
+  "version": "1.0.0"
+ },
+ "performance-review-guide-mcp": {
+  "package": "@mrfentmen/performance-review-guide-mcp",
+  "version": "1.0.0"
+ },
+ "pergola-build-plan-mcp": {
+  "package": "@mrfentmen/pergola-build-plan-mcp",
+  "version": "1.0.0"
+ },
+ "perl-mcp": {
+  "package": "@mrfentmen/perl-mcp",
+  "version": "1.0.0"
+ },
+ "permission-audit-compare-mcp": {
+  "package": "@mrfentmen/permission-audit-compare-mcp",
+  "version": "1.0.0"
+ },
+ "permit-application-audit-mcp": {
+  "package": "@mrfentmen/permit-application-audit-mcp",
+  "version": "1.0.0"
+ },
+ "permit-application-compare-mcp": {
+  "package": "@mrfentmen/permit-application-compare-mcp",
+  "version": "1.0.0"
+ },
+ "permit-pull-audit-mcp": {
+  "package": "@mrfentmen/permit-pull-audit-mcp",
+  "version": "1.0.0"
+ },
+ "permit-pull-compare-mcp": {
+  "package": "@mrfentmen/permit-pull-compare-mcp",
+  "version": "1.0.0"
+ },
+ "permit-pull-guide-mcp": {
+  "package": "@mrfentmen/permit-pull-guide-mcp",
+  "version": "1.0.0"
+ },
+ "persimmon-ripen-guide-mcp": {
+  "package": "@mrfentmen/persimmon-ripen-guide-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-ant-trail-bait-check-mcp": {
+  "package": "@mrfentmen/pest-control-ant-trail-bait-check-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-ant-trail-bait-compare-mcp": {
+  "package": "@mrfentmen/pest-control-ant-trail-bait-compare-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-ant-trail-bait-cost-mcp": {
+  "package": "@mrfentmen/pest-control-ant-trail-bait-cost-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-ant-trail-bait-match-mcp": {
+  "package": "@mrfentmen/pest-control-ant-trail-bait-match-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-ant-trail-bait-plan-mcp": {
+  "package": "@mrfentmen/pest-control-ant-trail-bait-plan-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-ant-trail-bait-sim-mcp": {
+  "package": "@mrfentmen/pest-control-ant-trail-bait-sim-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-ant-trail-bait-track-mcp": {
+  "package": "@mrfentmen/pest-control-ant-trail-bait-track-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-guide-mcp": {
+  "package": "@mrfentmen/pest-control-guide-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-mosquito-yard-dump-compare-mcp": {
+  "package": "@mrfentmen/pest-control-mosquito-yard-dump-compare-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-mosquito-yard-dump-index-mcp": {
+  "package": "@mrfentmen/pest-control-mosquito-yard-dump-index-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-mosquito-yard-dump-sim-mcp": {
+  "package": "@mrfentmen/pest-control-mosquito-yard-dump-sim-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-mosquito-yard-dump-track-mcp": {
+  "package": "@mrfentmen/pest-control-mosquito-yard-dump-track-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-mouse-entry-seal-check-mcp": {
+  "package": "@mrfentmen/pest-control-mouse-entry-seal-check-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-mouse-entry-seal-compare-mcp": {
+  "package": "@mrfentmen/pest-control-mouse-entry-seal-compare-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-mouse-entry-seal-cost-mcp": {
+  "package": "@mrfentmen/pest-control-mouse-entry-seal-cost-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-mouse-entry-seal-index-mcp": {
+  "package": "@mrfentmen/pest-control-mouse-entry-seal-index-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-mouse-entry-seal-match-mcp": {
+  "package": "@mrfentmen/pest-control-mouse-entry-seal-match-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-mouse-entry-seal-plan-mcp": {
+  "package": "@mrfentmen/pest-control-mouse-entry-seal-plan-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-mouse-entry-seal-track-mcp": {
+  "package": "@mrfentmen/pest-control-mouse-entry-seal-track-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-pantry-moth-trap-check-mcp": {
+  "package": "@mrfentmen/pest-control-pantry-moth-trap-check-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-pantry-moth-trap-cost-mcp": {
+  "package": "@mrfentmen/pest-control-pantry-moth-trap-cost-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-pantry-moth-trap-index-mcp": {
+  "package": "@mrfentmen/pest-control-pantry-moth-trap-index-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-pantry-moth-trap-match-mcp": {
+  "package": "@mrfentmen/pest-control-pantry-moth-trap-match-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-pantry-moth-trap-sim-mcp": {
+  "package": "@mrfentmen/pest-control-pantry-moth-trap-sim-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-wasp-nest-watch-compare-mcp": {
+  "package": "@mrfentmen/pest-control-wasp-nest-watch-compare-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-wasp-nest-watch-cost-mcp": {
+  "package": "@mrfentmen/pest-control-wasp-nest-watch-cost-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-wasp-nest-watch-plan-mcp": {
+  "package": "@mrfentmen/pest-control-wasp-nest-watch-plan-mcp",
+  "version": "1.0.0"
+ },
+ "pest-control-wasp-nest-watch-sim-mcp": {
+  "package": "@mrfentmen/pest-control-wasp-nest-watch-sim-mcp",
+  "version": "1.0.0"
+ },
+ "pest-mealybug-wipe-mcp": {
+  "package": "@mrfentmen/pest-mealybug-wipe-mcp",
+  "version": "1.0.0"
+ },
+ "pet-adoption-checklist-mcp": {
+  "package": "@mrfentmen/pet-adoption-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "pet-adoption-compare-mcp": {
+  "package": "@mrfentmen/pet-adoption-compare-mcp",
+  "version": "1.0.0"
  }
 }
