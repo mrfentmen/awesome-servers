@@ -23998,5 +23998,205 @@
  "weatherbit-mcp": {
   "package": "weatherbit-mcp",
   "version": "1.0.3"
+ },
+ "weaviate-mcp": {
+  "package": "weaviate-mcp",
+  "version": "1.0.3"
+ },
+ "weaving-warp-calc-mcp": {
+  "package": "@mrfentmen/weaving-warp-calc-mcp",
+  "version": "1.0.0"
+ },
+ "webassembly-interface-type-mcp": {
+  "package": "@mrfentmen/webassembly-interface-type-mcp",
+  "version": "1.0.0"
+ },
+ "webassembly-mcp": {
+  "package": "@mrfentmen/webassembly-mcp",
+  "version": "1.0.0"
+ },
+ "weber-grill-guide-mcp": {
+  "package": "@mrfentmen/weber-grill-guide-mcp",
+  "version": "1.0.0"
+ },
+ "webidl-mcp": {
+  "package": "@mrfentmen/webidl-mcp",
+  "version": "1.0.0"
+ },
+ "webvtt-mcp": {
+  "package": "@mrfentmen/webvtt-mcp",
+  "version": "1.0.0"
+ },
+ "wedding-budget-split-mcp": {
+  "package": "@mrfentmen/wedding-budget-split-mcp",
+  "version": "1.0.0"
+ },
+ "wedding-officiant-compare-mcp": {
+  "package": "@mrfentmen/wedding-officiant-compare-mcp",
+  "version": "1.0.0"
+ },
+ "wedding-plan-audit-mcp": {
+  "package": "@mrfentmen/wedding-plan-audit-mcp",
+  "version": "1.0.0"
+ },
+ "weight-dist-hitch-guide-mcp": {
+  "package": "@mrfentmen/weight-dist-hitch-guide-mcp",
+  "version": "1.0.0"
+ },
+ "weightsbiases-mcp": {
+  "package": "weightsbiases-mcp",
+  "version": "1.1.2"
+ },
+ "welding-shop-checklist-mcp": {
+  "package": "@mrfentmen/welding-shop-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "well-permit-compare-mcp": {
+  "package": "@mrfentmen/well-permit-compare-mcp",
+  "version": "1.0.0"
+ },
+ "well-permit-guide-mcp": {
+  "package": "@mrfentmen/well-permit-guide-mcp",
+  "version": "1.0.0"
+ },
+ "well-permit-tracker-mcp": {
+  "package": "@mrfentmen/well-permit-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "well-pump-guide-mcp": {
+  "package": "@mrfentmen/well-pump-guide-mcp",
+  "version": "1.0.0"
+ },
+ "wellcome-mcp": {
+  "package": "wellcome-mcp",
+  "version": "1.0.3"
+ },
+ "wesl-mcp": {
+  "package": "@mrfentmen/wesl-mcp",
+  "version": "1.0.0"
+ },
+ "wger-mcp": {
+  "package": "@mrfentmen/wger-mcp",
+  "version": "1.0.5"
+ },
+ "wget-config-mcp": {
+  "package": "@mrfentmen/wget-config-mcp",
+  "version": "1.0.0"
+ },
+ "wgl-mcp": {
+  "package": "@mrfentmen/wgl-mcp",
+  "version": "1.0.0"
+ },
+ "wgsl-mcp": {
+  "package": "@mrfentmen/wgsl-mcp",
+  "version": "1.0.0"
+ },
+ "wheel-alignment-sign-mcp": {
+  "package": "@mrfentmen/wheel-alignment-sign-mcp",
+  "version": "1.0.0"
+ },
+ "whiley-mcp": {
+  "package": "@mrfentmen/whiley-mcp",
+  "version": "1.0.0"
+ },
+ "whiskyhunter-mcp": {
+  "package": "whiskyhunter-mcp",
+  "version": "1.0.5"
+ },
+ "white-house-briefing-mcp": {
+  "package": "@mrfentmen/white-house-briefing-mcp",
+  "version": "1.0.0"
+ },
+ "white-noise-picker-mcp": {
+  "package": "@mrfentmen/white-noise-picker-mcp",
+  "version": "1.0.0"
+ },
+ "whitebit-mcp": {
+  "package": "whitebit-mcp",
+  "version": "1.0.3"
+ },
+ "whittle-knife-safety-mcp": {
+  "package": "@mrfentmen/whittle-knife-safety-mcp",
+  "version": "1.0.0"
+ },
+ "who-gho-mcp": {
+  "package": "@mrfentmen/who-gho-mcp",
+  "version": "1.0.0"
+ },
+ "who-mcp": {
+  "package": "who-mcp",
+  "version": "1.0.3"
+ },
+ "whois-mcp": {
+  "package": "@mrfentmen/whois-mcp",
+  "version": "1.0.3"
+ },
+ "whole-foods-delivery-scheduler-mcp": {
+  "package": "@mrfentmen/whole-foods-delivery-scheduler-mcp",
+  "version": "1.0.0"
+ },
+ "whole-house-fan-guide-mcp": {
+  "package": "@mrfentmen/whole-house-fan-guide-mcp",
+  "version": "1.0.0"
+ },
+ "why3-mcp": {
+  "package": "@mrfentmen/why3-mcp",
+  "version": "1.0.0"
+ },
+ "wifi-secure-compare-mcp": {
+  "package": "@mrfentmen/wifi-secure-compare-mcp",
+  "version": "1.0.0"
+ },
+ "wikibooks-mcp": {
+  "package": "wikibooks-mcp",
+  "version": "1.0.3"
+ },
+ "wikidata-mcp": {
+  "package": "@mrfentmen/wikidata-mcp",
+  "version": "1.0.3"
+ },
+ "wikimedia-commons-mcp": {
+  "package": "@mrfentmen/wikimedia-commons-mcp",
+  "version": "1.0.0"
+ },
+ "wikinews-mcp": {
+  "package": "wikinews-mcp",
+  "version": "1.0.3"
+ },
+ "wikipedia-mcp": {
+  "package": "@mrfentmen/wikipedia-mcp",
+  "version": "1.0.3"
+ },
+ "wikipedia-pageviews-mcp": {
+  "package": "wikipedia-pageviews-mcp",
+  "version": "1.1.0"
+ },
+ "wikiquote-mcp": {
+  "package": "wikiquote-mcp",
+  "version": "1.0.3"
+ },
+ "wikisource-mcp": {
+  "package": "wikisource-mcp",
+  "version": "1.0.3"
+ },
+ "wikispecies-mcp": {
+  "package": "wikispecies-mcp",
+  "version": "1.0.3"
+ },
+ "wikitrending-mcp": {
+  "package": "wikitrending-mcp",
+  "version": "1.0.3"
+ },
+ "wikivoyage-mcp": {
+  "package": "wikivoyage-mcp",
+  "version": "1.0.5"
+ },
+ "wiktionary-mcp": {
+  "package": "wiktionary-mcp",
+  "version": "1.0.3"
+ },
+ "wildfire-burn-scar-cost-mcp": {
+  "package": "@mrfentmen/wildfire-burn-scar-cost-mcp",
+  "version": "1.0.0"
  }
 }
