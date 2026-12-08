@@ -22998,5 +22998,205 @@
  "unit-turn-tracker-mcp": {
   "package": "@mrfentmen/unit-turn-tracker-mcp",
   "version": "1.0.0"
+ },
+ "united-airlines-guide-mcp": {
+  "package": "@mrfentmen/united-airlines-guide-mcp",
+  "version": "1.0.0"
+ },
+ "united-mileageplus-tracker-mcp": {
+  "package": "@mrfentmen/united-mileageplus-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "unix-assembly-mcp": {
+  "package": "@mrfentmen/unix-assembly-mcp",
+  "version": "1.0.0"
+ },
+ "uno-mcp": {
+  "package": "@mrfentmen/uno-mcp",
+  "version": "1.0.0"
+ },
+ "unpaywall-mcp": {
+  "package": "@mrfentmen/unpaywall-mcp",
+  "version": "1.0.2"
+ },
+ "unpkg-mcp": {
+  "package": "unpkg-mcp",
+  "version": "1.0.2"
+ },
+ "unrealscript-mcp": {
+  "package": "@mrfentmen/unrealscript-mcp",
+  "version": "1.0.0"
+ },
+ "unstats-mcp": {
+  "package": "@mrfentmen/unstats-mcp",
+  "version": "1.0.1"
+ },
+ "untyped-plutus-core-mcp": {
+  "package": "@mrfentmen/untyped-plutus-core-mcp",
+  "version": "1.0.0"
+ },
+ "upbit-mcp": {
+  "package": "upbit-mcp",
+  "version": "1.0.2"
+ },
+ "upcitemdb-mcp": {
+  "package": "upcitemdb-mcp",
+  "version": "1.0.2"
+ },
+ "upf-mcp": {
+  "package": "@mrfentmen/upf-mcp",
+  "version": "1.0.0"
+ },
+ "ups-tracking-guide-mcp": {
+  "package": "@mrfentmen/ups-tracking-guide-mcp",
+  "version": "1.0.0"
+ },
+ "uptime-check-audit-mcp": {
+  "package": "@mrfentmen/uptime-check-audit-mcp",
+  "version": "1.0.0"
+ },
+ "uptime-check-checklist-mcp": {
+  "package": "@mrfentmen/uptime-check-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "uptime-check-tracker-mcp": {
+  "package": "@mrfentmen/uptime-check-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "uptime-kuma-mcp": {
+  "package": "uptime-kuma-mcp",
+  "version": "1.0.6"
+ },
+ "uptime-mcp": {
+  "package": "uptime-mcp",
+  "version": "1.0.3"
+ },
+ "uptimerobot-mcp": {
+  "package": "uptimerobot-mcp",
+  "version": "1.1.2"
+ },
+ "urban-dictionary-mcp": {
+  "package": "@mrfentmen/urban-dictionary-mcp",
+  "version": "1.0.3"
+ },
+ "urgent-care-checklist-mcp": {
+  "package": "@mrfentmen/urgent-care-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "uri-mcp": {
+  "package": "@mrfentmen/uri-mcp",
+  "version": "1.0.2"
+ },
+ "urlhaus-mcp": {
+  "package": "urlhaus-mcp",
+  "version": "1.0.7"
+ },
+ "urlscan-mcp": {
+  "package": "urlscan-mcp",
+  "version": "1.1.0"
+ },
+ "urweb-mcp": {
+  "package": "@mrfentmen/urweb-mcp",
+  "version": "1.0.0"
+ },
+ "usace-water-mcp": {
+  "package": "@mrfentmen/usace-water-mcp",
+  "version": "1.0.0"
+ },
+ "usajobs-mcp": {
+  "package": "usajobs-mcp",
+  "version": "1.0.5"
+ },
+ "usaspending-mcp": {
+  "package": "@mrfentmen/usaspending-mcp",
+  "version": "1.0.1"
+ },
+ "usda-food-mcp": {
+  "package": "usda-food-mcp",
+  "version": "1.0.3"
+ },
+ "usda-loan-guide-mcp": {
+  "package": "@mrfentmen/usda-loan-guide-mcp",
+  "version": "1.0.0"
+ },
+ "used-car-compare-mcp": {
+  "package": "@mrfentmen/used-car-compare-mcp",
+  "version": "1.0.0"
+ },
+ "uselessfacts-mcp": {
+  "package": "uselessfacts-mcp",
+  "version": "1.0.2"
+ },
+ "useragent-mcp": {
+  "package": "@mrfentmen/useragent-mcp",
+  "version": "1.0.1"
+ },
+ "usgs-earthquake-mcp": {
+  "package": "@mrfentmen/usgs-earthquake-mcp",
+  "version": "1.0.0"
+ },
+ "usgs-earthquakes-mcp": {
+  "package": "usgs-earthquakes-mcp",
+  "version": "1.0.2"
+ },
+ "usgs-mcp": {
+  "package": "usgs-mcp",
+  "version": "1.0.1"
+ },
+ "usgs-water-mcp": {
+  "package": "usgs-water-mcp",
+  "version": "1.0.5"
+ },
+ "usno-mcp": {
+  "package": "@mrfentmen/usno-mcp",
+  "version": "1.0.1"
+ },
+ "usps-mcp": {
+  "package": "usps-mcp",
+  "version": "1.0.4"
+ },
+ "usps-po-box-finder-mcp": {
+  "package": "@mrfentmen/usps-po-box-finder-mcp",
+  "version": "1.0.0"
+ },
+ "usps-postage-guide-mcp": {
+  "package": "@mrfentmen/usps-postage-guide-mcp",
+  "version": "1.0.0"
+ },
+ "usps-rate-finder-mcp": {
+  "package": "@mrfentmen/usps-rate-finder-mcp",
+  "version": "1.0.0"
+ },
+ "usps-tracking-guide-mcp": {
+  "package": "@mrfentmen/usps-tracking-guide-mcp",
+  "version": "1.0.0"
+ },
+ "utility-bill-audit-mcp": {
+  "package": "@mrfentmen/utility-bill-audit-mcp",
+  "version": "1.0.0"
+ },
+ "utility-bill-compare-mcp": {
+  "package": "@mrfentmen/utility-bill-compare-mcp",
+  "version": "1.0.0"
+ },
+ "utility-bill-help-compare-mcp": {
+  "package": "@mrfentmen/utility-bill-help-compare-mcp",
+  "version": "1.0.0"
+ },
+ "utility-transfer-plan-mcp": {
+  "package": "@mrfentmen/utility-transfer-plan-mcp",
+  "version": "1.0.0"
+ },
+ "utv-belt-change-mcp": {
+  "package": "@mrfentmen/utv-belt-change-mcp",
+  "version": "1.0.0"
+ },
+ "uuid-mcp": {
+  "package": "@mrfentmen/uuid-mcp",
+  "version": "1.0.5"
+ },
+ "va-benefits-claim-audit-mcp": {
+  "package": "@mrfentmen/va-benefits-claim-audit-mcp",
+  "version": "1.0.0"
  }
 }
