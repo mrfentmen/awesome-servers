@@ -6198,5 +6198,205 @@
  "edje-data-collection-mcp": {
   "package": "@mrfentmen/edje-data-collection-mcp",
   "version": "1.0.0"
+ },
+ "edl-cmx3600-mcp": {
+  "package": "@mrfentmen/edl-cmx3600-mcp",
+  "version": "1.0.1"
+ },
+ "edrv-mcp": {
+  "package": "edrv-mcp",
+  "version": "1.0.0"
+ },
+ "education-homework-help-check-mcp": {
+  "package": "@mrfentmen/education-homework-help-check-mcp",
+  "version": "1.0.0"
+ },
+ "education-homework-help-cost-mcp": {
+  "package": "@mrfentmen/education-homework-help-cost-mcp",
+  "version": "1.0.0"
+ },
+ "education-homework-help-index-mcp": {
+  "package": "@mrfentmen/education-homework-help-index-mcp",
+  "version": "1.0.0"
+ },
+ "education-lesson-plan-check-mcp": {
+  "package": "@mrfentmen/education-lesson-plan-check-mcp",
+  "version": "1.0.0"
+ },
+ "education-lesson-plan-index-mcp": {
+  "package": "@mrfentmen/education-lesson-plan-index-mcp",
+  "version": "1.0.0"
+ },
+ "education-lesson-plan-sim-mcp": {
+  "package": "@mrfentmen/education-lesson-plan-sim-mcp",
+  "version": "1.0.0"
+ },
+ "education-reading-level-cost-mcp": {
+  "package": "@mrfentmen/education-reading-level-cost-mcp",
+  "version": "1.0.0"
+ },
+ "education-reading-level-index-mcp": {
+  "package": "@mrfentmen/education-reading-level-index-mcp",
+  "version": "1.0.0"
+ },
+ "education-reading-level-match-mcp": {
+  "package": "@mrfentmen/education-reading-level-match-mcp",
+  "version": "1.0.0"
+ },
+ "education-science-fair-check-mcp": {
+  "package": "@mrfentmen/education-science-fair-check-mcp",
+  "version": "1.0.0"
+ },
+ "education-science-fair-index-mcp": {
+  "package": "@mrfentmen/education-science-fair-index-mcp",
+  "version": "1.0.0"
+ },
+ "education-science-fair-plan-mcp": {
+  "package": "@mrfentmen/education-science-fair-plan-mcp",
+  "version": "1.0.0"
+ },
+ "education-science-fair-sim-mcp": {
+  "package": "@mrfentmen/education-science-fair-sim-mcp",
+  "version": "1.0.0"
+ },
+ "education-study-break-match-mcp": {
+  "package": "@mrfentmen/education-study-break-match-mcp",
+  "version": "1.0.0"
+ },
+ "eff-mcp": {
+  "package": "@mrfentmen/eff-mcp",
+  "version": "1.0.0"
+ },
+ "egg-incubator-guide-mcp": {
+  "package": "@mrfentmen/egg-incubator-guide-mcp",
+  "version": "1.0.0"
+ },
+ "eiffel-mcp": {
+  "package": "@mrfentmen/eiffel-mcp",
+  "version": "1.0.0"
+ },
+ "elder-care-visit-plan-mcp": {
+  "package": "@mrfentmen/elder-care-visit-plan-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-breaker-panel-map-check-mcp": {
+  "package": "@mrfentmen/electrical-diy-breaker-panel-map-check-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-breaker-panel-map-compare-mcp": {
+  "package": "@mrfentmen/electrical-diy-breaker-panel-map-compare-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-breaker-panel-map-cost-mcp": {
+  "package": "@mrfentmen/electrical-diy-breaker-panel-map-cost-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-breaker-panel-map-match-mcp": {
+  "package": "@mrfentmen/electrical-diy-breaker-panel-map-match-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-breaker-panel-map-plan-mcp": {
+  "package": "@mrfentmen/electrical-diy-breaker-panel-map-plan-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-breaker-panel-map-track-mcp": {
+  "package": "@mrfentmen/electrical-diy-breaker-panel-map-track-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-dimmer-install-match-check-mcp": {
+  "package": "@mrfentmen/electrical-diy-dimmer-install-match-check-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-dimmer-install-match-cost-mcp": {
+  "package": "@mrfentmen/electrical-diy-dimmer-install-match-cost-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-dimmer-install-match-plan-mcp": {
+  "package": "@mrfentmen/electrical-diy-dimmer-install-match-plan-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-dimmer-install-match-track-mcp": {
+  "package": "@mrfentmen/electrical-diy-dimmer-install-match-track-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-led-retrofit-plan-check-mcp": {
+  "package": "@mrfentmen/electrical-diy-led-retrofit-plan-check-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-led-retrofit-plan-compare-mcp": {
+  "package": "@mrfentmen/electrical-diy-led-retrofit-plan-compare-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-led-retrofit-plan-cost-mcp": {
+  "package": "@mrfentmen/electrical-diy-led-retrofit-plan-cost-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-led-retrofit-plan-index-mcp": {
+  "package": "@mrfentmen/electrical-diy-led-retrofit-plan-index-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-led-retrofit-plan-match-mcp": {
+  "package": "@mrfentmen/electrical-diy-led-retrofit-plan-match-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-led-retrofit-plan-plan-mcp": {
+  "package": "@mrfentmen/electrical-diy-led-retrofit-plan-plan-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-led-retrofit-plan-sim-mcp": {
+  "package": "@mrfentmen/electrical-diy-led-retrofit-plan-sim-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-led-retrofit-plan-track-mcp": {
+  "package": "@mrfentmen/electrical-diy-led-retrofit-plan-track-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-outlet-swap-safe-check-mcp": {
+  "package": "@mrfentmen/electrical-diy-outlet-swap-safe-check-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-outlet-swap-safe-compare-mcp": {
+  "package": "@mrfentmen/electrical-diy-outlet-swap-safe-compare-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-outlet-swap-safe-cost-mcp": {
+  "package": "@mrfentmen/electrical-diy-outlet-swap-safe-cost-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-outlet-swap-safe-index-mcp": {
+  "package": "@mrfentmen/electrical-diy-outlet-swap-safe-index-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-outlet-swap-safe-plan-mcp": {
+  "package": "@mrfentmen/electrical-diy-outlet-swap-safe-plan-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-outlet-swap-safe-sim-mcp": {
+  "package": "@mrfentmen/electrical-diy-outlet-swap-safe-sim-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-outlet-swap-safe-track-mcp": {
+  "package": "@mrfentmen/electrical-diy-outlet-swap-safe-track-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-smoke-alarm-network-check-mcp": {
+  "package": "@mrfentmen/electrical-diy-smoke-alarm-network-check-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-smoke-alarm-network-cost-mcp": {
+  "package": "@mrfentmen/electrical-diy-smoke-alarm-network-cost-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-smoke-alarm-network-match-mcp": {
+  "package": "@mrfentmen/electrical-diy-smoke-alarm-network-match-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-smoke-alarm-network-sim-mcp": {
+  "package": "@mrfentmen/electrical-diy-smoke-alarm-network-sim-mcp",
+  "version": "1.0.0"
+ },
+ "electrical-diy-smoke-alarm-network-track-mcp": {
+  "package": "@mrfentmen/electrical-diy-smoke-alarm-network-track-mcp",
+  "version": "1.0.0"
  }
 }
