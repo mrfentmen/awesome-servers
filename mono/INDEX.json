@@ -15198,5 +15198,205 @@
  "orchards-cider-mill-visit-sim-mcp": {
   "package": "@mrfentmen/orchards-cider-mill-visit-sim-mcp",
   "version": "1.0.0"
+ },
+ "orchards-pumpkin-patch-pick-check-mcp": {
+  "package": "@mrfentmen/orchards-pumpkin-patch-pick-check-mcp",
+  "version": "1.0.0"
+ },
+ "orchards-pumpkin-patch-pick-cost-mcp": {
+  "package": "@mrfentmen/orchards-pumpkin-patch-pick-cost-mcp",
+  "version": "1.0.0"
+ },
+ "orchards-pumpkin-patch-pick-track-mcp": {
+  "package": "@mrfentmen/orchards-pumpkin-patch-pick-track-mcp",
+  "version": "1.0.0"
+ },
+ "orcid-mcp": {
+  "package": "@mrfentmen/orcid-mcp",
+  "version": "1.0.1"
+ },
+ "orientation-audit-mcp": {
+  "package": "@mrfentmen/orientation-audit-mcp",
+  "version": "1.0.0"
+ },
+ "orientation-compare-mcp": {
+  "package": "@mrfentmen/orientation-compare-mcp",
+  "version": "1.0.0"
+ },
+ "orientation-guide-mcp": {
+  "package": "@mrfentmen/orientation-guide-mcp",
+  "version": "1.0.0"
+ },
+ "orientation-planner-mcp": {
+  "package": "@mrfentmen/orientation-planner-mcp",
+  "version": "1.0.0"
+ },
+ "orientation-tracker-mcp": {
+  "package": "@mrfentmen/orientation-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "orkin-inspection-booking-mcp": {
+  "package": "@mrfentmen/orkin-inspection-booking-mcp",
+  "version": "1.0.0"
+ },
+ "osf-mcp": {
+  "package": "@mrfentmen/osf-mcp",
+  "version": "1.0.0"
+ },
+ "osha-safety-guide-mcp": {
+  "package": "@mrfentmen/osha-safety-guide-mcp",
+  "version": "1.0.0"
+ },
+ "osl-shader-mcp": {
+  "package": "@mrfentmen/osl-shader-mcp",
+  "version": "1.0.1"
+ },
+ "osm-notes-mcp": {
+  "package": "osm-notes-mcp",
+  "version": "1.0.1"
+ },
+ "osrm-mcp": {
+  "package": "osrm-mcp",
+  "version": "1.0.2"
+ },
+ "osrs-ge-mcp": {
+  "package": "@mrfentmen/osrs-ge-mcp",
+  "version": "1.0.1"
+ },
+ "osrs-mcp": {
+  "package": "@mrfentmen/osrs-mcp",
+  "version": "1.0.0"
+ },
+ "ossec-mcp": {
+  "package": "@mrfentmen/ossec-mcp",
+  "version": "1.0.0"
+ },
+ "osti-mcp": {
+  "package": "@mrfentmen/osti-mcp",
+  "version": "1.0.0"
+ },
+ "osv-mcp": {
+  "package": "osv-mcp",
+  "version": "1.0.2"
+ },
+ "otp-mcp": {
+  "package": "otp-mcp",
+  "version": "1.0.2"
+ },
+ "otx-mcp": {
+  "package": "otx-mcp",
+  "version": "1.0.1"
+ },
+ "ourairports-mcp": {
+  "package": "@mrfentmen/ourairports-mcp",
+  "version": "1.0.2"
+ },
+ "outage-ticket-checklist-mcp": {
+  "package": "@mrfentmen/outage-ticket-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "outage-ticket-compare-mcp": {
+  "package": "@mrfentmen/outage-ticket-compare-mcp",
+  "version": "1.0.0"
+ },
+ "outdoor-faucet-cover-mcp": {
+  "package": "@mrfentmen/outdoor-faucet-cover-mcp",
+  "version": "1.0.0"
+ },
+ "outdoor-faucet-winterize-mcp": {
+  "package": "@mrfentmen/outdoor-faucet-winterize-mcp",
+  "version": "1.0.0"
+ },
+ "outdoor-pizza-dough-mcp": {
+  "package": "@mrfentmen/outdoor-pizza-dough-mcp",
+  "version": "1.0.0"
+ },
+ "oval-mcp": {
+  "package": "@mrfentmen/oval-mcp",
+  "version": "1.0.0"
+ },
+ "overpass-mcp": {
+  "package": "overpass-mcp",
+  "version": "1.0.3"
+ },
+ "overpassql-mcp": {
+  "package": "@mrfentmen/overpassql-mcp",
+  "version": "1.0.0"
+ },
+ "overpy-mcp": {
+  "package": "@mrfentmen/overpy-mcp",
+  "version": "1.0.0"
+ },
+ "overtime-tax-guide-mcp": {
+  "package": "@mrfentmen/overtime-tax-guide-mcp",
+  "version": "1.0.0"
+ },
+ "owncloud-mcp": {
+  "package": "owncloud-mcp",
+  "version": "1.0.3"
+ },
+ "ox-mcp": {
+  "package": "@mrfentmen/ox-mcp",
+  "version": "1.0.0"
+ },
+ "oxygene-mcp": {
+  "package": "@mrfentmen/oxygene-mcp",
+  "version": "1.0.0"
+ },
+ "oyez-mcp": {
+  "package": "oyez-mcp",
+  "version": "1.0.3"
+ },
+ "oyster-shuck-guide-mcp": {
+  "package": "@mrfentmen/oyster-shuck-guide-mcp",
+  "version": "1.0.0"
+ },
+ "oz-mcp": {
+  "package": "@mrfentmen/oz-mcp",
+  "version": "1.0.0"
+ },
+ "p4-mcp": {
+  "package": "@mrfentmen/p4-mcp",
+  "version": "1.0.0"
+ },
+ "package-registry-mcp": {
+  "package": "@mrfentmen/package-registry-mcp",
+  "version": "1.0.2"
+ },
+ "packagist-mcp": {
+  "package": "packagist-mcp",
+  "version": "1.0.4"
+ },
+ "pact-mcp": {
+  "package": "@mrfentmen/pact-mcp",
+  "version": "1.0.0"
+ },
+ "paddle-mcp": {
+  "package": "paddle-mcp",
+  "version": "1.0.5"
+ },
+ "painting-art-acrylic-start-kit-compare-mcp": {
+  "package": "@mrfentmen/painting-art-acrylic-start-kit-compare-mcp",
+  "version": "1.0.0"
+ },
+ "painting-art-acrylic-start-kit-index-mcp": {
+  "package": "@mrfentmen/painting-art-acrylic-start-kit-index-mcp",
+  "version": "1.0.0"
+ },
+ "painting-art-acrylic-start-kit-plan-mcp": {
+  "package": "@mrfentmen/painting-art-acrylic-start-kit-plan-mcp",
+  "version": "1.0.0"
+ },
+ "painting-art-acrylic-start-kit-track-mcp": {
+  "package": "@mrfentmen/painting-art-acrylic-start-kit-track-mcp",
+  "version": "1.0.0"
+ },
+ "painting-art-brush-care-clean-check-mcp": {
+  "package": "@mrfentmen/painting-art-brush-care-clean-check-mcp",
+  "version": "1.0.0"
+ },
+ "painting-art-brush-care-clean-cost-mcp": {
+  "package": "@mrfentmen/painting-art-brush-care-clean-cost-mcp",
+  "version": "1.0.0"
  }
 }
