@@ -21398,5 +21398,205 @@
  "tcgdex-mcp": {
   "package": "@mrfentmen/tcgdex-mcp",
   "version": "1.0.1"
+ },
+ "tcl-mcp": {
+  "package": "@mrfentmen/tcl-mcp",
+  "version": "1.0.0"
+ },
+ "tcsh-mcp": {
+  "package": "@mrfentmen/tcsh-mcp",
+  "version": "1.0.0"
+ },
+ "tcx-mcp": {
+  "package": "@mrfentmen/tcx-mcp",
+  "version": "1.0.0"
+ },
+ "tdx-mcp": {
+  "package": "tdx-mcp",
+  "version": "1.0.3"
+ },
+ "tea-iced-tea-batch-check-mcp": {
+  "package": "@mrfentmen/tea-iced-tea-batch-check-mcp",
+  "version": "1.0.0"
+ },
+ "tea-iced-tea-batch-compare-mcp": {
+  "package": "@mrfentmen/tea-iced-tea-batch-compare-mcp",
+  "version": "1.0.0"
+ },
+ "tea-iced-tea-batch-plan-mcp": {
+  "package": "@mrfentmen/tea-iced-tea-batch-plan-mcp",
+  "version": "1.0.0"
+ },
+ "tea-iced-tea-batch-sim-mcp": {
+  "package": "@mrfentmen/tea-iced-tea-batch-sim-mcp",
+  "version": "1.0.0"
+ },
+ "tea-iced-tea-batch-track-mcp": {
+  "package": "@mrfentmen/tea-iced-tea-batch-track-mcp",
+  "version": "1.0.0"
+ },
+ "tea-loose-leaf-steep-index-mcp": {
+  "package": "@mrfentmen/tea-loose-leaf-steep-index-mcp",
+  "version": "1.0.0"
+ },
+ "tea-matcha-whisk-check-mcp": {
+  "package": "@mrfentmen/tea-matcha-whisk-check-mcp",
+  "version": "1.0.0"
+ },
+ "tea-matcha-whisk-plan-mcp": {
+  "package": "@mrfentmen/tea-matcha-whisk-plan-mcp",
+  "version": "1.0.0"
+ },
+ "tea-steep-chart-mcp": {
+  "package": "@mrfentmen/tea-steep-chart-mcp",
+  "version": "1.0.0"
+ },
+ "tea-storage-guide-mcp": {
+  "package": "@mrfentmen/tea-storage-guide-mcp",
+  "version": "1.0.0"
+ },
+ "tea-tea-cafe-visit-compare-mcp": {
+  "package": "@mrfentmen/tea-tea-cafe-visit-compare-mcp",
+  "version": "1.0.0"
+ },
+ "tea-tea-cafe-visit-track-mcp": {
+  "package": "@mrfentmen/tea-tea-cafe-visit-track-mcp",
+  "version": "1.0.0"
+ },
+ "tea-teaware-care-compare-mcp": {
+  "package": "@mrfentmen/tea-teaware-care-compare-mcp",
+  "version": "1.0.0"
+ },
+ "tea-teaware-care-plan-mcp": {
+  "package": "@mrfentmen/tea-teaware-care-plan-mcp",
+  "version": "1.0.0"
+ },
+ "tea-teaware-care-sim-mcp": {
+  "package": "@mrfentmen/tea-teaware-care-sim-mcp",
+  "version": "1.0.0"
+ },
+ "teachers-week-guide-mcp": {
+  "package": "@mrfentmen/teachers-week-guide-mcp",
+  "version": "1.0.0"
+ },
+ "teal-mcp": {
+  "package": "@mrfentmen/teal-mcp",
+  "version": "1.0.0"
+ },
+ "team-roster-audit-mcp": {
+  "package": "@mrfentmen/team-roster-audit-mcp",
+  "version": "1.0.0"
+ },
+ "team-roster-checklist-mcp": {
+  "package": "@mrfentmen/team-roster-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "team-roster-guide-mcp": {
+  "package": "@mrfentmen/team-roster-guide-mcp",
+  "version": "1.0.0"
+ },
+ "team-roster-tracker-mcp": {
+  "package": "@mrfentmen/team-roster-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "techcrunch-mcp": {
+  "package": "techcrunch-mcp",
+  "version": "1.0.2"
+ },
+ "technology-api-spec-check-mcp": {
+  "package": "@mrfentmen/technology-api-spec-check-mcp",
+  "version": "1.0.0"
+ },
+ "technology-api-spec-cost-mcp": {
+  "package": "@mrfentmen/technology-api-spec-cost-mcp",
+  "version": "1.0.0"
+ },
+ "technology-api-spec-index-mcp": {
+  "package": "@mrfentmen/technology-api-spec-index-mcp",
+  "version": "1.0.0"
+ },
+ "technology-api-spec-match-mcp": {
+  "package": "@mrfentmen/technology-api-spec-match-mcp",
+  "version": "1.0.0"
+ },
+ "technology-api-spec-plan-mcp": {
+  "package": "@mrfentmen/technology-api-spec-plan-mcp",
+  "version": "1.0.0"
+ },
+ "technology-api-spec-sim-mcp": {
+  "package": "@mrfentmen/technology-api-spec-sim-mcp",
+  "version": "1.0.0"
+ },
+ "technology-architecture-decision-check-mcp": {
+  "package": "@mrfentmen/technology-architecture-decision-check-mcp",
+  "version": "1.0.0"
+ },
+ "technology-architecture-decision-cost-mcp": {
+  "package": "@mrfentmen/technology-architecture-decision-cost-mcp",
+  "version": "1.0.0"
+ },
+ "technology-architecture-decision-match-mcp": {
+  "package": "@mrfentmen/technology-architecture-decision-match-mcp",
+  "version": "1.0.0"
+ },
+ "technology-architecture-decision-plan-mcp": {
+  "package": "@mrfentmen/technology-architecture-decision-plan-mcp",
+  "version": "1.0.0"
+ },
+ "technology-architecture-decision-sim-mcp": {
+  "package": "@mrfentmen/technology-architecture-decision-sim-mcp",
+  "version": "1.0.0"
+ },
+ "technology-dependency-tree-cost-mcp": {
+  "package": "@mrfentmen/technology-dependency-tree-cost-mcp",
+  "version": "1.0.0"
+ },
+ "technology-dependency-tree-match-mcp": {
+  "package": "@mrfentmen/technology-dependency-tree-match-mcp",
+  "version": "1.0.0"
+ },
+ "technology-dependency-tree-plan-mcp": {
+  "package": "@mrfentmen/technology-dependency-tree-plan-mcp",
+  "version": "1.0.0"
+ },
+ "technology-log-anomaly-check-mcp": {
+  "package": "@mrfentmen/technology-log-anomaly-check-mcp",
+  "version": "1.0.0"
+ },
+ "technology-log-anomaly-cost-mcp": {
+  "package": "@mrfentmen/technology-log-anomaly-cost-mcp",
+  "version": "1.0.0"
+ },
+ "technology-log-anomaly-index-mcp": {
+  "package": "@mrfentmen/technology-log-anomaly-index-mcp",
+  "version": "1.0.0"
+ },
+ "technology-log-anomaly-sim-mcp": {
+  "package": "@mrfentmen/technology-log-anomaly-sim-mcp",
+  "version": "1.0.0"
+ },
+ "technology-runbook-gap-plan-mcp": {
+  "package": "@mrfentmen/technology-runbook-gap-plan-mcp",
+  "version": "1.0.0"
+ },
+ "techpack-mcp": {
+  "package": "@mrfentmen/techpack-mcp",
+  "version": "1.0.0"
+ },
+ "teedy-mcp": {
+  "package": "teedy-mcp",
+  "version": "1.0.1"
+ },
+ "teen-driver-guide-mcp": {
+  "package": "@mrfentmen/teen-driver-guide-mcp",
+  "version": "1.0.0"
+ },
+ "teen-driver-practice-log-mcp": {
+  "package": "@mrfentmen/teen-driver-practice-log-mcp",
+  "version": "1.0.0"
+ },
+ "teeth-whiten-strip-plan-mcp": {
+  "package": "@mrfentmen/teeth-whiten-strip-plan-mcp",
+  "version": "1.0.0"
  }
 }
