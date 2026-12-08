@@ -16998,5 +16998,205 @@
  "police-academy-prep-audit-mcp": {
   "package": "@mrfentmen/police-academy-prep-audit-mcp",
   "version": "1.0.0"
+ },
+ "police-academy-prep-guide-mcp": {
+  "package": "@mrfentmen/police-academy-prep-guide-mcp",
+  "version": "1.0.0"
+ },
+ "police-academy-prep-plan-mcp": {
+  "package": "@mrfentmen/police-academy-prep-plan-mcp",
+  "version": "1.0.0"
+ },
+ "police-background-prep-checklist-mcp": {
+  "package": "@mrfentmen/police-background-prep-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "police-background-prep-plan-mcp": {
+  "package": "@mrfentmen/police-background-prep-plan-mcp",
+  "version": "1.0.0"
+ },
+ "police-transparency-mcp": {
+  "package": "police-transparency-mcp",
+  "version": "1.0.2"
+ },
+ "police-week-guide-mcp": {
+  "package": "@mrfentmen/police-week-guide-mcp",
+  "version": "1.0.0"
+ },
+ "policy-gap-tracker-mcp": {
+  "package": "@mrfentmen/policy-gap-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "policy-renewal-audit-mcp": {
+  "package": "@mrfentmen/policy-renewal-audit-mcp",
+  "version": "1.0.0"
+ },
+ "policy-renewal-tracker-mcp": {
+  "package": "@mrfentmen/policy-renewal-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "pollinator-garden-guide-mcp": {
+  "package": "@mrfentmen/pollinator-garden-guide-mcp",
+  "version": "1.0.0"
+ },
+ "poloniex-mcp": {
+  "package": "poloniex-mcp",
+  "version": "1.0.2"
+ },
+ "polygon-mcp": {
+  "package": "@mrfentmen/polygon-mcp",
+  "version": "1.1.6"
+ },
+ "pomegranate-pick-guide-mcp": {
+  "package": "@mrfentmen/pomegranate-pick-guide-mcp",
+  "version": "1.0.0"
+ },
+ "pond-pump-size-guide-mcp": {
+  "package": "@mrfentmen/pond-pump-size-guide-mcp",
+  "version": "1.0.0"
+ },
+ "pony-mcp": {
+  "package": "@mrfentmen/pony-mcp",
+  "version": "1.0.0"
+ },
+ "pool-chemical-guide-mcp": {
+  "package": "@mrfentmen/pool-chemical-guide-mcp",
+  "version": "1.0.0"
+ },
+ "pop-warner-guide-mcp": {
+  "package": "@mrfentmen/pop-warner-guide-mcp",
+  "version": "1.0.0"
+ },
+ "porch-contractor-guide-mcp": {
+  "package": "@mrfentmen/porch-contractor-guide-mcp",
+  "version": "1.0.0"
+ },
+ "port-scanner-mcp": {
+  "package": "port-scanner-mcp",
+  "version": "1.0.3"
+ },
+ "port-throughput-mcp": {
+  "package": "@mrfentmen/port-throughput-mcp",
+  "version": "1.0.0"
+ },
+ "porta-potty-guide-mcp": {
+  "package": "@mrfentmen/porta-potty-guide-mcp",
+  "version": "1.0.0"
+ },
+ "portable-ac-vent-guide-mcp": {
+  "package": "@mrfentmen/portable-ac-vent-guide-mcp",
+  "version": "1.0.0"
+ },
+ "portfolio-site-checklist-mcp": {
+  "package": "@mrfentmen/portfolio-site-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "portugol-mcp": {
+  "package": "@mrfentmen/portugol-mcp",
+  "version": "1.0.0"
+ },
+ "postcodes-mcp": {
+  "package": "@mrfentmen/postcodes-mcp",
+  "version": "1.0.0"
+ },
+ "posthog-mcp": {
+  "package": "posthog-mcp",
+  "version": "1.1.6"
+ },
+ "postman-echo-mcp": {
+  "package": "postman-echo-mcp",
+  "version": "1.0.3"
+ },
+ "postmark-mcp": {
+  "package": "@mrfentmen/postmark-mcp",
+  "version": "1.0.5"
+ },
+ "postscript-mcp": {
+  "package": "@mrfentmen/postscript-mcp",
+  "version": "1.0.0"
+ },
+ "potato-tower-guide-mcp": {
+  "package": "@mrfentmen/potato-tower-guide-mcp",
+  "version": "1.0.0"
+ },
+ "potterdb-mcp": {
+  "package": "@mrfentmen/potterdb-mcp",
+  "version": "1.0.1"
+ },
+ "pour-over-ratio-mcp": {
+  "package": "@mrfentmen/pour-over-ratio-mcp",
+  "version": "1.0.0"
+ },
+ "pov-ray-sdl-mcp": {
+  "package": "@mrfentmen/pov-ray-sdl-mcp",
+  "version": "1.0.0"
+ },
+ "power-attorney-guide-mcp": {
+  "package": "@mrfentmen/power-attorney-guide-mcp",
+  "version": "1.0.0"
+ },
+ "power-attorney-tracker-mcp": {
+  "package": "@mrfentmen/power-attorney-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "power-of-attorney-guide-mcp": {
+  "package": "@mrfentmen/power-of-attorney-guide-mcp",
+  "version": "1.0.0"
+ },
+ "power-query-mcp": {
+  "package": "@mrfentmen/power-query-mcp",
+  "version": "1.0.0"
+ },
+ "power-steering-fluid-guide-mcp": {
+  "package": "@mrfentmen/power-steering-fluid-guide-mcp",
+  "version": "1.0.0"
+ },
+ "powerbuilder-mcp": {
+  "package": "@mrfentmen/powerbuilder-mcp",
+  "version": "1.0.0"
+ },
+ "powershell-mcp": {
+  "package": "@mrfentmen/powershell-mcp",
+  "version": "1.0.0"
+ },
+ "ppml-mcp": {
+  "package": "@mrfentmen/ppml-mcp",
+  "version": "1.0.0"
+ },
+ "praat-mcp": {
+  "package": "@mrfentmen/praat-mcp",
+  "version": "1.0.0"
+ },
+ "practice-plan-audit-mcp": {
+  "package": "@mrfentmen/practice-plan-audit-mcp",
+  "version": "1.0.0"
+ },
+ "practice-plan-compare-mcp": {
+  "package": "@mrfentmen/practice-plan-compare-mcp",
+  "version": "1.0.0"
+ },
+ "prada-mcp": {
+  "package": "prada-mcp",
+  "version": "1.0.6"
+ },
+ "prayer-list-compare-mcp": {
+  "package": "@mrfentmen/prayer-list-compare-mcp",
+  "version": "1.0.0"
+ },
+ "prayer-list-tracker-mcp": {
+  "package": "@mrfentmen/prayer-list-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "prayer-times-mcp": {
+  "package": "prayer-times-mcp",
+  "version": "1.0.2"
+ },
+ "predictit-mcp": {
+  "package": "predictit-mcp",
+  "version": "1.0.6"
+ },
+ "premake-mcp": {
+  "package": "@mrfentmen/premake-mcp",
+  "version": "1.0.1"
  }
 }
