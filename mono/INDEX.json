@@ -11398,5 +11398,205 @@
  "la-beach-water-index-mcp": {
   "package": "@mrfentmen/la-beach-water-index-mcp",
   "version": "1.0.0"
+ },
+ "la-beach-water-plan-mcp": {
+  "package": "@mrfentmen/la-beach-water-plan-mcp",
+  "version": "1.0.0"
+ },
+ "la-film-permit-index-mcp": {
+  "package": "@mrfentmen/la-film-permit-index-mcp",
+  "version": "1.0.0"
+ },
+ "la-film-permit-match-mcp": {
+  "package": "@mrfentmen/la-film-permit-match-mcp",
+  "version": "1.0.0"
+ },
+ "la-fire-zone-check-mcp": {
+  "package": "@mrfentmen/la-fire-zone-check-mcp",
+  "version": "1.0.0"
+ },
+ "la-fire-zone-cost-mcp": {
+  "package": "@mrfentmen/la-fire-zone-cost-mcp",
+  "version": "1.0.0"
+ },
+ "la-fire-zone-index-mcp": {
+  "package": "@mrfentmen/la-fire-zone-index-mcp",
+  "version": "1.0.0"
+ },
+ "la-fire-zone-sim-mcp": {
+  "package": "@mrfentmen/la-fire-zone-sim-mcp",
+  "version": "1.0.0"
+ },
+ "la-fitness-class-guide-mcp": {
+  "package": "@mrfentmen/la-fitness-class-guide-mcp",
+  "version": "1.0.0"
+ },
+ "la-taco-route-check-mcp": {
+  "package": "@mrfentmen/la-taco-route-check-mcp",
+  "version": "1.0.0"
+ },
+ "la-taco-route-cost-mcp": {
+  "package": "@mrfentmen/la-taco-route-cost-mcp",
+  "version": "1.0.0"
+ },
+ "la-taco-route-index-mcp": {
+  "package": "@mrfentmen/la-taco-route-index-mcp",
+  "version": "1.0.0"
+ },
+ "la-taco-route-match-mcp": {
+  "package": "@mrfentmen/la-taco-route-match-mcp",
+  "version": "1.0.0"
+ },
+ "la-taco-route-plan-mcp": {
+  "package": "@mrfentmen/la-taco-route-plan-mcp",
+  "version": "1.0.0"
+ },
+ "la-traffic-window-cost-mcp": {
+  "package": "@mrfentmen/la-traffic-window-cost-mcp",
+  "version": "1.0.0"
+ },
+ "la-traffic-window-plan-mcp": {
+  "package": "@mrfentmen/la-traffic-window-plan-mcp",
+  "version": "1.0.0"
+ },
+ "la-traffic-window-sim-mcp": {
+  "package": "@mrfentmen/la-traffic-window-sim-mcp",
+  "version": "1.0.0"
+ },
+ "lab-journal-compare-mcp": {
+  "package": "@mrfentmen/lab-journal-compare-mcp",
+  "version": "1.0.0"
+ },
+ "lab-journal-tracker-mcp": {
+  "package": "@mrfentmen/lab-journal-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "lab-result-tracker-mcp": {
+  "package": "@mrfentmen/lab-result-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "labor-day-guide-mcp": {
+  "package": "@mrfentmen/labor-day-guide-mcp",
+  "version": "1.0.0"
+ },
+ "labview-mcp": {
+  "package": "@mrfentmen/labview-mcp",
+  "version": "1.0.0"
+ },
+ "ladder-safety-setup-mcp": {
+  "package": "@mrfentmen/ladder-safety-setup-mcp",
+  "version": "1.0.0"
+ },
+ "lago-mcp": {
+  "package": "lago-mcp",
+  "version": "1.0.5"
+ },
+ "lambdapi-mcp": {
+  "package": "@mrfentmen/lambdapi-mcp",
+  "version": "1.0.0"
+ },
+ "land-nav-basics-checklist-mcp": {
+  "package": "@mrfentmen/land-nav-basics-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "land-nav-basics-compare-mcp": {
+  "package": "@mrfentmen/land-nav-basics-compare-mcp",
+  "version": "1.0.0"
+ },
+ "land-nav-basics-guide-mcp": {
+  "package": "@mrfentmen/land-nav-basics-guide-mcp",
+  "version": "1.0.0"
+ },
+ "land-nav-basics-plan-mcp": {
+  "package": "@mrfentmen/land-nav-basics-plan-mcp",
+  "version": "1.0.0"
+ },
+ "landfill-scale-audit-mcp": {
+  "package": "@mrfentmen/landfill-scale-audit-mcp",
+  "version": "1.0.0"
+ },
+ "landing-page-tracker-mcp": {
+  "package": "@mrfentmen/landing-page-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "landlord-tenant-guide-mcp": {
+  "package": "@mrfentmen/landlord-tenant-guide-mcp",
+  "version": "1.0.0"
+ },
+ "landscape-light-guide-mcp": {
+  "package": "@mrfentmen/landscape-light-guide-mcp",
+  "version": "1.0.0"
+ },
+ "landscaping-design-audit-mcp": {
+  "package": "@mrfentmen/landscaping-design-audit-mcp",
+  "version": "1.0.0"
+ },
+ "landscaping-lawn-water-cost-mcp": {
+  "package": "@mrfentmen/landscaping-lawn-water-cost-mcp",
+  "version": "1.0.0"
+ },
+ "landscaping-lawn-water-match-mcp": {
+  "package": "@mrfentmen/landscaping-lawn-water-match-mcp",
+  "version": "1.0.0"
+ },
+ "landscaping-lawn-water-plan-mcp": {
+  "package": "@mrfentmen/landscaping-lawn-water-plan-mcp",
+  "version": "1.0.0"
+ },
+ "landscaping-lawn-water-sim-mcp": {
+  "package": "@mrfentmen/landscaping-lawn-water-sim-mcp",
+  "version": "1.0.0"
+ },
+ "landscaping-native-planting-index-mcp": {
+  "package": "@mrfentmen/landscaping-native-planting-index-mcp",
+  "version": "1.0.0"
+ },
+ "landscaping-native-planting-match-mcp": {
+  "package": "@mrfentmen/landscaping-native-planting-match-mcp",
+  "version": "1.0.0"
+ },
+ "landscaping-native-planting-plan-mcp": {
+  "package": "@mrfentmen/landscaping-native-planting-plan-mcp",
+  "version": "1.0.0"
+ },
+ "landscaping-native-planting-sim-mcp": {
+  "package": "@mrfentmen/landscaping-native-planting-sim-mcp",
+  "version": "1.0.0"
+ },
+ "landscaping-patio-shade-check-mcp": {
+  "package": "@mrfentmen/landscaping-patio-shade-check-mcp",
+  "version": "1.0.0"
+ },
+ "landscaping-patio-shade-index-mcp": {
+  "package": "@mrfentmen/landscaping-patio-shade-index-mcp",
+  "version": "1.0.0"
+ },
+ "landscaping-patio-shade-plan-mcp": {
+  "package": "@mrfentmen/landscaping-patio-shade-plan-mcp",
+  "version": "1.0.0"
+ },
+ "landscaping-patio-shade-sim-mcp": {
+  "package": "@mrfentmen/landscaping-patio-shade-sim-mcp",
+  "version": "1.0.0"
+ },
+ "landscaping-slope-erosion-index-mcp": {
+  "package": "@mrfentmen/landscaping-slope-erosion-index-mcp",
+  "version": "1.0.0"
+ },
+ "landscaping-slope-erosion-plan-mcp": {
+  "package": "@mrfentmen/landscaping-slope-erosion-plan-mcp",
+  "version": "1.0.0"
+ },
+ "landscaping-slope-erosion-sim-mcp": {
+  "package": "@mrfentmen/landscaping-slope-erosion-sim-mcp",
+  "version": "1.0.0"
+ },
+ "landscaping-yard-drainage-check-mcp": {
+  "package": "@mrfentmen/landscaping-yard-drainage-check-mcp",
+  "version": "1.0.0"
+ },
+ "landscaping-yard-drainage-match-mcp": {
+  "package": "@mrfentmen/landscaping-yard-drainage-match-mcp",
+  "version": "1.0.0"
  }
 }
