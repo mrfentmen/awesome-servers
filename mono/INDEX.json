@@ -398,5 +398,205 @@
  "air-quality-mold-spore-sim-mcp": {
   "package": "@mrfentmen/air-quality-mold-spore-sim-mcp",
   "version": "1.0.0"
+ },
+ "air-quality-purifier-sizing-cost-mcp": {
+  "package": "@mrfentmen/air-quality-purifier-sizing-cost-mcp",
+  "version": "1.0.0"
+ },
+ "air-quality-purifier-sizing-index-mcp": {
+  "package": "@mrfentmen/air-quality-purifier-sizing-index-mcp",
+  "version": "1.0.0"
+ },
+ "air-quality-smoke-pm25-cost-mcp": {
+  "package": "@mrfentmen/air-quality-smoke-pm25-cost-mcp",
+  "version": "1.0.0"
+ },
+ "air-quality-smoke-pm25-index-mcp": {
+  "package": "@mrfentmen/air-quality-smoke-pm25-index-mcp",
+  "version": "1.0.0"
+ },
+ "air-quality-smoke-pm25-plan-mcp": {
+  "package": "@mrfentmen/air-quality-smoke-pm25-plan-mcp",
+  "version": "1.0.0"
+ },
+ "airport-lounge-compare-mcp": {
+  "package": "@mrfentmen/airport-lounge-compare-mcp",
+  "version": "1.0.0"
+ },
+ "airport-parking-audit-mcp": {
+  "package": "@mrfentmen/airport-parking-audit-mcp",
+  "version": "1.0.0"
+ },
+ "airport-parking-guide-mcp": {
+  "package": "@mrfentmen/airport-parking-guide-mcp",
+  "version": "1.0.0"
+ },
+ "airtable-mcp": {
+  "package": "@mrfentmen/airtable-mcp",
+  "version": "1.1.3"
+ },
+ "aixm-mcp": {
+  "package": "@mrfentmen/aixm-mcp",
+  "version": "1.0.0"
+ },
+ "al-mcp": {
+  "package": "@mrfentmen/al-mcp",
+  "version": "1.0.0"
+ },
+ "aladhan-mcp": {
+  "package": "@mrfentmen/aladhan-mcp",
+  "version": "1.0.0"
+ },
+ "albion-api-mcp": {
+  "package": "@mrfentmen/albion-api-mcp",
+  "version": "1.0.0"
+ },
+ "albion-market-mcp": {
+  "package": "@mrfentmen/albion-market-mcp",
+  "version": "1.0.0"
+ },
+ "albiononline-mcp": {
+  "package": "albiononline-mcp",
+  "version": "1.0.5"
+ },
+ "aleo-mcp": {
+  "package": "@mrfentmen/aleo-mcp",
+  "version": "1.0.0"
+ },
+ "algol-mcp": {
+  "package": "@mrfentmen/algol-mcp",
+  "version": "1.0.0"
+ },
+ "algol68-mcp": {
+  "package": "@mrfentmen/algol68-mcp",
+  "version": "1.0.0"
+ },
+ "algorand-mcp": {
+  "package": "@mrfentmen/algorand-mcp",
+  "version": "1.0.5"
+ },
+ "all-clad-guide-mcp": {
+  "package": "@mrfentmen/all-clad-guide-mcp",
+  "version": "1.0.0"
+ },
+ "allergen-menu-scan-mcp": {
+  "package": "@mrfentmen/allergen-menu-scan-mcp",
+  "version": "1.0.0"
+ },
+ "alloy-mcp": {
+  "package": "@mrfentmen/alloy-mcp",
+  "version": "1.0.0"
+ },
+ "almond-harvest-guide-mcp": {
+  "package": "@mrfentmen/almond-harvest-guide-mcp",
+  "version": "1.0.0"
+ },
+ "alpaca-mcp": {
+  "package": "@mrfentmen/alpaca-mcp",
+  "version": "1.1.3"
+ },
+ "alphafold-mcp": {
+  "package": "@mrfentmen/alphafold-mcp",
+  "version": "1.0.0"
+ },
+ "alphavantage-mcp": {
+  "package": "@mrfentmen/alphavantage-mcp",
+  "version": "1.0.8"
+ },
+ "alpine-abuild-mcp": {
+  "package": "@mrfentmen/alpine-abuild-mcp",
+  "version": "1.0.0"
+ },
+ "alquran-mcp": {
+  "package": "@mrfentmen/alquran-mcp",
+  "version": "1.0.0"
+ },
+ "alt-text-checklist-mcp": {
+  "package": "@mrfentmen/alt-text-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "alternator-test-guide-mcp": {
+  "package": "@mrfentmen/alternator-test-guide-mcp",
+  "version": "1.0.0"
+ },
+ "altimeter-calibrate-guide-mcp": {
+  "package": "@mrfentmen/altimeter-calibrate-guide-mcp",
+  "version": "1.0.0"
+ },
+ "alto-mcp": {
+  "package": "@mrfentmen/alto-mcp",
+  "version": "1.0.0"
+ },
+ "aluminum-wire-fix-mcp": {
+  "package": "@mrfentmen/aluminum-wire-fix-mcp",
+  "version": "1.0.0"
+ },
+ "alumni-network-audit-mcp": {
+  "package": "@mrfentmen/alumni-network-audit-mcp",
+  "version": "1.0.0"
+ },
+ "alumni-network-checklist-mcp": {
+  "package": "@mrfentmen/alumni-network-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "amadeus-mcp": {
+  "package": "amadeus-mcp",
+  "version": "1.0.6"
+ },
+ "ambulance-convert-guide-mcp": {
+  "package": "@mrfentmen/ambulance-convert-guide-mcp",
+  "version": "1.0.0"
+ },
+ "ambulance-rig-check-compare-mcp": {
+  "package": "@mrfentmen/ambulance-rig-check-compare-mcp",
+  "version": "1.0.0"
+ },
+ "ambulance-rig-check-plan-mcp": {
+  "package": "@mrfentmen/ambulance-rig-check-plan-mcp",
+  "version": "1.0.0"
+ },
+ "ambulance-stock-check-audit-mcp": {
+  "package": "@mrfentmen/ambulance-stock-check-audit-mcp",
+  "version": "1.0.0"
+ },
+ "ambulance-stock-check-plan-mcp": {
+  "package": "@mrfentmen/ambulance-stock-check-plan-mcp",
+  "version": "1.0.0"
+ },
+ "ambulance-stock-check-tracker-mcp": {
+  "package": "@mrfentmen/ambulance-stock-check-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "american-airlines-guide-mcp": {
+  "package": "@mrfentmen/american-airlines-guide-mcp",
+  "version": "1.0.0"
+ },
+ "amish-pantry-guide-mcp": {
+  "package": "@mrfentmen/amish-pantry-guide-mcp",
+  "version": "1.0.0"
+ },
+ "ampl-mcp": {
+  "package": "@mrfentmen/ampl-mcp",
+  "version": "1.0.0"
+ },
+ "amtrak-mcp": {
+  "package": "@mrfentmen/amtrak-mcp",
+  "version": "1.0.0"
+ },
+ "amtrak-schedule-guide-mcp": {
+  "package": "@mrfentmen/amtrak-schedule-guide-mcp",
+  "version": "1.0.0"
+ },
+ "anagram-mcp": {
+  "package": "anagram-mcp",
+  "version": "1.0.5"
+ },
+ "analysis-mcp": {
+  "package": "@mrfentmen/analysis-mcp",
+  "version": "1.0.1"
+ },
+ "angelscript-mcp": {
+  "package": "@mrfentmen/angelscript-mcp",
+  "version": "1.0.0"
  }
 }
