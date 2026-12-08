@@ -10598,5 +10598,205 @@
  "interviews-video-setup-check-index-mcp": {
   "package": "@mrfentmen/interviews-video-setup-check-index-mcp",
   "version": "1.0.0"
+ },
+ "interviews-video-setup-check-plan-mcp": {
+  "package": "@mrfentmen/interviews-video-setup-check-plan-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-video-setup-check-sim-mcp": {
+  "package": "@mrfentmen/interviews-video-setup-check-sim-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-video-setup-check-track-mcp": {
+  "package": "@mrfentmen/interviews-video-setup-check-track-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-whiteboard-prep-drills-check-mcp": {
+  "package": "@mrfentmen/interviews-whiteboard-prep-drills-check-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-whiteboard-prep-drills-cost-mcp": {
+  "package": "@mrfentmen/interviews-whiteboard-prep-drills-cost-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-whiteboard-prep-drills-index-mcp": {
+  "package": "@mrfentmen/interviews-whiteboard-prep-drills-index-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-whiteboard-prep-drills-match-mcp": {
+  "package": "@mrfentmen/interviews-whiteboard-prep-drills-match-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-whiteboard-prep-drills-plan-mcp": {
+  "package": "@mrfentmen/interviews-whiteboard-prep-drills-plan-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-whiteboard-prep-drills-sim-mcp": {
+  "package": "@mrfentmen/interviews-whiteboard-prep-drills-sim-mcp",
+  "version": "1.0.0"
+ },
+ "interviews-whiteboard-prep-drills-track-mcp": {
+  "package": "@mrfentmen/interviews-whiteboard-prep-drills-track-mcp",
+  "version": "1.0.0"
+ },
+ "invoice-chase-audit-mcp": {
+  "package": "@mrfentmen/invoice-chase-audit-mcp",
+  "version": "1.0.0"
+ },
+ "invoice-chase-guide-mcp": {
+  "package": "@mrfentmen/invoice-chase-guide-mcp",
+  "version": "1.0.0"
+ },
+ "invoice-chase-tracker-mcp": {
+  "package": "@mrfentmen/invoice-chase-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "invoice-mcp": {
+  "package": "invoice-mcp",
+  "version": "1.1.2"
+ },
+ "invoicing-audit-mcp": {
+  "package": "@mrfentmen/invoicing-audit-mcp",
+  "version": "1.0.0"
+ },
+ "invoicing-checklist-mcp": {
+  "package": "@mrfentmen/invoicing-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "invoicing-compare-mcp": {
+  "package": "@mrfentmen/invoicing-compare-mcp",
+  "version": "1.0.0"
+ },
+ "invoicing-guide-mcp": {
+  "package": "@mrfentmen/invoicing-guide-mcp",
+  "version": "1.0.0"
+ },
+ "invoicing-tracker-mcp": {
+  "package": "@mrfentmen/invoicing-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "io-mcp": {
+  "package": "@mrfentmen/io-mcp",
+  "version": "1.0.0"
+ },
+ "ioke-mcp": {
+  "package": "@mrfentmen/ioke-mcp",
+  "version": "1.0.0"
+ },
+ "iot-provision-guide-mcp": {
+  "package": "@mrfentmen/iot-provision-guide-mcp",
+  "version": "1.0.0"
+ },
+ "ip-address-audit-mcp": {
+  "package": "@mrfentmen/ip-address-audit-mcp",
+  "version": "1.0.0"
+ },
+ "ip-address-guide-mcp": {
+  "package": "@mrfentmen/ip-address-guide-mcp",
+  "version": "1.0.0"
+ },
+ "ip-api-mcp": {
+  "package": "@mrfentmen/ip-api-mcp",
+  "version": "1.0.0"
+ },
+ "ip-geo-mcp": {
+  "package": "ip-geo-mcp",
+  "version": "1.0.3"
+ },
+ "ip-subnet-mcp": {
+  "package": "@mrfentmen/ip-subnet-mcp",
+  "version": "1.0.1"
+ },
+ "ipapi-mcp": {
+  "package": "ipapi-mcp",
+  "version": "1.0.2"
+ },
+ "ipc2581-mcp": {
+  "package": "@mrfentmen/ipc2581-mcp",
+  "version": "1.0.0"
+ },
+ "ipdata-mcp": {
+  "package": "ipdata-mcp",
+  "version": "1.0.0"
+ },
+ "ipify-mcp": {
+  "package": "ipify-mcp",
+  "version": "1.0.2"
+ },
+ "ipinfo-mcp": {
+  "package": "ipinfo-mcp",
+  "version": "1.0.2"
+ },
+ "ipma-mcp": {
+  "package": "ipma-mcp",
+  "version": "1.0.2"
+ },
+ "ipsec-conf-mcp": {
+  "package": "@mrfentmen/ipsec-conf-mcp",
+  "version": "1.0.0"
+ },
+ "ipwhois-mcp": {
+  "package": "ipwhois-mcp",
+  "version": "1.0.2"
+ },
+ "irail-mcp": {
+  "package": "irail-mcp",
+  "version": "1.0.2"
+ },
+ "irc-log-mcp": {
+  "package": "@mrfentmen/irc-log-mcp",
+  "version": "1.0.0"
+ },
+ "ironing-board-setup-mcp": {
+  "package": "@mrfentmen/ironing-board-setup-mcp",
+  "version": "1.0.0"
+ },
+ "irs-payment-plan-guide-mcp": {
+  "package": "@mrfentmen/irs-payment-plan-guide-mcp",
+  "version": "1.0.0"
+ },
+ "irs-refund-tracker-mcp": {
+  "package": "@mrfentmen/irs-refund-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "isabelle-mcp": {
+  "package": "@mrfentmen/isabelle-mcp",
+  "version": "1.0.0"
+ },
+ "isabelle-root-mcp": {
+  "package": "@mrfentmen/isabelle-root-mcp",
+  "version": "1.0.0"
+ },
+ "isbn-mcp": {
+  "package": "@mrfentmen/isbn-mcp",
+  "version": "1.0.1"
+ },
+ "isbndb-mcp": {
+  "package": "isbndb-mcp",
+  "version": "1.1.2"
+ },
+ "isda-cdm-mcp": {
+  "package": "@mrfentmen/isda-cdm-mcp",
+  "version": "1.0.0"
+ },
+ "ispc-mcp": {
+  "package": "@mrfentmen/ispc-mcp",
+  "version": "1.0.0"
+ },
+ "iss-mcp": {
+  "package": "@mrfentmen/iss-mcp",
+  "version": "1.1.3"
+ },
+ "iss-tracker-mcp": {
+  "package": "iss-tracker-mcp",
+  "version": "1.0.1"
+ },
+ "itinerary-share-plan-mcp": {
+  "package": "@mrfentmen/itinerary-share-plan-mcp",
+  "version": "1.0.0"
+ },
+ "itis-mcp": {
+  "package": "itis-mcp",
+  "version": "1.0.3"
  }
 }
