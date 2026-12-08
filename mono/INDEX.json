@@ -9198,5 +9198,205 @@
  "guitar-practice-checklist-mcp": {
   "package": "@mrfentmen/guitar-practice-checklist-mcp",
   "version": "1.0.0"
+ },
+ "guitar-practice-tracker-mcp": {
+  "package": "@mrfentmen/guitar-practice-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "guru-mcp": {
+  "package": "guru-mcp",
+  "version": "1.0.1"
+ },
+ "gutenberg-mcp": {
+  "package": "gutenberg-mcp",
+  "version": "1.0.1"
+ },
+ "gutendex-mcp": {
+  "package": "gutendex-mcp",
+  "version": "1.0.3"
+ },
+ "gutter-clean-guide-mcp": {
+  "package": "@mrfentmen/gutter-clean-guide-mcp",
+  "version": "1.0.0"
+ },
+ "gutter-guard-compare-mcp": {
+  "package": "@mrfentmen/gutter-guard-compare-mcp",
+  "version": "1.0.0"
+ },
+ "gutter-heat-cable-mcp": {
+  "package": "@mrfentmen/gutter-heat-cable-mcp",
+  "version": "1.0.0"
+ },
+ "gw2-mcp": {
+  "package": "gw2-mcp",
+  "version": "1.0.4"
+ },
+ "gym-bag-checklist-mcp": {
+  "package": "@mrfentmen/gym-bag-checklist-mcp",
+  "version": "1.0.0"
+ },
+ "gym-shower-caddy-mcp": {
+  "package": "@mrfentmen/gym-shower-caddy-mcp",
+  "version": "1.0.0"
+ },
+ "gymnastics-club-audit-mcp": {
+  "package": "@mrfentmen/gymnastics-club-audit-mcp",
+  "version": "1.0.0"
+ },
+ "gyp-mcp": {
+  "package": "@mrfentmen/gyp-mcp",
+  "version": "1.0.0"
+ },
+ "habitat-restore-guide-mcp": {
+  "package": "@mrfentmen/habitat-restore-guide-mcp",
+  "version": "1.0.0"
+ },
+ "hacker-news-mcp": {
+  "package": "@mrfentmen/hacker-news-mcp",
+  "version": "1.0.1"
+ },
+ "hackernews-mcp": {
+  "package": "@mrfentmen/hackernews-mcp",
+  "version": "1.0.1"
+ },
+ "hackertarget-mcp": {
+  "package": "hackertarget-mcp",
+  "version": "1.1.3"
+ },
+ "hacklang-mcp": {
+  "package": "@mrfentmen/hacklang-mcp",
+  "version": "1.0.0"
+ },
+ "hair-mask-frequency-mcp": {
+  "package": "@mrfentmen/hair-mask-frequency-mcp",
+  "version": "1.0.0"
+ },
+ "hair-trim-schedule-mcp": {
+  "package": "@mrfentmen/hair-trim-schedule-mcp",
+  "version": "1.0.0"
+ },
+ "hal-mcp": {
+  "package": "@mrfentmen/hal-mcp",
+  "version": "1.0.0"
+ },
+ "halal-cart-guide-mcp": {
+  "package": "@mrfentmen/halal-cart-guide-mcp",
+  "version": "1.0.0"
+ },
+ "halal-kosher-food-check-mcp": {
+  "package": "@mrfentmen/halal-kosher-food-check-mcp",
+  "version": "1.0.0"
+ },
+ "hallucination-check-compare-mcp": {
+  "package": "@mrfentmen/hallucination-check-compare-mcp",
+  "version": "1.0.0"
+ },
+ "hallucination-check-tracker-mcp": {
+  "package": "@mrfentmen/hallucination-check-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "hamster-wheel-picker-mcp": {
+  "package": "@mrfentmen/hamster-wheel-picker-mcp",
+  "version": "1.0.0"
+ },
+ "hand-cream-compare-mcp": {
+  "package": "@mrfentmen/hand-cream-compare-mcp",
+  "version": "1.0.0"
+ },
+ "handbook-policy-audit-mcp": {
+  "package": "@mrfentmen/handbook-policy-audit-mcp",
+  "version": "1.0.0"
+ },
+ "handbook-policy-compare-mcp": {
+  "package": "@mrfentmen/handbook-policy-compare-mcp",
+  "version": "1.0.0"
+ },
+ "handbook-policy-tracker-mcp": {
+  "package": "@mrfentmen/handbook-policy-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "hanukkah-guide-mcp": {
+  "package": "@mrfentmen/hanukkah-guide-mcp",
+  "version": "1.0.0"
+ },
+ "happy-hour-finder-mcp": {
+  "package": "@mrfentmen/happy-hour-finder-mcp",
+  "version": "1.0.0"
+ },
+ "harbour-mcp": {
+  "package": "@mrfentmen/harbour-mcp",
+  "version": "1.0.0"
+ },
+ "hare-mcp": {
+  "package": "@mrfentmen/hare-mcp",
+  "version": "1.0.0"
+ },
+ "harley-ride-planner-mcp": {
+  "package": "@mrfentmen/harley-ride-planner-mcp",
+  "version": "1.0.0"
+ },
+ "harry-potter-mcp": {
+  "package": "harry-potter-mcp",
+  "version": "1.0.2"
+ },
+ "harvard-admissions-guide-mcp": {
+  "package": "@mrfentmen/harvard-admissions-guide-mcp",
+  "version": "1.0.0"
+ },
+ "hash-mcp": {
+  "package": "@mrfentmen/hash-mcp",
+  "version": "1.0.2"
+ },
+ "hashid-mcp": {
+  "package": "@mrfentmen/hashid-mcp",
+  "version": "1.0.1"
+ },
+ "hashnode-mcp": {
+  "package": "@mrfentmen/hashnode-mcp",
+  "version": "1.1.6"
+ },
+ "haskell-mcp": {
+  "package": "@mrfentmen/haskell-mcp",
+  "version": "1.0.0"
+ },
+ "hasura-mcp": {
+  "package": "hasura-mcp",
+  "version": "1.0.3"
+ },
+ "haunted-house-finder-mcp": {
+  "package": "@mrfentmen/haunted-house-finder-mcp",
+  "version": "1.0.0"
+ },
+ "haveibeenpwned-mcp": {
+  "package": "@mrfentmen/haveibeenpwned-mcp",
+  "version": "1.0.2"
+ },
+ "haxe-mcp": {
+  "package": "@mrfentmen/haxe-mcp",
+  "version": "1.0.0"
+ },
+ "hazardous-drop-off-log-mcp": {
+  "package": "@mrfentmen/hazardous-drop-off-log-mcp",
+  "version": "1.0.0"
+ },
+ "hazelnut-harvest-guide-mcp": {
+  "package": "@mrfentmen/hazelnut-harvest-guide-mcp",
+  "version": "1.0.0"
+ },
+ "hbo-max-watchlist-mcp": {
+  "package": "@mrfentmen/hbo-max-watchlist-mcp",
+  "version": "1.0.0"
+ },
+ "headlamp-lumen-guide-mcp": {
+  "package": "@mrfentmen/headlamp-lumen-guide-mcp",
+  "version": "1.0.0"
+ },
+ "headlight-restore-guide-mcp": {
+  "package": "@mrfentmen/headlight-restore-guide-mcp",
+  "version": "1.0.0"
+ },
+ "heat-pump-guide-mcp": {
+  "package": "@mrfentmen/heat-pump-guide-mcp",
+  "version": "1.0.0"
  }
 }
