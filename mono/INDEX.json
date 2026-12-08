@@ -22598,5 +22598,205 @@
  "tsql-mcp": {
   "package": "@mrfentmen/tsql-mcp",
   "version": "1.0.0"
+ },
+ "tsrx-mcp": {
+  "package": "@mrfentmen/tsrx-mcp",
+  "version": "1.0.0"
+ },
+ "tsx-mcp": {
+  "package": "@mrfentmen/tsx-mcp",
+  "version": "1.0.0"
+ },
+ "tub-refinish-guide-mcp": {
+  "package": "@mrfentmen/tub-refinish-guide-mcp",
+  "version": "1.0.0"
+ },
+ "tube-slope-guide-mcp": {
+  "package": "@mrfentmen/tube-slope-guide-mcp",
+  "version": "1.0.0"
+ },
+ "tubeless-sealant-top-mcp": {
+  "package": "@mrfentmen/tubeless-sealant-top-mcp",
+  "version": "1.0.0"
+ },
+ "tulip-force-guide-mcp": {
+  "package": "@mrfentmen/tulip-force-guide-mcp",
+  "version": "1.0.0"
+ },
+ "tummy-time-tracker-mcp": {
+  "package": "@mrfentmen/tummy-time-tracker-mcp",
+  "version": "1.0.0"
+ },
+ "tunein-mcp": {
+  "package": "tunein-mcp",
+  "version": "1.0.2"
+ },
+ "turbosquid-mcp": {
+  "package": "turbosquid-mcp",
+  "version": "1.1.2"
+ },
+ "turbotax-vs-cpa-compare-mcp": {
+  "package": "@mrfentmen/turbotax-vs-cpa-compare-mcp",
+  "version": "1.0.0"
+ },
+ "turing-mcp": {
+  "package": "@mrfentmen/turing-mcp",
+  "version": "1.0.0"
+ },
+ "turkey-call-guide-mcp": {
+  "package": "@mrfentmen/turkey-call-guide-mcp",
+  "version": "1.0.0"
+ },
+ "turkey-fryer-safety-mcp": {
+  "package": "@mrfentmen/turkey-fryer-safety-mcp",
+  "version": "1.0.0"
+ },
+ "turntable-speed-check-mcp": {
+  "package": "@mrfentmen/turntable-speed-check-mcp",
+  "version": "1.0.0"
+ },
+ "tutor-booking-compare-mcp": {
+  "package": "@mrfentmen/tutor-booking-compare-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-phonics-drill-deck-check-mcp": {
+  "package": "@mrfentmen/tutoring-phonics-drill-deck-check-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-phonics-drill-deck-cost-mcp": {
+  "package": "@mrfentmen/tutoring-phonics-drill-deck-cost-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-phonics-drill-deck-index-mcp": {
+  "package": "@mrfentmen/tutoring-phonics-drill-deck-index-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-phonics-drill-deck-match-mcp": {
+  "package": "@mrfentmen/tutoring-phonics-drill-deck-match-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-phonics-drill-deck-plan-mcp": {
+  "package": "@mrfentmen/tutoring-phonics-drill-deck-plan-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-phonics-drill-deck-track-mcp": {
+  "package": "@mrfentmen/tutoring-phonics-drill-deck-track-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-progress-notes-share-check-mcp": {
+  "package": "@mrfentmen/tutoring-progress-notes-share-check-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-progress-notes-share-cost-mcp": {
+  "package": "@mrfentmen/tutoring-progress-notes-share-cost-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-progress-notes-share-match-mcp": {
+  "package": "@mrfentmen/tutoring-progress-notes-share-match-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-progress-notes-share-plan-mcp": {
+  "package": "@mrfentmen/tutoring-progress-notes-share-plan-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-progress-notes-share-sim-mcp": {
+  "package": "@mrfentmen/tutoring-progress-notes-share-sim-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-progress-notes-share-track-mcp": {
+  "package": "@mrfentmen/tutoring-progress-notes-share-track-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-session-plan-60-check-mcp": {
+  "package": "@mrfentmen/tutoring-session-plan-60-check-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-session-plan-60-compare-mcp": {
+  "package": "@mrfentmen/tutoring-session-plan-60-compare-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-session-plan-60-cost-mcp": {
+  "package": "@mrfentmen/tutoring-session-plan-60-cost-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-session-plan-60-index-mcp": {
+  "package": "@mrfentmen/tutoring-session-plan-60-index-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-session-plan-60-match-mcp": {
+  "package": "@mrfentmen/tutoring-session-plan-60-match-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-session-plan-60-plan-mcp": {
+  "package": "@mrfentmen/tutoring-session-plan-60-plan-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-session-plan-60-sim-mcp": {
+  "package": "@mrfentmen/tutoring-session-plan-60-sim-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-session-plan-60-track-mcp": {
+  "package": "@mrfentmen/tutoring-session-plan-60-track-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-test-prep-countdown-check-mcp": {
+  "package": "@mrfentmen/tutoring-test-prep-countdown-check-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-test-prep-countdown-compare-mcp": {
+  "package": "@mrfentmen/tutoring-test-prep-countdown-compare-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-test-prep-countdown-cost-mcp": {
+  "package": "@mrfentmen/tutoring-test-prep-countdown-cost-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-test-prep-countdown-index-mcp": {
+  "package": "@mrfentmen/tutoring-test-prep-countdown-index-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-test-prep-countdown-plan-mcp": {
+  "package": "@mrfentmen/tutoring-test-prep-countdown-plan-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-test-prep-countdown-track-mcp": {
+  "package": "@mrfentmen/tutoring-test-prep-countdown-track-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-times-table-sprints-check-mcp": {
+  "package": "@mrfentmen/tutoring-times-table-sprints-check-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-times-table-sprints-cost-mcp": {
+  "package": "@mrfentmen/tutoring-times-table-sprints-cost-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-times-table-sprints-index-mcp": {
+  "package": "@mrfentmen/tutoring-times-table-sprints-index-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-times-table-sprints-match-mcp": {
+  "package": "@mrfentmen/tutoring-times-table-sprints-match-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-times-table-sprints-plan-mcp": {
+  "package": "@mrfentmen/tutoring-times-table-sprints-plan-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-times-table-sprints-sim-mcp": {
+  "package": "@mrfentmen/tutoring-times-table-sprints-sim-mcp",
+  "version": "1.0.0"
+ },
+ "tutoring-times-table-sprints-track-mcp": {
+  "package": "@mrfentmen/tutoring-times-table-sprints-track-mcp",
+  "version": "1.0.0"
+ },
+ "tuxedo-rental-guide-mcp": {
+  "package": "@mrfentmen/tuxedo-rental-guide-mcp",
+  "version": "1.0.0"
+ },
+ "tvdb-mcp": {
+  "package": "@mrfentmen/tvdb-mcp",
+  "version": "1.0.1"
  }
 }
