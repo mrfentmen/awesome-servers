@@ -1,115 +1,94 @@
-const BASE = "https://api.datacite.org/dois";
-const UA = "mrfentmen-datacite-mcp/1.0 (https://github.com/mrfentmen)";
-export class DataciteError extends Error {
+/**
+ * DataCite — DOI metadata for datasets, software, preprints and other research
+ * outputs. Keyless.
+ *
+ * Verified live: GET /dois?query=<q>&page[size]=<n> returns
+ * `{data:[{attributes}], meta:{total}}`; GET /dois/<doi> returns one record.
+ */
+const API = "https://api.datacite.org/dois";
+export class DataCiteError extends Error {
 }
-async function get(url) {
-    const res = await fetch(url, {
-        headers: { "User-Agent": UA, Accept: "application/vnd.api+json" },
-        signal: AbortSignal.timeout(30000),
-    });
-    if (!res.ok)
-        throw new DataciteError(`DataCite returned HTTP ${res.status}`);
-    return (await res.json());
-}
-function fmtDoi(rec, i) {
-    const a = rec?.attributes ?? {};
-    const title = a?.titles?.[0]?.title ?? "untitled";
-    const creator = a?.creators?.[0]?.name ?? "unknown";
-    const year = a?.publicationYear ?? "";
-    const type = a?.types?.resourceTypeGeneral ?? a?.types?.resourceType ?? "";
-    return `${i + 1}. ${title}\n   ${creator} | ${year}${type ? ` | ${type}` : ""} | ${rec?.id ?? ""}`;
-}
-export async function search(args) {
-    const q = (args.query ?? "").trim();
-    if (!q)
-        throw new DataciteError("Provide a search query");
-    const limit = Math.min(args.limit ?? 10, 20);
-    const d = await get(`${BASE}?query=${encodeURIComponent(q)}&page[size]=${limit}`);
-    const list = (d?.data ?? []);
-    if (!list.length)
-        return `No DOIs found for \"${q}\"`;
-    return `DataCite results for \"${q}\" (${d?.meta?.total ?? list.length} total):\n` + list.map(fmtDoi).join("\n");
-}
-export async function doi(args) {
-    const doi = (args.doi ?? "").trim();
-    if (!doi)
-        throw new DataciteError("Provide a DOI like 10.5281/zenodo.20501604");
-    const d = await get(`${BASE}/${encodeURIComponent(doi)}`);
-    const rec = d?.data;
-    if (!rec)
-        throw new DataciteError(`DOI not found: ${doi}`);
-    const a = rec?.attributes ?? {};
-    const lines = [
-        `DOI: ${rec?.id ?? doi}`,
-        `Title: ${a?.titles?.[0]?.title ?? "n/a"}`,
-        `Creators: ${(a?.creators ?? []).slice(0, 5).map((c) => c?.name).filter(Boolean).join(", ") || "n/a"}`,
-        `Publisher: ${a?.publisher ?? "n/a"}`,
-        `Published: ${a?.publicationYear ?? "n/a"}`,
-        `Type: ${a?.types?.resourceTypeGeneral ?? "n/a"}`,
-    ];
-    if (a?.descriptions?.length)
-        lines.push(`\nDescription: ${String(a.descriptions[0]?.description ?? "").slice(0, 400)}`);
-    if (a?.url)
-        lines.push(`\nURL: ${a.url}`);
-    return lines.join("\n");
-}
-// ---- muxA tools:
-const DATACITE = "https://api.datacite.org";
-function cap(value, fallback, max) {
-    return Math.max(1, Math.min(Math.round(value ?? fallback), max));
-}
-function one(value, max = 200) {
-    if (value == null)
-        return "not recorded";
-    if (Array.isArray(value)) {
-        const parts = value.map((v) => (v && typeof v === "object" ? String(v.title ?? JSON.stringify(v)) : String(v)));
-        return parts.filter(Boolean).join("; ") || "not recorded";
+async function get(url, timeoutMs = 30000) {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+    try {
+        const res = await fetch(url, {
+            signal: ctrl.signal,
+            headers: { "user-agent": "datacite-mcp", accept: "application/json" },
+        });
+        if (res.status === 404)
+            throw new DataCiteError("DataCite has no DOI with that name");
+        if (!res.ok)
+            throw new DataCiteError(`DataCite responded ${res.status}`);
+        return (await res.json());
     }
-    const s = String(value).replace(/\s+/g, " ").trim();
-    if (!s)
-        return "not recorded";
-    return s.length > max ? `${s.slice(0, max)}...` : s;
-}
-async function dcGet(path) {
-    const res = await fetch(`${DATACITE}${path}`, {
-        headers: { "User-Agent": UA, Accept: "application/vnd.api+json" },
-        signal: AbortSignal.timeout(30000),
-    });
-    if (!res.ok) {
-        let detail = "";
-        try {
-            const body = (await res.json());
-            detail = body.errors?.[0]?.title ?? "";
-        }
-        catch {
-            detail = "";
-        }
-        throw new Error(`DataCite returned ${res.status}${detail ? `: ${detail}` : ""}`);
+    catch (e) {
+        if (e instanceof DataCiteError)
+            throw e;
+        if (e.name === "AbortError")
+            throw new DataCiteError("DataCite request timed out");
+        throw new DataCiteError(`DataCite request failed: ${e.message}`);
     }
-    return (await res.json());
+    finally {
+        clearTimeout(timer);
+    }
 }
-function titleOf(attrs) {
-    return one(attrs.titles, 180);
+const clamp = (n, lo, hi) => (Number.isInteger(n) ? Math.min(hi, Math.max(lo, n)) : lo);
+const title = (a) => a.titles?.[0]?.title?.trim() || "(untitled)";
+const creators = (a) => {
+    const names = (a.creators ?? []).map((c) => c.name).filter((n) => typeof n === "string" && n !== "");
+    if (names.length === 0)
+        return "creators unknown";
+    return names.length <= 3 ? names.join("; ") : `${names.slice(0, 3).join("; ")}; +${names.length - 3} more`;
+};
+function meta(a) {
+    return [creators(a), a.publisher ?? "no publisher", a.publicationYear ?? "no year", a.types?.resourceTypeGeneral ?? ""]
+        .filter((p) => p !== "" && p !== null)
+        .join(" · ");
 }
-export async function prefixDetails(args) {
-    const prefix = (args.prefix ?? "").trim();
-    if (!/^10\.\d{4,9}$/.test(prefix))
-        throw new Error("Provide a bare DOI prefix such as 10.5281.");
-    const limit = cap(args.limit, 10, 25);
-    const p = await dcGet(`/prefixes/${encodeURIComponent(prefix)}`);
-    const attrs = (p.data?.attributes ?? {});
-    const clients = (p.data?.relationships?.clients?.data ?? []);
-    const dois = await dcGet(`/dois?prefix=${encodeURIComponent(prefix)}&page%5Bsize%5D=${limit}&sort=-created`);
-    const rows = (dois.data ?? []);
+export async function search(query, limit = 10) {
+    const q = query.trim();
+    if (q === "")
+        throw new DataCiteError("query must not be empty");
+    const size = clamp(limit, 1, 100);
+    const params = new URLSearchParams({ query: q });
+    params.set("page[size]", String(size));
+    const body = await get(`${API}?${params.toString()}`);
+    const rows = body.data ?? [];
+    const total = body.meta?.total ?? rows.length;
+    if (rows.length === 0)
+        return `No DataCite DOIs match "${q}".`;
+    const lines = rows.flatMap((row, i) => {
+        const a = row.attributes ?? {};
+        return [`${i + 1}. ${title(a)}`, `   ${meta(a)}`, a.doi ? `   doi: ${a.doi}` : ""].filter((l) => l !== "");
+    });
+    return [`"${q}" — ${total} DOIs`, "", ...lines].join("\n");
+}
+export async function doi(input) {
+    const value = input
+        .trim()
+        .replace(/^https?:\/\/(dx\.)?doi\.org\//i, "");
+    if (!/^10\.\d{4,9}\/\S+$/.test(value))
+        throw new DataCiteError(`"${input}" is not a DOI`);
+    const body = await get(`${API}/${encodeURIComponent(value)}`);
+    const a = body.data?.attributes;
+    if (!a)
+        throw new DataCiteError(`DataCite has no record for ${value}`);
+    const description = (a.descriptions ?? []).find((d) => d.descriptionType === "Abstract") ?? a.descriptions?.[0];
     return [
-        `DataCite prefix ${prefix} (registered ${String(attrs.createdAt ?? "?").slice(0, 10)}), ${clients.length} member client(s).`,
-        clients.length ? `Clients: ${clients.map((c) => c.id).join(", ")}` : "",
-        `DOIs under this prefix: ${Number(dois.meta?.total ?? rows.length).toLocaleString("en-US")} reported, showing ${rows.length} most recent.`,
-        ...rows.map((r, i) => {
-            const a = r.attributes ?? {};
-            return `${i + 1}. ${a.doi} | ${a.publicationYear ?? "?"} | ${a.publisher ?? "?"} | ${a.state ?? "?"}\n     ${titleOf(a)}`;
-        }),
+        title(a),
+        "",
+        `DOI: ${a.doi ?? value}`,
+        `Creators: ${creators(a)}`,
+        a.publisher ? `Publisher: ${a.publisher}` : "",
+        a.publicationYear ? `Year: ${a.publicationYear}` : "",
+        a.types?.resourceTypeGeneral ? `Type: ${a.types.resourceTypeGeneral}` : "",
+        a.url ? `URL: ${a.url}` : "",
+        a.citationCount !== undefined ? `Citations: ${a.citationCount}` : "",
+        a.downloadCount !== undefined ? `Downloads: ${a.downloadCount}` : "",
+        "",
+        description?.description?.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim() || "(no description in the record)",
     ]
-        .filter((l) => l !== "")
+        .filter((line) => line !== "")
         .join("\n");
 }

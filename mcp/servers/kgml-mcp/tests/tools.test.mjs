@@ -8,7 +8,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 
 function call(requests) {
   return new Promise((resolve, reject) => {
-    const child = spawn('node', ['dist/index.js'], { cwd: root, stdio: ['pipe', 'pipe', 'pipe'], env: { ...process.env, MCP_LICENSE_KEY: '' } });
+    const child = spawn('node', ['dist/index.js'], { cwd: root, stdio: ['pipe', 'pipe', 'pipe'], env: { ...process.env } });
     let buf = '';
     const answers = new Map();
     const timer = setTimeout(() => {

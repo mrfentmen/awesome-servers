@@ -55,7 +55,7 @@ function call(requests) {
     const child = spawn("node", ["dist/index.js"], {
       cwd: root,
       stdio: ["pipe", "pipe", "pipe"],
-      env: { ...process.env, MCP_LICENSE_KEY: "" },
+      env: { ...process.env },
     })
     let buf = ""
     const answers = new Map()

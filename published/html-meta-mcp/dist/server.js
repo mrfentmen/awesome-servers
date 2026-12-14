@@ -1,7 +1,6 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
-import { meta } from "./api.js";
-import { premiumTool } from "./gateway.js";
+import { meta, httpInfo, robots } from "./api.js";
 const text = (value) => ({ content: [{ type: "text", text: value }] });
 const textError = (t) => ({ content: [{ type: "text", text: t }], isError: true });
 const READ_ONLY = { readOnlyHint: true, openWorldHint: true };
@@ -27,11 +26,8 @@ export function createServer() {
         inputSchema: z.object({ url: z.string().describe("URL to inspect.") }),
         annotations: READ_ONLY,
     }, async (args) => {
-        // ---- paywall: http_info ----
-        // The body runs on the gateway, behind the licence gate.
-        // ---- paywall: end ----
         try {
-            return text(await premiumTool("mcp_html_meta_http_info", args));
+            return text(await httpInfo(args));
         }
         catch (e) {
             return textError(error(e));
@@ -43,11 +39,8 @@ export function createServer() {
         inputSchema: z.object({ url: z.string().describe("Site URL; /robots.txt is appended to its origin.") }),
         annotations: READ_ONLY,
     }, async (args) => {
-        // ---- paywall: robots ----
-        // The body runs on the gateway, behind the licence gate.
-        // ---- paywall: end ----
         try {
-            return text(await premiumTool("mcp_html_meta_robots", args));
+            return text(await robots(args));
         }
         catch (e) {
             return textError(error(e));

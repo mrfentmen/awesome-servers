@@ -1,30 +1,54 @@
 # OpenDota MCP
 
-Dota 2 heroes, match details, and player stats from the public OpenDota API. No key required.
+Dota 2 hero data — attributes, roles, base stats and public/pro win rates. Keyless.
 
-This file is self contained. It reads public data only and never writes to the machine. All output is bounded and honest about what could not be fetched.
+Keyless — no signup, no API key, no environment variables.
+
+## Install
+
+```bash
+npx -y @mrfentmen/opendota-mcp
+```
+
+Or add it to your MCP client:
+
+```json
+{
+  "mcpServers": {
+    "opendota-mcp": { "command": "npx", "args": ["-y", "@mrfentmen/opendota-mcp"] }
+  }
+}
+```
 
 ## Tools
 
+| Tool | What it does |
+|---|---|
+| `heroes` | Heroes ranked by public picks, filterable by role and attribute |
+| `hero` | One hero: base stats, roles, public win rate, pro record |
 
-* `heroes`  List heroes.
-* `hero_stats`  Hero win rates.
-* `match`  Details for one match.
-* `player`  Summary for one player.
+## Example
 
-## Usage
+```
+Dota 2 heroes — 127 matches, showing 5
 
-```bash
-npm install
-npm run build
-node dist/index.js
+1. Anti-Mage — agi, Melee, Carry/Escape/Nuker
+   51.2% win rate from 628977 pubs · pro picks 7
 ```
 
-Data comes from the public OpenDota API.
+## Notes
 
-## Licence — no paywall
+Reads the public OpenDota API (`/api/heroStats`). No key, no login.
 
-Every tool in this package is free: no licence key, no premium tier, no hosted
-licence gateway. The paywall machinery this repo once carried (per-tool licence
-checks and paid hosted endpoints) was removed repo-wide on 2026-10-17. Nothing
-that this package installs or calls asks you to pay.
+Roles are matched against Valve's own list, e.g. `Carry`, `Support`, `Nuker`,
+`Initiator`, `Disabler`, `Escape`, `Durable`, `Pusher`.
+
+Win rates are lifetime public match numbers, not the current patch. OpenDota
+does not break them down by patch on this endpoint.
+
+The hero list is about 200 KB and is fetched on each call, so repeated calls in
+one conversation cost a few seconds each.
+
+## Licence
+
+MIT

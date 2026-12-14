@@ -1,28 +1,54 @@
 # DataCite MCP
 
-Search research datasets and DOIs from the public DataCite API. No key required.
+Search DataCite DOIs and read their metadata — datasets, software, preprints, samples and other research outputs. Keyless.
 
-This file is self contained. It reads public data only and never writes to the machine. All output is bounded and honest about what could not be fetched.
+Keyless — no signup, no API key, no environment variables.
+
+## Install
+
+```bash
+npx -y @mrfentmen/datacite-mcp
+```
+
+Or add it to your MCP client:
+
+```json
+{
+  "mcpServers": {
+    "datacite-mcp": { "command": "npx", "args": ["-y", "@mrfentmen/datacite-mcp"] }
+  }
+}
+```
 
 ## Tools
 
+| Tool | What it does |
+|---|---|
+| `search` | DOIs matching a query, with creators, publisher, year and type |
+| `doi` | One record: title, creators, publisher, type, URL, citation and download counts, abstract |
 
-* `search`  Search DOIs.
-* `doi`  Details for one DOI.
+## Example
 
-## Usage
+```
+"electrolyser" — 631027 DOIs
 
-```bash
-npm install
-npm run build
-node dist/index.js
+1. Keynote: Early-Stage Operating Experience with a 3 MW PEM Electrolyser
+   Wallner, Christian · NEFI New Energy for Industry · 2026 · Presentation
+   doi: 10.5281/zenodo.24002992
 ```
 
-Data comes from the public DataCite API, the global research DOI registry.
+## Notes
 
-## Licence — no paywall
+Reads the public DataCite REST API. No key, no login.
 
-Every tool in this package is free: no licence key, no premium tier, no hosted
-licence gateway. The paywall machinery this repo once carried (per-tool licence
-checks and paid hosted endpoints) was removed repo-wide on 2026-10-17. Nothing
-that this package installs or calls asks you to pay.
+DOIs are passed straight through, and `https://doi.org/...` URLs are trimmed
+for you.
+
+`search` accepts DataCite's query syntax as well as plain words, for example
+`creators.name:"Smith"` or `resourceTypeGeneral:Dataset`.
+
+The abstract is stripped of HTML tags before it is returned.
+
+## Licence
+
+MIT

@@ -1,12 +1,12 @@
 {
-  "name": "alphafold-mcp",
-  "version": "1.0.5",
-  "description": "Keyless MCP server for AlphaFold: protein structure predictions by UniProt accession, confidence scores, model file links.",
+  "name": "@mrfentmen/alphafold-mcp",
+  "version": "1.0.0",
+  "description": "AlphaFold: predicted protein structures and model download links from EBI - keyless.",
   "type": "module",
   "mcpName": "io.github.mrfentmen/alphafold-mcp",
   "repository": {
     "type": "git",
-    "url": "https://github.com/mrfentmen/awesome-mcps.git"
+    "url": "git+https://github.com/mrfentmen/awesome-servers.git"
   },
   "bin": {
     "alphafold-mcp": "./dist/index.js"
@@ -18,14 +18,16 @@
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "start": "node dist/index.js",
-    "dev": "rm -rf dist && tsc -p tsconfig.json && node dist/index.js",
-    "inspect": "npx @modelcontextprotocol/inspector node dist/index.js"
+    "test": "node tests/smoke.mjs"
   },
   "keywords": [
     "mcp",
     "alphafold",
-    "proteins",
-    "api"
+    "protein",
+    "alphafold",
+    "structures",
+    "biology",
+    "keyless"
   ],
   "license": "MIT",
   "dependencies": {

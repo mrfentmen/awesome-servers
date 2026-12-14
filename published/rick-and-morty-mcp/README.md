@@ -1,27 +1,33 @@
-# rick-and-morty-mcp
+# Rick and Morty MCP
 
-Characters, episodes, and locations from the free Rick and Morty API.
+Characters, locations and episodes from the Rick and Morty API. Keyless — no signup, no API key, no environment variables.
 
-This file is self contained. It reads public data only and never writes to the machine. All output is bounded and honest about what could not be fetched.
+## Install
+
+```bash
+npx -y @mrfentmen/rick-and-morty-mcp
+```
+
+Or add it to your MCP client:
+
+```json
+{
+  "mcpServers": {
+    "rick-and-morty-mcp": { "command": "npx", "args": ["-y", "@mrfentmen/rick-and-morty-mcp"] }
+  }
+}
+```
 
 ## Tools
 
+| Tool | What it does |
+|---|---|
+| `search_characters` | Search Rick and Morty characters |
 
-* `character`  Character by ID.
-* `search`  Search characters.
-* `episode`  Episode by ID.
+## Notes
 
-## Usage
+Search accepts partial names. Characters include status, species, gender and origin.
 
-```bash
-npm install
-npm run build
-node dist/index.js
-```
+## Licence
 
-## Licence — no paywall
-
-Every tool in this package is free: no licence key, no premium tier, no hosted
-licence gateway. The paywall machinery this repo once carried (per-tool licence
-checks and paid hosted endpoints) was removed repo-wide on 2026-10-17. Nothing
-that this package installs or calls asks you to pay.
+MIT

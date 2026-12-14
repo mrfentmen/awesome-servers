@@ -133,3 +133,57 @@ export function qr_analyse(args: AnalyseArgs): Promise<string> {
   return Promise.resolve(lines.join('\n'));
 }
 
+export function qrCapacity(args: { text: string; level?: string }): Promise<string> {
+  const text = args?.text ?? ''
+  if (!text) return Promise.reject(new QrError('Provide the text or URL you want to check'))
+  const level = ((args.level ?? 'M').trim().toUpperCase() || 'M') as 'L' | 'M' | 'Q' | 'H'
+  if (!(level in CAPACITY_CACHE)) return Promise.reject(new QrError(`Level must be L, M, Q or H, not "${args.level}".`))
+  const bytes = Buffer.byteLength(text, 'utf8')
+  const { mode, why } = modeOf(text)
+  const rows = (['L', 'M', 'Q', 'H'] as const).map((l) => {
+    const cap = CAPACITY_CACHE[l]
+    const mark = l === level ? ' [selected]' : ''
+    const fits = bytes <= cap
+    return `  ${l}: ${cap.toLocaleString('en-US')} bytes — ${fits ? `${((bytes / cap) * 100).toFixed(1)}% of the ceiling` : `too long by ${(bytes - cap).toLocaleString('en-US')} bytes`}${mark}`
+  })
+  const cap = CAPACITY_CACHE[level]
+  return Promise.resolve([
+    `Payload: ${bytes} byte${bytes === 1 ? '' : 's'} in ${mode} mode, because ${why}.`,
+    `Ceilings at each error correction level:`,
+    ...rows,
+    bytes <= cap
+      ? `It fits at ${level}: ${(cap - bytes).toLocaleString('en-US')} byte(s) of headroom.`
+      : `It does not fit at ${level}. It has to shrink by ${(bytes - cap).toLocaleString('en-US')} byte(s), or you can drop to a lower level.`,
+  ].join('\n'))
+}
+
+export async function qrSizeReport(args: { text: string; level?: string }): Promise<string> {
+  const text = args?.text ?? ''
+  if (!text) throw new QrError('Provide the text or URL you want to measure')
+  const level = ((args.level ?? 'M').trim().toUpperCase() || 'M') as 'L' | 'M' | 'Q' | 'H'
+  if (!(level in CAPACITY_CACHE)) throw new QrError(`Level must be L, M, Q or H, not "${args.level}".`)
+  const bytes = Buffer.byteLength(text, 'utf8')
+  if (bytes > CAPACITY_CACHE[level]) {
+    throw new QrError(`The payload is ${bytes} bytes and does not fit at level ${level}, which caps at ${CAPACITY_CACHE[level]}.`)
+  }
+  const qr = QRCode.create(text, { errorCorrectionLevel: level })
+  const modules = qr.modules.size
+  const widths = [128, 256, 512, 1024, 2048]
+  const grids = (['L', 'M', 'Q', 'H'] as const)
+    .filter((l) => bytes <= CAPACITY_CACHE[l])
+    .map((l) => ({ l, size: QRCode.create(text, { errorCorrectionLevel: l }).modules.size }))
+  const sizes = grids.map((g) => g.size)
+  return [
+    `Payload: ${bytes} byte${bytes === 1 ? '' : 's'} at level ${level}.`,
+    `QR version: ${qr.version} (version 1 is 21 modules, each step adds 4).`,
+    `Module grid: ${modules}x${modules} modules.`,
+    `Pixels per module at each output width (3 px per module is the usual phone camera floor):`,
+    ...widths.map((w) => {
+      const px = w / modules
+      const verdict = px >= 3 ? 'large enough' : px >= 2 ? 'marginal' : 'too small for a phone camera'
+      return `  ${w} px: ${px.toFixed(2)} px per module — ${verdict}`
+    }),
+    `Smallest grid across the levels it fits at: version ${grids.reduce((a, b) => (b.size < a.size ? b : a)).l} at ${Math.min(...sizes)} modules.`,
+    `Largest grid: ${Math.max(...sizes)} modules.`,
+  ].join('\n')
+}

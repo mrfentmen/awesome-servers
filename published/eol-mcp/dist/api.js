@@ -1,54 +1,67 @@
-const UA = 'mrfentmen-eol-mcp/1.0';
-export async function search(args) {
-    const query = (args.query ?? '').trim();
-    if (!query)
-        return 'Provide search terms.';
-    const limit = Math.min(Math.max(Number(args.limit ?? 5) || 5, 1), 20);
-    const res = await fetch(`https://eol.org/api/search/1.0.json?q=${encodeURIComponent(query)}&page=1`, {
-        headers: { 'User-Agent': UA, Accept: 'application/json' },
-        signal: AbortSignal.timeout(20000),
-    });
-    if (!res.ok)
-        throw new Error(`EOL returned ${res.status}`);
-    const d = (await res.json());
-    const results = d.results ?? [];
-    if (!results.length)
-        return `No species for "${query}".`;
-    return `EOL species for "${query}" (${d.totalResults ?? results.length} total, showing ${Math.min(limit, results.length)}):\n` +
-        results.slice(0, limit).map((x, i) => `${i + 1}. ${x.title ?? '?'} (id=${x.id ?? '?'})`).join('\n');
+/**
+ * Encyclopedia of Life — Look up species pages from the Encyclopedia of Life. Keyless: no signup, no API key, no environment variables.
+ *
+ * Verified live against eol.org.
+ */
+const API = "https://eol.org/api";
+export class EolError extends Error {
 }
-export async function page(args) {
-    const id = Number(args.id);
-    if (!Number.isFinite(id) || id <= 0)
-        return 'Provide a taxon id.';
-    const res = await fetch(`https://eol.org/api/pages/${id}.json?images_per_page=0&videos_per_page=0&sounds_per_page=0&maps_per_page=0&details=false`, {
-        headers: { 'User-Agent': UA, Accept: 'application/json' },
-        signal: AbortSignal.timeout(20000),
-    });
-    if (!res.ok)
-        throw new Error(`EOL returned ${res.status}`);
-    const d = (await res.json());
-    const t = d.taxonConcept;
-    if (!t)
-        return `No EOL page for id ${id}.`;
-    return [
-        `EOL taxon ${t.identifier ?? id}:`,
-        `Scientific name: ${t.scientificName ?? '?'}`,
-        `Name source: ${t.nameAccordingTo ?? '?'} | Richness score: ${t.richness_score ?? '?'}`,
-    ].filter(Boolean).join('\n');
+const val = (v) => {
+    if (typeof v === "string")
+        return v;
+    if (typeof v === "number")
+        return Number.isFinite(v) ? String(v) : "";
+    if (Array.isArray(v))
+        return v.length > 0 ? val(v[0]) : "";
+    if (v && typeof v === "object") {
+        const o = v;
+        if ("en" in o)
+            return val(o.en);
+        const first = Object.values(o)[0];
+        return first === undefined ? "" : val(first);
+    }
+    return "";
+};
+const at = (o, path) => path === "" ? o : path.split(".").reduce((acc, k) => (acc && typeof acc === "object" ? acc[k] : undefined), o);
+const rows = (v) => (Array.isArray(v) ? v : []);
+async function get(url, init, timeoutMs = 25000) {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+    try {
+        const res = await fetch(url, {
+            ...init,
+            signal: ctrl.signal,
+            headers: { "user-agent": "eol-mcp", accept: "application/json", ...(init?.headers ?? {}) },
+        });
+        if (!res.ok)
+            throw new EolError(`Encyclopedia of Life returned HTTP ${res.status}`);
+        return (await res.json());
+    }
+    catch (e) {
+        if (e instanceof EolError)
+            throw e;
+        if (e.name === "AbortError")
+            throw new EolError("Encyclopedia of Life request timed out");
+        throw new EolError(`Encyclopedia of Life request failed: ${e.message}`);
+    }
+    finally {
+        clearTimeout(timer);
+    }
 }
-// ---- muxA tools:
-const EOL = "https://eol.org/api";
-function clamp(value, fallback, max) {
-    return Math.max(1, Math.min(Math.round(value ?? fallback), max));
-}
-async function eolGet(path, params) {
-    const query = new URLSearchParams(params);
-    const res = await fetch(`${EOL}/${path}?${query.toString()}`, {
-        headers: { "User-Agent": UA, Accept: "application/json" },
-        signal: AbortSignal.timeout(25000),
+export async function search(query, limit = 10) {
+    const q = query.trim();
+    if (q === "")
+        throw new EolError("query must not be empty");
+    const size = Math.min(100, Math.max(1, limit));
+    const body = await get(`${API}/search/1.0.json?q=${encodeURIComponent(q)}&page=1&page_size=${size}`);
+    const items = rows(at(body, "results"));
+    if (items.length === 0)
+        return `EOL found nothing for "${q}".`;
+    const total = val(at(body, "totalResults"));
+    const lines = items.map((r, i) => {
+        const title = val(at(r, "title"));
+        const id = val(at(r, "id"));
+        return `${i + 1}. ${title}${id === "" ? "" : ` — eol.org/pages/${id}`}`;
     });
-    if (!res.ok)
-        throw new Error(`EOL returned ${res.status}`);
-    return (await res.json());
+    return [`EOL results for "${q}" — ${total} total, showing ${items.length}`, "", ...lines].join("\n");
 }

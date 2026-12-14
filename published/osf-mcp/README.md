@@ -1,28 +1,33 @@
-# Open Science Framework MCP
+# OSF MCP
 
-Open research data from the public OSF API. No key required.
+Search projects on the Open Science Framework, the free research workspace. Keyless — no signup, no API key, no environment variables.
 
-This file is self contained. It reads public data only and never writes to the machine. All output is bounded and honest about what could not be fetched.
+## Install
+
+```bash
+npx -y @mrfentmen/osf-mcp
+```
+
+Or add it to your MCP client:
+
+```json
+{
+  "mcpServers": {
+    "osf-mcp": { "command": "npx", "args": ["-y", "@mrfentmen/osf-mcp"] }
+  }
+}
+```
 
 ## Tools
 
+| Tool | What it does |
+|---|---|
+| `search` | Search OSF projects by title |
 
-* `nodes`  Recent nodes.
-* `node`  Get a node.
+## Notes
 
-## Usage
+OSF holds projects, registrations and preprints from research teams worldwide. This searches public projects by title.
 
-```bash
-npm install
-npm run build
-node dist/index.js
-```
+## Licence
 
-Data comes from the public OSF API.
-
-## Licence — no paywall
-
-Every tool in this package is free: no licence key, no premium tier, no hosted
-licence gateway. The paywall machinery this repo once carried (per-tool licence
-checks and paid hosted endpoints) was removed repo-wide on 2026-10-17. Nothing
-that this package installs or calls asks you to pay.
+MIT

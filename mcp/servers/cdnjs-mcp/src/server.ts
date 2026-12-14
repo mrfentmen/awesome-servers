@@ -1,8 +1,7 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js"
 import { z } from "zod"
 
-import { library, search, libraryVersions, libraryKeywords } from "./api.js"
-import { premiumTool } from "./gateway.js"
+import { library, search, libraryVersions, libraryKeywords, libraryIntegrity, versionAssets } from "./api.js"
 const text = (value: string) => ({ content: [{ type: "text" as const, text: value }] })
 const textError = (t: string) => ({ content: [{ type: "text" as const, text: t }], isError: true as const })
 const READ_ONLY = { readOnlyHint: true, openWorldHint: true } as const
@@ -43,10 +42,7 @@ export function createServer(): McpServer {
       annotations: READ_ONLY,
     },
     async (args) => {
-    // ---- paywall: version_assets ----
-        // The body runs on the gateway, behind the licence gate.
-    // ---- paywall: end ----
-    try { return text(await premiumTool("mcp_cdnjs_version_assets", args)) } catch (e) { return textError(error(e)) }
+    try { return text(await versionAssets(args)) } catch (e) { return textError(error(e)) }
   }
   )
 
@@ -59,10 +55,7 @@ export function createServer(): McpServer {
       annotations: READ_ONLY,
     },
     async (args) => {
-    // ---- paywall: library_integrity ----
-        // The body runs on the gateway, behind the licence gate.
-    // ---- paywall: end ----
-    try { return text(await premiumTool("mcp_cdnjs_library_integrity", args)) } catch (e) { return textError(error(e)) }
+    try { return text(await libraryIntegrity(args)) } catch (e) { return textError(error(e)) }
   }
   )
 

@@ -23,6 +23,8 @@ import json
 import os
 import sys
 import tarfile
+import time
+import urllib.error
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 
@@ -34,23 +36,68 @@ KEEP_DIRS = ("dist", "src", "bin", "assets", "lib")
 KEEP_PREFIX = ("README", "LICENSE", "LICENCE")
 
 
-def fetch_json(url, timeout=30):
-    req = urllib.request.Request(url, headers=UA)
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return json.load(r)
+RETRY_CODES = (429, 500, 502, 503, 504)
+
+
+def fetch_json(url, timeout=30, tries=5):
+    """Fetch JSON, backing off on npm rate limits and transient 5xx."""
+    for attempt in range(tries):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return json.load(r)
+        except urllib.error.HTTPError as e:
+            if e.code not in RETRY_CODES or attempt == tries - 1:
+                raise
+            retry_after = (e.headers.get("retry-after") or "").strip()
+            # npm sends `retry-after: 0` while still rate limiting, so never trust it alone.
+            wait = max(float(retry_after) if retry_after.isdigit() else 0,
+                       min(5 * 2 ** attempt, 60))
+            print(f"  HTTP {e.code}, retry in {wait:.0f}s ({url[-60:]})", flush=True)
+            time.sleep(wait)
 
 
 def list_packages():
+    """Page the search endpoint until npm's reported total is reached.
+
+    A fixed page count silently drops packages once the account passes it, so the
+    loop is bounded by `total`, not by a hardcoded 4000.
+    """
     names = set()
-    for frm in range(0, 4000, 250):
+    frm = 0
+    while True:
         url = f"https://registry.npmjs.org/-/v1/search?text=maintainer:mrfentmen&size=250&from={frm}"
         d = fetch_json(url)
         objs = d.get("objects", [])
         for o in objs:
             names.add(o["package"]["name"])
-        if len(objs) < 250:
+        frm += 250
+        if not objs or frm >= d.get("total", 0):
             break
+        time.sleep(2)  # npm 429s a burst of search pages
     return sorted(names)
+
+
+def fetch_bytes(url, timeout=60, tries=5):
+    """Download a tarball, backing off on rate limits and transient 5xx."""
+    for attempt in range(tries):
+        try:
+            req = urllib.request.Request(url, headers=UA)
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code not in RETRY_CODES or attempt == tries - 1:
+                raise
+            time.sleep(min(2 ** attempt, 30))
+
+
+def safe_meta(name):
+    """One package that 404s or stays rate limited must not kill the whole run."""
+    try:
+        return meta(name)
+    except Exception as e:
+        print(f"  meta failed: {name}: {e}", flush=True)
+        return None
 
 
 def meta(name):
@@ -81,9 +128,7 @@ def mirror(item):
     slug = item["slug"]
     dest = os.path.join(OUT, slug)
     try:
-        req = urllib.request.Request(item["tarball"], headers=UA)
-        with urllib.request.urlopen(req, timeout=60) as r:
-            data = r.read()
+        data = fetch_bytes(item["tarball"], timeout=60)
         tmp = f"/tmp/.mirror-{slug}.tgz"
         with open(tmp, "wb") as f:
             f.write(data)
@@ -112,7 +157,7 @@ def main():
     names = list_packages()
     print(f"npm packages maintained: {len(names)}", flush=True)
     with ThreadPoolExecutor(max_workers=12) as ex:
-        metas = [m for _, m in ex.map(lambda n: (n, meta(n)), names) if m.get("mcpName")]
+        metas = [m for m in ex.map(safe_meta, names) if m and m.get("mcpName")]
     others = [n for n in names if n not in {m["name"] for m in metas}]
     by_slug = {}
     for m in metas:

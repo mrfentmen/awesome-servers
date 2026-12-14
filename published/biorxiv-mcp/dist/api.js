@@ -1,91 +1,93 @@
-const BASE = 'https://api.biorxiv.org/details/biorxiv';
-export async function details(args) {
-    const doi = (args.doi ?? '').trim();
-    if (!doi)
-        return 'Provide a bioRxiv DOI.';
-    const res = await fetch(`${BASE}/${encodeURIComponent(doi)}`, {
-        headers: { 'User-Agent': 'mrfentmen-biorxiv-mcp/1.0', Accept: 'application/json' },
-        signal: AbortSignal.timeout(20000),
+/**
+ * bioRxiv — preprint metadata. Keyless.
+ *
+ * Verified live: GET /details/biorxiv/{start}/{end}/{cursor} returns
+ * `{messages:[{count,total,cursor}], collection:[{doi,title,authors,date,category,version,published}]}`.
+ */
+const API = "https://api.biorxiv.org/details/biorxiv";
+export class BiorxivError extends Error {
+}
+async function get(url, timeoutMs = 30000) {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+    try {
+        const res = await fetch(url, {
+            signal: ctrl.signal,
+            headers: { "user-agent": "biorxiv-mcp", accept: "application/json" },
+        });
+        if (res.status === 404)
+            throw new BiorxivError("bioRxiv has no record for that request");
+        if (!res.ok)
+            throw new BiorxivError(`bioRxiv responded ${res.status}`);
+        return (await res.json());
+    }
+    catch (e) {
+        if (e instanceof BiorxivError)
+            throw e;
+        if (e.name === "AbortError")
+            throw new BiorxivError("bioRxiv request timed out");
+        throw new BiorxivError(`bioRxiv request failed: ${e.message}`);
+    }
+    finally {
+        clearTimeout(timer);
+    }
+}
+const DAY = /^\d{4}-\d{2}-\d{2}$/;
+function checkDate(value, label) {
+    const v = value.trim();
+    if (!DAY.test(v))
+        throw new BiorxivError(`${label} must be a date, YYYY-MM-DD`);
+    return v;
+}
+const iso = (d) => d.toISOString().slice(0, 10);
+export async function papers(start, end, cursor = 0) {
+    const to = end !== undefined && end !== "" ? checkDate(end, "end") : iso(new Date());
+    const from = start !== undefined && start !== ""
+        ? checkDate(start, "start")
+        : iso(new Date(Date.parse(`${to}T00:00:00Z`) - 6 * 24 * 60 * 60 * 1000));
+    if (from > to)
+        throw new BiorxivError("start must not be after end");
+    const offset = Number.isInteger(cursor) && cursor > 0 ? cursor : 0;
+    const body = await get(`${API}/${from}/${to}/${offset}`);
+    const rows = body.collection ?? [];
+    const msg = body.messages?.[0];
+    if (rows.length === 0)
+        return `No bioRxiv preprints between ${from} and ${to}.`;
+    const total = Number(msg?.total ?? rows.length);
+    const lines = rows.flatMap((p, i) => {
+        const meta = [p.authors ?? "authors unknown", p.category ?? "no category", p.date ?? "no date", `v${p.version ?? "1"}`].join(" · ");
+        const pub = p.published && p.published !== "NA" ? `\n   published: ${p.published}` : "";
+        return [`${offset + i + 1}. ${(p.title ?? "(untitled)").trim()}`, `   ${meta}`, `   doi: ${p.doi ?? "unknown"}${pub}`];
     });
-    if (!res.ok)
-        throw new Error(`bioRxiv returned ${res.status}`);
-    const d = (await res.json());
-    const rows = d.collection ?? [];
-    if (!rows.length)
-        return `No bioRxiv record for ${doi}.`;
-    const r = rows[0];
-    const s = (k) => (r[k] != null ? String(r[k]) : '');
+    const next = offset + rows.length < total ? `\n\nNext cursor: ${offset + rows.length}` : "";
+    return [`bioRxiv ${from} to ${to} — ${total} preprints, showing ${offset + 1}-${offset + rows.length}`, "", ...lines].join("\n") + next;
+}
+export async function paper(input) {
+    const value = input
+        .trim()
+        .replace(/^https?:\/\/(www\.)?(bio|med)rxiv\.org\/content\//i, "")
+        .replace(/v\d+.*$/, "")
+        .replace(/\.full.*$/, "");
+    if (!/^10\.1101\/\S+$/.test(value))
+        throw new BiorxivError(`"${input}" is not a bioRxiv DOI`);
+    const body = await get(`${API}/${value}`);
+    const p = body.collection?.[0];
+    if (!p)
+        throw new BiorxivError(`bioRxiv has no record for ${value}`);
     return [
-        s('title') || `bioRxiv ${doi}`,
-        `Authors: ${s('authors').slice(0, 300)}`,
-        `Posted: ${s('date')} | Version ${s('version')}`,
-        `Category: ${s('category')}`,
-    ].filter(Boolean).join('\n');
-}
-export async function recent(args) {
-    const limit = Math.max(1, Math.min(args.limit ?? 10, 50));
-    const res = await fetch(`${BASE}/0/0/0/${limit}`, {
-        headers: { 'User-Agent': 'mrfentmen-biorxiv-mcp/1.0', Accept: 'application/json' },
-        signal: AbortSignal.timeout(20000),
-    });
-    if (!res.ok)
-        throw new Error(`bioRxiv returned ${res.status}`);
-    const d = (await res.json());
-    const rows = d.collection ?? [];
-    if (!rows.length)
-        return 'No bioRxiv preprints returned.';
-    return `Recent bioRxiv preprints (${rows.length} shown):\n` +
-        rows.map((r, i) => {
-            const s = (k) => (r[k] != null ? String(r[k]) : '');
-            return `${i + 1}. ${s('title')} | ${s('date')} | ${s('doi')}`;
-        }).join('\n');
-}
-// ---- muxA tools:
-const BX = "https://api.biorxiv.org";
-function one(value, max = 200) {
-    if (value == null)
-        return "not recorded";
-    const s = String(value).replace(/\s+/g, " ").trim();
-    if (!s)
-        return "not recorded";
-    return s.length > max ? `${s.slice(0, max)}...` : s;
-}
-async function bxGet(path) {
-    const res = await fetch(`${BX}${path}`, {
-        headers: { "User-Agent": "mrfentmen-biorxiv-mcp/1.0", Accept: "application/json" },
-        signal: AbortSignal.timeout(30000),
-    });
-    if (!res.ok)
-        throw new Error(`bioRxiv returned ${res.status}`);
-    const d = (await res.json());
-    return { collection: d.collection ?? [], messages: d.messages ?? [] };
-}
-export async function preprintVersions(args) {
-    const doi = (args.doi ?? "").trim();
-    if (!doi)
-        throw new Error("Provide a bioRxiv DOI.");
-    // The slash inside a DOI has to stay literal: percent encoding it returns 404.
-    const { collection } = await bxGet(`/details/biorxiv/${doi}`);
-    if (!collection.length)
-        return `No bioRxiv record for ${doi}.`;
-    // The details endpoint uses short field names while the pubs endpoint uses
-    // preprint_ prefixed ones, so both shapes are accepted.
-    const field = (row, short, long) => row[short] ?? row[long];
-    const first = collection[0];
-    return [
-        `bioRxiv DOI ${doi} has ${collection.length} posted version(s).`,
-        ...collection.map((p, i) => `  v${String(field(p, "version", "preprint_date") ? p.version ?? i + 1 : i + 1)}` +
-            ` | posted ${String(field(p, "date", "preprint_date") ?? "?").slice(0, 10)}` +
-            ` | ${field(p, "category", "preprint_category") ?? "?"}` +
-            ` | ${field(p, "license", "preprint_abstract") ? `licence ${String(p.license ?? "not reported")}` : "licence not reported"}` +
-            ` | ${p.published ? "published in a journal" : "not yet published"}`),
+        (p.title ?? "(untitled)").trim(),
         "",
-        `Title: ${one(field(first, "title", "preprint_title"), 300)}`,
-        `Authors: ${one(field(first, "authors", "preprint_authors"), 400)}`,
-        `Corresponding author: ${one(field(first, "author_corresponding", "preprint_author_corresponding"), 120)}` +
-            `${field(first, "author_corresponding_institution", "preprint_author_corresponding_institution") ? ` (${String(field(first, "author_corresponding_institution", "preprint_author_corresponding_institution"))})` : ""}`,
-        `Server ${first.server ?? "not reported"} | type ${first.type ?? "not reported"}` +
-            `${first.jatsxml ? ` | JATS XML at ${String(first.jatsxml).slice(0, 90)}` : ""}`,
-        `Abstract: ${one(field(first, "abstract", "preprint_abstract"), 800)}`,
-    ].join("\n");
+        `DOI: ${p.doi ?? value}`,
+        `Authors: ${p.authors ?? "unknown"}`,
+        p.author_corresponding ? `Corresponding: ${p.author_corresponding}` : "",
+        p.author_corresponding_institution ? `Institution: ${p.author_corresponding_institution}` : "",
+        p.category ? `Category: ${p.category}` : "",
+        p.date ? `Posted: ${p.date}` : "",
+        `Version: ${p.version ?? "1"}`,
+        p.published && p.published !== "NA" ? `Published: ${p.published}` : "Published: not yet",
+        "",
+        (p.abstract ?? "(no abstract in the record)").replace(/\s+/g, " ").trim(),
+    ]
+        .filter((line) => line !== "")
+        .join("\n");
 }

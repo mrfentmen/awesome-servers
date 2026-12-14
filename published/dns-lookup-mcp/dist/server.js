@@ -1,7 +1,6 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
-import { lookup, lookupAll, cnameChain } from "./api.js";
-import { premiumTool } from "./gateway.js";
+import { lookup, lookupAll, cnameChain, dnssecCheck, reverseLookup } from "./api.js";
 const text = (value) => ({ content: [{ type: "text", text: value }] });
 const textError = (t) => ({ content: [{ type: "text", text: t }], isError: true });
 const READ_ONLY = { readOnlyHint: true, openWorldHint: true };
@@ -40,11 +39,8 @@ export function createServer() {
         inputSchema: z.object({ ip: z.string().describe("IPv4 address, like 8.8.8.8.") }),
         annotations: READ_ONLY,
     }, async (args) => {
-        // ---- paywall: reverse_lookup ----
-        // The body runs on the gateway, behind the licence gate.
-        // ---- paywall: end ----
         try {
-            return text(await premiumTool("mcp_dns_lookup_reverse_lookup", args));
+            return text(await reverseLookup(args));
         }
         catch (e) {
             return textError(error(e));
@@ -56,11 +52,8 @@ export function createServer() {
         inputSchema: z.object({ domain: z.string().describe("Domain name."), type: z.string().describe("Record type like A or MX. Defaults to A.").optional() }),
         annotations: READ_ONLY,
     }, async (args) => {
-        // ---- paywall: dnssec_check ----
-        // The body runs on the gateway, behind the licence gate.
-        // ---- paywall: end ----
         try {
-            return text(await premiumTool("mcp_dns_lookup_dnssec_check", args));
+            return text(await dnssecCheck(args));
         }
         catch (e) {
             return textError(error(e));

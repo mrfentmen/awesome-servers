@@ -1,22 +1,33 @@
-# IMF MCP
+# IMF DataMapper MCP
 
-IMF economic indicators from the public IMF datamapper API. No key required.
+IMF economic indicators such as GDP and inflation by country and year. Keyless — no signup, no API key, no environment variables.
 
-This file is self contained. It reads public data only and never writes to the machine. All output is bounded and honest about what could not be fetched.
+## Install
+
+```bash
+npx -y @mrfentmen/imf-mcp
+```
+
+Or add it to your MCP client:
+
+```json
+{
+  "mcpServers": {
+    "imf-mcp": { "command": "npx", "args": ["-y", "@mrfentmen/imf-mcp"] }
+  }
+}
+```
 
 ## Tools
 
+| Tool | What it does |
+|---|---|
+| `indicator` | Values for one IMF indicator and country |
 
-* `indicator`  Indicator series for a country.
+## Notes
 
-* `indicators_list`
-* `compare_countries`
-## Usage
+Indicators use IMF codes, e.g. NGDPD for GDP in dollars, PCPIPCH for inflation. Countries use ISO three letter codes.
 
-```bash
-npm install
-npm run build
-node dist/index.js
-```
+## Licence
 
-Data comes from the public IMF datamapper API.
+MIT

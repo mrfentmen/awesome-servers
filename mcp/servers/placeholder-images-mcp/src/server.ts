@@ -1,8 +1,7 @@
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js'
 import { z } from 'zod'
 
-import { m0_imageUrl, m0_listImages, m1_list } from "./api.js"
-import { premiumTool } from "./gateway.js"
+import { m0_imageUrl, m0_listImages, m1_list, imageInfo, pageImages } from "./api.js"
 const text = (value: string) => ({ content: [{ type: 'text' as const, text: value }] })
 const textError = (t: string) => ({ content: [{ type: "text" as const, text: t }], isError: true as const })
 const READ_ONLY = { readOnlyHint: true, openWorldHint: true } as const
@@ -56,10 +55,7 @@ server.registerTool(
       annotations: READ_ONLY,
     },
     async (args) => {
-    // ---- paywall: image_info ----
-        // The body runs on the gateway, behind the licence gate.
-    // ---- paywall: end ----
-    try { return text(await premiumTool("mcp_placeholder_images_image_info", args)) } catch (e) { return textError(error(e)) }
+    try { return text(await imageInfo(args)) } catch (e) { return textError(error(e)) }
   }
   )
 
@@ -72,10 +68,7 @@ server.registerTool(
       annotations: READ_ONLY,
     },
     async (args) => {
-    // ---- paywall: page_images ----
-        // The body runs on the gateway, behind the licence gate.
-    // ---- paywall: end ----
-    try { return text(await premiumTool("mcp_placeholder_images_page_images", args)) } catch (e) { return textError(error(e)) }
+    try { return text(await pageImages(args)) } catch (e) { return textError(error(e)) }
   }
   )
 

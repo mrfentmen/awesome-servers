@@ -1,8 +1,7 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js"
 import { z } from "zod"
 
-import { list, subsetFinder } from "./api.js"
-import { premiumTool } from "./gateway.js"
+import { list, subsetFinder, fontCensus, fontDetails } from "./api.js"
 const text = (value: string) => ({ content: [{ type: "text" as const, text: value }] })
 const textError = (t: string) => ({ content: [{ type: "text" as const, text: t }], isError: true as const })
 const READ_ONLY = { readOnlyHint: true, openWorldHint: true } as const
@@ -31,10 +30,7 @@ export function createServer(): McpServer {
       annotations: READ_ONLY,
     },
     async (args) => {
-    // ---- paywall: font_census ----
-        // The body runs on the gateway, behind the licence gate.
-    // ---- paywall: end ----
-    try { return text(await premiumTool("mcp_fontsource_font_census", args)) } catch (e) { return textError(error(e)) }
+    try { return text(await fontCensus(args)) } catch (e) { return textError(error(e)) }
   }
   )
 
@@ -47,10 +43,7 @@ export function createServer(): McpServer {
       annotations: READ_ONLY,
     },
     async (args) => {
-    // ---- paywall: font_details ----
-        // The body runs on the gateway, behind the licence gate.
-    // ---- paywall: end ----
-    try { return text(await premiumTool("mcp_fontsource_font_details", args)) } catch (e) { return textError(error(e)) }
+    try { return text(await fontDetails(args)) } catch (e) { return textError(error(e)) }
   }
   )
 

@@ -1,7 +1,6 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
 import { convert, convertUrl, extractLinks } from "./api.js";
-import { premiumRequired } from "./license.js";
 const text = (value) => ({ content: [{ type: "text", text: value }] });
 const textError = (t) => ({ content: [{ type: "text", text: t }], isError: true });
 const READ_ONLY = { readOnlyHint: true, openWorldHint: true };
@@ -27,11 +26,6 @@ export function createServer() {
         inputSchema: z.object({ url: z.string().describe("Page url, e.g. https://example.com/article."), max_length: z.number().describe("Max markdown characters.").optional() }),
         annotations: READ_ONLY,
     }, async (args) => {
-        // ---- paywall: convert_url ----
-        const paywallMessage = await premiumRequired("convert_url");
-        if (paywallMessage)
-            return { content: [{ type: "text", text: paywallMessage }], isError: true };
-        // ---- paywall: end ----
         try {
             return text(await convertUrl(args));
         }
@@ -45,11 +39,6 @@ export function createServer() {
         inputSchema: z.object({ url: z.string().describe("Page url."), limit: z.number().describe("Max links per group.").optional() }),
         annotations: READ_ONLY,
     }, async (args) => {
-        // ---- paywall: extract_links ----
-        const paywallMessage = await premiumRequired("extract_links");
-        if (paywallMessage)
-            return { content: [{ type: "text", text: paywallMessage }], isError: true };
-        // ---- paywall: end ----
         try {
             return text(await extractLinks(args));
         }

@@ -497,3 +497,29 @@ export async function runScript(args: { url?: string; script?: string }): Promis
 
 // ---- gap4e1 tools:
 
+// ---- dns records ----
+
+const DNS_TYPES = ["A", "AAAA", "MX", "TXT", "NS", "CNAME", "CAA"]
+
+export async function dnsRecords(args: { domain?: string; type?: string }): Promise<string> {
+  const domain = (args.domain ?? "").trim().toLowerCase() || "example.com"
+  const type = (args.type ?? "A").trim().toUpperCase()
+  if (!DNS_TYPES.includes(type)) throw new BrowserError(`Type must be one of ${DNS_TYPES.join(", ")}`)
+  const res = await fetch(`https://dns.google/resolve?name=${encodeURIComponent(domain)}&type=${encodeURIComponent(type)}`, {
+    headers: { "User-Agent": "mrfentmen-browser-mcp/1.0", Accept: "application/json" },
+    signal: AbortSignal.timeout(15000),
+  })
+  if (!res.ok) throw new BrowserError(`DNS resolver returned HTTP ${res.status}`)
+  const d = (await res.json()) as {
+    Status?: number
+    AD?: boolean
+    Answer?: Array<{ TTL?: number; data?: string }>
+  }
+  const statuses: Record<number, string> = { 0: "NOERROR", 1: "FORMERR", 2: "SERVFAIL", 3: "NXDOMAIN", 5: "REFUSED" }
+  const status = statuses[d.Status ?? -1] ?? `status ${d.Status ?? "?"}`
+  const answers = d.Answer ?? []
+  const lines = [`${domain} ${type} — ${status}`, `DNSSEC authenticated: ${d.AD ? "yes" : "no"}`]
+  if (!answers.length) lines.push("No records in the answer.")
+  for (const a of answers) lines.push(`  ${a.data ?? "?"}  (ttl ${a.TTL ?? "?"})`)
+  return lines.join("\n")
+}

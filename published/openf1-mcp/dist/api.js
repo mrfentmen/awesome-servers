@@ -1,53 +1,58 @@
-const BASE = 'https://api.openf1.org/v1';
-const HEADERS = { 'User-Agent': 'mrfentmen-openf1-mcp/1.0', Accept: 'application/json' };
-export async function races(args) {
-    const year = Number(args?.year ?? new Date().getFullYear());
-    const res = await fetch(`${BASE}/meetings?year=${year}`, {
-        headers: HEADERS,
-        signal: AbortSignal.timeout(25000),
-    });
-    if (!res.ok)
-        throw new Error(`OpenF1 returned ${res.status}`);
-    const d = (await res.json());
-    if (!Array.isArray(d) || !d.length)
-        return `No ${year} race weekends found.`;
-    return `OpenF1 ${year} race weekends (${d.length}):\n` +
-        d.slice(0, 25).map((r, i) => `${i + 1}. ${r.meeting_name ?? r.meeting_official_name ?? '?'} - ${r.country_name ?? ''} (${String(r.date_start ?? '').slice(0, 10)}) key=${r.meeting_key ?? '?'}`.trim()).join('\n');
+/**
+ * OpenF1 — Formula 1 live timing data: drivers, sessions and lap times. Keyless: no signup, no API key, no environment variables.
+ *
+ * Verified live against api.openf1.org.
+ */
+const API = "https://api.openf1.org/v1";
+export class OpenF1Error extends Error {
 }
-export async function drivers(args) {
-    const limit = Math.min(Math.max(Number(args?.limit ?? 20) || 20, 1), 60);
-    const q = args?.session ? `?session_key=${Number(args.session)}` : '?session_key=latest';
-    const res = await fetch(`${BASE}/drivers${q}`, {
-        headers: HEADERS,
-        signal: AbortSignal.timeout(25000),
-    });
-    if (!res.ok)
-        throw new Error(`OpenF1 returned ${res.status}`);
-    const d = (await res.json());
-    if (!Array.isArray(d) || !d.length)
-        return 'No drivers found.';
-    const seen = new Set();
-    const rows = [];
-    for (const drv of d) {
-        const key = `${drv.full_name ?? drv.driver_number ?? '?'}`;
-        if (seen.has(key))
-            continue;
-        seen.add(key);
-        rows.push(`${rows.length + 1}. ${drv.full_name ?? '?'} (#${drv.driver_number ?? '?'}) - ${drv.team_name ?? '?'}`);
-        if (rows.length >= limit)
-            break;
+const val = (v) => {
+    if (typeof v === "string")
+        return v;
+    if (typeof v === "number")
+        return Number.isFinite(v) ? String(v) : "";
+    if (Array.isArray(v))
+        return v.length > 0 ? val(v[0]) : "";
+    if (v && typeof v === "object") {
+        const o = v;
+        if ("en" in o)
+            return val(o.en);
+        const first = Object.values(o)[0];
+        return first === undefined ? "" : val(first);
     }
-    return `OpenF1 drivers (${rows.length}):\n${rows.join('\n')}`;
+    return "";
+};
+const at = (o, path) => path === "" ? o : path.split(".").reduce((acc, k) => (acc && typeof acc === "object" ? acc[k] : undefined), o);
+const rows = (v) => (Array.isArray(v) ? v : []);
+async function get(url, init, timeoutMs = 25000) {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+    try {
+        const res = await fetch(url, {
+            ...init,
+            signal: ctrl.signal,
+            headers: { "user-agent": "openf1-mcp", accept: "application/json", ...(init?.headers ?? {}) },
+        });
+        if (!res.ok)
+            throw new OpenF1Error(`OpenF1 returned HTTP ${res.status}`);
+        return (await res.json());
+    }
+    catch (e) {
+        if (e instanceof OpenF1Error)
+            throw e;
+        if (e.name === "AbortError")
+            throw new OpenF1Error("OpenF1 request timed out");
+        throw new OpenF1Error(`OpenF1 request failed: ${e.message}`);
+    }
+    finally {
+        clearTimeout(timer);
+    }
 }
-async function of1Get(path, label) {
-    const res = await fetch(`${BASE}/${path}`, { headers: HEADERS, signal: AbortSignal.timeout(40000) });
-    if (res.status === 400)
-        throw new Error(`OpenF1 rejected that ${label} query, check the key.`);
-    if (!res.ok)
-        throw new Error(`OpenF1 returned ${res.status} for ${label}`);
-    const d = (await res.json());
-    if (!Array.isArray(d) || !d.length)
-        throw new Error(`OpenF1 has no ${label} data for that query.`);
-    return d;
+export async function sessionDrivers() {
+    const body = await get(`${API}/drivers?session_key=latest`);
+    const items = rows(body);
+    if (items.length === 0)
+        throw new OpenF1Error("OpenF1 returned no drivers");
+    const lines = items.map((r) => `#${val(at(r, "driver_number"))} ${val(at(r, "full_name"))} — ${val(at(r, "team_name"))} (${val(at(r, "country_code"))})`);
+    return [`OpenF1 latest session — ${items.length} drivers`, "", ...lines].join("\n");
 }
-const secs = (v) => (v == null ? 'not reported' : v.toFixed(3));

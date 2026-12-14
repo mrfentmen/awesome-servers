@@ -1,70 +1,64 @@
-const BASE = 'https://www.imf.org/external/datamapper/api/v1';
-const UA = 'mrfentmen-imf-mcp/1.0';
-export async function indicator(args) {
-    const indicator = (args.indicator ?? '').trim().toUpperCase();
-    if (!indicator)
-        return 'Provide an indicator like NGDPD.';
-    const country = (args?.country ?? '').trim().toUpperCase();
-    const limit = Math.min(Math.max(Number(args?.limit ?? 10) || 10, 1), 30);
-    const res = await fetch(`${BASE}/${encodeURIComponent(indicator)}`, {
-        headers: { 'User-Agent': UA, Accept: 'application/json' },
-        signal: AbortSignal.timeout(25000),
-    });
-    if (!res.ok)
-        throw new Error(`IMF returned ${res.status}`);
-    const d = (await res.json());
-    const values = d.values ?? {};
-    const series = values[indicator] ?? {};
-    const keys = country ? [country] : Object.keys(series).slice(0, 5);
-    if (!keys.length)
-        return `No IMF data for ${indicator}.`;
-    const rows = [];
-    for (const code of keys) {
-        const years = series[code] ?? {};
-        const yearKeys = Object.keys(years).sort().slice(-limit);
-        if (!yearKeys.length)
-            continue;
-        rows.push(`${code}: ${yearKeys.map((y) => `${y}=${years[y]}`).join(', ')}`);
-    }
-    if (!rows.length)
-        return `No IMF data for ${indicator}${country ? ` / ${country}` : ''}.`;
-    return `IMF indicator ${indicator}${country ? ` for ${country}` : ''}:\n${rows.join('\n')}`;
+/**
+ * IMF DataMapper — IMF economic indicators such as GDP and inflation by country and year. Keyless: no signup, no API key, no environment variables.
+ *
+ * Verified live against www.imf.org.
+ */
+const API = "https://www.imf.org/external/datamapper/api/v1";
+export class ImfError extends Error {
 }
-export async function indicatorsList(args) {
-    const limit = Math.min(Math.max(Number(args?.limit ?? 15) || 15, 1), 50);
-    const res = await fetch(`${BASE}/indicators`, {
-        headers: { 'User-Agent': UA, Accept: 'application/json' },
-        signal: AbortSignal.timeout(25000),
-    });
-    if (!res.ok)
-        throw new Error(`IMF returned ${res.status}`);
-    const d = (await res.json());
-    const entries = Object.entries(d.indicators ?? {}).slice(0, limit);
-    if (!entries.length)
-        return 'No IMF indicators returned.';
-    return entries.map(([code, m], i) => `${i + 1}. ${code} — ${m.label ?? ''}${m.unit ? ` (${m.unit})` : ''}`).join('\n');
-}
-export async function compareCountries(args) {
-    const indicator = (args.indicator ?? '').trim().toUpperCase();
-    if (!indicator)
-        return 'Provide an indicator like NGDP_RPCH.';
-    const year = (args.year ?? '').trim();
-    const list = (args.countries ?? 'USA,CHN,DEU,JPN,GBR').split(',').map((s) => s.trim().toUpperCase()).filter(Boolean).slice(0, 10);
-    const res = await fetch(`${BASE}/${encodeURIComponent(indicator)}`, {
-        headers: { 'User-Agent': UA, Accept: 'application/json' },
-        signal: AbortSignal.timeout(25000),
-    });
-    if (!res.ok)
-        throw new Error(`IMF returned ${res.status}`);
-    const d = (await res.json());
-    const series = (d.values ?? {})[indicator] ?? {};
-    const rows = [];
-    for (const code of list) {
-        const years = series[code] ?? {};
-        const keys = Object.keys(years).sort();
-        const y = year || keys[keys.length - 1] || '';
-        const v = y ? years[y] : undefined;
-        rows.push(`${code}: ${y ? `${y}=${v ?? 'n/a'}` : 'no data'}`);
+const val = (v) => {
+    if (typeof v === "string")
+        return v;
+    if (typeof v === "number")
+        return Number.isFinite(v) ? String(v) : "";
+    if (Array.isArray(v))
+        return v.length > 0 ? val(v[0]) : "";
+    if (v && typeof v === "object") {
+        const o = v;
+        if ("en" in o)
+            return val(o.en);
+        const first = Object.values(o)[0];
+        return first === undefined ? "" : val(first);
     }
-    return `IMF ${indicator} comparison:\n${rows.join('\n')}`;
+    return "";
+};
+const at = (o, path) => path === "" ? o : path.split(".").reduce((acc, k) => (acc && typeof acc === "object" ? acc[k] : undefined), o);
+const rows = (v) => (Array.isArray(v) ? v : []);
+async function get(url, init, timeoutMs = 25000) {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+    try {
+        const res = await fetch(url, {
+            ...init,
+            signal: ctrl.signal,
+            headers: { "user-agent": "imf-mcp", accept: "application/json", ...(init?.headers ?? {}) },
+        });
+        if (!res.ok)
+            throw new ImfError(`IMF DataMapper returned HTTP ${res.status}`);
+        return (await res.json());
+    }
+    catch (e) {
+        if (e instanceof ImfError)
+            throw e;
+        if (e.name === "AbortError")
+            throw new ImfError("IMF DataMapper request timed out");
+        throw new ImfError(`IMF DataMapper request failed: ${e.message}`);
+    }
+    finally {
+        clearTimeout(timer);
+    }
+}
+export async function getIndicator(indicatorCode = "NGDPD", country = "USA") {
+    const code = indicatorCode.trim().toUpperCase();
+    const iso = country.trim().toUpperCase();
+    if (code === "")
+        throw new ImfError("indicator code must not be empty");
+    const body = await get(`${API}/${encodeURIComponent(code)}`);
+    const series = at(body, `values.${code}.${iso}`);
+    if (!series || typeof series !== "object")
+        return `The IMF has no ${code} series for ${iso}.`;
+    const years = Object.keys(series).sort();
+    const recent = years.slice(-5);
+    const lines = recent.map((y) => `${y}: ${val(series[y])}`);
+    return [`IMF ${code} for ${iso} — ${years.length} years`, "", ...lines].join("\n");
 }

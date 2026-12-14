@@ -1,28 +1,33 @@
-# AUR MCP
+# Arch User Repository MCP
 
-Arch User Repository package data from the public AUR RPC. No key required.
+Search Arch Linux AUR packages, versions and vote counts. Keyless — no signup, no API key, no environment variables.
 
-This file is self contained. It reads public data only and never writes to the machine. All output is bounded and honest about what could not be fetched.
+## Install
+
+```bash
+npx -y @mrfentmen/aur-mcp
+```
+
+Or add it to your MCP client:
+
+```json
+{
+  "mcpServers": {
+    "aur-mcp": { "command": "npx", "args": ["-y", "@mrfentmen/aur-mcp"] }
+  }
+}
+```
 
 ## Tools
 
+| Tool | What it does |
+|---|---|
+| `search_packages` | Search AUR packages |
 
-* `search`  Search packages.
-* `info`  Details for one package.
+## Notes
 
-## Usage
+The RPC API needs no key. Search matches names and descriptions; votes and popularity show community interest.
 
-```bash
-npm install
-npm run build
-node dist/index.js
-```
+## Licence
 
-Data comes from the public AUR RPC endpoint.
-
-## Licence — no paywall
-
-Every tool in this package is free: no licence key, no premium tier, no hosted
-licence gateway. The paywall machinery this repo once carried (per-tool licence
-checks and paid hosted endpoints) was removed repo-wide on 2026-10-17. Nothing
-that this package installs or calls asks you to pay.
+MIT

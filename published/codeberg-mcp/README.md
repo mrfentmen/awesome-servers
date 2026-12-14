@@ -1,28 +1,33 @@
 # Codeberg MCP
 
-Codeberg repository data from the public Codeberg API. No key required.
+Search public repositories hosted on Codeberg. Keyless — no signup, no API key, no environment variables.
 
-This file is self contained. It reads public data only and never writes to the machine. All output is bounded and honest about what could not be fetched.
+## Install
+
+```bash
+npx -y @mrfentmen/codeberg-mcp
+```
+
+Or add it to your MCP client:
+
+```json
+{
+  "mcpServers": {
+    "codeberg-mcp": { "command": "npx", "args": ["-y", "@mrfentmen/codeberg-mcp"] }
+  }
+}
+```
 
 ## Tools
 
+| Tool | What it does |
+|---|---|
+| `repos` | Search Codeberg repositories |
 
-* `search`  Search repositories.
-* `version`  Server version.
+## Notes
 
-## Usage
+Codeberg is a non-profit Forgejo host. Public repository metadata is readable without a token.
 
-```bash
-npm install
-npm run build
-node dist/index.js
-```
+## Licence
 
-Data comes from the public Codeberg API.
-
-## Licence — no paywall
-
-Every tool in this package is free: no licence key, no premium tier, no hosted
-licence gateway. The paywall machinery this repo once carried (per-tool licence
-checks and paid hosted endpoints) was removed repo-wide on 2026-10-17. Nothing
-that this package installs or calls asks you to pay.
+MIT

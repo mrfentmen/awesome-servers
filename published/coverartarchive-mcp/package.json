@@ -1,12 +1,12 @@
 {
-  "name": "coverartarchive-mcp",
-  "version": "1.0.5",
-  "description": "Keyless MCP server for the Cover Art Archive: album and single artwork by MusicBrainz ID, front/back covers and thumbnails.",
+  "name": "@mrfentmen/coverartarchive-mcp",
+  "version": "1.0.0",
+  "description": "Cover Art Archive: album covers as images and thumbnails by release id - keyless.",
   "type": "module",
   "mcpName": "io.github.mrfentmen/coverartarchive-mcp",
   "repository": {
     "type": "git",
-    "url": "https://github.com/mrfentmen/awesome-mcps.git"
+    "url": "git+https://github.com/mrfentmen/awesome-servers.git"
   },
   "bin": {
     "coverartarchive-mcp": "./dist/index.js"
@@ -18,14 +18,16 @@
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "start": "node dist/index.js",
-    "dev": "rm -rf dist && tsc -p tsconfig.json && node dist/index.js",
-    "inspect": "npx @modelcontextprotocol/inspector node dist/index.js"
+    "test": "node tests/smoke.mjs"
   },
   "keywords": [
     "mcp",
-    "cover-art",
-    "musicbrainz",
-    "api"
+    "coverartarchive",
+    "music",
+    "covers",
+    "albums",
+    "art",
+    "keyless"
   ],
   "license": "MIT",
   "dependencies": {

@@ -1,7 +1,6 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
-import { packageInfo, stats } from "./api.js";
-import { premiumTool } from "./gateway.js";
+import { packageInfo, stats, resolveVersion, versionDetail, versionList } from "./api.js";
 const text = (value) => ({ content: [{ type: "text", text: value }] });
 const textError = (t) => ({ content: [{ type: "text", text: t }], isError: true });
 const READ_ONLY = { readOnlyHint: true, openWorldHint: true };
@@ -40,11 +39,8 @@ export function createServer() {
         inputSchema: z.object({ package: z.string().describe("npm package, e.g. express."), range: z.string().describe("Semver range or dist-tag.").optional() }),
         annotations: READ_ONLY,
     }, async (args) => {
-        // ---- paywall: resolve_version ----
-        // The body runs on the gateway, behind the licence gate.
-        // ---- paywall: end ----
         try {
-            return text(await premiumTool("mcp_jsdelivr_resolve_version", args));
+            return text(await resolveVersion(args));
         }
         catch (e) {
             return textError(error(e));
@@ -56,11 +52,8 @@ export function createServer() {
         inputSchema: z.object({ package: z.string().describe("npm package, e.g. express."), version: z.string().describe("Exact version such as 4.22.3."), }),
         annotations: READ_ONLY,
     }, async (args) => {
-        // ---- paywall: version_detail ----
-        // The body runs on the gateway, behind the licence gate.
-        // ---- paywall: end ----
         try {
-            return text(await premiumTool("mcp_jsdelivr_version_detail", args));
+            return text(await versionDetail(args));
         }
         catch (e) {
             return textError(error(e));
@@ -72,11 +65,8 @@ export function createServer() {
         inputSchema: z.object({ package: z.string().describe("npm package, e.g. express."), limit: z.number().describe("Max versions.").optional() }),
         annotations: READ_ONLY,
     }, async (args) => {
-        // ---- paywall: version_list ----
-        // The body runs on the gateway, behind the licence gate.
-        // ---- paywall: end ----
         try {
-            return text(await premiumTool("mcp_jsdelivr_version_list", args));
+            return text(await versionList(args));
         }
         catch (e) {
             return textError(error(e));

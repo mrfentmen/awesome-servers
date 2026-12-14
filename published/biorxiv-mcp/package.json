@@ -1,24 +1,33 @@
 {
-  "version": "1.0.5",
+  "name": "@mrfentmen/biorxiv-mcp",
+  "version": "1.0.0",
+  "description": "bioRxiv: preprint listings by date and full preprint details - title, authors, category, version, abstract - keyless.",
   "type": "module",
+  "mcpName": "io.github.mrfentmen/biorxiv-mcp",
   "repository": {
     "type": "git",
-    "url": "https://github.com/mrfentmen/biorxiv-mcp.git"
+    "url": "git+https://github.com/mrfentmen/awesome-servers.git"
   },
   "bin": {
     "biorxiv-mcp": "./dist/index.js"
   },
   "main": "./dist/index.js",
   "files": [
-    "dist",
-    "server.json",
-    "README.md"
+    "dist"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "start": "node dist/index.js",
-    "dev": "npm run build && node dist/index.js"
+    "test": "node tests/smoke.mjs"
   },
+  "keywords": [
+    "mcp",
+    "biorxiv",
+    "preprints",
+    "biology",
+    "science",
+    "keyless"
+  ],
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.4",
@@ -28,16 +37,6 @@
     "@types/node": "^22.0.0",
     "typescript": "^5.6.0"
   },
-  "name": "biorxiv-mcp",
-  "description": "Biology preprints from bioRxiv. No key required.",
-  "mcpName": "io.github.mrfentmen/biorxiv-mcp",
-  "keywords": [
-    "mcp",
-    "biorxiv",
-    "preprints",
-    "biology",
-    "research"
-  ],
   "engines": {
     "node": ">=20"
   }

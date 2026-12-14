@@ -1,30 +1,33 @@
-# er-api-mcp
+# ExchangeRate-API MCP
 
-ExchangeRate API currency conversion.
+Daily exchange rates for 160+ currencies, no key needed. Keyless — no signup, no API key, no environment variables.
 
-A merged MCP server that consolidates duplicate single-purpose servers in this monorepo into one focused server.
+## Install
+
+```bash
+npx -y @mrfentmen/er-api-mcp
+```
+
+Or add it to your MCP client:
+
+```json
+{
+  "mcpServers": {
+    "er-api-mcp": { "command": "npx", "args": ["-y", "@mrfentmen/er-api-mcp"] }
+  }
+}
+```
 
 ## Tools
 
-- `latest` — Latest exchange rates.
-- `convert` — Convert an amount.
-- `history` — Rates for a date range.
+| Tool | What it does |
+|---|---|
+| `convert` | Convert one currency to another using today's rate |
 
-## Run
+## Notes
 
-```bash
-npm install
-npm run build
-node dist/index.js
-```
+Rates update once a day. The open endpoint returns the whole table, so one call converts any pair.
 
-## Source
+## Licence
 
-Public free APIs only. See `src/api.ts` for exact endpoints.
-
-## Licence — no paywall
-
-Every tool in this package is free: no licence key, no premium tier, no hosted
-licence gateway. The paywall machinery this repo once carried (per-tool licence
-checks and paid hosted endpoints) was removed repo-wide on 2026-10-17. Nothing
-that this package installs or calls asks you to pay.
+MIT

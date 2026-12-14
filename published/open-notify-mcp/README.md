@@ -1,28 +1,34 @@
 # Open Notify MCP
 
-Live people-in-space and ISS position from the public Open Notify API. No key required.
+Where the International Space Station is right now. Keyless — no signup, no API key, no environment variables.
 
-This file is self contained. It reads public data only and never writes to the machine. All output is bounded and honest about what could not be fetched.
+## Install
+
+```bash
+npx -y @mrfentmen/open-notify-mcp
+```
+
+Or add it to your MCP client:
+
+```json
+{
+  "mcpServers": {
+    "open-notify-mcp": { "command": "npx", "args": ["-y", "@mrfentmen/open-notify-mcp"] }
+  }
+}
+```
 
 ## Tools
 
+| Tool | What it does |
+|---|---|
+| `iss_now` | Current latitude and longitude of the ISS |
+| `people_in_space` | People currently in space and their craft |
 
-* `astronauts`  People in space.
-* `iss`  ISS position.
+## Notes
 
-## Usage
+Open Notify is a small public service mirroring NASA data. Position updates every few seconds.
 
-```bash
-npm install
-npm run build
-node dist/index.js
-```
+## Licence
 
-Data comes from the public Open Notify API.
-
-## Licence — no paywall
-
-Every tool in this package is free: no licence key, no premium tier, no hosted
-licence gateway. The paywall machinery this repo once carried (per-tool licence
-checks and paid hosted endpoints) was removed repo-wide on 2026-10-17. Nothing
-that this package installs or calls asks you to pay.
+MIT

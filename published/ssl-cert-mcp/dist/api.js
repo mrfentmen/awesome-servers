@@ -54,3 +54,55 @@ function hostPort(args) {
     const port = Math.min(Math.max(args.port ?? 443, 1), 65535);
     return { host, port };
 }
+export async function tlsDetails(args) {
+    const { host, port } = hostPort(args);
+    const { socket, cert } = await tlsConnect(host, port);
+    try {
+        const cipher = socket.getCipher();
+        let depth = 0;
+        let node = cert;
+        while (node?.issuerCertificate && node.issuerCertificate !== node && depth < 10) {
+            node = node.issuerCertificate;
+            depth++;
+        }
+        return [
+            `Host: ${host}:${port}`,
+            `Protocol: ${socket.getProtocol() ?? 'unknown'}`,
+            cipher ? `Cipher: ${cipher.name} (${cipher.version ?? 'unknown'})` : 'Cipher: not reported',
+            `Certificate trusted by Node: ${socket.authorized ? 'yes' : 'no'}`,
+            socket.authorizationError ? `Authorization error: ${String(socket.authorizationError)}` : '',
+            `Chain length: ${depth + 1} certificate(s)`,
+            `Leaf subject: ${cert?.subject?.CN ?? 'unknown'}`,
+            `Leaf issuer: ${cert?.issuer?.CN ?? 'unknown'}`,
+            `Key: ${cert?.bits ?? '?'} bits`,
+        ].filter(Boolean).join('\n');
+    }
+    finally {
+        socket.end();
+        socket.destroy();
+    }
+}
+export async function certExpiry(args) {
+    const { host, port } = hostPort(args);
+    const { socket, cert } = await tlsConnect(host, port);
+    try {
+        const notAfter = cert?.valid_to ? new Date(cert.valid_to) : null;
+        const notBefore = cert?.valid_from ? new Date(cert.valid_from) : null;
+        if (!notAfter || Number.isNaN(notAfter.getTime()))
+            throw new CertError('The certificate reports no valid_to date');
+        const days = Math.floor((notAfter.getTime() - Date.now()) / 86400000);
+        const total = notBefore ? Math.round((notAfter.getTime() - notBefore.getTime()) / 86400000) : null;
+        return [
+            `Host: ${host}:${port}`,
+            `Expires: ${notAfter.toISOString().slice(0, 10)}`,
+            total != null ? `Lifetime: ${total} day(s)` : '',
+            days < 0 ? `Expired ${Math.abs(days)} day(s) ago.` : `Days left: ${days}`,
+            days >= 0 && days < 15 ? 'Warning: renew soon.' : '',
+            `SHA-256 fingerprint: ${cert?.fingerprint256 ?? 'not reported'}`,
+        ].filter(Boolean).join('\n');
+    }
+    finally {
+        socket.end();
+        socket.destroy();
+    }
+}

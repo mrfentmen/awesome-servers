@@ -1,28 +1,55 @@
 # Zenodo MCP
 
-Search research records on the public Zenodo API. No key required.
+Search CERN's Zenodo repository and read records — datasets, software, papers, posters and presentations. Keyless.
 
-This file is self contained. It reads public data only and never writes to the machine. All output is bounded and honest about what could not be fetched.
+Keyless — no signup, no API key, no environment variables.
+
+## Install
+
+```bash
+npx -y @mrfentmen/zenodo-mcp
+```
+
+Or add it to your MCP client:
+
+```json
+{
+  "mcpServers": {
+    "zenodo-mcp": { "command": "npx", "args": ["-y", "@mrfentmen/zenodo-mcp"] }
+  }
+}
+```
 
 ## Tools
 
+| Tool | What it does |
+|---|---|
+| `search` | Records matching a query, newest first |
+| `record` | One record by id or DOI: creators, date, type, files, downloads, description |
 
-* `search`  Search records.
-* `record`  One record by ID.
+## Example
 
-## Usage
+```
+"electrolyser" — 191 records
 
-```bash
-npm install
-npm run build
-node dist/index.js
+1. Improved cold-start behavior for alkaline electrolysis through electrolyte concentration heat storage
+   Grewe, Fabian; Zwaschka, Gregor; Höflinger, Johannes · 2026-10-01 · publication/preprint
+   doi: 10.5281/zenodo.24002992
 ```
 
-Data comes from the public Zenodo API, the CERN research repository.
+## Notes
 
-## Licence — no paywall
+Reads the public Zenodo REST API. No key, no login.
 
-Every tool in this package is free: no licence key, no premium tier, no hosted
-licence gateway. The paywall machinery this repo once carried (per-tool licence
-checks and paid hosted endpoints) was removed repo-wide on 2026-10-17. Nothing
-that this package installs or calls asks you to pay.
+`record` takes a numeric record id, a DOI, or a `zenodo.org/records/...` URL.
+A DOI is resolved through the search endpoint, because Zenodo serves records by
+their internal id.
+
+Descriptions arrive as HTML and are stripped to plain text.
+
+`search` passes Zenodo's own query syntax through, so `creators.name:"Grewe"`
+and `resource_type.type:dataset` both work.
+
+## Licence
+
+MIT

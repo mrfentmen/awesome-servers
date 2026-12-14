@@ -93,3 +93,47 @@ export async function cnameChain(args) {
     }
     return lines.join("\n");
 }
+const IPV4 = /^(\d{1,3})\.(\d{1,3})\.(\d{1,3})\.(\d{1,3})$/;
+export async function reverseLookup(args) {
+    const ip = (args.ip ?? "").trim();
+    const m = IPV4.exec(ip);
+    if (!m)
+        throw new DnsError("Provide a dotted IPv4 address like 8.8.8.8.");
+    const octets = m.slice(1).map(Number);
+    if (octets.some((n) => n > 255))
+        throw new DnsError(`${ip} has an octet above 255, so it is not an IPv4 address.`);
+    const arpa = `${octets.slice().reverse().join(".")}.in-addr.arpa`;
+    const d = await get(`${BASE}?name=${encodeURIComponent(arpa)}&type=PTR`);
+    const names = (d?.Answer ?? [])
+        .filter((a) => a?.type === 12)
+        .map((a) => String(a.data ?? "").replace(/\.$/, ""))
+        .filter(Boolean);
+    if (!names.length)
+        return `${ip} has no PTR record (${statusText(d?.Status)}), so the address has no reverse name.`;
+    return [`${ip} resolves back to ${names.length} name(s):`, ...names.map((n, i) => `${i + 1}. ${n}`)].join("\n");
+}
+export async function dnssecCheck(args) {
+    const domain = (args.domain ?? "").trim().toLowerCase();
+    if (!domain)
+        throw new DnsError("Provide a domain name");
+    const type = (args.type ?? "A").trim().toUpperCase();
+    const answer = await get(`${BASE}?name=${encodeURIComponent(domain)}&type=${encodeURIComponent(type)}&do=1`);
+    const rows = (answer?.Answer ?? []);
+    const signatures = rows.filter((a) => a?.type === 46).length;
+    const keys = await get(`${BASE}?name=${encodeURIComponent(domain)}&type=DNSKEY&do=1`);
+    const keyRows = (keys?.Answer ?? []);
+    const dnskey = keyRows.filter((a) => a?.type === 48).length;
+    const validated = answer?.AD === true;
+    const verdict = validated
+        ? "the resolver validated this answer with DNSSEC"
+        : signatures || dnskey
+            ? "the zone publishes DNSSEC records, but the resolver did not mark this answer validated"
+            : "the zone publishes no DNSSEC records, so nothing here can be validated";
+    return [
+        `${domain} ${type} — ${statusText(answer?.Status)}`,
+        `Authenticated data (AD) flag: ${validated ? "set" : "clear"}`,
+        `RRSIG records in the answer: ${signatures}`,
+        `DNSKEY records for the zone: ${dnskey}`,
+        `Verdict: ${verdict}.`,
+    ].join("\n");
+}

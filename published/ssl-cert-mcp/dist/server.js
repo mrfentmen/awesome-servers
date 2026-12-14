@@ -1,7 +1,6 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
-import { certInfo } from "./api.js";
-import { premiumTool } from "./gateway.js";
+import { certInfo, certExpiry, tlsDetails } from "./api.js";
 const text = (value) => ({ content: [{ type: "text", text: value }] });
 const textError = (t) => ({ content: [{ type: "text", text: t }], isError: true });
 const READ_ONLY = { readOnlyHint: true, openWorldHint: true };
@@ -27,11 +26,8 @@ export function createServer() {
         inputSchema: z.object({ host: z.string().describe("Hostname like example.com."), port: z.number().describe("Port, default 443.").optional() }),
         annotations: READ_ONLY,
     }, async (args) => {
-        // ---- paywall: tls_details ----
-        // The body runs on the gateway, behind the licence gate.
-        // ---- paywall: end ----
         try {
-            return text(await premiumTool("mcp_ssl_cert_tls_details", args));
+            return text(await tlsDetails(args));
         }
         catch (e) {
             return textError(error(e));
@@ -43,11 +39,8 @@ export function createServer() {
         inputSchema: z.object({ host: z.string().describe("Hostname like example.com."), port: z.number().describe("Port, default 443.").optional() }),
         annotations: READ_ONLY,
     }, async (args) => {
-        // ---- paywall: cert_expiry ----
-        // The body runs on the gateway, behind the licence gate.
-        // ---- paywall: end ----
         try {
-            return text(await premiumTool("mcp_ssl_cert_cert_expiry", args));
+            return text(await certExpiry(args));
         }
         catch (e) {
             return textError(error(e));

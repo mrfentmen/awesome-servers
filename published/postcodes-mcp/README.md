@@ -1,28 +1,53 @@
-# Postcodes MCP
+# UK Postcodes MCP
 
-UK postcode data from the public postcodes.io API. No key required.
+Look up UK postcodes on postcodes.io — area, district, ward, constituency, coordinates and grid reference, plus reverse lookup from a latitude and longitude. Keyless.
 
-This file is self contained. It reads public data only and never writes to the machine. All output is bounded and honest about what could not be fetched.
+Keyless — no signup, no API key, no environment variables.
+
+## Install
+
+```bash
+npx -y @mrfentmen/postcodes-mcp
+```
+
+Or add it to your MCP client:
+
+```json
+{
+  "mcpServers": {
+    "postcodes-mcp": { "command": "npx", "args": ["-y", "@mrfentmen/postcodes-mcp"] }
+  }
+}
+```
 
 ## Tools
 
+| Tool | What it does |
+|---|---|
+| `postcode` | One postcode: region, district, ward, constituency, lat/lon, grid |
+| `reverse` | Nearest postcodes to a lat/lon, with distance |
 
-* `lookup`  Look up a postcode.
-* `random`  Random postcode.
+## Example
 
-## Usage
-
-```bash
-npm install
-npm run build
-node dist/index.js
+```
+SW1A 1AA
+Westminster, London, England
+Constituency: Cities of London and Westminster
+Location: 51.50101, -0.141563
+Grid: 529090E 179645N
 ```
 
-Data comes from the public postcodes.io API.
+## Notes
 
-## Licence — no paywall
+Reads the public postcodes.io API. No key, no login.
 
-Every tool in this package is free: no licence key, no premium tier, no hosted
-licence gateway. The paywall machinery this repo once carried (per-tool licence
-checks and paid hosted endpoints) was removed repo-wide on 2026-10-17. Nothing
-that this package installs or calls asks you to pay.
+Spaces do not matter: `SW1A 1AA` and `sw1a1aa` are the same postcode.
+
+Coordinates are bounded to the UK in the tool schema, so a typo fails fast
+instead of returning an empty list.
+
+`reverse` returns the distance in metres from the point you gave.
+
+## Licence
+
+MIT

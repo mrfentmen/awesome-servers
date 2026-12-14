@@ -1,8 +1,7 @@
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js'
 import { z } from 'zod'
 
-import { m0_pluginInfo, m0_searchPlugins, m1_search } from "./api.js"
-import { premiumTool } from "./gateway.js"
+import { m0_pluginInfo, m0_searchPlugins, m1_search, coreReleases, themeInfo, themeList } from "./api.js"
 const text = (value: string) => ({ content: [{ type: 'text' as const, text: value }] })
 const textError = (t: string) => ({ content: [{ type: "text" as const, text: t }], isError: true as const })
 const READ_ONLY = { readOnlyHint: true, openWorldHint: true } as const
@@ -56,10 +55,7 @@ server.registerTool(
       annotations: READ_ONLY,
     },
     async (args) => {
-    // ---- paywall: theme_info ----
-        // The body runs on the gateway, behind the licence gate.
-    // ---- paywall: end ----
-    try { return text(await premiumTool("mcp_wordpress_theme_info", args)) } catch (e) { return textError(error(e)) }
+        try { return text(await themeInfo(args)) } catch (e) { return textError(error(e)) }
   }
   )
 
@@ -72,10 +68,7 @@ server.registerTool(
       annotations: READ_ONLY,
     },
     async (args) => {
-    // ---- paywall: theme_list ----
-        // The body runs on the gateway, behind the licence gate.
-    // ---- paywall: end ----
-    try { return text(await premiumTool("mcp_wordpress_theme_list", args)) } catch (e) { return textError(error(e)) }
+        try { return text(await themeList(args)) } catch (e) { return textError(error(e)) }
   }
   )
 
@@ -88,10 +81,7 @@ server.registerTool(
       annotations: READ_ONLY,
     },
     async (args) => {
-    // ---- paywall: core_releases ----
-        // The body runs on the gateway, behind the licence gate.
-    // ---- paywall: end ----
-    try { return text(await premiumTool("mcp_wordpress_core_releases", args)) } catch (e) { return textError(error(e)) }
+        try { return text(await coreReleases(args)) } catch (e) { return textError(error(e)) }
   }
   )
 

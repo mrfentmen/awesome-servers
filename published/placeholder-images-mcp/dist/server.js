@@ -1,7 +1,6 @@
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
-import { m0_imageUrl, m0_listImages, m1_list } from "./api.js";
-import { premiumTool } from "./gateway.js";
+import { m0_imageUrl, m0_listImages, m1_list, imageInfo, pageImages } from "./api.js";
 const text = (value) => ({ content: [{ type: 'text', text: value }] });
 const textError = (t) => ({ content: [{ type: "text", text: t }], isError: true });
 const READ_ONLY = { readOnlyHint: true, openWorldHint: true };
@@ -54,11 +53,8 @@ export function createServer() {
         inputSchema: z.object({ id: z.union([z.string(), z.number()]).describe("picsum image id, e.g. 0."), }),
         annotations: READ_ONLY,
     }, async (args) => {
-        // ---- paywall: image_info ----
-        // The body runs on the gateway, behind the licence gate.
-        // ---- paywall: end ----
         try {
-            return text(await premiumTool("mcp_placeholder_images_image_info", args));
+            return text(await imageInfo(args));
         }
         catch (e) {
             return textError(error(e));
@@ -70,11 +66,8 @@ export function createServer() {
         inputSchema: z.object({ page: z.number().describe("Catalogue page.").optional(), limit: z.number().describe("Images per page.").optional() }),
         annotations: READ_ONLY,
     }, async (args) => {
-        // ---- paywall: page_images ----
-        // The body runs on the gateway, behind the licence gate.
-        // ---- paywall: end ----
         try {
-            return text(await premiumTool("mcp_placeholder_images_page_images", args));
+            return text(await pageImages(args));
         }
         catch (e) {
             return textError(error(e));

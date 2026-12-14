@@ -1,7 +1,6 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
-import { library, search, libraryVersions, libraryKeywords } from "./api.js";
-import { premiumTool } from "./gateway.js";
+import { library, search, libraryVersions, libraryKeywords, libraryIntegrity, versionAssets } from "./api.js";
 const text = (value) => ({ content: [{ type: "text", text: value }] });
 const textError = (t) => ({ content: [{ type: "text", text: t }], isError: true });
 const READ_ONLY = { readOnlyHint: true, openWorldHint: true };
@@ -40,11 +39,8 @@ export function createServer() {
         inputSchema: z.object({ name: z.string().describe("cdnjs library name, e.g. bootstrap."), version: z.string().describe("Version. Defaults to current.").optional(), limit: z.number().describe("Max files.").optional() }),
         annotations: READ_ONLY,
     }, async (args) => {
-        // ---- paywall: version_assets ----
-        // The body runs on the gateway, behind the licence gate.
-        // ---- paywall: end ----
         try {
-            return text(await premiumTool("mcp_cdnjs_version_assets", args));
+            return text(await versionAssets(args));
         }
         catch (e) {
             return textError(error(e));
@@ -56,11 +52,8 @@ export function createServer() {
         inputSchema: z.object({ name: z.string().describe("cdnjs library name, e.g. bootstrap.") }),
         annotations: READ_ONLY,
     }, async (args) => {
-        // ---- paywall: library_integrity ----
-        // The body runs on the gateway, behind the licence gate.
-        // ---- paywall: end ----
         try {
-            return text(await premiumTool("mcp_cdnjs_library_integrity", args));
+            return text(await libraryIntegrity(args));
         }
         catch (e) {
             return textError(error(e));

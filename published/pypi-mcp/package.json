@@ -1,12 +1,12 @@
 {
-  "name": "pypi-mcp",
-  "version": "1.1.0",
-  "description": "Keyless MCP server for PyPI: Python package versions, summaries, authors, requirements, release files.",
+  "name": "@mrfentmen/pypi-mcp",
+  "version": "1.0.1",
+  "description": "PyPI: Python package versions, summaries, authors and release files - keyless.",
   "type": "module",
   "mcpName": "io.github.mrfentmen/pypi-mcp",
   "repository": {
     "type": "git",
-    "url": "https://github.com/mrfentmen/awesome-mcps.git"
+    "url": "git+https://github.com/mrfentmen/awesome-servers.git"
   },
   "bin": {
     "pypi-mcp": "./dist/index.js"
@@ -18,14 +18,16 @@
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "start": "node dist/index.js",
-    "dev": "rm -rf dist && tsc -p tsconfig.json && node dist/index.js",
-    "inspect": "npx @modelcontextprotocol/inspector node dist/index.js"
+    "test": "node tests/smoke.mjs"
   },
   "keywords": [
     "mcp",
     "pypi",
     "python",
-    "api"
+    "packages",
+    "pypi",
+    "development",
+    "keyless"
   ],
   "license": "MIT",
   "dependencies": {

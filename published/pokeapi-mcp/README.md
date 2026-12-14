@@ -1,28 +1,33 @@
 # PokéAPI MCP
 
-Look up Pokemon species, abilities, types, and stats from the public PokéAPI. No key required.
+Pokémon species data: types, stats, abilities and sprites. Keyless — no signup, no API key, no environment variables.
 
-This file is self contained. It reads public data only and never writes to the machine. All output is bounded and honest about what could not be fetched.
+## Install
+
+```bash
+npx -y @mrfentmen/pokeapi-mcp
+```
+
+Or add it to your MCP client:
+
+```json
+{
+  "mcpServers": {
+    "pokeapi-mcp": { "command": "npx", "args": ["-y", "@mrfentmen/pokeapi-mcp"] }
+  }
+}
+```
 
 ## Tools
 
+| Tool | What it does |
+|---|---|
+| `get_pokemon` | Data for one Pokémon |
 
-* `pokemon_info`  Details for a Pokemon.
-* `search_pokemon`  Search Pokemon by name.
+## Notes
 
-## Usage
+Names are lowercase, e.g. pikachu. The API also covers moves, abilities, items and evolution chains.
 
-```bash
-npm install
-npm run build
-node dist/index.js
-```
+## Licence
 
-Data comes from the public PokéAPI.
-
-## Licence — no paywall
-
-Every tool in this package is free: no licence key, no premium tier, no hosted
-licence gateway. The paywall machinery this repo once carried (per-tool licence
-checks and paid hosted endpoints) was removed repo-wide on 2026-10-17. Nothing
-that this package installs or calls asks you to pay.
+MIT

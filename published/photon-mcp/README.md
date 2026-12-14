@@ -1,27 +1,55 @@
 # Photon MCP
 
-Geocoding from the public Photon Komoot API. No key required.
+Geocoding on OpenStreetMap data — name, street, city, region, country and coordinates. Keyless.
 
-This file is self contained. It reads public data only and never writes to the machine. All output is bounded and honest about what could not be fetched.
+Keyless — no signup, no API key, no environment variables.
 
-## Tools
-
-
-* `search`  Geocode a place.
-
-## Usage
+## Install
 
 ```bash
-npm install
-npm run build
-node dist/index.js
+npx -y @mrfentmen/photon-mcp
 ```
 
-Data comes from the public Photon Komoot API.
+Or add it to your MCP client:
 
-## Licence — no paywall
+```json
+{
+  "mcpServers": {
+    "photon-mcp": { "command": "npx", "args": ["-y", "@mrfentmen/photon-mcp"] }
+  }
+}
+```
 
-Every tool in this package is free: no licence key, no premium tier, no hosted
-licence gateway. The paywall machinery this repo once carried (per-tool licence
-checks and paid hosted endpoints) was removed repo-wide on 2026-10-17. Nothing
-that this package installs or calls asks you to pay.
+## Tool
+
+| Tool | What it does |
+|---|---|
+| `geocode` | Places matching a name or address, with their coordinates |
+
+## Example
+
+```
+"Paris" — 2 places
+
+1. Paris — city
+   Île-de-France, France
+   at 48.85350, 2.34839
+2. Paris — house
+   ...
+```
+
+## Notes
+
+Reads the public Photon service run by Komoot. No key, no login.
+
+It is built for type-ahead, so it is fast and forgiving. It is not a routing
+engine and it does not do reverse geocoding.
+
+`lang` changes the language of names where OSM has translations.
+
+The service asks heavy users to self-host. A few lookups per conversation are
+fine; bulk geocoding of thousands of addresses is not.
+
+## Licence
+
+MIT

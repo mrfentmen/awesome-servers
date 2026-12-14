@@ -1,16 +1,16 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.mrfentmen/dailymed-mcp",
-  "description": "DailyMed drug labels from the FDA: find labels by drug name and read one label's sections - keyless.",
+  "description": "FDA drug label information from DailyMed. No key required.",
   "repository": {
-    "url": "https://github.com/mrfentmen/awesome-servers",
+    "url": "https://github.com/mrfentmen/dailymed-mcp",
     "source": "github"
   },
   "version": "1.0.1",
   "packages": [
     {
       "registryType": "npm",
-      "identifier": "@mrfentmen/dailymed-mcp",
+      "identifier": "dailymed-mcp",
       "version": "1.0.1",
       "transport": {
         "type": "stdio"

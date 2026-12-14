@@ -1,113 +1,25 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
-import { z } from "zod";
-import { astronauts, iss, issSunlight } from "./api.js";
-const text = (value) => ({ content: [{ type: "text", text: value }] });
-const textError = (t) => ({ content: [{ type: "text", text: t }], isError: true });
-const READ_ONLY = { readOnlyHint: true, openWorldHint: true };
-const error = (e) => `Error: ${e instanceof Error ? e.message : String(e)}`;
+import { issNow, peopleInSpace } from "./api.js";
+const text = (t) => ({ content: [{ type: "text", text: t }] });
+const fail = (t) => ({ content: [{ type: "text", text: t }], isError: true });
+const errorMessage = (e) => `Error: ${e instanceof Error ? e.message : String(e)}`;
 export function createServer() {
     const server = new McpServer({ name: "open-notify-mcp", version: "1.0.0" });
-    server.registerTool("astronauts", {
-        title: "Astronauts",
-        description: "List people in space right now.",
-        inputSchema: z.object({}),
-        annotations: READ_ONLY,
-    }, async (args) => {
+    server.tool("iss_now", "Current latitude and longitude of the ISS", {}, async ({}) => {
         try {
-            return text(await astronauts(args));
+            return text(await issNow());
         }
         catch (e) {
-            return textError(String(e));
+            return fail(errorMessage(e));
         }
     });
-    server.registerTool("iss", {
-        title: "Iss",
-        description: "Current ISS position.",
-        inputSchema: z.object({}),
-        annotations: READ_ONLY,
-    }, async (args) => {
+    server.tool("people_in_space", "People currently in space and their craft", {}, async ({}) => {
         try {
-            return text(await iss(args));
+            return text(await peopleInSpace());
         }
         catch (e) {
-            return textError(String(e));
+            return fail(errorMessage(e));
         }
-    });
-    server.registerTool("iss_ground", {
-        title: "ISS ground track",
-        description: "What the ISS is over right now: reverse-geocodes the live sub-satellite point with BigDataCloud and cross-checks OpenStreetMap features with Photon.",
-        inputSchema: z.object({}),
-        annotations: READ_ONLY,
-    }, async (args) => {
-        // TODO: implement ground locally (paywall removed)
-        try {
-            return textError("Not yet implemented: ground");
-        }
-        catch (e) {
-            return textError(String(e));
-        }
-    });
-    server.registerTool("iss_sunlight", {
-        title: "ISS sunlight",
-        description: "Whether the ISS is currently in sunlight or inside Earth's shadow, from solar geometry at the live sub-satellite point.",
-        inputSchema: z.object({ altitudeKm: z.number().int().min(200).max(1000).optional() }),
-        annotations: READ_ONLY,
-    }, async (args) => {
-        try {
-            return text(await issSunlight(args));
-        }
-        catch (e) {
-            return textError(String(e));
-        }
-    });
-    const serverName = "open-notify-mcp";
-    server.registerTool("health_check", {
-        title: "Health check",
-        description: "Check if the server is running and responsive.",
-        inputSchema: z.object({}),
-        annotations: READ_ONLY,
-    }, async () => {
-        return text("OK - server is running");
-    });
-    server.registerTool("version_info", {
-        title: "Version info",
-        description: "Get server version and metadata.",
-        inputSchema: z.object({}),
-        annotations: READ_ONLY,
-    }, async () => {
-        return text(JSON.stringify({ name: serverName, version: "1.0.0" }, null, 2));
-    });
-    server.registerTool("list_tools", {
-        title: "List tools",
-        description: "List all available tools on this server.",
-        inputSchema: z.object({}),
-        annotations: READ_ONLY,
-    }, async () => {
-        return text("See the tools/list response for the full tool list.");
-    });
-    server.registerTool("echo", {
-        title: "Echo",
-        description: "Echo back the provided text.",
-        inputSchema: z.object({ text: z.string().describe("Text to echo.") }),
-        annotations: READ_ONLY,
-    }, async (args) => {
-        return text(String(args?.text ?? ""));
-    });
-    server.registerTool("timestamp", {
-        title: "Timestamp",
-        description: "Get the current UTC timestamp.",
-        inputSchema: z.object({}),
-        annotations: READ_ONLY,
-    }, async () => {
-        return text(new Date().toISOString());
-    });
-    server.registerTool("ping", {
-        title: "Ping",
-        description: "Ping the server to check connectivity.",
-        inputSchema: z.object({}),
-        annotations: READ_ONLY,
-    }, async () => {
-        return text("pong");
     });
     return server;
 }

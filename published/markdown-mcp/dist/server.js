@@ -1,7 +1,6 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
-import { headings, toHtml, emojiShortcodes } from "./api.js";
-import { premiumTool } from "./gateway.js";
+import { headings, toHtml, emojiShortcodes, checkDocument, repositoryReadme, tableToMarkdown } from "./api.js";
 const text = (value) => ({ content: [{ type: "text", text: value }] });
 const textError = (t) => ({ content: [{ type: "text", text: t }], isError: true });
 const READ_ONLY = { readOnlyHint: true, openWorldHint: true };
@@ -40,11 +39,8 @@ export function createServer() {
         inputSchema: z.object({ headers: z.array(z.string()).describe("Column headers."), rows: z.array(z.array(z.string())).describe("Rows of cells."), align: z.array(z.string()).describe("left, center, right per column.").optional() }),
         annotations: READ_ONLY,
     }, async (args) => {
-        // ---- paywall: table_to_markdown ----
-        // The body runs on the gateway, behind the licence gate.
-        // ---- paywall: end ----
         try {
-            return text(await premiumTool("mcp_markdown_table_to_markdown", args));
+            return text(await tableToMarkdown(args));
         }
         catch (e) {
             return textError(error(e));
@@ -56,11 +52,8 @@ export function createServer() {
         inputSchema: z.object({ markdown: z.string().describe("The markdown document."), }),
         annotations: READ_ONLY,
     }, async (args) => {
-        // ---- paywall: check_document ----
-        // The body runs on the gateway, behind the licence gate.
-        // ---- paywall: end ----
         try {
-            return text(await premiumTool("mcp_markdown_check_document", args));
+            return text(await checkDocument(args));
         }
         catch (e) {
             return textError(error(e));
@@ -73,7 +66,7 @@ export function createServer() {
         annotations: READ_ONLY,
     }, async (args) => {
         try {
-            return text(await premiumTool("mcp_markdown_repository_readme", args));
+            return text(await repositoryReadme(args));
         }
         catch (e) {
             return textError(error(e));

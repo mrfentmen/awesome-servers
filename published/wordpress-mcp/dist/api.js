@@ -65,7 +65,89 @@ const m1 = (() => {
             })
                 .join('\n');
     }
-    return { search };
+    async function themeRequest(params) {
+        const body = new URLSearchParams({ action: "query_themes", ...params });
+        const res = await fetch(`${BASE}?${body}`, {
+            headers: { "User-Agent": "mrfentmen-wordpress-themes-mcp/1.0", Accept: "application/json" },
+            signal: AbortSignal.timeout(20000),
+        });
+        if (!res.ok)
+            throw new Error(`WordPress API returned ${res.status}`);
+        return await res.json();
+    }
+    async function themeInfo(args) {
+        const slug = (args.slug ?? "").trim();
+        if (!slug)
+            throw new Error("Provide a theme slug, for example twentytwentyfour.");
+        const body = new URLSearchParams({ action: "theme_information", "request[slug]": slug });
+        const res = await fetch(`${BASE}?${body}`, {
+            headers: { "User-Agent": "mrfentmen-wordpress-themes-mcp/1.0", Accept: "application/json" },
+            signal: AbortSignal.timeout(20000),
+        });
+        if (!res.ok)
+            throw new Error(`WordPress API returned ${res.status}`);
+        const t = (await res.json());
+        if (!t?.slug)
+            throw new Error(`wordpress.org has no theme with slug "${slug}".`);
+        const tags = t.tags ? Object.values(t.tags).slice(0, 10).join(", ") : "none listed";
+        return [
+            `${t.name ?? slug} ${t.version ?? ""}`.trim(),
+            `Slug: ${t.slug} | Author: ${t.author ?? "not reported"}`,
+            `Rating: ${t.rating ?? "n/a"}/100 (${t.num_ratings ?? 0} ratings)`,
+            `Active installs: ${t.active_installs != null ? Number(t.active_installs).toLocaleString() : "not reported"}`,
+            `Downloads: ${t.downloaded != null ? Number(t.downloaded).toLocaleString() : "not reported"}`,
+            `Last updated: ${t.last_updated ?? "not reported"}`,
+            `Requires: WP ${t.requires ?? "n/a"} | PHP ${t.requires_php ?? "n/a"}`,
+            `Tags: ${tags}`,
+            `Homepage: ${t.homepage ?? "not reported"}`,
+            `Preview: ${t.preview_url ?? "not reported"}`,
+        ].join("\n");
+    }
+    async function themeList(args) {
+        const query = (args.query ?? "").trim();
+        const limit = Math.max(1, Math.min(Math.round(args.limit ?? 10), 30));
+        const params = { "request[per_page]": String(limit) };
+        if (query)
+            params["request[search]"] = query;
+        else
+            params["request[browse]"] = "popular";
+        const data = await themeRequest(params);
+        const themes = (data?.themes ?? []);
+        const label = query ? `"${query}"` : "most popular";
+        if (!themes.length)
+            return `No WordPress themes found for ${label}.`;
+        return [
+            `WordPress themes (${label}, ${data?.info?.results ?? themes.length} total, ${themes.length} shown):`,
+            ...themes.map((t, i) => {
+                const rating = typeof t.rating === "number" ? ` | rating ${t.rating.toFixed(1)}` : "";
+                const installs = t.active_installs != null ? ` | ${Number(t.active_installs).toLocaleString()} active` : "";
+                return `${i + 1}. ${t.name ?? "untitled"} v${t.version ?? "?"}${rating}${installs}`;
+            }),
+        ].join("\n");
+    }
+    async function coreReleases(args) {
+        const limit = Math.max(1, Math.min(Math.round(args.limit ?? 10), 30));
+        const res = await fetch("https://api.wordpress.org/core/version-check/1.7/", {
+            headers: { "User-Agent": "mrfentmen-wordpress-themes-mcp/1.0", Accept: "application/json" },
+            signal: AbortSignal.timeout(20000),
+        });
+        if (!res.ok)
+            throw new Error(`WordPress version API returned ${res.status}`);
+        const d = (await res.json());
+        const offers = (d?.offers ?? []).slice(0, limit);
+        if (!offers.length)
+            return "wordpress.org returned no core update offers.";
+        return [
+            `WordPress core offers: ${offers.length} shown.`,
+            ...offers.map((o, i) => [
+                `${i + 1}. ${o.version ?? "?"} (${o.response ?? "offer"}) for ${o.locale ?? "en_US"}`,
+                `   Download: ${o.download ?? "not reported"}`,
+                `   Needs PHP ${o.php_version ?? "?"} and MySQL ${o.mysql_version ?? "?"}`,
+                o.current ? `   Current release line: ${o.current}` : "",
+            ].filter(Boolean).join("\n")),
+        ].join("\n");
+    }
+    return { search, themeInfo, themeList, coreReleases };
 })();
 export const WpError = m0.WpError;
 export const pluginInfo = m0.pluginInfo;
@@ -74,6 +156,9 @@ export const searchPlugins = m0.searchPlugins;
 export const m0_searchPlugins = m0.searchPlugins;
 export const m0_WpError = m0.WpError;
 export const m0_pluginInfo = m0.pluginInfo;
+export const themeInfo = m1.themeInfo;
+export const themeList = m1.themeList;
+export const coreReleases = m1.coreReleases;
 export const m1_search = m1.search;
 // ---- muxC tools:
 // ---- gap4b4 tools:

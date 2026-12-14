@@ -1,31 +1,33 @@
 # Cover Art Archive MCP
 
-Keyless MCP server for the Cover Art Archive: album and single artwork by MusicBrainz ID, front/back covers and thumbnails.
+Album cover art from the Cover Art Archive by MusicBrainz release id. Keyless — no signup, no API key, no environment variables.
 
-Pairs well with `musicbrainz-mcp` (find the MBID), `audius-mcp`, and `vgmdb-mcp`.
-
-## Quick start
+## Install
 
 ```bash
-npm install
-npm run build
-node dist/index.js
+npx -y @mrfentmen/coverartarchive-mcp
 ```
 
-The server uses stdio, so it can be connected to Claude Desktop, Cursor, VS Code, MCP Inspector, or another compatible MCP client.
+Or add it to your MCP client:
 
-## Tools at a glance
+```json
+{
+  "mcpServers": {
+    "coverartarchive-mcp": { "command": "npx", "args": ["-y", "@mrfentmen/coverartarchive-mcp"] }
+  }
+}
+```
 
-- `get_cover`: Archived artwork for a release or release-group MBID.
-- `front_url`: Direct front-cover image URL builder (no fetch).
+## Tools
 
-## Limits and privacy
+| Tool | What it does |
+|---|---|
+| `release_artwork` | Cover images for a MusicBrainz release |
 
-This project is intentionally narrow. It should be treated as a practical helper, not a complete certification or security audit. Check the implementation and the returned data before using it with sensitive material. No credentials are required.
+## Notes
 
-## Licence — no paywall
+Release ids are MusicBrainz UUIDs. Each image includes a front flag and thumbnail sizes.
 
-Every tool in this package is free: no licence key, no premium tier, no hosted
-licence gateway. The paywall machinery this repo once carried (per-tool licence
-checks and paid hosted endpoints) was removed repo-wide on 2026-10-17. Nothing
-that this package installs or calls asks you to pay.
+## Licence
+
+MIT

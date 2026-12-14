@@ -1,8 +1,7 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js"
 import { z } from "zod"
 
-import { preview, pageMetadata } from "./api.js"
-import { premiumTool } from "./gateway.js"
+import { preview, pageMetadata, pageScreenshot } from "./api.js"
 const text = (value: string) => ({ content: [{ type: "text" as const, text: value }] })
 const textError = (t: string) => ({ content: [{ type: "text" as const, text: t }], isError: true as const })
 const READ_ONLY = { readOnlyHint: true, openWorldHint: true } as const
@@ -44,10 +43,7 @@ export function createServer(): McpServer {
       annotations: READ_ONLY,
     },
     async (args) => {
-    // ---- paywall: page_screenshot ----
-        // The body runs on the gateway, behind the licence gate.
-    // ---- paywall: end ----
-    try { return text(await premiumTool("mcp_microlink_page_screenshot", args)) } catch (e) { return textError(error(e)) }
+    try { return text(await pageScreenshot(args)) } catch (e) { return textError(error(e)) }
   }
   )
 

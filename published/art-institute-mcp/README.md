@@ -1,29 +1,33 @@
-# art-institute-mcp
+# Art Institute of Chicago MCP
 
-Art Institute of Chicago collection search.
+Artworks from the Art Institute of Chicago public collection API. Keyless — no signup, no API key, no environment variables.
 
-A merged MCP server that consolidates duplicate single-purpose servers in this monorepo into one focused server.
+## Install
+
+```bash
+npx -y @mrfentmen/art-institute-mcp
+```
+
+Or add it to your MCP client:
+
+```json
+{
+  "mcpServers": {
+    "art-institute-mcp": { "command": "npx", "args": ["-y", "@mrfentmen/art-institute-mcp"] }
+  }
+}
+```
 
 ## Tools
 
-- `search` — Search Art Institute of Chicago artworks.
-- `artwork` — Details for one artwork.
+| Tool | What it does |
+|---|---|
+| `search_artworks` | Search artworks in the collection |
 
-## Run
+## Notes
 
-```bash
-npm install
-npm run build
-node dist/index.js
-```
+The collection API is keyless and covers more than 130,000 artworks. Search matches titles, artists and subjects.
 
-## Source
+## Licence
 
-Public free APIs only. See `src/api.ts` for exact endpoints.
-
-## Licence — no paywall
-
-Every tool in this package is free: no licence key, no premium tier, no hosted
-licence gateway. The paywall machinery this repo once carried (per-tool licence
-checks and paid hosted endpoints) was removed repo-wide on 2026-10-17. Nothing
-that this package installs or calls asks you to pay.
+MIT

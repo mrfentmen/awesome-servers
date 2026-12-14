@@ -1,24 +1,34 @@
 {
-  "version": "1.0.2",
+  "name": "@mrfentmen/rick-and-morty-mcp",
+  "version": "1.0.1",
+  "description": "Rick and Morty: characters with status, species and origin from the public API - keyless.",
   "type": "module",
+  "mcpName": "io.github.mrfentmen/rick-and-morty-mcp",
   "repository": {
     "type": "git",
-    "url": "https://github.com/mrfentmen/rick-and-morty-mcp.git"
+    "url": "git+https://github.com/mrfentmen/awesome-servers.git"
   },
   "bin": {
     "rick-and-morty-mcp": "./dist/index.js"
   },
   "main": "./dist/index.js",
   "files": [
-    "dist",
-    "server.json",
-    "README.md"
+    "dist"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "start": "node dist/index.js",
-    "dev": "npm run build && node dist/index.js"
+    "test": "node tests/smoke.mjs"
   },
+  "keywords": [
+    "mcp",
+    "rick-and-morty",
+    "rick-and-morty",
+    "tv",
+    "characters",
+    "fun",
+    "keyless"
+  ],
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.4",
@@ -28,15 +38,6 @@
     "@types/node": "^22.0.0",
     "typescript": "^5.6.0"
   },
-  "name": "rick-and-morty-mcp",
-  "description": "Characters, episodes, and locations from the Rick and Morty universe.",
-  "mcpName": "io.github.mrfentmen/rick-and-morty-mcp",
-  "keywords": [
-    "mcp",
-    "rick and morty",
-    "tv",
-    "fun"
-  ],
   "engines": {
     "node": ">=20"
   }

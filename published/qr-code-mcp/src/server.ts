@@ -1,7 +1,6 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js"
 import { z } from "zod"
-import { generateQr, qr_analyse } from "./api.js"
-import { premiumTool } from "./gateway.js"
+import { generateQr, qr_analyse, qrCapacity, qrSizeReport } from "./api.js"
 
 const text = (value: string) => ({ content: [{ type: "text" as const, text: value }] })
 const textError = (t: string) => ({ content: [{ type: "text" as const, text: t }], isError: true as const })
@@ -35,12 +34,9 @@ export function createServer(): McpServer {
       annotations: READ_ONLY,
     },
     async (args) => {
-      // ---- paywall: qr_capacity ----
-      // The body runs on the gateway, behind the licence gate.
-      // ---- paywall: end ----
       // args.text is read rather than destructured: a parameter named text
       // shadows the module-level text helper used on the line below.
-      try { return text(await premiumTool("mcp_qr_code_qr_capacity", args)) } catch (e) { return textError(error(e)) }
+      try { return text(await qrCapacity(args)) } catch (e) { return textError(error(e)) }
     }
   )
 
@@ -71,10 +67,7 @@ export function createServer(): McpServer {
       annotations: READ_ONLY,
     },
     async (args) => {
-      // ---- paywall: qr_size_report ----
-      // The body runs on the gateway, behind the licence gate.
-      // ---- paywall: end ----
-      try { return text(await premiumTool("mcp_qr_code_qr_size_report", args)) } catch (e) { return textError(error(e)) }
+      try { return text(await qrSizeReport(args)) } catch (e) { return textError(error(e)) }
     }
   )
 

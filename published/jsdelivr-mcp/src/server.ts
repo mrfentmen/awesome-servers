@@ -1,8 +1,7 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js"
 import { z } from "zod"
 
-import { packageInfo, stats } from "./api.js"
-import { premiumTool } from "./gateway.js"
+import { packageInfo, stats, resolveVersion, versionDetail, versionList } from "./api.js"
 const text = (value: string) => ({ content: [{ type: "text" as const, text: value }] })
 const textError = (t: string) => ({ content: [{ type: "text" as const, text: t }], isError: true as const })
 const READ_ONLY = { readOnlyHint: true, openWorldHint: true } as const
@@ -43,10 +42,7 @@ export function createServer(): McpServer {
       annotations: READ_ONLY,
     },
     async (args) => {
-    // ---- paywall: resolve_version ----
-        // The body runs on the gateway, behind the licence gate.
-    // ---- paywall: end ----
-    try { return text(await premiumTool("mcp_jsdelivr_resolve_version", args)) } catch (e) { return textError(error(e)) }
+    try { return text(await resolveVersion(args)) } catch (e) { return textError(error(e)) }
   }
   )
 
@@ -59,10 +55,7 @@ export function createServer(): McpServer {
       annotations: READ_ONLY,
     },
     async (args) => {
-    // ---- paywall: version_detail ----
-        // The body runs on the gateway, behind the licence gate.
-    // ---- paywall: end ----
-    try { return text(await premiumTool("mcp_jsdelivr_version_detail", args)) } catch (e) { return textError(error(e)) }
+    try { return text(await versionDetail(args)) } catch (e) { return textError(error(e)) }
   }
   )
 
@@ -75,10 +68,7 @@ export function createServer(): McpServer {
       annotations: READ_ONLY,
     },
     async (args) => {
-    // ---- paywall: version_list ----
-        // The body runs on the gateway, behind the licence gate.
-    // ---- paywall: end ----
-    try { return text(await premiumTool("mcp_jsdelivr_version_list", args)) } catch (e) { return textError(error(e)) }
+    try { return text(await versionList(args)) } catch (e) { return textError(error(e)) }
   }
   )
 

@@ -1,24 +1,34 @@
 {
-  "version": "1.0.3",
+  "name": "@mrfentmen/osf-mcp",
+  "version": "1.0.0",
+  "description": "OSF: search Open Science Framework projects and their creation dates - keyless.",
   "type": "module",
+  "mcpName": "io.github.mrfentmen/osf-mcp",
   "repository": {
     "type": "git",
-    "url": "https://github.com/mrfentmen/osf-mcp.git"
+    "url": "git+https://github.com/mrfentmen/awesome-servers.git"
   },
   "bin": {
     "osf-mcp": "./dist/index.js"
   },
   "main": "./dist/index.js",
   "files": [
-    "dist",
-    "server.json",
-    "README.md"
+    "dist"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "start": "node dist/index.js",
-    "dev": "npm run build && node dist/index.js"
+    "test": "node tests/smoke.mjs"
   },
+  "keywords": [
+    "mcp",
+    "osf",
+    "research",
+    "open-science",
+    "projects",
+    "preprints",
+    "keyless"
+  ],
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.4",
@@ -28,16 +38,6 @@
     "@types/node": "^22.0.0",
     "typescript": "^5.6.0"
   },
-  "name": "osf-mcp",
-  "description": "Open research from the Open Science Framework. No key required.",
-  "mcpName": "io.github.mrfentmen/osf-mcp",
-  "keywords": [
-    "mcp",
-    "osf",
-    "open-science",
-    "research",
-    "projects"
-  ],
   "engines": {
     "node": ">=20"
   }

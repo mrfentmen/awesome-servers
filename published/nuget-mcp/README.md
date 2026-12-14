@@ -1,28 +1,33 @@
 # NuGet MCP
 
-Search .NET packages on the public NuGet API. No key required.
+.NET package metadata and versions from the NuGet registry. Keyless — no signup, no API key, no environment variables.
 
-This file is self contained. It reads public data only and never writes to the machine. All output is bounded and honest about what could not be fetched.
+## Install
+
+```bash
+npx -y @mrfentmen/nuget-mcp
+```
+
+Or add it to your MCP client:
+
+```json
+{
+  "mcpServers": {
+    "nuget-mcp": { "command": "npx", "args": ["-y", "@mrfentmen/nuget-mcp"] }
+  }
+}
+```
 
 ## Tools
 
+| Tool | What it does |
+|---|---|
+| `get_package` | Metadata and versions for a .NET package |
 
-* `search`  Search packages.
-* `package`  Details for one package.
+## Notes
 
-## Usage
+Package ids are case sensitive in the catalog. Versions are ordered oldest first; the last entry is usually the latest stable release.
 
-```bash
-npm install
-npm run build
-node dist/index.js
-```
+## Licence
 
-Data comes from the public NuGet gallery search API.
-
-## Licence — no paywall
-
-Every tool in this package is free: no licence key, no premium tier, no hosted
-licence gateway. The paywall machinery this repo once carried (per-tool licence
-checks and paid hosted endpoints) was removed repo-wide on 2026-10-17. Nothing
-that this package installs or calls asks you to pay.
+MIT

@@ -1,81 +1,63 @@
-const BASE = 'https://aur.archlinux.org/rpc/?v=5';
-export async function search(args) {
-    const q = (args.query ?? '').trim();
-    if (!q)
-        return 'Provide search terms.';
-    const limit = Math.max(1, Math.min(args.limit ?? 10, 25));
-    const res = await fetch(`${BASE}&type=search&arg=${encodeURIComponent(q)}`, {
-        headers: { 'User-Agent': 'mrfentmen-aur-mcp/1.0', Accept: 'application/json' },
-        signal: AbortSignal.timeout(20000),
-    });
-    if (!res.ok)
-        throw new Error(`AUR returned ${res.status}`);
-    const d = (await res.json());
-    const rows = (d.results ?? []).slice(0, limit);
-    if (!rows.length)
-        return `No AUR packages found for "${q}".`;
-    return `AUR packages for "${q}" (${d.resultcount ?? rows.length} total, ${rows.length} shown):\n` +
-        rows
-            .map((r, i) => {
-            const s = (k) => (r[k] != null ? String(r[k]) : '');
-            return `${i + 1}. ${s('Name')}${s('Version') ? ` ${s('Version')}` : ''}${s('Description') ? ` | ${s('Description').slice(0, 90)}` : ''}${s('NumVotes') ? ` | votes ${s('NumVotes')}` : ''}`;
-        })
-            .join('\n');
+/**
+ * Arch User Repository — Search Arch Linux AUR packages, versions and vote counts. Keyless: no signup, no API key, no environment variables.
+ *
+ * Verified live against aur.archlinux.org.
+ */
+const API = "https://aur.archlinux.org/rpc/v5";
+export class AurError extends Error {
 }
-export async function info(args) {
-    const name = (args.name ?? '').trim();
-    if (!name)
-        return 'Provide a package name.';
-    const res = await fetch(`${BASE}&type=info&arg[]=${encodeURIComponent(name)}`, {
-        headers: { 'User-Agent': 'mrfentmen-aur-mcp/1.0', Accept: 'application/json' },
-        signal: AbortSignal.timeout(20000),
-    });
-    if (!res.ok)
-        throw new Error(`AUR returned ${res.status}`);
-    const d = (await res.json());
-    const r = (d.results ?? [])[0];
-    if (!r)
-        return `No AUR package named ${name}.`;
-    const s = (k) => (r[k] != null ? String(r[k]) : '');
-    return [
-        `${s('Name')} ${s('Version')}`,
-        s('Description') ? `Desc: ${s('Description')}` : '',
-        s('URL') ? `URL: ${s('URL')}` : '',
-        s('Maintainer') ? `Maintainer: ${s('Maintainer')}` : '',
-        s('NumVotes') ? `Votes: ${s('NumVotes')}` : '',
-        s('OutOfDate') ? `Out of date: ${s('OutOfDate')}` : '',
-    ].filter(Boolean).join('\n') || `No data for ${name}.`;
+const val = (v) => {
+    if (typeof v === "string")
+        return v;
+    if (typeof v === "number")
+        return Number.isFinite(v) ? String(v) : "";
+    if (Array.isArray(v))
+        return v.length > 0 ? val(v[0]) : "";
+    if (v && typeof v === "object") {
+        const o = v;
+        if ("en" in o)
+            return val(o.en);
+        const first = Object.values(o)[0];
+        return first === undefined ? "" : val(first);
+    }
+    return "";
+};
+const at = (o, path) => path === "" ? o : path.split(".").reduce((acc, k) => (acc && typeof acc === "object" ? acc[k] : undefined), o);
+const rows = (v) => (Array.isArray(v) ? v : []);
+async function get(url, init, timeoutMs = 25000) {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+    try {
+        const res = await fetch(url, {
+            ...init,
+            signal: ctrl.signal,
+            headers: { "user-agent": "aur-mcp", accept: "application/json", ...(init?.headers ?? {}) },
+        });
+        if (!res.ok)
+            throw new AurError(`Arch User Repository returned HTTP ${res.status}`);
+        return (await res.json());
+    }
+    catch (e) {
+        if (e instanceof AurError)
+            throw e;
+        if (e.name === "AbortError")
+            throw new AurError("Arch User Repository request timed out");
+        throw new AurError(`Arch User Repository request failed: ${e.message}`);
+    }
+    finally {
+        clearTimeout(timer);
+    }
 }
-// ---- muxA tools:
-const BY_FIELDS = new Set([
-    'name', 'name-desc', 'maintainer', 'submitter', 'depends', 'checkdepends',
-    'makedepends', 'optdepends', 'provides', 'conflicts', 'replaces', 'groups',
-    'keywords', 'comaintainers',
-]);
-function bound(value, fallback, max) {
-    return Math.max(1, Math.min(Math.round(value ?? fallback), max));
-}
-async function rpc(query) {
-    const res = await fetch(`${BASE}${query}`, {
-        headers: { 'User-Agent': 'mrfentmen-aur-mcp/1.0', Accept: 'application/json' },
-        signal: AbortSignal.timeout(20000),
-    });
-    if (!res.ok)
-        throw new Error(`AUR returned ${res.status}`);
-    return (await res.json());
-}
-function epochDate(value) {
-    const n = Number(value);
-    if (!Number.isFinite(n) || n <= 0)
-        return 'not reported';
-    return new Date(n * 1000).toISOString().slice(0, 10);
-}
-export async function suggestNames(args) {
-    const name = (args.name ?? '').trim();
-    if (!name)
-        return 'Provide a package name.';
-    const d = await rpc(`&type=suggest&arg[]=${encodeURIComponent(name)}`);
-    if (!Array.isArray(d) || !d.length)
-        return `The AUR suggested no alternative names for ${name}.`;
-    return `${d.length} name(s) the AUR suggests for "${name}":\n` + d.slice(0, 40).map((n, i) => `${i + 1}. ${n}`).join('\n');
+export async function searchPackages(query, limit = 10) {
+    const q = query.trim();
+    if (q === "")
+        throw new AurError("query must not be empty");
+    const size = Math.min(50, Math.max(1, limit));
+    const body = await get(`${API}/search/${encodeURIComponent(q)}?by=name-desc`);
+    const items = rows(at(body, "results")).slice(0, size);
+    if (items.length === 0)
+        return `The AUR has no packages matching "${q}".`;
+    const total = val(at(body, "resultcount"));
+    const lines = items.map((r, i) => `${i + 1}. ${val(at(r, "Name"))} ${val(at(r, "Version"))} — ${val(at(r, "Description")).slice(0, 80)} (${val(at(r, "NumVotes"))} votes)`);
+    return [`AUR "${q}" — ${total} packages, ${items.length} shown`, "", ...lines].join("\n");
 }

@@ -1,45 +1,62 @@
-const UA = "mrfentmen-rick-and-morty-mcp/1.0 (https://github.com/mrfentmen)";
-const BASE = "https://rickandmortyapi.com/api";
-export class RamError extends Error {
+/**
+ * Rick and Morty — Characters, locations and episodes from the Rick and Morty API. Keyless: no signup, no API key, no environment variables.
+ *
+ * Verified live against rickandmortyapi.com.
+ */
+const API = "https://rickandmortyapi.com/api";
+export class RickAndMortyError extends Error {
 }
-async function get(path) {
-    const res = await fetch(`${BASE}/${path}`, { headers: { "User-Agent": UA, Accept: "application/json" }, signal: AbortSignal.timeout(20000) });
-    if (!res.ok)
-        throw new RamError(`Rick and Morty API returned HTTP ${res.status}`);
-    return (await res.json());
+const val = (v) => {
+    if (typeof v === "string")
+        return v;
+    if (typeof v === "number")
+        return Number.isFinite(v) ? String(v) : "";
+    if (Array.isArray(v))
+        return v.length > 0 ? val(v[0]) : "";
+    if (v && typeof v === "object") {
+        const o = v;
+        if ("en" in o)
+            return val(o.en);
+        const first = Object.values(o)[0];
+        return first === undefined ? "" : val(first);
+    }
+    return "";
+};
+const at = (o, path) => path === "" ? o : path.split(".").reduce((acc, k) => (acc && typeof acc === "object" ? acc[k] : undefined), o);
+const rows = (v) => (Array.isArray(v) ? v : []);
+async function get(url, init, timeoutMs = 25000) {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), timeoutMs);
+    try {
+        const res = await fetch(url, {
+            ...init,
+            signal: ctrl.signal,
+            headers: { "user-agent": "rick-and-morty-mcp", accept: "application/json", ...(init?.headers ?? {}) },
+        });
+        if (!res.ok)
+            throw new RickAndMortyError(`Rick and Morty returned HTTP ${res.status}`);
+        return (await res.json());
+    }
+    catch (e) {
+        if (e instanceof RickAndMortyError)
+            throw e;
+        if (e.name === "AbortError")
+            throw new RickAndMortyError("Rick and Morty request timed out");
+        throw new RickAndMortyError(`Rick and Morty request failed: ${e.message}`);
+    }
+    finally {
+        clearTimeout(timer);
+    }
 }
-export async function character(args) {
-    const id = args.id;
-    if (id === undefined || !Number.isInteger(id) || id < 1)
-        throw new RamError("Provide a character ID");
-    const c = await get(`character/${id}`);
-    return [
-        `${c.name} (id ${c.id})`,
-        `Status: ${c.status} | Species: ${c.species} | Gender: ${c.gender}`,
-        `Origin: ${c.origin?.name ?? "n/a"}`,
-        `Location: ${c.location?.name ?? "n/a"}`,
-        `Image: ${c.image ?? "n/a"}`,
-    ].join("\n");
-}
-export async function search(args) {
-    const name = (args.name ?? "").trim();
-    if (!name)
-        throw new RamError("Provide a character name");
-    const limit = Math.min(args.limit ?? 10, 20);
-    const d = await get(`character/?name=${encodeURIComponent(name)}&limit=${limit}`);
-    const results = d.results ?? [];
-    if (!results.length)
-        return `No characters match "${name}"`;
-    return results.map((c, i) => `${i + 1}. ${c.name} | ${c.status} | ${c.species} | ${c.location?.name ?? "n/a"}`).join("\n");
-}
-export async function episode(args) {
-    const id = args.id;
-    if (id === undefined || !Number.isInteger(id) || id < 1)
-        throw new RamError("Provide an episode ID");
-    const e = await get(`episode/${id}`);
-    return [
-        `${e.episode} | ${e.name} (id ${e.id})`,
-        `Air date: ${e.air_date ?? "n/a"}`,
-        `Characters: ${e.characters?.length ?? 0}`,
-    ].join("\n");
+export async function searchCharacters(name, limit = 5) {
+    const q = name.trim();
+    if (q === "")
+        throw new RickAndMortyError("name must not be empty");
+    const size = Math.min(20, Math.max(1, limit));
+    const body = await get(`${API}/character?name=${encodeURIComponent(q)}`);
+    const items = rows(at(body, "results")).slice(0, size);
+    if (items.length === 0)
+        return `No characters match "${q}".`;
+    const lines = items.map((r, i) => `${i + 1}. ${val(at(r, "name"))} — ${val(at(r, "status"))} ${val(at(r, "species"))} (${val(at(r, "origin.name"))})`);
+    return [`Rick and Morty characters for "${q}" — ${val(at(body, "info.count"))} found`, "", ...lines].join("\n");
 }

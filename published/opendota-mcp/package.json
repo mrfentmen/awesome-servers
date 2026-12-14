@@ -1,24 +1,33 @@
 {
-  "version": "1.0.2",
+  "name": "@mrfentmen/opendota-mcp",
+  "version": "1.0.0",
+  "description": "OpenDota: Dota 2 hero stats, roles and win rates from public and pro games - keyless.",
   "type": "module",
+  "mcpName": "io.github.mrfentmen/opendota-mcp",
   "repository": {
     "type": "git",
-    "url": "https://github.com/mrfentmen/opendota-mcp.git"
+    "url": "git+https://github.com/mrfentmen/awesome-servers.git"
   },
   "bin": {
     "opendota-mcp": "./dist/index.js"
   },
   "main": "./dist/index.js",
   "files": [
-    "dist",
-    "server.json",
-    "README.md"
+    "dist"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "start": "node dist/index.js",
-    "dev": "npm run build && node dist/index.js"
+    "test": "node tests/smoke.mjs"
   },
+  "keywords": [
+    "mcp",
+    "dota",
+    "opendota",
+    "gaming",
+    "stats",
+    "keyless"
+  ],
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.4",
@@ -28,16 +37,6 @@
     "@types/node": "^22.0.0",
     "typescript": "^5.6.0"
   },
-  "name": "opendota-mcp",
-  "description": "Dota 2 heroes, match details, and player stats from OpenDota. No key required.",
-  "mcpName": "io.github.mrfentmen/opendota-mcp",
-  "keywords": [
-    "mcp",
-    "dota",
-    "esports",
-    "gaming",
-    "stats"
-  ],
   "engines": {
     "node": ">=20"
   }

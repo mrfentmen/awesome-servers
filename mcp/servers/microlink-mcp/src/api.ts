@@ -89,3 +89,25 @@ export interface PageScreenshotArgs {
   mobile?: boolean;
 }
 
+export async function pageScreenshot(args: PageScreenshotArgs): Promise<string> {
+  const url = (args.url ?? '').trim()
+  if (!url) throw new Error('Provide a URL to render.')
+  const width = Math.min(Math.max(Math.round(args.width ?? 1280), 320), 1920)
+  const params = new URLSearchParams({
+    url,
+    screenshot: 'true',
+    meta: 'false',
+    'viewport.width': String(width),
+    'viewport.device': args.mobile ? 'iPhone 12' : 'Desktop Chrome',
+  })
+  const d = await mlCall(params)
+  const shot = d.data?.screenshot
+  if (!shot?.url) throw new Error(`Microlink did not return a screenshot (status ${mlField(d.status, 'unknown')}).`)
+  return [
+    `Screenshot of ${url}`,
+    `Image: ${shot.url}`,
+    `Format: ${mlField(shot.type)}`,
+    `Size: ${shot.width ?? '?'}x${shot.height ?? '?'} px`,
+    `Viewport: ${width} px${args.mobile ? ', mobile' : ', desktop'}`,
+  ].join('\n')
+}

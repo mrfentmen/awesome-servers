@@ -86,3 +86,99 @@ async function fetchText(url: string, accept: string, timeout = 15000): Promise<
   return { res, body: await res.text() }
 }
 
+export async function httpInfo(args: { url?: string }): Promise<string> {
+  const url = normaliseUrl(args.url ?? "")
+  const started = Date.now()
+  let res: Response
+  try {
+    res = await fetch(url, {
+      headers: { "User-Agent": UA, Accept: "*/*" },
+      redirect: "follow",
+      signal: AbortSignal.timeout(15000),
+    })
+  } catch (e) {
+    throw new HtmlmetaError(`Could not fetch ${url}: ${e instanceof Error ? e.message : String(e)}`)
+  }
+  const elapsed = Date.now() - started
+  if (res.body) {
+    try {
+      await res.body.cancel()
+    } catch {
+      // the body is discarded either way; a failed cancel does not change the headers
+    }
+  }
+  const h = res.headers
+  const lines = [
+    `URL: ${url}`,
+    `Final URL: ${res.url || url}`,
+    `Status: ${res.status} ${res.statusText}`.trim(),
+    `Content type: ${h.get("content-type") ?? "not reported"}`,
+    `Content length: ${h.get("content-length") ?? "not reported"}`,
+    `Server: ${h.get("server") ?? "not reported"}`,
+    `Cache control: ${h.get("cache-control") ?? "not reported"}`,
+    `ETag: ${h.get("etag") ?? "not reported"}`,
+    `Last modified: ${h.get("last-modified") ?? "not reported"}`,
+    `Response time: ${elapsed} ms`,
+  ]
+  if (res.redirected) lines.push("Redirected: yes")
+  const hsts = h.get("strict-transport-security")
+  if (hsts) lines.push(`HSTS: ${hsts}`)
+  return lines.join("\n")
+}
+
+export async function robots(args: { url?: string }): Promise<string> {
+  const target = normaliseUrl(args.url ?? "")
+  const origin = new URL(target).origin
+  const robotsUrl = `${origin}/robots.txt`
+  let res: Response
+  try {
+    res = await fetch(robotsUrl, {
+      headers: { "User-Agent": UA, Accept: "text/plain" },
+      redirect: "follow",
+      signal: AbortSignal.timeout(15000),
+    })
+  } catch (e) {
+    throw new HtmlmetaError(`Could not fetch ${robotsUrl}: ${e instanceof Error ? e.message : String(e)}`)
+  }
+  if (res.status === 404) return `${robotsUrl} is not there (HTTP 404), so the site declares no crawl rules.`
+  if (!res.ok) throw new HtmlmetaError(`HTTP ${res.status} from ${robotsUrl}`)
+  const body = (await res.text()).slice(0, 200000)
+  const groups: Array<{ agents: string[]; allow: number; disallow: number; delay?: string }> = []
+  const sitemaps: string[] = []
+  let current: { agents: string[]; allow: number; disallow: number; delay?: string } | null = null
+  for (const raw of body.split("\n")) {
+    const line = raw.replace(/#.*$/, "").trim()
+    if (!line) continue
+    const [keyRaw, ...rest] = line.split(":")
+    const key = keyRaw.trim().toLowerCase()
+    const value = rest.join(":").trim()
+    if (key === "sitemap") {
+      sitemaps.push(value)
+      continue
+    }
+    if (key === "user-agent") {
+      if (!current || current.allow + current.disallow > 0) {
+        current = { agents: [], allow: 0, disallow: 0 }
+        groups.push(current)
+      }
+      current.agents.push(value)
+      continue
+    }
+    if (!current) continue
+    if (key === "allow") current.allow++
+    else if (key === "disallow") current.disallow++
+    else if (key === "crawl-delay") current.delay = value
+  }
+  const rules = groups.filter((g) => g.agents.length)
+  if (!rules.length && !sitemaps.length) return `${robotsUrl} replies ${res.status} but declares no rules and no sitemaps.`
+  return [
+    `robots.txt for ${origin} (${body.length} characters)`,
+    `User-agent groups: ${rules.length}`,
+    ...rules.map((g, i) => {
+      const delay = g.delay ? ` | crawl-delay ${g.delay}` : ""
+      return `${i + 1}. ${g.agents.join(", ")} — ${g.allow} allow, ${g.disallow} disallow${delay}`
+    }),
+    `Sitemaps: ${sitemaps.length}`,
+    ...sitemaps.map((s) => `  ${s}`),
+  ].join("\n")
+}

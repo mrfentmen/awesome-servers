@@ -1,28 +1,33 @@
 # PyPI MCP
 
-Keyless MCP server for PyPI: Python package versions, summaries, authors, requirements, release files.
+Python package metadata, versions and release files from PyPI. Keyless — no signup, no API key, no environment variables.
 
-Pairs well with `npm-search-mcp`, `crates-io-mcp`, `rubygems-mcp`, and `package-registry-mcp`.
-
-## Quick start
+## Install
 
 ```bash
-npm install
-npm run build
-node dist/index.js
+npx -y @mrfentmen/pypi-mcp
 ```
 
-The server uses stdio, so it can be connected to Claude Desktop, Cursor, VS Code, MCP Inspector, or another compatible MCP client.
+Or add it to your MCP client:
 
-## Tools at a glance
+```json
+{
+  "mcpServers": {
+    "pypi-mcp": { "command": "npx", "args": ["-y", "@mrfentmen/pypi-mcp"] }
+  }
+}
+```
 
-- `get_package`: Version, summary, author, license, requirements, releases.
-- `get_release_files`: Wheels, sdists, sizes, download URLs.
+## Tools
 
-- `version_details`
-- `file_index`
-- `project_links`
-- `release_history`
-## Limits and privacy
+| Tool | What it does |
+|---|---|
+| `get_package` | Metadata for a Python package |
 
-This project is intentionally narrow. It should be treated as a practical helper, not a complete certification or security audit. Check the implementation and the returned data before using it with sensitive material. No credentials are required.
+## Notes
+
+The JSON API returns the latest release plus every release ever published. Requires-python shows the supported Python versions.
+
+## Licence
+
+MIT

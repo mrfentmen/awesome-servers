@@ -108,8 +108,8 @@ serves: 1039 packages, every version matching npm `latest`.
 - `published/INDEX.md` is generated from the tree by `python3 scripts/index-published.py`.
 - `scripts/sync-published-snapshot.py` re-downloads every package from npm; run it only
   when every local fix has been published, because it overwrites `dist/` from the tarballs.
-- One package carries a licence gate (`MCP_LICENSE_KEY`): `@mrfentmen/vg-resource-mcp`.
-  Another 495 still ship tools that answer `Not yet implemented`; `published/INDEX.md` lists
+- No package carries a licence gate any more: every tool runs locally and needs no key.
+  Some packages still ship tools that answer `Not yet implemented`; `published/INDEX.md` lists
   every one of them.
 - Every package links to this repo (`mrfentmen/awesome-servers`) as its source.
 

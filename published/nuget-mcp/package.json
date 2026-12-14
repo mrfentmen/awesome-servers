@@ -1,24 +1,34 @@
 {
-  "version": "1.0.2",
+  "name": "@mrfentmen/nuget-mcp",
+  "version": "1.0.0",
+  "description": "NuGet: .NET package versions, authors and descriptions from nuget.org - keyless.",
   "type": "module",
+  "mcpName": "io.github.mrfentmen/nuget-mcp",
   "repository": {
     "type": "git",
-    "url": "https://github.com/mrfentmen/nuget-mcp.git"
+    "url": "git+https://github.com/mrfentmen/awesome-servers.git"
   },
   "bin": {
     "nuget-mcp": "./dist/index.js"
   },
   "main": "./dist/index.js",
   "files": [
-    "dist",
-    "server.json",
-    "README.md"
+    "dist"
   ],
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "start": "node dist/index.js",
-    "dev": "npm run build && node dist/index.js"
+    "test": "node tests/smoke.mjs"
   },
+  "keywords": [
+    "mcp",
+    "nuget",
+    "dotnet",
+    "nuget",
+    "packages",
+    "development",
+    "keyless"
+  ],
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.4",
@@ -28,16 +38,6 @@
     "@types/node": "^22.0.0",
     "typescript": "^5.6.0"
   },
-  "name": "nuget-mcp",
-  "description": "Search .NET packages on NuGet. No key required.",
-  "mcpName": "io.github.mrfentmen/nuget-mcp",
-  "keywords": [
-    "mcp",
-    "nuget",
-    "dotnet",
-    "packages",
-    "libraries"
-  ],
   "engines": {
     "node": ">=20"
   }

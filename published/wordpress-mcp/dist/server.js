@@ -1,7 +1,6 @@
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { z } from 'zod';
-import { m0_pluginInfo, m0_searchPlugins, m1_search } from "./api.js";
-import { premiumTool } from "./gateway.js";
+import { m0_pluginInfo, m0_searchPlugins, m1_search, coreReleases, themeInfo, themeList } from "./api.js";
 const text = (value) => ({ content: [{ type: 'text', text: value }] });
 const textError = (t) => ({ content: [{ type: "text", text: t }], isError: true });
 const READ_ONLY = { readOnlyHint: true, openWorldHint: true };
@@ -54,11 +53,8 @@ export function createServer() {
         inputSchema: z.object({ slug: z.string().describe("Theme slug, e.g. twentytwentyfour."), }),
         annotations: READ_ONLY,
     }, async (args) => {
-        // ---- paywall: theme_info ----
-        // The body runs on the gateway, behind the licence gate.
-        // ---- paywall: end ----
         try {
-            return text(await premiumTool("mcp_wordpress_theme_info", args));
+            return text(await themeInfo(args));
         }
         catch (e) {
             return textError(error(e));
@@ -70,11 +66,8 @@ export function createServer() {
         inputSchema: z.object({ query: z.string().describe("Search term, e.g. blog.").optional(), limit: z.number().describe("Max themes.").optional() }),
         annotations: READ_ONLY,
     }, async (args) => {
-        // ---- paywall: theme_list ----
-        // The body runs on the gateway, behind the licence gate.
-        // ---- paywall: end ----
         try {
-            return text(await premiumTool("mcp_wordpress_theme_list", args));
+            return text(await themeList(args));
         }
         catch (e) {
             return textError(error(e));
@@ -86,11 +79,8 @@ export function createServer() {
         inputSchema: z.object({ limit: z.number().describe("Maximum offers, 1-30.").optional() }),
         annotations: READ_ONLY,
     }, async (args) => {
-        // ---- paywall: core_releases ----
-        // The body runs on the gateway, behind the licence gate.
-        // ---- paywall: end ----
         try {
-            return text(await premiumTool("mcp_wordpress_core_releases", args));
+            return text(await coreReleases(args));
         }
         catch (e) {
             return textError(error(e));
