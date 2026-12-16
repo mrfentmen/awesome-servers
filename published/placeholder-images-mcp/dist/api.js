@@ -25,32 +25,7 @@ const m0 = (() => {
             return "No images returned";
         return d.map((img, i) => `${i + 1}. id ${img?.id ?? "n/a"} | ${img?.width ?? "?"}x${img?.height ?? "?"} | ${img?.author ?? ""}\n   ${img?.download_url ?? ""}`).join("\n\n");
     }
-    async function imageInfo(args) {
-        const id = String(args.id ?? "").trim();
-        if (!/^\d+$/.test(id))
-            throw new PlaceholderError("Provide a numeric picsum image id, for example 0.");
-        const d = await get(`${BASE}/id/${id}/info`);
-        if (!d?.id)
-            throw new PlaceholderError(`picsum has no image with id ${id}`);
-        return [
-            `picsum image ${d.id}`,
-            `Author: ${d.author ?? "not reported"}`,
-            `Real size: ${d.width ?? "?"}x${d.height ?? "?"} px`,
-            `Unsplash page: ${d.url ?? "not reported"}`,
-            `Download: ${d.download_url ?? "not reported"}`,
-        ].join("\n");
-    }
-    async function pageImages(args) {
-        const page = Math.max(1, Math.round(args.page ?? 1));
-        const limit = Math.min(Math.max(Math.round(args.limit ?? 10), 1), 30);
-        const rows = await get(`${BASE}/v2/list?page=${page}&limit=${limit}`);
-        if (!rows.length)
-            return `picsum page ${page} has no images.`;
-        return [`picsum catalogue page ${page} (${rows.length} image(s)):`, "",
-            ...rows.map((img, i) => `${i + 1}. id ${img?.id ?? "n/a"} | ${img?.width ?? "?"}x${img?.height ?? "?"} | ${img?.author ?? "unknown"}\n   ${img?.download_url ?? ""}`),
-        ].join("\n");
-    }
-    return { PlaceholderError, imageUrl, listImages, imageInfo, pageImages };
+    return { PlaceholderError, imageUrl, listImages };
 })();
 const m1 = (() => {
     const BASE = 'https://picsum.photos/v2/list';
@@ -79,7 +54,5 @@ export const listImages = m0.listImages;
 export const m0_imageUrl = m0.imageUrl;
 export const m0_listImages = m0.listImages;
 export const m0_PlaceholderError = m0.PlaceholderError;
-export const imageInfo = m0.imageInfo;
-export const pageImages = m0.pageImages;
 export const m1_list = m1.list;
 // ---- muxC tools:

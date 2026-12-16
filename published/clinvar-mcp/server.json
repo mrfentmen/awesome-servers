@@ -1,16 +1,16 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.mrfentmen/clinvar-mcp",
-  "description": "ClinVar variant interpretations from NCBI: search variants by gene or condition and read - keyless.",
+  "description": "Clinical variants from ClinVar. No key required.",
   "repository": {
-    "url": "https://github.com/mrfentmen/awesome-servers",
+    "url": "https://github.com/mrfentmen/clinvar-mcp",
     "source": "github"
   },
   "version": "1.0.1",
   "packages": [
     {
       "registryType": "npm",
-      "identifier": "@mrfentmen/clinvar-mcp",
+      "identifier": "clinvar-mcp",
       "version": "1.0.1",
       "transport": {
         "type": "stdio"

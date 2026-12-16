@@ -2,6 +2,7 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
 import { createPdf } from "./api.js";
 import { createReport, urlToPdf } from "./api.js";
+import { premiumRequired } from "./license.js";
 const text = (value) => ({ content: [{ type: "text", text: value }] });
 const textError = (t) => ({ content: [{ type: "text", text: t }], isError: true });
 const READ_ONLY = { readOnlyHint: true, openWorldHint: true };
@@ -41,6 +42,11 @@ export function createServer() {
         inputSchema: z.object({ url: z.string().describe("Page url, e.g. https://example.com/article."), title: z.string().describe("Override the pdf title.").optional(), maxChars: z.number().describe("Max characters of text to render.").optional() }),
         annotations: READ_ONLY,
     }, async (args) => {
+        // ---- paywall: url_to_pdf ----
+        const paywallMessage = await premiumRequired("url_to_pdf");
+        if (paywallMessage)
+            return { content: [{ type: "text", text: paywallMessage }], isError: true };
+        // ---- paywall: end ----
         try {
             return text(await urlToPdf(args));
         }

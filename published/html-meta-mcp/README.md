@@ -18,3 +18,10 @@ node dist/index.js
 ```
 
 Link preview products charge for this. The page is fetched, bounded, and only the meta tags are returned.
+
+## Licence — no paywall
+
+Every tool in this package is free: no licence key, no premium tier, no hosted
+licence gateway. The paywall machinery this repo once carried (per-tool licence
+checks and paid hosted endpoints) was removed repo-wide on 2026-10-17. Nothing
+that this package installs or calls asks you to pay.

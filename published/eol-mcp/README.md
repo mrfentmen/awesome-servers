@@ -1,33 +1,28 @@
-# Encyclopedia of Life MCP
+# EOL MCP
 
-Look up species pages from the Encyclopedia of Life. Keyless — no signup, no API key, no environment variables.
+Species data from the public Encyclopedia of Life API. No key required.
 
-## Install
-
-```bash
-npx -y @mrfentmen/eol-mcp
-```
-
-Or add it to your MCP client:
-
-```json
-{
-  "mcpServers": {
-    "eol-mcp": { "command": "npx", "args": ["-y", "@mrfentmen/eol-mcp"] }
-  }
-}
-```
+This file is self contained. It reads public data only and never writes to the machine. All output is bounded and honest about what could not be fetched.
 
 ## Tools
 
-| Tool | What it does |
-|---|---|
-| `search` | Search Encyclopedia of Life species pages |
 
-## Notes
+* `search`  Search species.
+* `page`  Species page.
 
-EOL aggregates species information from hundreds of sources. Results give the page title and the EOL page id.
+## Usage
 
-## Licence
+```bash
+npm install
+npm run build
+node dist/index.js
+```
 
-MIT
+Data comes from the public Encyclopedia of Life API.
+
+## Licence — no paywall
+
+Every tool in this package is free: no licence key, no premium tier, no hosted
+licence gateway. The paywall machinery this repo once carried (per-tool licence
+checks and paid hosted endpoints) was removed repo-wide on 2026-10-17. Nothing
+that this package installs or calls asks you to pay.

@@ -3,7 +3,7 @@
   "type": "module",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mrfentmen/awesome-servers.git"
+    "url": "https://github.com/mrfentmen/html-meta-mcp.git"
   },
   "bin": {
     "html-meta-mcp": "./dist/index.js"

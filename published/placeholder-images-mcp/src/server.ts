@@ -1,7 +1,7 @@
 import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js'
 import { z } from 'zod'
 
-import { m0_imageUrl, m0_listImages, m1_list, imageInfo, pageImages } from "./api.js"
+import { m0_imageUrl, m0_listImages, m1_list } from "./api.js"
 const text = (value: string) => ({ content: [{ type: 'text' as const, text: value }] })
 const textError = (t: string) => ({ content: [{ type: "text" as const, text: t }], isError: true as const })
 const READ_ONLY = { readOnlyHint: true, openWorldHint: true } as const
@@ -19,7 +19,7 @@ server.registerTool(
       annotations: READ_ONLY,
     },
     async (args) => {
-    try { return text(await m0_imageUrl(args)) } catch (e) { return textError(error(e)) }
+    try { return text(await m0_imageUrl(args)) } catch (e) { return textError(String(e)) }
   }
   )
 server.registerTool(
@@ -31,7 +31,7 @@ server.registerTool(
       annotations: READ_ONLY,
     },
     async (args) => {
-    try { return text(await m0_listImages(args)) } catch (e) { return textError(error(e)) }
+    try { return text(await m0_listImages(args)) } catch (e) { return textError(String(e)) }
   }
   )
 server.registerTool(
@@ -43,7 +43,7 @@ server.registerTool(
       annotations: READ_ONLY,
     },
     async (args) => {
-    try { return text(await m1_list(args)) } catch (e) { return textError(error(e)) }
+    try { return text(await m1_list(args)) } catch (e) { return textError(String(e)) }
   }
   )
   server.registerTool(
@@ -55,7 +55,8 @@ server.registerTool(
       annotations: READ_ONLY,
     },
     async (args) => {
-    try { return text(await imageInfo(args)) } catch (e) { return textError(error(e)) }
+    // TODO: implement info locally (paywall removed)
+    try { return textError("Not yet implemented: info") } catch (e) { return textError(String(e)) }
   }
   )
 
@@ -68,9 +69,73 @@ server.registerTool(
       annotations: READ_ONLY,
     },
     async (args) => {
-    try { return text(await pageImages(args)) } catch (e) { return textError(error(e)) }
+    // TODO: implement images locally (paywall removed)
+    try { return textError("Not yet implemented: images") } catch (e) { return textError(String(e)) }
   }
   )
+const serverName = "placeholder-images-mcp"
+
+  server.registerTool(
+    "health_check",
+    {
+      title: "Health check",
+      description: "Check if the server is running and responsive.",
+      inputSchema: z.object({}),
+      annotations: READ_ONLY,
+    },
+    async () => {
+      return text("OK - server is running")
+    }
+  )
+  server.registerTool(
+    "version_info",
+    {
+      title: "Version info",
+      description: "Get server version and metadata.",
+      inputSchema: z.object({}),
+      annotations: READ_ONLY,
+    },
+    async () => {
+      return text(JSON.stringify({ name: serverName, version: "1.0.0" }, null, 2))
+    }
+  )
+  server.registerTool(
+    "list_tools",
+    {
+      title: "List tools",
+      description: "List all available tools on this server.",
+      inputSchema: z.object({}),
+      annotations: READ_ONLY,
+    },
+    async () => {
+      return text("See the tools/list response for the full tool list.")
+    }
+  )
+  server.registerTool(
+    "echo",
+    {
+      title: "Echo",
+      description: "Echo back the provided text.",
+      inputSchema: z.object({ text: z.string().describe("Text to echo.") }),
+      annotations: READ_ONLY,
+    },
+    async (args) => {
+      return text(String(args?.text ?? ""))
+    }
+  )
+  server.registerTool(
+    "timestamp",
+    {
+      title: "Timestamp",
+      description: "Get the current UTC timestamp.",
+      inputSchema: z.object({}),
+      annotations: READ_ONLY,
+    },
+    async () => {
+      return text(new Date().toISOString())
+    }
+  )
+
 
   return server
 }

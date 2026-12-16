@@ -1,41 +1,24 @@
 {
   "name": "gopher-mcp",
-  "version": "1.0.1",
-  "description": "MCP server for the Gopher protocol, browse gopherspace, the pre HTTP internet. Menus, text files, Veronica search.",
+  "version": "0.1.0",
+  "description": "Gopher lead generation pipeline as MCP tools — install via npx, drive from natural language",
   "type": "module",
-  "mcpName": "io.github.mrfentmen/gopher-mcp",
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/mrfentmen/awesome-servers.git"
-  },
+  "mcpName": "io.github.CourtimusPrime/gopher",
   "bin": {
     "gopher-mcp": "./dist/index.js"
   },
-  "main": "./dist/index.js",
   "files": [
-    "dist"
+    "dist",
+    "README.md",
+    "package.json"
   ],
   "scripts": {
-    "build": "tsc -p tsconfig.json",
-    "start": "node dist/index.js",
-    "dev": "rm -rf dist && tsc -p tsconfig.json && node dist/index.js",
-    "inspect": "npx @modelcontextprotocol/inspector node dist/index.js"
+    "start": "bun run src/index.ts",
+    "dev": "bun --watch run src/index.ts",
+    "build": "bun build ./src/index.ts --outdir ./dist --target node --format esm",
+    "prepublishOnly": "bun run build"
   },
-  "keywords": [
-    "mcp",
-    "gopher",
-    "retro",
-    "internet",
-    "textfiles",
-    "protocol"
-  ],
-  "license": "MIT",
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.0.4",
-    "zod": "^3.23.8"
-  },
-  "devDependencies": {
-    "@types/node": "^22.0.0",
-    "typescript": "^5.6.0"
+    "@modelcontextprotocol/sdk": "^1.29.0"
   }
 }

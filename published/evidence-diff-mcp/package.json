@@ -1,12 +1,12 @@
 {
   "name": "evidence-diff-mcp",
-  "version": "1.0.1",
-  "description": "Explain coarse Git and test-build evidence changes without source diff contents.",
+  "version": "1.0.5",
+  "description": "Explain coarse Git and test-build evidence changes without source diff contents. Tools include explain change evidence",
   "type": "module",
   "mcpName": "io.github.mrfentmen/evidence-diff-mcp",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/mrfentmen/awesome-servers.git"
+    "url": "https://github.com/mrfentmen/evidence-diff-mcp.git"
   },
   "bin": {
     "evidence-diff-mcp": "./dist/index.js"
@@ -38,5 +38,8 @@
   "devDependencies": {
     "@types/node": "^22.0.0",
     "typescript": "^5.6.0"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }

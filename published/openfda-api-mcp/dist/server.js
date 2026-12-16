@@ -2,6 +2,7 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
 import { adverseEvents, drugLabels, labelSections, ndcLookup, OpenFdaError, recalls } from "./api.js";
 const text = (t) => ({ content: [{ type: "text", text: t }] });
+const fail = (t) => ({ content: [{ type: "text", text: t }], isError: true });
 function errorMessage(e) {
     if (e instanceof OpenFdaError || e instanceof Error)
         return `Error: ${e.message}`;
@@ -17,7 +18,7 @@ export function createServer() {
             return text(await drugLabels(name, limit));
         }
         catch (e) {
-            return text(errorMessage(e));
+            return fail(errorMessage(e));
         }
     });
     server.tool("label_sections", "Plain-language sections of the label: use, dosage, warnings, interactions.", { name: z.string().min(2).describe("Brand name, e.g. Lipitor") }, async ({ name }) => {
@@ -25,7 +26,7 @@ export function createServer() {
             return text(await labelSections(name));
         }
         catch (e) {
-            return text(errorMessage(e));
+            return fail(errorMessage(e));
         }
     });
     server.tool("adverse_events", "Adverse-event reports naming a drug, with reaction terms and seriousness.", {
@@ -36,7 +37,7 @@ export function createServer() {
             return text(await adverseEvents(drug, limit));
         }
         catch (e) {
-            return text(errorMessage(e));
+            return fail(errorMessage(e));
         }
     });
     server.tool("drug_recalls", "Drug enforcement reports (recalls) matching a term.", {
@@ -47,7 +48,7 @@ export function createServer() {
             return text(await recalls("drug", term, limit));
         }
         catch (e) {
-            return text(errorMessage(e));
+            return fail(errorMessage(e));
         }
     });
     server.tool("device_recalls", "Medical device recalls matching a term.", {
@@ -58,7 +59,7 @@ export function createServer() {
             return text(await recalls("device", term, limit));
         }
         catch (e) {
-            return text(errorMessage(e));
+            return fail(errorMessage(e));
         }
     });
     server.tool("food_recalls", "Food and cosmetic recalls matching a term.", {
@@ -69,7 +70,7 @@ export function createServer() {
             return text(await recalls("food", term, limit));
         }
         catch (e) {
-            return text(errorMessage(e));
+            return fail(errorMessage(e));
         }
     });
     server.tool("ndc_lookup", "National Drug Code entries for a brand: dosage form, product type, packaging.", {
@@ -80,7 +81,7 @@ export function createServer() {
             return text(await ndcLookup(name, limit));
         }
         catch (e) {
-            return text(errorMessage(e));
+            return fail(errorMessage(e));
         }
     });
     return server;

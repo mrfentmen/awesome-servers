@@ -3,15 +3,15 @@
   "name": "io.github.mrfentmen/placeholder-images-mcp",
   "description": "Placeholder image services (DummyImage, Picsum).",
   "repository": {
-    "url": "https://github.com/mrfentmen/awesome-servers",
+    "url": "https://github.com/mrfentmen/awesome-mcps",
     "source": "github"
   },
-  "version": "1.0.2",
+  "version": "1.0.0",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "placeholder-images-mcp",
-      "version": "1.0.2",
+      "version": "1.0.0",
       "transport": {
         "type": "stdio"
       }

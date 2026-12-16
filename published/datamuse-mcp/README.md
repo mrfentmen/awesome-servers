@@ -1,29 +1,95 @@
-# Datamuse
+# datamuse-mcp
 
-Use this MCP server to wordplay. Rhymes, related words, spell checks, and word suggestions for any phrase.
+MCP server for the Datamuse API (word search, rhymes, synonyms, and more).
 
-## Quick start
+This project is open source, free to use, and licensed under MIT.
+
+## Purpose
+
+This server provides simple MCP tools to:
+
+- find synonyms, antonyms, and rhymes;
+- run autocomplete;
+- fetch lexical details (definitions, POS, syllables, pronunciation, frequency);
+- search by spelling pattern (`*`, `?`) or phonetic similarity.
+
+## Requirements
+
+- Node.js `>= 18`
+- npm
+
+## Install
 
 ```bash
 npm install
-npm run build
-node dist/index.js
 ```
 
-The server uses stdio, so it can be connected to Claude Desktop, Cursor, VS Code, MCP Inspector, or another compatible MCP client.
+## Development
 
-## Tools at a glance
+```bash
+npm run dev
+```
 
-- `rhymes_with`: Find words that rhyme with a word.
-- `means_like`: Find words and phrases with a similar meaning, with definitions.
-- `related_to`: Find words commonly associated with a topic.
-- `spell_check`: Check a word
-- `word_suggestions`: Suggest words starting with a prefix.
+## Build & run
 
-## Limits and privacy
+```bash
+npm run build
+npm start
+```
 
-This project is intentionally narrow. It should be treated as a practical helper, not a complete certification or security audit. Check the implementation and the returned data before using it with sensitive material. No credentials are required unless the project explicitly says otherwise.
+## Manual JSON-RPC checks
 
-## Try it
+```bash
+# List tools
+echo '{"jsonrpc":"2.0","id":1,"method":"tools/list"}' | node dist/index.js
 
-After building, connect the server through your MCP client. The repository root also contains `smoke-test.mjs` for projects covered by the shared harness. A typical tool call starts with `rhymes_with`.
+# Call a tool
+echo '{"jsonrpc":"2.0","id":2,"method":"tools/call","params":{"name":"find_synonyms","arguments":{"word":"happy"}}}' | node dist/index.js
+```
+
+## Claude Desktop configuration
+
+Add this to `claude_desktop_config.json`:
+
+```json
+{
+  "mcpServers": {
+    "datamuse": {
+      "command": "node",
+      "args": ["/absolute/path/to/datamuse-mcp/dist/index.js"]
+    }
+  }
+}
+```
+
+## Exposed tools
+
+- `find_synonyms`
+- `find_antonyms`
+- `find_rhymes`
+- `find_similar_sounding`
+- `find_by_pattern`
+- `find_related_words`
+- `find_adjectives_for_noun`
+- `find_nouns_for_adjective`
+- `get_word_info`
+- `autocomplete`
+
+## Security and limits
+
+- The server runs over `stdio` (local usage recommended).
+- Outbound requests go to `https://api.datamuse.com`.
+- A local in-memory cache is used (5-minute TTL), with no disk persistence.
+- Datamuse may enforce request limits/quotas.
+
+## Publishing
+
+For npm and MCP Registry deployment, see [PUBLISHING.md](./PUBLISHING.md).
+
+## Contributing
+
+See [CONTRIBUTING.md](./CONTRIBUTING.md).
+
+## License
+
+MIT — see [LICENSE](./LICENSE).

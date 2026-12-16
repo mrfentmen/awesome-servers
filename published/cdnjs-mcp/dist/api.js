@@ -82,36 +82,3 @@ export async function libraryKeywords(args) {
         `Version source: ${lib.autoupdate?.source ?? "not reported"}${lib.autoupdate?.target ? `, published to ${lib.autoupdate.target}` : ""}`,
     ].join("\n");
 }
-export async function versionAssets(args) {
-    const lib = await fetchLibrary(args.name);
-    const name = lib.name ?? args.name;
-    const version = (args.version ?? "").trim() || lib.version || "";
-    if (!version)
-        throw new CdnjsError(`cdnjs reports no current version for ${name}.`);
-    const d = await get(`${BASE}/${encodeURIComponent(name)}/${encodeURIComponent(version)}?fields=files,version`);
-    const files = d.files ?? [];
-    const limit = bound(args.limit, 20, 200);
-    const shown = files.slice(0, limit);
-    const at = d.version ?? version;
-    return [
-        `${name} ${at} hosts ${files.length} file(s) on cdnjs, showing ${shown.length}.`,
-        ...shown.map((f, i) => `${i + 1}. https://cdnjs.cloudflare.com/ajax/libs/${name}/${at}/${f}  (${f})`),
-        files.length > shown.length ? `...and ${files.length - shown.length} more file(s).` : "",
-    ].filter(Boolean).join("\n");
-}
-export async function libraryIntegrity(args) {
-    const lib = await fetchLibrary(args.name);
-    const name = lib.name ?? args.name;
-    const d = await get(`${BASE}/${encodeURIComponent(name)}?fields=sri,version`);
-    if (!d.sri)
-        throw new CdnjsError(`cdnjs reports no SRI hash for ${name}.`);
-    const at = d.version ?? lib.version ?? "";
-    const file = (lib.filename ?? "").replace(/^ajax\/libs\/[^/]+\/[^/]+\//, "") || `${name}.min.js`;
-    const url = `https://cdnjs.cloudflare.com/ajax/libs/${name}/${at}/${file}`;
-    return [
-        `${name} ${at} Subresource Integrity`,
-        `File: ${file}`,
-        `Integrity: ${d.sri}`,
-        `Script tag: <script src="${url}" integrity="${d.sri}" crossorigin="anonymous" referrerpolicy="no-referrer"></script>`,
-    ].join("\n");
-}

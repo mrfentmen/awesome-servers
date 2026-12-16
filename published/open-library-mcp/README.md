@@ -1,13 +1,17 @@
-# Open Library MCP
+# open-library-mcp
 
-Search books, authors, works, and editions through Open Library. No API key is required.
+Open Library search, works, authors, editions, and ISBN.
+
+A merged MCP server that consolidates duplicate single-purpose servers in this monorepo into one focused server.
 
 ## Tools
 
-* `search_books`
-* `get_work`
-* `get_author`
-* `list_editions`
+- `searchBooks` — Search Open Library.
+- `getWork` — Metadata for a work.
+- `getAuthor` — Metadata for an author.
+- `listEditions` — Editions of a work.
+- `isbnLookup` — Look up a book by ISBN.
+- `isbnValidate` — Validate an ISBN checksum.
 
 ## Run
 
@@ -17,4 +21,13 @@ npm run build
 node dist/index.js
 ```
 
-The client sends a descriptive User Agent and limits results to keep responses useful.
+## Source
+
+Public free APIs only. See `src/api.ts` for exact endpoints.
+
+## Licence — no paywall
+
+Every tool in this package is free: no licence key, no premium tier, no hosted
+licence gateway. The paywall machinery this repo once carried (per-tool licence
+checks and paid hosted endpoints) was removed repo-wide on 2026-10-17. Nothing
+that this package installs or calls asks you to pay.

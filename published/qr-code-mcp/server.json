@@ -3,15 +3,15 @@
   "name": "io.github.mrfentmen/qr-code-mcp",
   "description": "Generate QR codes as PNG images locally. No network and no key.",
   "repository": {
-    "url": "https://github.com/mrfentmen/awesome-servers",
+    "url": "https://github.com/mrfentmen/qr-code-mcp",
     "source": "github"
   },
-  "version": "1.0.3",
+  "version": "1.0.0",
   "packages": [
     {
       "registryType": "npm",
       "identifier": "qr-code-mcp",
-      "version": "1.0.3",
+      "version": "1.0.0",
       "transport": {
         "type": "stdio"
       }

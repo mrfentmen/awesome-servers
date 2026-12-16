@@ -2,6 +2,7 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
 import { bySponsor, interventionSearch, recruitingByCondition, searchStudies, studyDetail, studyLocations, TrialsError, } from "./api.js";
 const text = (t) => ({ content: [{ type: "text", text: t }] });
+const fail = (t) => ({ content: [{ type: "text", text: t }], isError: true });
 function errorMessage(e) {
     if (e instanceof TrialsError || e instanceof Error)
         return `Error: ${e.message}`;
@@ -22,7 +23,7 @@ export function createServer() {
             return text(await searchStudies(term, status, limit));
         }
         catch (e) {
-            return text(errorMessage(e));
+            return fail(errorMessage(e));
         }
     });
     server.tool("study_detail", "Full protocol summary for one trial: status, phase, eligibility and primary outcomes.", { nct_id: z.string().min(11).describe("NCT id, e.g. NCT00801892") }, async ({ nct_id }) => {
@@ -30,7 +31,7 @@ export function createServer() {
             return text(await studyDetail(nct_id));
         }
         catch (e) {
-            return text(errorMessage(e));
+            return fail(errorMessage(e));
         }
     });
     server.tool("recruiting_by_condition", "Trials currently recruiting patients for a condition.", {
@@ -41,7 +42,7 @@ export function createServer() {
             return text(await recruitingByCondition(condition, limit));
         }
         catch (e) {
-            return text(errorMessage(e));
+            return fail(errorMessage(e));
         }
     });
     server.tool("by_sponsor", "Trials run by a company, university or agency.", {
@@ -52,7 +53,7 @@ export function createServer() {
             return text(await bySponsor(sponsor, limit));
         }
         catch (e) {
-            return text(errorMessage(e));
+            return fail(errorMessage(e));
         }
     });
     server.tool("intervention_search", "Trials testing a specific drug, device or procedure.", {
@@ -64,7 +65,7 @@ export function createServer() {
             return text(await interventionSearch(intervention, status, limit));
         }
         catch (e) {
-            return text(errorMessage(e));
+            return fail(errorMessage(e));
         }
     });
     server.tool("study_locations", "Where a trial runs, grouped by country.", { nct_id: z.string().min(11).describe("NCT id") }, async ({ nct_id }) => {
@@ -72,7 +73,7 @@ export function createServer() {
             return text(await studyLocations(nct_id));
         }
         catch (e) {
-            return text(errorMessage(e));
+            return fail(errorMessage(e));
         }
     });
     return server;

@@ -10,12 +10,12 @@ Regenerate this summary with `python3 scripts/index-published.py`. Re-run
 `mirror-registry.py` only when every local fix has been published — it
 overwrites `dist/` from the registry tarballs.
 
-- packages: **6144**
-- scoped under `@mrfentmen`: **5416**
-- total size: **303.0 MB**
-- carrying a licence gate (`MCP_LICENSE_KEY`): **0**
-- carrying tools that answer `Not yet implemented` in the shipped `dist/`: **378**
-- whose `src/` still holds the pre-fix source (not shipped, cannot rebuild `dist/`): **22**
+- packages: **7179**
+- scoped under `@mrfentmen`: **6445**
+- total size: **369.0 MB**
+- carrying a licence gate (`MCP_LICENSE_KEY`): **7**
+- carrying tools that answer `Not yet implemented` in the shipped `dist/`: **435**
+- whose `src/` still holds the pre-fix source (not shipped, cannot rebuild `dist/`): **27**
 
 | package | version | src? | gate | stubs |
 | --- | --- | --- | --- | --- |
@@ -27,6 +27,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/4d-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/529-plan-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/529-plan-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/529-plan-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/529-plan-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/5k-training-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/6502-assembly-mcp` | 1.0.0 | no |  |  |
@@ -48,6 +49,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/accessibility-caption-quality-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/accessibility-caption-quality-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/accessibility-contrast-audit-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/accessibility-contrast-audit-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/accessibility-contrast-audit-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/accessibility-contrast-audit-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/accessibility-event-access-check-mcp` | 1.0.0 | no |  |  |
@@ -55,6 +57,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/accessibility-screen-reader-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/accessibility-screen-reader-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/accessibility-screen-reader-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/accessibility-screen-reader-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/accessibility-screen-reader-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/accessibility-screen-reader-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/accessibility-wheelchair-route-check-mcp` | 1.0.0 | no |  |  |
@@ -62,25 +65,35 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/accessibility-wheelchair-route-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/accessibility-wheelchair-route-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/accessibility-wheelchair-route-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/accessibility-wheelchair-route-sim-mcp` | 1.0.0 | no |  |  |
 | `ackee-mcp` | 1.0.6 | no |  |  |
 | `@mrfentmen/acl-anthology-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/acord-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/acorn-leach-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/acoustic-panel-place-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/act-prep-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/act-science-scan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/actionscript-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/active-oberon-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ad-campaign-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/ad-campaign-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ad-campaign-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/ad-campaign-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ad-campaign-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ada-audit-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/ada-audit-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ada-audit-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ada-audit-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ada-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/adabas-natural-mcp` | 1.0.1 | no |  |  |
+| `@mrfentmen/adaptive-gear-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/adblock-filter-list-mcp` | 1.0.0 | no |  |  |
 | `adguardhome-mcp` | 1.0.9 | no |  |  |
 | `@mrfentmen/adidas-drop-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/administrative-day-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/admissions-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/admissions-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/admissions-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/admissions-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/adobe-font-metrics-mcp` | 1.0.0 | no |  |  |
 | `adobe-premiere-mcp` | 1.0.2 | yes |  |  |
@@ -96,6 +109,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/agda-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/agent-eval-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/agent-eval-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/agent-eval-guide-mcp` | 1.0.0 | no |  |  |
 | `agify-mcp` | 1.0.6 | no |  | 2 |
 | `@mrfentmen/ags-script-mcp` | 1.0.0 | no |  |  |
 | `ai-tomogotchi-mcp` | 1.0.1 | yes |  |  |
@@ -106,6 +120,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/air-fryer-convert-chart-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/air-purifier-filter-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/air-quality-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/air-quality-commute-exposure-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/air-quality-commute-exposure-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/air-quality-commute-exposure-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/air-quality-compare-mcp` | 1.0.0 | no |  |  |
@@ -123,6 +138,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/air-quality-purifier-sizing-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/air-quality-smoke-pm25-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/air-quality-smoke-pm25-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/air-quality-smoke-pm25-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/air-quality-smoke-pm25-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/airport-lounge-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/airport-parking-audit-mcp` | 1.0.0 | no |  |  |
@@ -131,6 +147,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/aixm-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/al-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/aladhan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/albion-api-mcp` | 1.0.0 | no |  |  |
 | `albiononline-mcp` | 1.0.5 | no |  |  |
 | `@mrfentmen/aleo-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/algol-mcp` | 1.0.0 | no |  |  |
@@ -138,7 +155,9 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/algorand-mcp` | 1.0.5 | no |  | 2 |
 | `@mrfentmen/all-clad-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/allergen-menu-scan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/allergy-free-lunch-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/alloy-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/allstate-policy-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/almond-harvest-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/alpaca-mcp` | 1.1.3 | no |  |  |
 | `@mrfentmen/alphafold-mcp` | 1.0.0 | no |  |  |
@@ -146,17 +165,23 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/alpine-abuild-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/alquran-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/alt-text-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/alt-text-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/alternator-test-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/altimeter-calibrate-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/alto-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/aluminum-wire-fix-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/alumni-network-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/alumni-network-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/alumni-network-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/alumni-network-tracker-mcp` | 1.0.0 | no |  |  |
 | `amadeus-mcp` | 1.0.6 | no |  |  |
 | `@mrfentmen/ambulance-convert-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/ambulance-rig-check-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ambulance-rig-check-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ambulance-rig-check-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/ambulance-rig-check-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ambulance-stock-check-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/ambulance-stock-check-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ambulance-stock-check-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ambulance-stock-check-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/american-airlines-guide-mcp` | 1.0.0 | no |  |  |
@@ -167,9 +192,12 @@ overwrites `dist/` from the registry tarballs.
 | `anagram-mcp` | 1.0.5 | no |  | 2 |
 | `@mrfentmen/analysis-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/angelscript-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/angie-contractor-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/anilist-mcp` | 1.1.0 | no |  |  |
 | `@mrfentmen/animal-shelter-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/animal-shelter-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/animals-amphibian-pond-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/animals-amphibian-pond-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/animals-amphibian-pond-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/animals-amphibian-pond-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/animals-amphibian-pond-plan-mcp` | 1.0.0 | no |  |  |
@@ -186,7 +214,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/animals-track-id-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/animals-track-id-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/animals-track-id-plan-mcp` | 1.0.0 | no |  |  |
-| `anime-filler-mcp` | 1.0.1 | yes |  |  |
+| `anime-filler-mcp` | 1.0.5 | yes |  |  |
 | `ansible-galaxy-mcp` | 1.0.6 | no |  |  |
 | `@mrfentmen/answer-set-programming-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ant-build-system-mcp` | 1.0.0 | no |  |  |
@@ -199,7 +227,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/apartments-rent-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/apex-mcp` | 1.0.0 | no |  |  |
 | `apexlegends-mcp` | 1.0.3 | no |  |  |
-| `api-deprecation-radar-mcp` | 1.0.1 | yes |  |  |
+| `api-deprecation-radar-mcp` | 1.0.7 | yes |  | 2 |
 | `@mrfentmen/api-test-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/api-test-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/api-test-tracker-mcp` | 1.0.0 | no |  |  |
@@ -208,15 +236,24 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/apl-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/apollo-guidance-computer-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/apollo-mcp` | 1.1.3 | no |  |  |
+| `@mrfentmen/apostille-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/apostille-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/apparmor-mcp` | 1.0.0 | no |  |  |
 | `apple-media-search-mcp` | 1.0.2 | yes |  |  |
+| `apple-mlx-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/apple-orchard-finder-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/apple-tree-prune-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/apple-tree-spray-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/applescript-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/appliance-repair-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/appliance-repair-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/appliance-warranty-recall-board-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/appraisal-comp-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/appraisal-gap-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/appraisal-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/apprenticeship-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/apprenticeship-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/apprenticeship-tracker-mcp` | 1.0.0 | no |  |  |
 | `appveyor-mcp` | 1.0.8 | no |  |  |
 | `appwrite-mcp` | 1.0.6 | no |  |  |
 | `@mrfentmen/aquarium-care-compare-mcp` | 1.0.0 | no |  |  |
@@ -228,7 +265,9 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/arc-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/arcade-bar-finder-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/archive-index-compare-mcp` | 1.0.0 | no |  |  |
-| `archive-org-mcp` | 1.0.1 | yes |  |  |
+| `@mrfentmen/archive-index-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/archive-index-tracker-mcp` | 1.0.0 | no |  |  |
+| `archive-org-mcp` | 1.0.6 | yes |  |  |
 | `archlinux-mcp` | 1.0.5 | no |  | 2 |
 | `@mrfentmen/arinc429-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/arkts-mcp` | 1.0.0 | no |  |  |
@@ -259,6 +298,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/asymptote-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/atml-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ats-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/att-plan-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/attendance-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/attendance-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/attendance-compare-mcp` | 1.0.0 | no |  |  |
@@ -269,7 +309,9 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/attic-insulation-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/atv-oil-change-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/audible-audiobook-picker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/audience-grow-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/audience-grow-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/audiobook-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/audiobook-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/audiobook-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/audit-trail-audit-mcp` | 1.0.0 | no |  |  |
@@ -277,7 +319,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/audit-trail-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/audit-trail-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/auditd-mcp` | 1.0.0 | no |  |  |
-| `audius-mcp` | 1.0.1 | yes |  |  |
+| `audius-mcp` | 1.0.6 | yes |  | 3 |
 | `@mrfentmen/augeas-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/auger-blade-sharpen-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/aur-mcp` | 1.0.0 | no |  |  |
@@ -300,20 +342,25 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/auto-diagnostics-obd-codes-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/auto-diagnostics-obd-codes-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/auto-diagnostics-obd-codes-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/auto-diagnostics-obd-codes-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/auto-diagnostics-obd-codes-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/auto-diagnostics-obd-codes-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/auto-refinance-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/auto-refinance-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/auto-warranty-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/autohotkey-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/autoit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/automationml-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/autosar-arxml-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/autotools-mcp` | 1.0.1 | no |  |  |
+| `@mrfentmen/autozone-part-finder-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/avalanche-beacon-guide-mcp` | 1.0.0 | no |  |  |
 | `avatar-mcp` | 1.0.5 | no |  | 2 |
 | `avianne-mcp` | 1.1.2 | no |  |  |
 | `@mrfentmen/aviation-weather-mcp` | 1.0.6 | no |  | 2 |
 | `@mrfentmen/aviationweather-mcp` | 1.0.0 | yes |  |  |
 | `@mrfentmen/avisynth-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/avocado-pit-grow-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/awk-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/axe-throwing-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/azalea-care-guide-mcp` | 1.0.0 | no |  |  |
@@ -326,6 +373,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/baby-laundry-detergent-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/baby-name-picker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/baby-proof-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/baby-shower-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/baby-shower-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/baby-shower-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/babysitting-activity-bag-pack-check-mcp` | 1.0.0 | no |  |  |
@@ -339,8 +387,11 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/babysitting-bedtime-routine-plan-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/babysitting-bedtime-routine-plan-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/babysitting-bedtime-routine-plan-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/babysitting-bedtime-routine-plan-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/babysitting-emergency-card-fridge-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/babysitting-emergency-card-fridge-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/babysitting-emergency-card-fridge-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/babysitting-emergency-card-fridge-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/babysitting-emergency-card-fridge-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/babysitting-emergency-card-fridge-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/babysitting-emergency-card-fridge-track-mcp` | 1.0.0 | no |  |  |
@@ -349,21 +400,27 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/babysitting-parent-handoff-notes-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/babysitting-rate-card-sheet-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/babysitting-rate-card-sheet-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/babysitting-rate-card-sheet-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/babysitting-rate-card-sheet-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/babysitting-rate-card-sheet-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/babysitting-rate-card-sheet-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/babysitting-rate-card-sheet-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/backflow-test-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/backflow-test-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/backflow-test-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/backpack-fit-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/backpack-meal-pack-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/backup-plan-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/backyard-wedding-budget-split-sheet-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/backyard-wedding-budget-split-sheet-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/backyard-wedding-favor-assembly-line-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/backyard-wedding-favor-assembly-line-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/backyard-wedding-favor-assembly-line-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/backyard-wedding-favor-assembly-line-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/backyard-wedding-favor-assembly-line-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/backyard-wedding-guest-list-tiers-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/backyard-wedding-guest-list-tiers-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/backyard-wedding-guest-list-tiers-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/backyard-wedding-guest-list-tiers-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/backyard-wedding-guest-list-tiers-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/backyard-wedding-guest-list-tiers-track-mcp` | 1.0.0 | no |  |  |
@@ -372,11 +429,18 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/backyard-wedding-photo-timeline-day-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/backyard-wedding-photo-timeline-day-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/backyard-wedding-photo-timeline-day-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/backyard-wedding-photo-timeline-day-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/backyard-wedding-playlist-build-dance-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/backyard-wedding-playlist-build-dance-track-mcp` | 1.0.0 | no |  |  |
 | `baconipsum-mcp` | 1.0.6 | no |  |  |
 | `@mrfentmen/bagel-boil-timer-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/bait-shop-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/bait-shop-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/baitcaster-backlash-fix-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/baking-bread-storage-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/baking-bread-storage-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/baking-bread-storage-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/baking-bread-storage-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/baking-cookie-batch-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/baking-cookie-batch-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/baking-cookie-batch-index-mcp` | 1.0.0 | no |  |  |
@@ -384,6 +448,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/baking-cookie-batch-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/baking-cookie-batch-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/baking-layer-cake-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/baking-layer-cake-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/baking-layer-cake-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/baking-layer-cake-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/baking-pie-crust-flake-check-mcp` | 1.0.0 | no |  |  |
@@ -391,20 +456,27 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/baking-pie-crust-flake-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/baking-pie-crust-flake-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/baking-pie-crust-flake-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/baking-pie-crust-flake-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/baking-pie-crust-flake-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/baking-pie-crust-flake-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/baking-sourdough-starter-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/baking-sourdough-starter-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/baking-sourdough-starter-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/baking-sourdough-starter-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/baking-sourdough-starter-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/balance-transfer-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/balance-transfer-tracker-mcp` | 1.0.0 | no |  |  |
 | `balenciaga-mcp` | 1.1.1 | no |  |  |
 | `@mrfentmen/ballerina-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/baml-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/band-rehearse-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/band-rehearse-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/band-rehearse-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/band-rehearse-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/band-rehearse-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/bandcamp-mcp` | 1.0.5 | no |  | 1 |
 | `@mrfentmen/bank-reconcile-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/bank-reconcile-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/bank-reconcile-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/bankofcanada-mcp` | 1.0.5 | no |  |  |
 | `@mrfentmen/baptism-planning-guide-mcp` | 1.0.0 | no |  |  |
@@ -423,11 +495,14 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/baseboard-install-guide-mcp` | 1.0.0 | no |  |  |
 | `baserow-mcp` | 1.0.6 | no |  |  |
 | `@mrfentmen/basic-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/basketball-camp-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/basketball-camp-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/basketball-camp-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/bass-trap-corner-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/batchfile-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/bath-bomb-recipe-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/bathroom-fan-size-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/battery-terminal-clean-mcp` | 1.0.0 | no |  |  |
 | `baywheels-mcp` | 1.0.5 | no |  | 2 |
 | `@mrfentmen/bbb-complaint-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/bbq-brisket-timer-mcp` | 1.0.0 | no |  |  |
@@ -437,6 +512,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/bear-bag-hang-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/bear-canister-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/beard-fade-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/beatsaver-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/beef-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/beehiiv-mcp` | 1.0.7 | no |  |  |
 | `@mrfentmen/beehive-starter-guide-mcp` | 1.0.0 | no |  |  |
@@ -449,16 +525,20 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/benefits-enroll-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/benefits-enroll-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/benefits-medicaid-application-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/benefits-medicare-plan-compare-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/benefits-open-enrollment-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/benefits-prescription-assistance-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/benefits-snap-budget-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/benefits-social-security-timing-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/benefits-unemployment-claim-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/benjamin-franklin-plumbing-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/benjamin-moore-color-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/bento-pack-plan-mcp` | 1.0.0 | no |  |  |
 | `berlin-bvg-mcp` | 1.0.5 | no |  | 2 |
 | `@mrfentmen/berry-id-safety-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/berry-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/best-buy-deals-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/best-buy-geek-squad-booking-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/best-buy-recycling-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/best-buy-tv-mount-guide-mcp` | 1.0.0 | no |  |  |
 | `betterstack-mcp` | 1.1.1 | no |  |  |
@@ -475,10 +555,11 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/bike-tube-patch-mcp` | 1.0.0 | no |  |  |
 | `bikeindex-mcp` | 1.0.5 | no |  | 2 |
 | `@mrfentmen/bikeshed-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/bill-negotiation-script-mcp` | 1.0.0 | no |  |  |
 | `binance-market-mcp` | 1.1.1 | no |  |  |
 | `bing-wallpaper-mcp` | 1.0.6 | no |  |  |
 | `@mrfentmen/biopax-mcp` | 1.0.0 | no |  |  |
-| `@mrfentmen/biorxiv-mcp` | 1.0.0 | no |  |  |
+| `biorxiv-mcp` | 1.0.5 | no |  | 2 |
 | `@mrfentmen/biostudies-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/bird-cage-clean-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/bird2-mcp` | 1.0.0 | no |  |  |
@@ -490,6 +571,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/birding-bird-bath-care-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/birding-bird-bath-care-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/birding-bird-bath-care-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/birding-bird-bath-care-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/birding-bird-bath-care-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/birding-bird-bath-care-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/birding-bird-bath-care-sim-mcp` | 1.0.0 | no |  |  |
@@ -499,6 +581,8 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/birding-feeder-setup-mix-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/birding-feeder-setup-mix-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/birding-feeder-setup-mix-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/birding-feeder-setup-mix-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/birding-feeder-setup-mix-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/birding-feeder-setup-mix-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/birding-migration-calendar-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/birding-migration-calendar-cost-mcp` | 1.0.0 | no |  |  |
@@ -513,8 +597,12 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/birding-warbler-id-spring-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/birding-warbler-id-spring-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/birding-warbler-id-spring-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/birthday-party-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/birthday-party-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/birthday-party-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/birthday-party-planner-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/birthday-party-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/biscuit-layer-fold-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/bison-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/bitbake-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/bitbucket-mcp` | 1.0.5 | no |  | 3 |
@@ -545,7 +633,9 @@ overwrites `dist/` from the registry tarballs.
 | `blockchair-mcp` | 1.0.5 | no |  | 2 |
 | `blockcypher-mcp` | 1.0.5 | no |  | 2 |
 | `@mrfentmen/blocking-mat-setup-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/blood-drive-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/blood-drive-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/blood-drive-prep-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/blood-drive-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/blood-pressure-log-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/bls-mcp` | 1.0.1 | yes |  |  |
@@ -565,8 +655,10 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/board-games-game-night-picks-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/board-games-game-night-picks-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/board-games-game-night-picks-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/board-games-game-night-picks-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/board-games-game-night-picks-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/board-games-game-night-picks-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/board-games-game-shelf-audit-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/board-games-game-shelf-audit-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/board-games-game-shelf-audit-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/board-games-game-shelf-audit-index-mcp` | 1.0.0 | no |  |  |
@@ -582,10 +674,12 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/board-games-party-game-stack-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/board-games-party-game-stack-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/board-games-rule-teach-script-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/board-games-rule-teach-script-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/board-games-rule-teach-script-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/board-games-rule-teach-script-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/board-games-rule-teach-script-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/board-games-rule-teach-script-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/board-games-rule-teach-script-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/board-games-two-player-duels-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/board-games-two-player-duels-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/board-games-two-player-duels-plan-mcp` | 1.0.0 | no |  |  |
@@ -594,8 +688,10 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/boat-registration-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/boba-kombucha-check-mcp` | 1.0.0 | no |  |  |
 | `bom-mcp` | 1.0.5 | no |  | 3 |
+| `@mrfentmen/bonsai-prune-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/boo-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/boogie-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/book-club-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/bookkeeping-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/bookkeeping-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/bookkeeping-compare-mcp` | 1.0.0 | no |  |  |
@@ -610,8 +706,10 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/boston-harbor-trip-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/boston-harbor-trip-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/boston-harbor-trip-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/boston-harbor-trip-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/boston-harbor-trip-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/boston-harbor-trip-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/boston-historic-walk-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/boston-historic-walk-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/boston-historic-walk-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/boston-historic-walk-plan-mcp` | 1.0.0 | no |  |  |
@@ -620,22 +718,33 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/boston-marathon-training-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/boston-marathon-training-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/boston-marathon-training-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/boston-snow-parking-space-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/boston-snow-parking-space-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/boston-snow-parking-space-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/boston-snow-parking-space-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/boston-t-commute-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/boston-t-commute-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/boston-t-commute-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/boston-t-commute-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/boston-t-commute-track-mcp` | 1.0.0 | no |  |  |
 | `bottegaveneta-mcp` | 1.1.1 | no |  |  |
 | `@mrfentmen/bottle-sterilize-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/bow-drill-fire-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/bowfish-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/box-truck-convert-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/boy-scouts-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/braille-format-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/braille-format-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/braille-format-tracker-mcp` | 1.0.0 | no |  |  |
 | `brainrot-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/brake-pad-replace-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/brake-pad-wear-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/brake-rotor-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/brave-mcp` | 1.1.4 | no |  |  |
 | `@mrfentmen/brawl-stars-mcp` | 1.0.5 | no |  | 2 |
+| `@mrfentmen/breach-check-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/breach-check-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/bread-machine-recipe-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/breaker-panel-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/breast-pump-clean-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/breville-espresso-guide-mcp` | 1.0.0 | no |  |  |
@@ -652,19 +761,21 @@ overwrites `dist/` from the registry tarballs.
 | `brightsky-mcp` | 1.0.5 | no |  | 2 |
 | `@mrfentmen/brioche-butter-temp-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/brother-printer-setup-mcp` | 1.0.0 | no |  |  |
-| `@mrfentmen/browser-mcp` | 1.0.7 | yes |  |  |
+| `@mrfentmen/browser-mcp` | 1.0.7 | yes | 3 |  |
 | `@mrfentmen/brreg-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/brunch-spot-finder-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/btc-address-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/buck-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/buck2-mcp` | 1.0.1 | no |  |  |
+| `@mrfentmen/budget-variance-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/budget-variance-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/budget-variance-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/budget-variance-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/bug-triage-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/bug-triage-compare-mcp` | 1.0.0 | no |  |  |
-| `build-cache-mcp` | 1.0.1 | yes |  |  |
+| `build-cache-mcp` | 1.0.6 | yes |  | 2 |
 | `@mrfentmen/building-permit-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/building-permit-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/buildstream-mcp` | 1.0.0 | no |  |  |
 | `bulbapedia-mcp` | 1.0.5 | no |  | 2 |
 | `@mrfentmen/bumper-scratch-fix-mcp` | 1.0.0 | no |  |  |
@@ -676,8 +787,10 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/bus-route-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/bus-route-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/bus-route-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/bus-route-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/bus-route-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/business-license-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/business-license-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/business-license-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/butter-churn-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/buttercream-crust-guide-mcp` | 1.0.0 | no |  |  |
@@ -689,6 +802,8 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/cabin-filter-change-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cabin-filter-swap-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cable-label-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/cable-label-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/cable-label-kit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cache-cover-size-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cactus-sunburn-fix-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cadence-mcp` | 1.0.0 | no |  |  |
@@ -722,21 +837,35 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/calypso-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/cameligo-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/camp-coffee-percolator-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/camp-permit-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/camp-pie-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/camp-shower-setup-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/camp-stove-fuel-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/camp-stove-simmer-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/campground-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/campground-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/campground-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/campground-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/camping-camp-kitchen-box-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/camping-camp-kitchen-box-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/camping-camp-kitchen-box-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/camping-camp-kitchen-box-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/camping-camp-kitchen-box-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/camping-campfire-safety-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/camping-campfire-safety-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/camping-campfire-safety-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/camping-campfire-safety-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/camping-campsite-booking-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/camping-campsite-booking-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/camping-campsite-booking-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/camping-campsite-booking-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/camping-sleep-warm-system-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/camping-sleep-warm-system-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/camping-sleep-warm-system-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/camping-sleep-warm-system-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/camping-tent-setup-practice-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/camping-tent-setup-practice-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/camping-tent-setup-practice-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/campus-safety-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/campus-safety-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/campus-safety-tracker-mcp` | 1.0.0 | no |  |  |
@@ -748,12 +877,23 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/canning-dill-pickles-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/canning-jar-storage-audit-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/canning-jar-storage-audit-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/canning-jar-storage-audit-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/canning-jar-storage-audit-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/canning-jar-storage-audit-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/canning-jar-storage-audit-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/canning-safety-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/canning-strawberry-jam-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/canning-strawberry-jam-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/canning-strawberry-jam-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/canning-tomato-sauce-can-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/canning-tomato-sauce-can-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/canning-tomato-sauce-can-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/canning-tomato-sauce-can-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/canning-water-bath-basics-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/canning-water-bath-basics-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/canning-water-bath-basics-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/canning-water-bath-basics-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/canning-water-bath-basics-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/canning-water-bath-basics-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/canon-camera-picker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/canon-printer-setup-mcp` | 1.0.0 | no |  |  |
@@ -761,7 +901,11 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/cap-cds-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/capn-proto-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/caption-file-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/caption-file-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/caption-file-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/caption-file-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/car-buying-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/car-buying-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/car-buying-insurance-quote-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/car-buying-insurance-quote-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/car-buying-insurance-quote-index-mcp` | 1.0.0 | no |  |  |
@@ -772,6 +916,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/car-buying-test-drive-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/car-buying-test-drive-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/car-buying-test-drive-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/car-buying-test-drive-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/car-buying-test-drive-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/car-buying-trade-in-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/car-buying-trade-in-index-mcp` | 1.0.0 | no |  |  |
@@ -784,7 +929,11 @@ overwrites `dist/` from the registry tarballs.
 | `car-recalls-mcp` | 1.0.5 | no |  | 2 |
 | `@mrfentmen/car-seat-install-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/car-seat-safety-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/car-share-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/car-share-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/car-wash-soap-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/carbon-footprint-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/carbon-footprint-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/carbon-intensity-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/carbon-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/care-label-mcp` | 1.0.0 | no |  |  |
@@ -804,6 +953,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/cars-car-resale-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cars-car-wash-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cars-car-wash-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/cars-car-wash-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cars-road-trip-pack-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cars-road-trip-pack-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cars-road-trip-pack-index-mcp` | 1.0.0 | no |  |  |
@@ -814,8 +964,11 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/carseats-expiration-track-date-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/carseats-expiration-track-date-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/carseats-expiration-track-date-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/carseats-expiration-track-date-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/carseats-expiration-track-date-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/carseats-expiration-track-date-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/carseats-fit-by-age-stage-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/carseats-fit-by-age-stage-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/carseats-fit-by-age-stage-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/carseats-fit-by-age-stage-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/carseats-fit-by-age-stage-plan-mcp` | 1.0.0 | no |  |  |
@@ -827,12 +980,16 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/carseats-install-angle-check-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/carseats-second-hand-screen-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/carseats-second-hand-screen-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/carseats-second-hand-screen-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/carseats-second-hand-screen-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/carseats-second-hand-screen-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/carseats-second-hand-screen-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/carseats-second-hand-screen-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/carseats-second-hand-screen-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/carseats-travel-seat-pick-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/carseats-travel-seat-pick-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/carseats-travel-seat-pick-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/carseats-travel-seat-pick-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/carseats-travel-seat-pick-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/carseats-travel-seat-pick-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/carseats-travel-seat-pick-sim-mcp` | 1.0.0 | no |  |  |
@@ -850,6 +1007,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/cat-care-guide-mcp` | 1.0.0 | no |  |  |
 | `cat-mcp` | 1.0.5 | no |  | 2 |
 | `@mrfentmen/cat-tree-placement-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/catering-order-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/catering-order-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/catering-order-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/catfact-mcp` | 1.0.1 | yes |  |  |
@@ -879,9 +1037,10 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/cd-ladder-builder-mcp` | 1.0.0 | no |  |  |
 | `cdc-data-mcp` | 1.0.5 | no |  | 2 |
 | `@mrfentmen/cdl-license-prep-mcp` | 1.0.0 | no |  |  |
-| `cdnjs-mcp` | 1.0.3 | yes |  |  |
+| `cdnjs-mcp` | 1.0.5 | yes |  | 2 |
 | `@mrfentmen/cecil-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ceiling-fan-direction-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/ceiling-fan-install-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/celestrak-mcp` | 1.0.0 | yes |  |  |
 | `@mrfentmen/cellml-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/cemetery-record-audit-mcp` | 1.0.0 | no |  |  |
@@ -893,6 +1052,9 @@ overwrites `dist/` from the registry tarballs.
 | `census-mcp` | 1.1.0 | no |  |  |
 | `censys-mcp` | 1.0.7 | no |  |  |
 | `cern-mcp` | 1.0.6 | no |  |  |
+| `@mrfentmen/certification-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/certification-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/certification-planner-mcp` | 1.0.0 | no |  |  |
 | `certspotter-mcp` | 1.0.5 | no |  | 2 |
 | `cex-mcp` | 1.0.5 | no |  | 2 |
 | `@mrfentmen/ceylon-mcp` | 1.0.0 | no |  |  |
@@ -927,24 +1089,32 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/chestnut-roast-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/chewy-autoship-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/chicago-cta-commute-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/chicago-cta-commute-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/chicago-cta-commute-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/chicago-cta-commute-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/chicago-cta-commute-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/chicago-cta-commute-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/chicago-cta-commute-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/chicago-deep-dish-tour-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/chicago-deep-dish-tour-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/chicago-lakefront-trail-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/chicago-lakefront-trail-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/chicago-lakefront-trail-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/chicago-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/chicago-neighborhood-guide-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/chicago-neighborhood-guide-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/chicago-neighborhood-guide-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/chicago-neighborhood-guide-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/chicago-winter-parking-ban-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/chicago-winter-parking-ban-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/chicago-winter-parking-ban-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/chicago-winter-parking-ban-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/chicken-feed-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/child-custody-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/childcare-waitlist-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/chimney-sweep-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/chipotle-catering-planner-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/chipotle-nutrition-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/chipotle-rewards-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/chlorine-log-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/chlorine-log-checklist-mcp` | 1.0.0 | no |  |  |
@@ -967,12 +1137,17 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/cinnamon-roll-proof-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/circom-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/circuit-breaker-label-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/circuit-inventory-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/circuit-inventory-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/circuit-inventory-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cirru-mcp` | 1.0.0 | no |  |  |
-| `cisa-kev-mcp` | 1.0.1 | yes |  |  |
+| `cisa-kev-mcp` | 1.1.0 | yes |  |  |
+| `@mrfentmen/citation-list-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/citation-list-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/citation-list-guide-mcp` | 1.0.0 | no |  |  |
 | `citi-bike-mcp` | 1.0.5 | no |  | 2 |
 | `@mrfentmen/citizenship-test-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/citizenship-test-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/citizenship-test-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/citizenship-test-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/citizenship-test-tracker-mcp` | 1.0.0 | no |  |  |
@@ -989,22 +1164,27 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/classic-asp-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/clay-bar-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/clean-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/cleat-position-guide-mcp` | 1.0.0 | no |  |  |
 | `clerk-mcp` | 1.0.7 | no |  |  |
 | `@mrfentmen/cleveland-art-mcp` | 1.0.1 | yes |  |  |
 | `clevelandart-mcp` | 1.0.5 | no |  | 2 |
 | `@mrfentmen/click-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/client-card-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/client-card-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/client-card-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/client-card-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/client-card-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/climb-belay-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/climbing-gym-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/climbing-gym-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/climbing-gym-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/climbing-gym-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/clinical-codes-mcp` | 1.0.0 | yes |  |  |
-| `@mrfentmen/clinical-trials-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/clinical-trials-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/clinical-trials-mcp` | 1.0.1 | yes |  |  |
-| `@mrfentmen/clinvar-mcp` | 1.0.1 | yes |  |  |
+| `clinvar-mcp` | 1.0.5 | yes |  | 2 |
 | `@mrfentmen/clip-caption-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/clip-caption-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/clip-timestamp-log-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/clipper-guard-chart-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/clips-mcp` | 1.0.0 | no |  |  |
@@ -1012,6 +1192,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/closet-rod-height-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/closing-cost-split-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/closure-templates-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/clothes-rack-dry-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cloud-read-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cloudberry-pick-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cloudflare-mcp` | 1.1.4 | no |  |  |
@@ -1026,6 +1207,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/coat-hook-height-mcp` | 1.0.0 | no |  |  |
 | `cocktaildb-mcp` | 1.1.2 | no |  |  |
 | `cocktails-mcp` | 1.0.5 | no |  | 2 |
+| `@mrfentmen/code-review-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/code-review-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/code-review-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/codeberg-mcp` | 1.0.0 | no |  |  |
@@ -1034,16 +1216,23 @@ overwrites `dist/` from the registry tarballs.
 | `codepet-mcp` | 1.0.7 | yes |  |  |
 | `@mrfentmen/codeql-mcp` | 1.0.0 | no |  |  |
 | `codewars-mcp` | 1.0.4 | no |  | 2 |
+| `@mrfentmen/coding-bootcamp-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/coding-bootcamp-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/coding-bootcamp-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/coffee-bean-subscription-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/coffee-bean-subscription-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/coffee-bean-subscription-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/coffee-bean-subscription-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/coffee-cafe-crawl-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/coffee-cafe-crawl-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/coffee-cold-brew-batch-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/coffee-cold-brew-batch-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/coffee-cold-brew-batch-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/coffee-home-espresso-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/coffee-home-espresso-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/coffee-home-espresso-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/coffee-home-espresso-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/coffee-home-espresso-track-mcp` | 1.0.0 | no |  |  |
 | `coffee-mcp` | 1.0.5 | no |  | 2 |
 | `@mrfentmen/coffee-pour-over-brew-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/coffee-pour-over-brew-cost-mcp` | 1.0.0 | no |  |  |
@@ -1057,11 +1246,15 @@ overwrites `dist/` from the registry tarballs.
 | `colab-gpu-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cold-brew-ratio-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cold-brew-steep-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/cold-outreach-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/cold-outreach-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/coldfusion-cfc-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/coldfusion-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/collada-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/college-dorm-budget-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/college-graduation-audit-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/college-loan-repayment-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/college-major-roi-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/college-scholarship-fit-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/college-school-compare-check-mcp` | 1.0.0 | no |  |  |
 | `college-scorecard-mcp` | 1.1.0 | no |  |  |
@@ -1080,38 +1273,50 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/comic-shop-finder-mcp` | 1.0.0 | no |  |  |
 | `commafeed-mcp` | 1.0.3 | no |  |  |
 | `@mrfentmen/common-lisp-mcp` | 1.0.0 | no |  |  |
-| `commoncrawl-mcp` | 1.0.1 | yes |  |  |
+| `commoncrawl-mcp` | 1.0.5 | yes |  | 2 |
 | `@mrfentmen/community-fridge-stock-board-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/community-fridge-stock-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/community-garden-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/community-garden-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/community-policing-plan-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/community-policing-plan-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/component-pascal-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/compost-bin-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/compost-program-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/compost-program-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/compost-program-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/compost-program-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/compost-tea-brew-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/comptia-security-plus-prep-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/comtrade-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/concert-setup-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/concert-setup-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/concert-setup-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/concert-tailgate-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/concert-tailgate-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/concert-ticket-alert-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/concert-ticket-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/conference-talk-pitch-mcp` | 1.0.0 | no |  |  |
-| `config-weather-mcp` | 1.0.1 | yes |  |  |
+| `config-weather-mcp` | 1.0.5 | yes |  |  |
 | `@mrfentmen/conflict-check-guide-mcp` | 1.0.0 | no |  |  |
 | `confluent-mcp` | 1.0.7 | no |  |  |
 | `congress-gov-mcp` | 1.1.0 | no |  |  |
 | `@mrfentmen/conll-u-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/consent-form-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/consent-form-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/consignment-shop-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/contact-lens-replace-mcp` | 1.0.0 | no |  |  |
-| `container-registry-mcp` | 1.0.1 | no |  |  |
+| `container-registry-mcp` | 1.0.2 | no |  |  |
 | `@mrfentmen/content-calendar-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/content-calendar-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/content-calendar-tracker-mcp` | 1.0.0 | no |  |  |
-| `contract-diff-mcp` | 1.0.1 | yes |  |  |
+| `@mrfentmen/contract-clause-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/contract-clause-guide-mcp` | 1.0.0 | no |  |  |
+| `contract-diff-mcp` | 1.0.6 | yes |  | 2 |
 | `@mrfentmen/contract-red-flag-scan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/contract-review-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/contract-review-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/contractor-bid-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/contractor-bid-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/contractor-bid-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/controller-remap-guide-mcp` | 1.0.0 | no |  |  |
@@ -1120,10 +1325,12 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/coolant-flush-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cooler-pack-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cord-cutting-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/cord-cutting-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/core-mcp` | 1.0.4 | no |  | 2 |
 | `@mrfentmen/corn-maze-finder-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/corporate-event-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/corporate-event-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/corporate-event-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/corporate-event-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/corsair-build-picker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cost-guardrail-compare-mcp` | 1.0.0 | no |  |  |
@@ -1131,18 +1338,26 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/couch-5k-plan-mcp` | 1.0.0 | no |  |  |
 | `countriesnow-mcp` | 1.0.6 | yes |  |  |
 | `countryflags-mcp` | 1.0.6 | no |  |  |
+| `@mrfentmen/course-catalog-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/course-catalog-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/court-date-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/court-date-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/court-date-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/court-date-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/court-filing-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/court-filing-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/court-records-mcp` | 1.1.0 | no |  |  |
 | `courtlistener-mcp` | 1.1.0 | no |  |  |
+| `@mrfentmen/cover-crop-picker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cover-letter-tailor-mcp` | 1.0.0 | no |  |  |
-| `@mrfentmen/coverartarchive-mcp` | 1.0.0 | no |  |  |
+| `coverartarchive-mcp` | 1.0.5 | no |  | 2 |
 | `covid-data-mcp` | 1.0.6 | no |  | 2 |
 | `@mrfentmen/cox-internet-setup-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cpa-exam-prep-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cpa-far-review-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cpp-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cpr-refresher-plan-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/cpr-refresher-plan-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cpr-refresher-plan-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cpr-refresher-plan-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cpt-mcp` | 1.0.0 | no |  |  |
@@ -1156,14 +1371,18 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/crawlspace-vapor-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/crc-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/credit-card-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/credit-card-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/credit-freeze-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/credit-freeze-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/credit-freeze-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/credit-freeze-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/credit-score-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/credit-score-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/crevasse-rescue-basics-mcp` | 1.0.0 | no |  |  |
 | `cricapi-mcp` | 1.0.6 | no |  | 1 |
 | `@mrfentmen/crisp-mcp` | 1.1.8 | no |  |  |
 | `@mrfentmen/crm-pipeline-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/crm-pipeline-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/crm-pipeline-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/crm-pipeline-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/crochet-stitch-guide-mcp` | 1.0.0 | no |  |  |
@@ -1171,18 +1390,26 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/croissant-laminate-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cron-mcp` | 1.0.7 | no |  | 2 |
 | `@mrfentmen/cron-schedule-mcp` | 1.0.1 | yes |  |  |
+| `@mrfentmen/crop-plan-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/crop-plan-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/crop-plan-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/crop-plan-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cross-stitch-pattern-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/crossfit-wod-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/crossref-mcp` | 1.0.1 | yes |  |  |
+| `@mrfentmen/crowberry-pick-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/crown-molding-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/crt-sh-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cruise-plan-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cruise-plan-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/cruise-plan-guide-mcp` | 1.0.0 | no |  |  |
 | `crypto-com-mcp` | 1.0.5 | no |  | 2 |
 | `crypto-tools-mcp` | 1.0.7 | no |  | 2 |
 | `cryptorank-mcp` | 1.0.9 | no |  |  |
 | `@mrfentmen/crypttab-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/cs2-collections-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/cs2-graffiti-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/cs2-stickers-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/csharp-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/csound-document-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/csound-mcp` | 1.0.0 | no |  |  |
@@ -1209,14 +1436,21 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/cweb-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cwl-mcp` | 1.0.0 | no |  |  |
 | `cyberark-mcp` | 1.1.1 | no |  |  |
+| `@mrfentmen/cycling-bike-fit-basics-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/cycling-bike-fit-basics-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cycling-commute-route-safe-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cycling-commute-route-safe-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/cycling-flat-repair-kit-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cycling-flat-repair-kit-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cycling-flat-repair-kit-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cycling-flat-repair-kit-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/cycling-flat-repair-kit-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cycling-flat-repair-kit-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cycling-group-ride-ready-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cycling-winter-bike-storage-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/cycling-winter-bike-storage-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/cycling-winter-bike-storage-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/cycling-winter-bike-storage-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cycling-winter-bike-storage-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cycript-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/cylc-mcp` | 1.0.0 | no |  |  |
@@ -1228,6 +1462,8 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/dahlia-tuber-guide-mcp` | 1.0.0 | no |  |  |
 | `dailymed-mcp` | 1.0.5 | yes |  | 2 |
 | `dailymotion-mcp` | 1.0.5 | no |  | 2 |
+| `@mrfentmen/dairy-free-cheese-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/dance-class-finder-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/darcs-patch-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dart-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dashboard-spec-checklist-mcp` | 1.0.0 | no |  |  |
@@ -1235,19 +1471,25 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/dashboard-spec-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/daslang-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/data-contract-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/data-contract-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/data-contract-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/data-gouv-fr-mcp` | 1.0.0 | no |  |  |
 | `data-gouv-mcp` | 1.0.5 | no |  | 2 |
 | `@mrfentmen/data-gov-au-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/data-gov-sg-mcp` | 1.0.0 | no |  |  |
 | `data-gov-uk-mcp` | 1.0.6 | no |  |  |
+| `@mrfentmen/data-label-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/data-label-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/data-label-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/data-label-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/data-pipeline-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/datacite-mcp` | 1.0.0 | no |  |  |
 | `datahub-countries-mcp` | 1.0.5 | no |  | 2 |
-| `datamuse-mcp` | 1.0.1 | yes |  |  |
+| `datamuse-mcp` | 1.0.0 | yes |  |  |
 | `@mrfentmen/dataone-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dataset-audit-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/dataset-audit-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/dataset-clean-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dataset-clean-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dataweave-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/date-math-mcp` | 1.0.1 | yes |  |  |
@@ -1258,19 +1500,25 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/db-migrate-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/db-migrate-guide-mcp` | 1.0.0 | no |  |  |
 | `dblp-mcp` | 1.0.4 | no |  |  |
+| `@mrfentmen/dbt-model-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dbt-model-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dbt-model-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dbt-model-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dbt-model-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dcp-mcp` | 1.0.1 | no |  |  |
+| `@mrfentmen/deadlift-brace-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/debian-package-control-file-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/debris-hut-build-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/debt-auto-loan-refinance-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/debt-bankruptcy-prep-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/debt-debt-inventory-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/debt-settlement-offer-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/debt-snowball-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/deck-board-replace-mcp` | 1.0.0 | no |  |  |
 | `deck-of-cards-mcp` | 1.0.6 | no |  |  |
 | `@mrfentmen/deck-stain-guide-mcp` | 1.0.0 | no |  |  |
 | `deepgram-mcp` | 1.0.7 | no |  |  |
+| `@mrfentmen/deer-stand-place-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/deezer-mcp` | 1.0.0 | yes |  |  |
 | `@mrfentmen/defillama-mcp` | 1.1.2 | yes |  |  |
 | `@mrfentmen/dehumidifier-size-guide-mcp` | 1.0.0 | no |  |  |
@@ -1278,6 +1526,7 @@ overwrites `dist/` from the registry tarballs.
 | `delinea-mcp` | 1.0.3 | no |  |  |
 | `@mrfentmen/deload-week-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/delonghi-coffee-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/delta-skymiles-tracker-mcp` | 1.0.0 | no |  |  |
 | `demozoo-mcp` | 1.0.5 | no |  | 2 |
 | `@mrfentmen/denizenscript-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dent-puller-guide-mcp` | 1.0.0 | no |  |  |
@@ -1286,13 +1535,18 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/denver-altitude-adjust-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/denver-altitude-adjust-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/denver-altitude-adjust-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/denver-altitude-adjust-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/denver-altitude-adjust-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/denver-bike-commute-route-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/denver-bike-commute-route-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/denver-bike-commute-route-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/denver-bike-commute-route-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/denver-bike-commute-route-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/denver-hail-roof-check-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/denver-hail-roof-check-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/denver-hail-roof-check-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/denver-hail-roof-check-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/denver-hail-roof-check-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/denver-red-rocks-show-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/denver-red-rocks-show-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/denver-red-rocks-show-match-mcp` | 1.0.0 | no |  |  |
@@ -1300,11 +1554,13 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/denver-red-rocks-show-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/denver-ski-day-trip-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/denver-ski-day-trip-track-mcp` | 1.0.0 | no |  |  |
-| `dependency-drift-mcp` | 1.0.1 | yes |  |  |
-| `dependency-license-change-mcp` | 1.0.1 | yes |  |  |
+| `dependency-drift-mcp` | 1.0.6 | yes |  | 2 |
+| `dependency-license-change-mcp` | 1.0.5 | yes |  | 1 |
 | `@mrfentmen/deploy-pipeline-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/deploy-pipeline-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/deploy-pipeline-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/deploy-pipeline-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/deployment-pack-list-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/deployment-pack-list-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/deployment-pack-list-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/deployment-pack-list-guide-mcp` | 1.0.0 | no |  |  |
@@ -1312,7 +1568,9 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/deposition-prep-guide-mcp` | 1.0.0 | no |  |  |
 | `deps-dev-mcp` | 1.0.6 | no |  |  |
 | `deribit-mcp` | 1.1.1 | no |  |  |
+| `@mrfentmen/dermatology-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dermatology-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/dermatology-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dermatology-tracker-mcp` | 1.0.0 | no |  |  |
 | `destiny2-mcp` | 1.0.3 | no |  |  |
 | `@mrfentmen/detective-case-basics-audit-mcp` | 1.0.0 | no |  |  |
@@ -1355,27 +1613,32 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/disaster-relief-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/disaster-relief-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/disaster-relief-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/disaster-shelter-route-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/disaster-shelter-route-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/disaster-shelter-route-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/disaster-shelter-route-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/disc-brake-bed-in-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/discharge-plan-check-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/discharge-plan-check-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/discharge-plan-check-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/discogs-mcp` | 1.0.6 | no |  |  |
 | `@mrfentmen/discord-mcp` | 1.1.0 | no |  |  |
 | `@mrfentmen/discovery-set-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/discovery-set-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dish-network-guide-mcp` | 1.0.0 | no |  |  |
 | `disify-mcp` | 1.1.1 | no |  |  |
 | `disney-mcp` | 1.0.5 | no |  | 2 |
 | `@mrfentmen/disney-plus-kids-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dm-mcp` | 1.0.0 | no |  |  |
-| `dnd5e-mcp` | 1.0.1 | yes |  |  |
-| `dns-lookup-mcp` | 1.0.5 | yes |  |  |
+| `dnd5e-mcp` | 1.0.5 | yes |  | 2 |
+| `dns-lookup-mcp` | 1.0.5 | yes |  | 2 |
 | `@mrfentmen/dns-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/dns-zone-mcp` | 1.0.0 | no |  |  |
 | `dnstwister-mcp` | 1.0.5 | no |  | 2 |
 | `doab-mcp` | 1.0.6 | no |  | 3 |
 | `doaj-mcp` | 1.0.5 | no |  | 2 |
+| `@mrfentmen/doc-site-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/doc-site-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/doc-site-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/doc-translate-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/doc-translate-guide-mcp` | 1.0.0 | no |  |  |
@@ -1383,6 +1646,8 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/dockerfile-mcp` | 1.0.0 | no |  |  |
 | `container-registry-mcp` | 1.0.2 | yes |  |  |
 | `@mrfentmen/docket-track-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/docket-track-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/docket-track-guide-mcp` | 1.0.0 | no |  |  |
 | `docraptor-mcp` | 1.0.0 | yes |  |  |
 | `docspell-mcp` | 1.0.3 | no |  |  |
 | `documenso-mcp` | 1.0.5 | no |  | 1 |
@@ -1391,6 +1656,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/dog-park-finder-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dog-training-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dog-training-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/dog-training-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dogapi-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dogceo-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/dogescript-mcp` | 1.0.0 | no |  |  |
@@ -1416,13 +1682,15 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/dominos-group-order-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dominos-pizza-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dominos-store-finder-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/donation-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/donation-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/donation-receipt-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/donation-receipt-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/donation-receipt-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/donation-receipt-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/donation-receipt-log-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/donut-fry-temp-mcp` | 1.0.0 | no |  |  |
-| `doomwiki-mcp` | 1.0.1 | yes |  |  |
+| `doomwiki-mcp` | 1.0.5 | yes |  | 2 |
 | `@mrfentmen/door-weatherstrip-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/doorbell-camera-setup-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/doorbell-transformer-guide-mcp` | 1.0.0 | no |  |  |
@@ -1431,8 +1699,13 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/doordash-promo-finder-mcp` | 1.0.0 | no |  |  |
 | `doppler-mcp` | 1.0.7 | no |  |  |
 | `@mrfentmen/dorm-life-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/dorm-life-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dorm-life-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dorm-life-planner-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/dorm-life-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/dota-items-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/dota-live-games-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/dota-pro-matches-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/downrigger-setup-guide-mcp` | 1.0.0 | no |  |  |
 | `dpla-mcp` | 1.1.0 | no |  |  |
 | `@mrfentmen/draft-stopper-guide-mcp` | 1.0.0 | no |  |  |
@@ -1440,10 +1713,12 @@ overwrites `dist/` from the registry tarballs.
 | `dragonball-mcp` | 1.0.6 | no |  |  |
 | `@mrfentmen/drainage-hole-drill-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dress-bustle-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/driftwood-collect-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/drill-bit-sharpen-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/drill-library-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/drill-library-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/drill-library-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/drill-library-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/drill-library-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/drinking-water-mcp` | 1.0.0 | yes |  |  |
 | `@mrfentmen/drip-line-layout-mcp` | 1.0.0 | no |  |  |
@@ -1452,8 +1727,11 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/driver-permit-practice-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/drought-mcp` | 1.0.2 | yes |  |  |
 | `@mrfentmen/drug-shortages-mcp` | 1.0.0 | yes |  |  |
+| `@mrfentmen/drum-head-tune-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/drum-loop-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/drum-loop-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/drum-loop-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/drum-loop-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/drum-loop-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dryer-sheet-alt-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dryer-vent-clean-mcp` | 1.0.0 | no |  |  |
@@ -1469,9 +1747,10 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/dune-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dungeon-loot-table-mcp` | 1.0.0 | no |  |  |
 | `duolingo-mcp` | 1.0.4 | no |  | 2 |
+| `@mrfentmen/dutch-oven-bread-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dutch-oven-coal-count-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/duty-free-limit-guide-mcp` | 1.0.0 | no |  |  |
-| `dwarffortress-mcp` | 1.0.1 | yes |  |  |
+| `dwarffortress-mcp` | 1.0.4 | yes |  | 2 |
 | `@mrfentmen/dye-lot-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dylan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/dyson-vacuum-picker-mcp` | 1.0.0 | no |  |  |
@@ -1480,6 +1759,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/eagle-cad-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/ear-train-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ear-train-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/ear-train-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ear-train-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ear-train-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/earnest-money-tracker-mcp` | 1.0.0 | no |  |  |
@@ -1492,12 +1772,17 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/earth-groundwater-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/earth-groundwater-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/earth-landslide-risk-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/earth-landslide-risk-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/earth-landslide-risk-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/earth-landslide-risk-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/earth-rock-id-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/earth-rock-id-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/earth-soil-profile-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/earth-soil-profile-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/earth-soil-profile-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/earthly-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/earthquake-aftershock-plan-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/earthquake-aftershock-plan-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/earthquake-emergency-water-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/earthquake-emergency-water-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/earthquake-emergency-water-match-mcp` | 1.0.0 | no |  |  |
@@ -1526,6 +1811,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/ecere-projects-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ecfr-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ecl-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/eclair-pipe-count-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/eclipse-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ecmarkup-mcp` | 1.0.0 | no |  |  |
 | `ecobee-mcp` | 1.0.4 | no |  | 2 |
@@ -1542,6 +1828,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/education-homework-help-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/education-homework-help-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/education-homework-help-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/education-homework-help-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/education-lesson-plan-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/education-lesson-plan-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/education-lesson-plan-sim-mcp` | 1.0.0 | no |  |  |
@@ -1553,13 +1840,18 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/education-science-fair-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/education-science-fair-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/education-study-break-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/eero-wifi-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/eff-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/egg-incubator-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/ego-mower-picker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/eid-celebration-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/eiffel-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/elder-care-visit-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/eldercare-social-isolation-check-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/electrical-diy-breaker-panel-map-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/electrical-diy-breaker-panel-map-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/electrical-diy-breaker-panel-map-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/electrical-diy-breaker-panel-map-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/electrical-diy-breaker-panel-map-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/electrical-diy-breaker-panel-map-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/electrical-diy-breaker-panel-map-track-mcp` | 1.0.0 | no |  |  |
@@ -1579,6 +1871,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/electrical-diy-outlet-swap-safe-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/electrical-diy-outlet-swap-safe-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/electrical-diy-outlet-swap-safe-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/electrical-diy-outlet-swap-safe-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/electrical-diy-outlet-swap-safe-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/electrical-diy-outlet-swap-safe-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/electrical-diy-outlet-swap-safe-track-mcp` | 1.0.0 | no |  |  |
@@ -1589,6 +1882,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/electrical-diy-smoke-alarm-network-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/electrician-checklist-mcp` | 1.0.0 | no |  |  |
 | `electricitymap-mcp` | 1.0.5 | no |  |  |
+| `@mrfentmen/electronics-board-corrosion-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/electronics-board-corrosion-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/electronics-board-corrosion-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/electronics-board-corrosion-match-mcp` | 1.0.0 | no |  |  |
@@ -1597,6 +1891,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/electronics-cable-test-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/electronics-cable-test-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/electronics-cable-test-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/electronics-cable-test-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/electronics-cable-test-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/electronics-laptop-thermal-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/electronics-laptop-thermal-cost-mcp` | 1.0.0 | no |  |  |
@@ -1625,23 +1920,30 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/embassy-appt-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/embassy-appt-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/emberscript-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/embroidery-hoop-art-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/embroidery-machine-guide-mcp` | 1.0.0 | no |  |  |
 | `emby-mcp` | 1.0.2 | no |  |  |
 | `@mrfentmen/emdb-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/emergency-contact-card-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/emergency-drive-safety-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/emergency-fund-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/emergency-fund-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/emergency-fund-size-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/emergency-kit-expiry-audit-mcp` | 1.0.0 | no |  |  |
 | `emoji-mcp` | 1.0.4 | no |  | 2 |
 | `@mrfentmen/ems-dispatch-basics-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/ems-dispatch-basics-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/emt-basic-review-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/emt-exam-prep-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/emt-exam-prep-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/emt-exam-prep-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/emt-exam-prep-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/endian-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/endoflife-date-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/endoflife-mcp` | 1.0.4 | no |  | 2 |
 | `energinet-mcp` | 1.0.4 | no |  | 2 |
 | `@mrfentmen/energy-charts-mcp` | 1.0.0 | yes |  |  |
+| `@mrfentmen/engine-air-filter-mcp` | 1.0.0 | no |  |  |
 | `enrico-mcp` | 1.0.5 | no |  |  |
 | `@mrfentmen/ensembl-mcp` | 1.0.1 | yes |  |  |
 | `ensideas-mcp` | 1.0.4 | no |  | 1 |
@@ -1649,9 +1951,9 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/env-config-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/env-config-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/env-config-compare-mcp` | 1.0.0 | no |  |  |
-| `env-contract-mcp` | 1.0.1 | yes |  |  |
+| `env-contract-mcp` | 1.0.5 | yes |  | 2 |
 | `envirocar-mcp` | 1.0.4 | no |  | 2 |
-| `@mrfentmen/eol-mcp` | 1.0.0 | no |  |  |
+| `eol-mcp` | 1.0.4 | no |  | 2 |
 | `@mrfentmen/epa-echo-mcp` | 1.0.2 | yes |  |  |
 | `epa-frs-mcp` | 1.0.4 | no |  | 1 |
 | `epic-free-games-mcp` | 1.0.5 | no |  |  |
@@ -1660,12 +1962,15 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/epson-ink-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/epss-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/eq-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/equipment-maint-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/equipment-maint-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/equipment-maint-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/equipment-maint-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/er-api-mcp` | 1.0.0 | yes |  |  |
 | `@mrfentmen/er-visit-prep-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/er-visit-prep-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/er-visit-prep-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/er-visit-prep-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ergoscript-mcp` | 1.0.0 | no |  |  |
 | `ericemanuel-mcp` | 1.1.3 | no |  |  |
 | `@mrfentmen/erlang-mcp` | 1.0.0 | no |  |  |
@@ -1679,11 +1984,13 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/espn-fantasy-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/espn-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/espn-score-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/esports-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/esports-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/espresso-shot-timer-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/essential-oil-dilution-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/estate-asset-inventory-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/estate-funeral-cost-compare-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/estate-inheritance-tax-estimate-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/estate-planning-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/estate-probate-document-pack-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/estate-sale-finder-mcp` | 1.0.0 | no |  |  |
@@ -1696,18 +2003,22 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/europe-data-mcp` | 1.0.0 | no |  |  |
 | `europepmc-mcp` | 1.0.4 | no |  | 2 |
 | `@mrfentmen/eurostat-mcp` | 1.0.2 | yes |  |  |
+| `@mrfentmen/ev-charger-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ev-charger-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ev-charger-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ev-charger-install-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ev-charger-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ev-tax-credit-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/evaporative-cooler-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/eve-status-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/event-b-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/eveonline-mcp` | 1.0.3 | no |  | 2 |
 | `@mrfentmen/eviction-notice-guide-mcp` | 1.0.0 | no |  |  |
-| `evidence-diff-mcp` | 1.0.1 | yes |  |  |
+| `evidence-diff-mcp` | 1.0.5 | yes |  | 2 |
 | `@mrfentmen/evidence-log-guide-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/evidence-log-guide-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/evidence-log-guide-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/evidence-log-guide-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/excel-mcp` | 1.0.5 | no |  | 2 |
 | `@mrfentmen/excellon-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/exit-interview-audit-mcp` | 1.0.0 | no |  |  |
@@ -1719,9 +2030,12 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/exoplanet-archive-mcp` | 1.0.0 | no |  |  |
 | `exoplanet-mcp` | 1.0.1 | yes |  |  |
 | `exoplanets-mcp` | 1.0.4 | no |  | 2 |
+| `@mrfentmen/expense-report-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/expense-report-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/expense-report-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/expense-report-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/expense-report-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/experiment-plan-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/experiment-plan-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/experiment-plan-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/extended-warranty-guide-mcp` | 1.0.0 | no |  |  |
@@ -1732,11 +2046,14 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/fabric-spec-mcp` | 1.0.0 | no |  |  |
 | `faceit-mcp` | 1.0.2 | no |  |  |
 | `@mrfentmen/fact-check-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/fact-check-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fact-check-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fact-check-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/factor-mcp` | 1.0.0 | no |  |  |
 | `fakestoreapi-mcp` | 1.0.4 | no |  | 2 |
+| `@mrfentmen/fall-risk-scan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/family-reunion-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/family-reunion-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/family-reunion-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/family-reunion-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fancy-mcp` | 1.0.0 | no |  |  |
@@ -1746,6 +2063,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/farmers-market-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/farmers-market-finder-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/farmers-market-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/fashion-capsule-wardrobe-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fashion-capsule-wardrobe-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fashion-capsule-wardrobe-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fashion-capsule-wardrobe-plan-mcp` | 1.0.0 | no |  |  |
@@ -1753,16 +2071,20 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/fashion-color-match-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fashion-color-match-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fashion-color-match-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/fashion-fabric-care-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fashion-fabric-care-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fashion-fit-tailoring-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fashion-fit-tailoring-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/fashion-fit-tailoring-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fashion-fit-tailoring-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fashion-fit-tailoring-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fashion-fit-tailoring-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fashion-trend-cycle-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fashion-trend-cycle-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fashion-trend-cycle-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/fashion-trend-cycle-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fashion-trend-cycle-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/fashion-trend-cycle-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fathers-day-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/faucet-cartridge-fix-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fauna-mcp` | 1.0.5 | no |  | 1 |
@@ -1781,6 +2103,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/feature-store-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/feature-store-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/feature-store-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/feature-store-tracker-mcp` | 1.0.0 | no |  |  |
 | `fec-mcp` | 1.1.0 | no |  |  |
 | `federal-register-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/fedex-ship-tracker-mcp` | 1.0.0 | no |  |  |
@@ -1795,10 +2118,16 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/fennel-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fern-mist-schedule-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/festival-booth-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/festival-booth-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/festival-booth-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/festival-booth-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fha-loan-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/fhir-bundle-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fhir-bundle-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fhir-bundle-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/fhir-bundle-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fhir-shorthand-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/fiber-splice-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fiber-splice-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fiber-splice-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fibex-mcp` | 1.0.0 | no |  |  |
@@ -1807,40 +2136,52 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/field-lining-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/field-sample-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/field-sample-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/field-sample-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/field-trip-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/field-trip-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/field-trip-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/field-trip-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fifth-wheel-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/fig-harvest-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fig-tree-winter-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/figlet-font-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/figma-mcp` | 1.1.6 | no |  |  |
 | `@mrfentmen/figshare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/filebench-wml-mcp` | 1.0.0 | no |  |  |
 | `filerun-mcp` | 1.0.1 | no |  |  |
+| `@mrfentmen/film-festival-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/film-festival-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/film-festival-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/filterscript-mcp` | 1.0.0 | no |  |  |
 | `finalspace-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/finance-calc-mcp` | 1.0.1 | yes |  |  |
+| `@mrfentmen/financial-aid-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/financial-aid-guide-mcp` | 1.0.0 | no |  |  |
 | `financial-data-mcp` | 1.0.3 | no |  | 3 |
 | `fingrid-mcp` | 1.0.3 | no |  | 1 |
 | `@mrfentmen/finnhub-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/fire-academy-prep-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/fire-academy-prep-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fire-academy-prep-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fire-engine-check-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/fire-engine-check-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fire-engine-check-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fire-extinguisher-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/fire-extinguisher-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fire-inspection-check-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fire-pan-setup-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fire-pit-build-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fire-prevention-week-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fire-station-rota-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fire-station-rota-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/fire-station-rota-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fire-truck-party-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/firefighter-fitness-prep-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/firefighter-fitness-prep-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/firefighter-fitness-prep-tracker-mcp` | 1.0.0 | no |  |  |
 | `firefox-addons-mcp` | 1.0.2 | no |  | 2 |
+| `@mrfentmen/firewood-moisture-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/fireworks-stand-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/firmware-flash-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/firmware-flash-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/firmware-flash-guide-mcp` | 1.0.0 | no |  |  |
@@ -1852,6 +2193,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/fish-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fish-trap-build-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fishing-catch-clean-cook-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/fishing-charter-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fishing-ice-fishing-kit-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fishing-ice-fishing-kit-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fishing-ice-fishing-kit-cost-mcp` | 1.0.0 | no |  |  |
@@ -1859,6 +2201,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/fishing-ice-fishing-kit-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fishing-knot-tying-practice-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fishing-knot-tying-practice-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/fishing-knot-tying-practice-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fishing-knot-tying-practice-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fishing-lake-access-map-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fishing-lake-access-map-compare-mcp` | 1.0.0 | no |  |  |
@@ -1866,6 +2209,9 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/fishing-lake-access-map-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fishing-tackle-box-audit-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fishing-tackle-box-audit-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/fishing-tackle-box-audit-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/fishing-tackle-box-audit-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/fitness-hydration-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fitness-hydration-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fitness-hydration-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fitness-hydration-sim-mcp` | 1.0.0 | no |  |  |
@@ -1887,7 +2233,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/fitness-strength-progress-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fixml-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/flag-day-guide-mcp` | 1.0.0 | no |  |  |
-| `flaky-history-mcp` | 1.0.1 | yes |  |  |
+| `flaky-history-mcp` | 1.0.3 | yes |  | 2 |
 | `@mrfentmen/flashcard-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/flashlight-battery-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/flatbuffers-mcp` | 1.0.0 | no |  |  |
@@ -1897,12 +2243,14 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/flex-spending-deadline-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/flickr-mcp` | 1.0.2 | no |  | 1 |
 | `@mrfentmen/flight-alert-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/flight-alert-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/flight-delay-rights-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/flint-strike-guide-mcp` | 1.0.0 | no |  |  |
 | `flipside-mcp` | 1.0.5 | no |  |  |
 | `@mrfentmen/flix-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/float-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/flood-basement-flood-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/flood-basement-flood-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/flood-basement-flood-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/flood-flood-archive-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/flood-flood-archive-cost-mcp` | 1.0.0 | no |  |  |
@@ -1918,12 +2266,14 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/flood-flood-route-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/flood-insurance-guide-mcp` | 1.0.0 | no |  |  |
 | `flood-mcp` | 1.0.2 | no |  | 2 |
+| `@mrfentmen/flood-risk-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/flood-risk-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/flood-risk-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/flood-risk-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/flood-sandbag-plan-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/flood-sandbag-plan-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/flood-sandbag-plan-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/flood-sandbag-plan-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/flood-vent-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/flood-zone-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/floor-jack-safety-mcp` | 1.0.0 | no |  |  |
@@ -1936,9 +2286,13 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/focaccia-dimple-timing-mcp` | 1.0.0 | no |  |  |
 | `folk-mcp` | 1.0.6 | no |  |  |
 | `@mrfentmen/fondant-cover-calc-mcp` | 1.0.0 | no |  |  |
-| `fontsource-mcp` | 1.0.2 | yes |  |  |
+| `fontsource-mcp` | 1.0.2 | yes |  | 2 |
+| `@mrfentmen/food-bank-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/food-bank-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/food-bank-drive-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/food-bank-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/food-bank-planner-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/food-bank-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/food-cross-contamination-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/food-cross-contamination-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/food-cross-contamination-index-mcp` | 1.0.0 | no |  |  |
@@ -1964,6 +2318,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/food-truck-finder-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/food-truck-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/food-truck-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/food-waste-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/food-waste-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/food-waste-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/food-waste-tracker-mcp` | 1.0.0 | no |  |  |
@@ -1976,7 +2331,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/fortnite-mcp` | 1.0.3 | no |  | 2 |
 | `@mrfentmen/fortran-free-form-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fossil-hunt-guide-mcp` | 1.0.0 | no |  |  |
-| `fourchan-mcp` | 1.0.1 | yes |  |  |
+| `fourchan-mcp` | 1.0.2 | yes |  | 2 |
 | `fox-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/fpml-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fpp-mcp` | 1.0.0 | no |  |  |
@@ -1985,6 +2340,8 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/freebasic-mcp` | 1.0.0 | no |  |  |
 | `freegeoip-mcp` | 1.0.2 | no |  | 2 |
 | `freeipapi-mcp` | 1.0.2 | no |  | 2 |
+| `@mrfentmen/freelance-gig-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/freelance-gig-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/freelance-rate-calc-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/freelancing-client-intake-form-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/freelancing-client-intake-form-index-mcp` | 1.0.0 | no |  |  |
@@ -2006,12 +2363,14 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/freelancing-rate-setting-math-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/freelancing-rate-setting-math-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/freelancing-rate-setting-math-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/freelancing-scope-creep-flag-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/freelancing-scope-creep-flag-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/freelancing-scope-creep-flag-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/freelancing-scope-creep-flag-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/freelancing-scope-creep-flag-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/freelancing-tax-quarterly-set-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/freelancing-tax-quarterly-set-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/freelancing-tax-quarterly-set-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/freelancing-tax-quarterly-set-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/freelancing-tax-quarterly-set-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/freelancing-tax-quarterly-set-plan-mcp` | 1.0.0 | no |  |  |
@@ -2046,6 +2405,8 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/fuel-injector-clean-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/fueleconomy-mcp` | 1.0.5 | no |  |  |
 | `@mrfentmen/func-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/fundraiser-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/fundraiser-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/funeral-order-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/funeral-order-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/funeral-order-guide-mcp` | 1.0.0 | no |  |  |
@@ -2060,22 +2421,25 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/gaiter-fit-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/game-call-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/game-film-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/game-film-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/game-film-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/game-film-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/game-film-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/game-night-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/game-of-life-mcp` | 1.0.1 | yes |  |  |
-| `gamebanana-mcp` | 1.0.1 | yes |  |  |
+| `gamebanana-mcp` | 1.0.3 | yes |  | 3 |
 | `@mrfentmen/gamemaker-language-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gaml-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gams-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ganache-ratio-chart-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gap-insurance-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/gap-insurance-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gap-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/garage-door-tune-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/garage-organize-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/garage-sale-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/garbage-disposal-fix-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/garden-twine-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gardening-balcony-garden-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gardening-balcony-garden-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gardening-balcony-garden-sim-mcp` | 1.0.0 | no |  |  |
@@ -2095,8 +2459,11 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/gardening-soil-health-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gardening-soil-health-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gardening-soil-health-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/garlic-plant-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/gas-can-stabilizer-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gas-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gas-plan-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/gas-plan-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gas-plan-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gate-latch-guide-mcp` | 1.0.0 | no |  |  |
 | `gateio-mcp` | 1.0.2 | no |  | 2 |
@@ -2143,13 +2510,16 @@ overwrites `dist/` from the registry tarballs.
 | `ghibli-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/gi-bill-school-pick-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gi-bill-school-pick-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/gi-bill-school-pick-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gi-bill-school-pick-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/gi-bill-school-pick-plan-mcp` | 1.0.0 | no |  |  |
 | `gimp-mcp` | 1.0.2 | yes |  |  |
 | `@mrfentmen/ginger-pickle-quick-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/girl-scouts-cookie-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/git-config-mcp` | 1.0.0 | no |  |  |
-| `git-reflog-archaeologist-mcp` | 1.0.1 | yes |  |  |
+| `git-reflog-archaeologist-mcp` | 1.0.3 | yes |  | 1 |
 | `@mrfentmen/git-workflow-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/git-workflow-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gitea-mcp` | 1.0.3 | no |  | 2 |
 | `github-intel-mcp` | 1.0.2 | no |  |  |
 | `@mrfentmen/github-mcp` | 1.1.6 | no |  |  |
@@ -2171,6 +2541,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/gmat-data-sufficiency-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gmat-prep-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gn-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/gnat-trap-vinegar-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gno-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gnuplot-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/go-bag-checklist-mcp` | 1.0.0 | no |  |  |
@@ -2184,6 +2555,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/gold-pan-guide-mcp` | 1.0.0 | no |  |  |
 | `gold-prices-mcp` | 1.0.6 | yes |  |  |
 | `@mrfentmen/golf-lesson-finder-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/golf-tee-time-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/golo-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/goodwill-donation-guide-mcp` | 1.0.0 | no |  |  |
 | `google-autocomplete-mcp` | 1.0.2 | no |  | 2 |
@@ -2192,7 +2564,8 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/google-review-guide-mcp` | 1.0.0 | no |  |  |
 | `googlenews-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/goose-decoy-spread-mcp` | 1.0.0 | no |  |  |
-| `gopher-mcp` | 1.0.1 | yes |  |  |
+| `@mrfentmen/gooseberry-pick-guide-mcp` | 1.0.0 | no |  |  |
+| `gopher-mcp` | 0.1.0 | yes |  |  |
 | `@mrfentmen/gopro-video-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/goproxy-mcp` | 1.0.0 | no |  |  |
 | `gorjana-mcp` | 1.1.3 | no |  |  |
@@ -2208,9 +2581,11 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/gpio-pin-tracker-mcp` | 1.0.0 | no |  |  |
 | `gpodder-mcp` | 1.0.2 | no |  | 1 |
 | `@mrfentmen/gps-waypoint-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/grab-bar-place-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/grace-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/grade-book-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/grade-book-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/grade-book-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/grade-book-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/graduation-party-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/graduation-party-guide-mcp` | 1.0.0 | no |  |  |
@@ -2219,6 +2594,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/graduations-gift-thanks-track-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/graduations-gift-thanks-track-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/graduations-gift-thanks-track-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/graduations-open-house-hours-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/graduations-open-house-hours-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/graduations-open-house-hours-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/graduations-open-house-hours-sim-mcp` | 1.0.0 | no |  |  |
@@ -2226,17 +2602,21 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/graduations-party-plan-backyard-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/graduations-party-plan-backyard-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/graduations-photo-spot-setup-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/graduations-photo-spot-setup-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/graduations-photo-spot-setup-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/graduations-photo-spot-setup-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/grain-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/grammatical-framework-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/grandparents-day-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/grape-prune-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/grape-vine-prune-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/graph-algorithms-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/graph-modeling-language-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/graphql-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/gre-prep-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gre-quant-drill-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/grease-trap-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/grease-trap-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/grease-trap-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/green-card-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/green-card-checklist-mcp` | 1.0.0 | no |  |  |
@@ -2249,15 +2629,25 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/grief-support-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/grill-grate-clean-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/grilling-brisket-smoke-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/grilling-brisket-smoke-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/grilling-brisket-smoke-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/grilling-charcoal-setup-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/grilling-charcoal-setup-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/grilling-charcoal-setup-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/grilling-charcoal-setup-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/grilling-charcoal-setup-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/grilling-gas-grill-care-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/grilling-gas-grill-care-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/grilling-gas-grill-care-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/grilling-gas-grill-care-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/grilling-grill-deep-clean-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/grilling-veggie-grill-basket-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/grilling-veggie-grill-basket-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/grilling-veggie-grill-basket-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/grilling-veggie-grill-basket-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/grilling-veggie-grill-basket-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/grind-size-chart-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/grocery-list-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/grocery-list-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/grocery-list-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/grocery-list-tracker-mcp` | 1.0.0 | no |  |  |
@@ -2275,16 +2665,20 @@ overwrites `dist/` from the registry tarballs.
 | `gucci-mcp` | 1.0.6 | no |  |  |
 | `@mrfentmen/guitar-practice-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/guitar-practice-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/guitar-string-change-mcp` | 1.0.0 | no |  |  |
 | `guru-mcp` | 1.0.1 | no |  |  |
 | `gutenberg-mcp` | 1.0.1 | yes |  |  |
 | `gutendex-mcp` | 1.0.3 | yes |  | 1 |
 | `@mrfentmen/gutter-clean-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gutter-guard-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/gutter-guard-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gutter-heat-cable-mcp` | 1.0.0 | no |  |  |
-| `gw2-mcp` | 1.0.1 | yes |  |  |
+| `gw2-mcp` | 1.0.4 | yes |  | 2 |
 | `@mrfentmen/gym-bag-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gym-shower-caddy-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gymnastics-club-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/gymnastics-club-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/gymnastics-club-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/gyp-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/habitat-restore-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hacker-news-mcp` | 1.0.1 | no |  | 2 |
@@ -2297,11 +2691,15 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/halal-cart-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/halal-kosher-food-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hallucination-check-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/hallucination-check-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hallucination-check-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hamster-wheel-picker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/hand-crank-radio-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hand-cream-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/handbook-policy-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/handbook-policy-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/handbook-policy-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/handbook-policy-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/handbook-policy-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hanukkah-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/happy-hour-finder-mcp` | 1.0.0 | no |  |  |
@@ -2310,6 +2708,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/harley-ride-planner-mcp` | 1.0.0 | no |  |  |
 | `harry-potter-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/harvard-admissions-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/hasbro-game-night-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hash-mcp` | 1.0.2 | yes |  |  |
 | `@mrfentmen/hashid-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/hashnode-mcp` | 1.1.6 | no |  |  |
@@ -2322,13 +2721,17 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/hazelnut-harvest-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hbo-max-watchlist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/headlamp-lumen-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/headlight-aim-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/headlight-restore-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/headset-eq-preset-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/heat-pump-guide-mcp` | 1.0.0 | no |  |  |
 | `hebcal-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/hedge-trimmer-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/helius-mcp` | 1.0.7 | no |  |  |
+| `@mrfentmen/helmet-fit-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hem-allowance-chart-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/herb-garden-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/herb-window-sill-mcp` | 1.0.0 | no |  |  |
 | `hermes-mcp` | 1.0.6 | no |  |  |
 | `hex-mcp` | 1.0.3 | no |  | 3 |
 | `@mrfentmen/hex-pm-mcp` | 1.0.0 | no |  |  |
@@ -2337,16 +2740,25 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/hgnc-mcp` | 1.0.1 | yes |  |  |
 | `hibp-mcp` | 1.1.5 | no |  |  |
 | `@mrfentmen/hickory-nut-crack-mcp` | 1.0.0 | no |  |  |
-| `hiddenpalace-mcp` | 1.0.1 | yes |  |  |
+| `hiddenpalace-mcp` | 1.0.3 | yes |  | 3 |
+| `@mrfentmen/hiking-bear-safety-basics-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/hiking-bear-safety-basics-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/hiking-bear-safety-basics-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/hiking-bear-safety-basics-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hiking-bear-safety-basics-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hiking-bear-safety-basics-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hiking-bear-safety-basics-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hiking-blister-care-kit-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/hiking-blister-care-kit-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hiking-blister-care-kit-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hiking-blister-care-kit-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/hiking-blister-care-kit-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hiking-day-hike-pack-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hiking-day-hike-pack-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/hiking-day-hike-pack-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/hiking-day-hike-pack-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hiking-day-hike-pack-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/hiking-ten-essentials-check-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hiking-ten-essentials-check-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hiking-ten-essentials-check-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hiking-ten-essentials-check-match-mcp` | 1.0.0 | no |  |  |
@@ -2354,6 +2766,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/hiking-trail-snack-plan-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hiking-trail-snack-plan-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hiking-trail-snack-plan-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/hiking-trail-snack-plan-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hiking-trail-snack-plan-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hiking-trail-tracker-mcp` | 1.0.0 | no |  |  |
 | `hikingproject-mcp` | 1.0.1 | no |  |  |
@@ -2368,24 +2781,32 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/hiveql-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hl7-cda-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hl7-message-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/hl7-message-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hl7-message-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hl7-message-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hl7-v2-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/hlsl-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hm-outfit-picker-mcp` | 1.0.0 | no |  |  |
 | `hn-reddit-mcp` | 1.0.2 | no |  | 2 |
+| `@mrfentmen/hoa-budget-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/hoa-budget-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hoa-budget-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hoa-doc-review-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hoa-dues-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hoa-fee-rule-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hoa-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hocon-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/holiday-lights-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/holiday-lights-guide-mcp` | 1.0.0 | no |  |  |
 | `holidays-mcp` | 1.0.3 | yes |  | 1 |
 | `@mrfentmen/holyc-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/home-battery-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/home-battery-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/home-battery-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/home-depot-lumber-calculator-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/home-depot-paint-matcher-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/home-depot-tool-rental-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/home-diy-closet-build-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/home-diy-closet-build-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/home-diy-outlet-safety-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/home-diy-outlet-safety-index-mcp` | 1.0.0 | no |  |  |
@@ -2398,35 +2819,48 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/home-diy-renovation-budget-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/home-diy-renovation-budget-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/home-diy-renovation-budget-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/home-diy-shelf-load-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/home-diy-shelf-load-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/home-diy-shelf-load-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/home-diy-shelf-load-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/home-energy-waste-walkthrough-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/home-equity-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/home-fire-escape-plan-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/home-fire-escape-plan-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/home-fire-escape-plan-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/home-first-aid-build-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/home-inspection-flag-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/home-maintenance-schedule-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/home-staging-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/home-staging-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/home-staging-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/home-weather-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/home-weather-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/home-weather-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/home-weather-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/homeadvisor-pro-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/homebrew-beer-guide-mcp` | 1.0.0 | no |  |  |
 | `homebrew-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/homebrew-recipe-calc-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/homeschool-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/homeschool-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/homeschool-planner-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/homeschool-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/honey-extract-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/honeymoon-fund-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/honeymoon-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hoon-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/horse-carriage-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/horse-stable-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/horse-stable-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/horse-stable-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hose-bib-fix-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hose-lay-basics-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hose-lay-basics-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hose-lay-basics-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hose-lay-basics-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hospital-bag-pack-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/hospital-bag-pack-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hospital-bag-pack-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hospital-bag-pack-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hospital-bill-review-checklist-mcp` | 1.0.0 | no |  |  |
@@ -2437,7 +2871,11 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/hosts-file-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hot-air-balloon-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hot-smoker-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/hot-tub-chemical-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/hotel-stay-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/hotel-stay-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hotel-stay-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/hotel-stay-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/house-cleaning-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/house-cleaning-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/houseplant-care-guide-mcp` | 1.0.0 | no |  |  |
@@ -2454,6 +2892,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/houston-bayou-trails-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/houston-hurricane-shutters-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/houston-hurricane-shutters-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/houston-hurricane-shutters-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/houston-hurricane-shutters-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/houston-rodeo-plan-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/houston-rodeo-plan-match-mcp` | 1.0.0 | no |  |  |
@@ -2461,6 +2900,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/houston-tex-mex-tour-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/houston-tex-mex-tour-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/houston-tex-mex-tour-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/houston-tex-mex-tour-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hp-printer-ink-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hpo-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/hr-block-deduction-finder-mcp` | 1.0.0 | no |  |  |
@@ -2469,13 +2909,13 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/hsa-account-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hsa-account-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hsa-spend-tracker-mcp` | 1.0.0 | no |  |  |
-| `html-meta-mcp` | 1.0.2 | yes |  |  |
+| `html-meta-mcp` | 1.0.2 | yes |  | 2 |
 | `@mrfentmen/html-plusecr-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/html-pluseex-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/html-pluserb-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/html-plusphp-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/html-plusrazor-mcp` | 1.0.0 | no |  |  |
-| `@mrfentmen/html-to-markdown-mcp` | 1.0.4 | yes |  |  |
+| `@mrfentmen/html-to-markdown-mcp` | 1.0.4 | yes | 3 |  |
 | `@mrfentmen/hts-tariff-mcp` | 1.0.0 | yes |  |  |
 | `@mrfentmen/http-check-mcp` | 1.0.1 | yes |  |  |
 | `http-inspector-mcp` | 1.0.2 | no |  | 3 |
@@ -2492,6 +2932,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/humidifier-clean-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hunting-license-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hunting-license-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/hunting-license-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hurl-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hurricane-shutter-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hvac-cert-prep-mcp` | 1.0.0 | no |  |  |
@@ -2501,20 +2942,27 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/hybrid-battery-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hydrant-map-guide-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hydrant-map-guide-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/hydrant-map-guide-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hydrant-map-guide-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hydrant-map-guide-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hydrant-map-guide-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hydro-flask-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/hyperx-mic-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/hyphy-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/i9-check-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/i9-check-tracker-mcp` | 1.0.0 | no |  |  |
 | `iana-tld-mcp` | 1.0.2 | no |  | 1 |
 | `@mrfentmen/iban-mcp` | 1.0.1 | yes |  |  |
 | `iban-validator-mcp` | 1.0.2 | no |  |  |
+| `@mrfentmen/ibm-cics-transaction-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ibm-cobol-copybook-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ibm-cobol-copybook-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/ibm-cobol-copybook-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ibm-cobol-copybook-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ibm-db2-plan-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ibm-db2-plan-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ibm-db2-plan-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/ibm-jcl-job-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ibm-zos-dataset-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ibm-zos-dataset-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ibm-zos-dataset-index-mcp` | 1.0.0 | no |  |  |
@@ -2529,6 +2977,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/ice-maker-clean-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ice-melt-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ice-shelter-setup-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/ice-skate-sharpen-mcp` | 1.0.0 | no |  |  |
 | `icebox-mcp` | 1.0.6 | no |  |  |
 | `ics-generator-mcp` | 1.0.3 | no |  | 2 |
 | `@mrfentmen/id-guard-audit-mcp` | 1.0.0 | no |  |  |
@@ -2545,8 +2994,10 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/ielts-band-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/iep-plan-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/iep-tracker-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/iep-tracker-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/iep-tracker-guide-mcp` | 1.0.0 | no |  |  |
-| `ietf-mcp` | 1.0.1 | yes |  |  |
+| `@mrfentmen/iep-tracker-planner-mcp` | 1.0.0 | no |  |  |
+| `ietf-mcp` | 1.0.2 | yes |  | 2 |
 | `ifandco-mcp` | 1.0.7 | no |  |  |
 | `ifdb-mcp-server` | 1.0.0 | no |  |  |
 | `@mrfentmen/igloo-block-guide-mcp` | 1.0.0 | no |  |  |
@@ -2554,16 +3005,17 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/ikea-room-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ikea-stock-checker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/il-assembly-mcp` | 1.0.0 | no |  |  |
-| `@mrfentmen/image-tools-mcp` | 1.0.4 | yes |  |  |
+| `@mrfentmen/image-tools-mcp` | 1.0.4 | yes | 3 |  |
 | `@mrfentmen/imagej-macro-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/imba-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/imf-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/imhex-pattern-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/immigration-form-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/immigration-form-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ims-db-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/inaturalist-mcp` | 1.0.4 | no |  | 3 |
 | `@mrfentmen/inci-mcp` | 1.0.1 | no |  |  |
-| `incident-timeline-mcp` | 1.0.1 | yes |  |  |
+| `incident-timeline-mcp` | 1.0.2 | yes |  | 1 |
 | `@mrfentmen/independent-cafe-drink-estimate-mcp` | 1.0.0 | no |  |  |
 | `independent-reserve-mcp` | 1.0.2 | no |  | 3 |
 | `@mrfentmen/inference-cost-audit-mcp` | 1.0.0 | no |  |  |
@@ -2578,14 +3030,17 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/inno-setup-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/inspection-log-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/inspection-log-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/inspection-log-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/inspection-log-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/inspire-hep-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/inspirehep-mcp` | 1.0.0 | no |  |  |
 | `inspirobot-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/instacart-delivery-scheduler-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/instacart-grocery-list-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/instacart-shopper-earnings-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/instacart-shopper-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/instant-pot-timer-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/insurance-card-copy-kit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/insurance-claim-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/insurance-claim-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/insurance-claim-guide-mcp` | 1.0.0 | no |  |  |
@@ -2593,6 +3048,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/insurance-preauth-guide-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/insurance-preauth-guide-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/insurance-preauth-guide-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/insurance-preauth-guide-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/interior-design-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/internet-archive-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/internetarchive-mcp` | 1.0.0 | no |  |  |
@@ -2609,6 +3065,9 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/interviews-salary-ask-script-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/interviews-star-story-bank-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/interviews-star-story-bank-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/interviews-star-story-bank-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/interviews-star-story-bank-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/interviews-star-story-bank-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/interviews-star-story-bank-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/interviews-star-story-bank-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/interviews-star-story-bank-track-mcp` | 1.0.0 | no |  |  |
@@ -2616,6 +3075,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/interviews-thank-you-note-send-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/interviews-thank-you-note-send-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/interviews-thank-you-note-send-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/interviews-thank-you-note-send-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/interviews-thank-you-note-send-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/interviews-thank-you-note-send-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/interviews-thank-you-note-send-track-mcp` | 1.0.0 | no |  |  |
@@ -2623,10 +3083,12 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/interviews-video-setup-check-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/interviews-video-setup-check-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/interviews-video-setup-check-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/interviews-video-setup-check-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/interviews-video-setup-check-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/interviews-video-setup-check-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/interviews-video-setup-check-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/interviews-whiteboard-prep-drills-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/interviews-whiteboard-prep-drills-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/interviews-whiteboard-prep-drills-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/interviews-whiteboard-prep-drills-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/interviews-whiteboard-prep-drills-match-mcp` | 1.0.0 | no |  |  |
@@ -2644,8 +3106,11 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/invoicing-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/io-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ioke-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/iot-provision-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/iot-provision-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ip-address-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/ip-address-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/ip-address-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ip-address-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ip-api-mcp` | 1.0.0 | no |  |  |
 | `ip-geo-mcp` | 1.0.3 | no |  | 3 |
@@ -2660,6 +3125,7 @@ overwrites `dist/` from the registry tarballs.
 | `ipwhois-mcp` | 1.0.2 | no |  | 1 |
 | `irail-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/irc-log-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/irobot-schedule-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ironing-board-setup-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/irs-payment-plan-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/irs-refund-tracker-mcp` | 1.0.0 | no |  |  |
@@ -2700,7 +3166,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/jflex-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/jiffy-lube-service-reminder-mcp` | 1.0.0 | no |  |  |
 | `jikan-mcp` | 1.1.0 | no |  |  |
-| `jisho-mcp` | 1.0.1 | yes |  |  |
+| `jisho-mcp` | 1.0.3 | yes |  | 4 |
 | `@mrfentmen/jison-lex-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/jison-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/job-freelance-rate-check-mcp` | 1.0.0 | no |  |  |
@@ -2708,7 +3174,12 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/job-offer-compare-sheet-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/job-onboarding-plan-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/job-post-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/job-post-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/job-post-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/job-post-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/job-post-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/job-relocation-cost-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/job-resume-match-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/job-salary-benchmark-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/job-search-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/job-search-mcp` | 1.0.6 | no |  |  |
@@ -2716,6 +3187,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/job-site-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/job-site-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/job-site-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/job-site-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/job-skills-gap-check-mcp` | 1.0.0 | no |  |  |
 | `jobicy-mcp` | 1.0.6 | no |  |  |
 | `@mrfentmen/jokeapi-mcp` | 1.0.2 | yes |  |  |
@@ -2727,7 +3199,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/jpl-horizons-mcp` | 1.0.0 | no |  |  |
 | `jpl-sbdb-mcp` | 1.0.2 | no |  | 3 |
 | `@mrfentmen/jq-mcp` | 1.0.0 | no |  |  |
-| `@mrfentmen/jsdelivr-mcp` | 1.0.3 | yes |  |  |
+| `@mrfentmen/jsdelivr-mcp` | 1.0.3 | yes | 3 |  |
 | `json-schema-store-mcp` | 1.0.3 | no |  | 4 |
 | `json-tools-mcp` | 1.0.2 | no |  | 1 |
 | `@mrfentmen/json-with-comments-mcp` | 1.0.0 | no |  |  |
@@ -2742,24 +3214,29 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/jte-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/julia-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/julia-repl-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/july-fourth-event-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/jump-pack-picker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/jump-start-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/juneteenth-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/junk-drawer-organize-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/jury-duty-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/just-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/jwt-mcp` | 1.0.2 | yes |  |  |
 | `jwt-tools-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/k-mcp` | 1.0.0 | no |  |  |
 | `k6-mcp` | 1.0.5 | no |  |  |
 | `@mrfentmen/k9-unit-guide-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/k9-unit-guide-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/k9-unit-guide-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/k9-unit-guide-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/k9-unit-guide-tracker-mcp` | 1.0.0 | no |  |  |
+| `kaggle-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/kaitai-struct-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/kakounescript-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/kanye-mcp` | 1.0.3 | no |  | 2 |
 | `@mrfentmen/karaoke-bar-finder-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/kayak-rental-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/kayak-rental-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/kayak-roll-drill-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/kcl-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/kdl-mcp` | 1.0.0 | no |  |  |
@@ -2777,7 +3254,9 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/keyword-map-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/kframework-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/kgml-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/kids-online-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/kids-party-vendor-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/kids-table-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/kindle-reading-list-mcp` | 1.0.0 | no |  |  |
 | `kith-mcp` | 1.0.5 | no |  |  |
 | `@mrfentmen/kitsu-mcp` | 1.0.0 | no |  |  |
@@ -2788,20 +3267,33 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/knife-sharpen-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/knit-gauge-calc-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/knitting-needle-types-guide-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/knitting-needle-types-guide-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/knitting-needle-types-guide-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/knitting-needle-types-guide-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/knitting-needle-types-guide-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/knitting-pattern-reading-basics-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/knitting-pattern-reading-basics-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/knitting-pattern-reading-basics-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/knitting-scarf-first-project-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/knitting-scarf-first-project-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/knitting-scarf-first-project-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/knitting-scarf-first-project-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/knitting-scarf-first-project-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/knitting-sweater-fit-math-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/knitting-sweater-fit-math-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/knitting-sweater-fit-math-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/knitting-yarn-stash-audit-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/knitting-yarn-stash-audit-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/knitting-yarn-stash-audit-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/knitting-yarn-stash-audit-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/knitting-yarn-stash-audit-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/knitting-yarn-stash-audit-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/knitting-yarn-stash-audit-track-mcp` | 1.0.0 | no |  |  |
 | `knmi-mcp` | 1.0.1 | no |  |  |
+| `@mrfentmen/knob-tube-wire-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/knot-bowline-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/knot-clove-hitch-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/knot-essentials-card-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/knot-trucker-hitch-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/kohler-toilet-picker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/koka-mcp` | 1.0.0 | no |  |  |
@@ -2837,7 +3329,9 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/la-traffic-window-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/la-traffic-window-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/la-traffic-window-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/lab-journal-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lab-journal-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/lab-journal-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lab-journal-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lab-result-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/labor-day-guide-mcp` | 1.0.0 | no |  |  |
@@ -2850,10 +3344,13 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/land-nav-basics-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/land-nav-basics-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/landfill-scale-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/landfill-scale-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/landing-page-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/landing-page-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/landlord-tenant-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/landscape-light-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/landscaping-design-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/landscaping-design-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/landscaping-lawn-water-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/landscaping-lawn-water-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/landscaping-lawn-water-plan-mcp` | 1.0.0 | no |  |  |
@@ -2878,14 +3375,19 @@ overwrites `dist/` from the registry tarballs.
 | `languagetool-mcp` | 1.0.3 | no |  | 3 |
 | `@mrfentmen/lantern-lumen-picker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lantern-mantle-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/laser-engraver-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/laser-tag-finder-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/lasik-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/lasik-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lasik-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lasso-mcp` | 1.0.0 | no |  |  |
 | `lastfm-mcp` | 1.0.5 | no |  |  |
+| `@mrfentmen/latency-bench-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/latency-bench-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/latency-bench-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/latency-bench-tracker-mcp` | 1.0.0 | no |  |  |
 | `launch-library-mcp` | 1.0.1 | yes |  |  |
+| `@mrfentmen/launch-plan-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/launch-plan-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/launch-plan-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/launch-plan-tracker-mcp` | 1.0.0 | no |  |  |
@@ -2903,11 +3405,14 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/lawn-care-mow-schedule-height-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lawn-care-mow-schedule-height-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lawn-care-mow-schedule-height-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/lawn-care-mow-schedule-height-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lawn-care-mow-schedule-height-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lawn-care-mow-schedule-height-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lawn-care-overseed-fall-plan-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lawn-care-overseed-fall-plan-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/lawn-care-overseed-fall-plan-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lawn-care-overseed-fall-plan-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/lawn-care-overseed-fall-plan-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lawn-care-overseed-fall-plan-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lawn-care-schedule-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lawn-care-sprinkler-head-fix-compare-mcp` | 1.0.0 | no |  |  |
@@ -2925,6 +3430,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/lawn-mower-blade-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ldf-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/le-creuset-pot-picker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/lead-paint-test-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lead-pipe-check-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lead-score-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/leader-length-guide-mcp` | 1.0.0 | no |  |  |
@@ -2933,6 +3439,9 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/leak-survey-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/leak-survey-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lean-4-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/lean-to-build-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/lease-dispute-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/lease-dispute-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lease-renewal-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lease-renewal-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/leave-no-trace-check-mcp` | 1.0.0 | no |  |  |
@@ -2947,9 +3456,13 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/lemon-law-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lemon-tree-indoor-mcp` | 1.0.0 | no |  |  |
 | `lemonsqueezy-mcp` | 1.1.3 | no |  |  |
+| `@mrfentmen/lennox-furnace-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/leo-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lesson-plan-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/lesson-plan-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lesson-plan-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/lesson-plan-planner-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/lesson-plan-tracker-mcp` | 1.0.0 | no |  |  |
 | `lever-mcp` | 1.0.6 | no |  |  |
 | `@mrfentmen/lex-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lfe-mcp` | 1.0.0 | no |  |  |
@@ -2966,21 +3479,26 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/libraries-digital-lending-setup-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/libraries-digital-lending-setup-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/libraries-digital-lending-setup-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/libraries-digital-lending-setup-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/libraries-digital-lending-setup-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/libraries-holds-list-queue-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/libraries-holds-list-queue-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/libraries-holds-list-queue-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/libraries-holds-list-queue-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/libraries-holds-list-queue-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/libraries-holds-list-queue-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/libraries-holds-list-queue-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/libraries-holds-list-queue-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/libraries-storytime-weekly-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/libraries-storytime-weekly-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/libraries-storytime-weekly-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/libraries-storytime-weekly-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/libraries-storytime-weekly-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/libraries-storytime-weekly-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/libraries-storytime-weekly-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/libraries-summer-reading-log-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/libraries-summer-reading-log-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/libraries-summer-reading-log-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/libraries-summer-reading-log-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/libraries-summer-reading-log-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/libraries-summer-reading-log-sim-mcp` | 1.0.0 | no |  |  |
@@ -2988,7 +3506,8 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/library-card-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/library-of-congress-mcp` | 1.0.2 | yes |  |  |
 | `librivox-mcp` | 1.0.6 | yes |  |  |
-| `license-boundary-mcp` | 1.0.1 | yes |  |  |
+| `license-boundary-mcp` | 1.0.2 | yes |  | 2 |
+| `@mrfentmen/license-checklist-log-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/license-plate-light-mcp` | 1.0.0 | no |  |  |
 | `lichess-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/lichess-stats-mcp` | 1.0.1 | yes |  |  |
@@ -3005,6 +3524,8 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/linear-mcp` | 1.1.6 | no |  |  |
 | `@mrfentmen/linear-programming-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lineup-card-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/lineup-card-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/lineup-card-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lineup-card-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lingonberry-pick-guide-mcp` | 1.0.0 | no |  |  |
 | `link-shortener-mcp` | 1.0.2 | no |  | 2 |
@@ -3012,6 +3533,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/links-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/linux-kernel-module-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lip-balm-recipe-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/lip-balm-spf-picker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/liquidsoap-mcp` | 1.0.0 | no |  |  |
 | `liquipedia-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/liquor-shelf-guide-mcp` | 1.0.0 | no |  |  |
@@ -3022,12 +3544,16 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/literate-coffeescript-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/literate-haskell-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/little-league-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/little-league-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/livecode-script-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/livescript-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/livestock-care-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/livestock-care-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/livestock-care-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/livestock-care-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/livestream-setup-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/living-will-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/llc-setup-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/llc-setup-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/llc-setup-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/llvm-ir-mcp` | 1.0.0 | no |  |  |
@@ -3039,10 +3565,13 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/lock-compare-sheet-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/locksmith-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/locksmith-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/locksmith-guide-mcp` | 1.0.0 | no |  |  |
 | `lockstep-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/lodge-cast-iron-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/log-monitor-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/log-monitor-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/log-monitor-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/log-splitter-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/logitech-keyboard-picker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/logos-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/logseq-mcp` | 1.0.1 | no |  |  |
@@ -3050,29 +3579,38 @@ overwrites `dist/` from the registry tarballs.
 | `logto-mcp` | 1.0.2 | no |  |  |
 | `@mrfentmen/loinc-mcp` | 1.0.0 | no |  |  |
 | `lol-datadragon-mcp` | 1.0.2 | no |  | 2 |
+| `@mrfentmen/lol-spells-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lolcode-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/london-heathrow-transfer-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/london-heathrow-transfer-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/london-heathrow-transfer-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/london-heathrow-transfer-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/london-heathrow-transfer-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/london-pub-walk-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/london-pub-walk-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/london-pub-walk-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/london-pub-walk-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/london-pub-walk-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/london-pub-walk-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/london-rain-gear-kit-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/london-rain-gear-kit-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/london-rain-gear-kit-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/london-rain-gear-kit-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/london-rain-gear-kit-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/london-rain-gear-kit-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/london-theatre-night-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/london-theatre-night-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/london-theatre-night-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/london-tube-commute-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/london-tube-commute-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/london-tube-commute-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lookml-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/loomscript-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/loops-mcp` | 1.0.5 | no |  |  |
 | `@mrfentmen/loquat-eat-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lorcana-mcp` | 1.0.2 | yes |  |  |
 | `@mrfentmen/lorem-mcp` | 1.0.2 | no |  | 2 |
+| `@mrfentmen/loss-run-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/loss-run-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lost-luggage-claim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lost-pet-checklist-mcp` | 1.0.0 | no |  |  |
@@ -3092,6 +3630,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/lua-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/luau-mcp` | 1.0.0 | no |  |  |
 | `luchtmeetnet-mcp` | 1.0.3 | no |  | 1 |
+| `@mrfentmen/lululemon-size-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lunar-new-year-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lunchbox-idea-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/lutron-dimmer-guide-mcp` | 1.0.0 | no |  |  |
@@ -3137,26 +3676,34 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/makita-drill-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/mako-mcp` | 1.0.0 | no |  |  |
 | `maltiverse-mcp` | 1.0.2 | no |  | 2 |
-| `mangadex-mcp` | 1.0.1 | yes |  |  |
+| `mangadex-mcp` | 1.0.3 | yes |  | 2 |
 | `@mrfentmen/mango-pit-grow-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/manuscript-plan-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/manuscript-plan-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/manuscript-plan-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/map-compass-bearing-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/map-fold-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/maple-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/maple-tap-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/marathon-taper-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/marathon-training-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/march-bracket-pick-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/mardi-gras-guide-mcp` | 1.0.0 | no |  |  |
 | `marine-forecast-mcp` | 1.0.2 | no |  | 2 |
-| `@mrfentmen/markdown-mcp` | 1.0.4 | yes |  |  |
+| `@mrfentmen/markdown-mcp` | 1.0.4 | yes | 3 |  |
 | `marketstack-mcp` | 1.1.2 | no |  |  |
 | `@mrfentmen/marlowe-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/marriott-event-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/marriott-rewards-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/marriott-room-upgrade-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/martial-arts-dojo-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/martial-arts-dojo-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/martial-arts-dojo-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/martial-arts-dojo-planner-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/martial-arts-dojo-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/martial-arts-finder-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/massage-therapy-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/massage-therapy-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/mast-mcp` | 1.0.5 | no |  | 1 |
 | `@mrfentmen/mastodon-mcp` | 1.1.2 | no |  |  |
 | `@mrfentmen/matcha-whisk-guide-mcp` | 1.0.0 | no |  |  |
@@ -3169,6 +3716,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/matlab-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/matrix-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/mattel-toy-picker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/matter-intake-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/maul-vs-axe-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/maven-central-mcp` | 1.0.2 | yes |  |  |
 | `maven-info-mcp` | 1.0.2 | no |  | 2 |
@@ -3178,6 +3726,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/mcat-flash-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/mcat-prep-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/mcdonalds-deals-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/mcdonalds-menu-nutrition-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/mcdonalds-order-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/mcdonalds-store-finder-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/mcfunction-mcp` | 1.0.0 | no |  |  |
@@ -3186,14 +3735,22 @@ overwrites `dist/` from the registry tarballs.
 | `mdn-search-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/mdsvex-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/meal-plan-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/meal-plan-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/meal-plan-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/meal-plan-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/meal-prep-sunday-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/meals-on-wheels-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/med-list-tracker-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/med-list-tracker-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/med-list-tracker-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/med-list-tracker-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/med-list-tracker-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/med-reconcile-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/med-reconcile-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/meddra-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/media-list-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/media-list-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/medicaid-eligibility-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/medical-bills-coding-error-check-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/medical-bills-eob-reconciliation-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/medical-bills-hsa-fsa-check-check-mcp` | 1.0.0 | no |  |  |
@@ -3207,6 +3764,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/megabus-ticket-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/mei-mcp` | 1.0.0 | no |  |  |
 | `meilisearch-mcp` | 1.0.2 | yes |  |  |
+| `@mrfentmen/member-care-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/member-care-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/meme-generator-mcp` | 1.0.2 | yes |  | 2 |
 | `meme-reference-mcp` | 1.0.1 | yes |  |  |
@@ -3215,9 +3773,10 @@ overwrites `dist/` from the registry tarballs.
 | `mempool-mcp` | 1.0.2 | yes |  |  |
 | `@mrfentmen/mentorship-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/mentorship-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/mentorship-guide-mcp` | 1.0.0 | no |  |  |
 | `meowfacts-mcp` | 1.0.2 | no |  | 1 |
 | `mercury-mcp` | 1.0.5 | no |  |  |
-| `merge-conflict-forecaster-mcp` | 1.0.1 | yes |  |  |
+| `merge-conflict-forecaster-mcp` | 1.0.2 | yes |  |  |
 | `@mrfentmen/meringue-peak-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/merry-maids-booking-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/meson-mcp` | 1.0.0 | no |  |  |
@@ -3236,6 +3795,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/meter-read-tracker-mcp` | 1.0.0 | no |  |  |
 | `metmuseum-mcp` | 1.0.1 | yes |  |  |
 | `metoffice-mcp` | 1.0.1 | no |  |  |
+| `@mrfentmen/metric-catalog-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/metric-catalog-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/metric-catalog-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/metric-catalog-guide-mcp` | 1.0.0 | no |  |  |
@@ -3247,10 +3807,14 @@ overwrites `dist/` from the registry tarballs.
 | `mgm-mcp` | 1.0.3 | no |  | 2 |
 | `@mrfentmen/miami-art-deco-walk-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/miami-art-deco-walk-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/miami-art-deco-walk-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/miami-beach-day-pack-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/miami-beach-day-pack-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/miami-beach-day-pack-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/miami-condo-insurance-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/miami-condo-insurance-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/miami-condo-insurance-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/miami-everglades-trip-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/miami-everglades-trip-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/miami-everglades-trip-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/miami-everglades-trip-plan-mcp` | 1.0.0 | no |  |  |
@@ -3258,14 +3822,15 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/miami-hurricane-shutters-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/miami-hurricane-shutters-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/michelson-mcp` | 1.0.0 | no |  |  |
-| `microlink-mcp` | 1.0.2 | yes |  |  |
+| `@mrfentmen/microfiber-wash-guide-mcp` | 1.0.0 | no |  |  |
+| `microlink-mcp` | 1.0.2 | yes |  | 1 |
 | `@mrfentmen/microscope-slide-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/microscope-slide-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/microscope-slide-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/microsoft-developer-studio-project-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/microsoft-visual-studio-solution-mcp` | 1.0.0 | no |  |  |
 | `midi-tools-mcp` | 1.0.2 | no |  | 1 |
-| `migration-map-mcp` | 1.0.1 | yes |  |  |
+| `migration-map-mcp` | 1.0.3 | yes |  |  |
 | `@mrfentmen/mil-std-1553-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/military-discount-finder-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/military-discount-finder-checklist-mcp` | 1.0.0 | no |  |  |
@@ -3283,6 +3848,9 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/milwaukee-tool-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/mine-tour-safety-mcp` | 1.0.0 | no |  |  |
 | `minecraft-mojang-mcp` | 1.0.2 | no |  | 2 |
+| `@mrfentmen/minecraft-profile-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/minecraft-skin-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/minecraft-versions-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/mini-golf-finder-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/mini-split-install-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/minid-mcp` | 1.0.0 | no |  |  |
@@ -3292,7 +3860,9 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/mips-assembly-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/mirah-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/mirc-script-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/mirror-hang-guide-mcp` | 1.0.0 | no |  |  |
 | `missoma-mcp` | 1.1.3 | no |  |  |
+| `@mrfentmen/mister-sparky-booking-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/mit-admissions-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/miter-saw-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/mitre-attack-mcp` | 1.0.3 | no |  | 4 |
@@ -3314,6 +3884,8 @@ overwrites `dist/` from the registry tarballs.
 | `mobygames-mcp` | 1.1.3 | no |  |  |
 | `@mrfentmen/mod-load-order-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/model-compare-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/model-compare-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/model-eval-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/model-eval-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/model-eval-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/model-eval-guide-mcp` | 1.0.0 | no |  |  |
@@ -3330,6 +3902,8 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/mold-removal-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/monkey-c-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/monkey-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/monstera-moss-pole-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/mooc-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/mooc-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/mooc-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/moocode-mcp` | 1.0.0 | no |  |  |
@@ -3337,6 +3911,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/moonbit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/moonscript-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/morel-hunt-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/mormon-food-storage-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/morse-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/mortgage-preapproval-pack-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/mortgage-refi-guide-mcp` | 1.0.0 | no |  |  |
@@ -3346,6 +3921,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/motorola-68k-assembly-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/move-box-inventory-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/move-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/movie-marathon-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/movie-marathon-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/movie-marathon-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/movie-theater-guide-mcp` | 1.0.0 | no |  |  |
@@ -3357,7 +3933,9 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/moving-diy-address-change-list-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/moving-diy-address-change-list-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/moving-diy-address-change-list-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/moving-diy-furniture-wrap-pads-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/moving-diy-furniture-wrap-pads-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/moving-diy-furniture-wrap-pads-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/moving-diy-furniture-wrap-pads-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/moving-diy-furniture-wrap-pads-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/moving-diy-furniture-wrap-pads-plan-mcp` | 1.0.0 | no |  |  |
@@ -3367,6 +3945,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/moving-diy-stair-carry-plan-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/moving-diy-stair-carry-plan-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/moving-diy-stair-carry-plan-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/moving-diy-stair-carry-plan-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/moving-diy-stair-carry-plan-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/moving-diy-truck-size-estimate-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/moving-diy-truck-size-estimate-compare-mcp` | 1.0.0 | no |  |  |
@@ -3375,6 +3954,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/moving-diy-truck-size-estimate-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/moving-diy-truck-size-estimate-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/moving-diy-truck-size-estimate-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/moving-diy-truck-size-estimate-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/moving-diy-utility-transfer-dates-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/moving-diy-utility-transfer-dates-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/moving-diy-utility-transfer-dates-cost-mcp` | 1.0.0 | no |  |  |
@@ -3393,6 +3973,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/mtml-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/muf-mcp` | 1.0.0 | no |  |  |
 | `muffinlabs-mcp` | 1.0.2 | no |  | 2 |
+| `@mrfentmen/mulberry-pick-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/mulch-depth-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/mupad-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/murex-mcp` | 1.0.1 | no |  |  |
@@ -3403,14 +3984,18 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/museum-pass-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/mushroom-log-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/music-lesson-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/music-lesson-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/music-lesson-finder-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/music-lesson-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/music-mix-balance-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/music-mix-balance-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/music-mix-balance-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/music-mix-balance-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/music-mix-balance-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/music-pedal-chain-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/music-pedal-chain-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/music-pedal-chain-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/music-pedal-chain-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/music-sample-clearance-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/music-sample-clearance-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/music-sample-clearance-index-mcp` | 1.0.0 | no |  |  |
@@ -3423,12 +4008,14 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/music-setlist-pacing-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/music-studio-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/music-studio-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/music-studio-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/music-studio-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/music-vinyl-care-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/music-vinyl-care-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/music-vinyl-care-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/music-vinyl-care-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/music-vinyl-care-sim-mcp` | 1.0.0 | no |  |  |
-| `musicbrainz-mcp` | 1.0.1 | yes |  |  |
+| `musicbrainz-mcp` | 1.3.0 | yes |  |  |
 | `@mrfentmen/musicxml-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/mygene-mcp` | 1.0.2 | yes |  |  |
 | `@mrfentmen/myghty-mcp` | 1.0.0 | no |  |  |
@@ -3454,11 +4041,13 @@ overwrites `dist/` from the registry tarballs.
 | `nasa-eonet-mcp` | 1.0.1 | yes |  |  |
 | `nasa-epic-mcp` | 1.0.2 | no |  | 2 |
 | `nasa-images-mcp` | 1.0.4 | yes |  |  |
+| `@mrfentmen/nasa-launch-window-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/nasa-launch-window-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/nasa-mcp` | 1.1.0 | yes |  |  |
 | `@mrfentmen/nasa-meteor-shower-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/nasa-meteor-shower-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/nasa-meteor-shower-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/nasa-meteor-shower-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/nasa-moon-phase-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/nasa-moon-phase-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/nasa-neo-mcp` | 1.0.2 | yes |  |  |
@@ -3476,6 +4065,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/nasl-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/nasm-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/nastran-bdf-mcp` | 1.0.1 | no |  |  |
+| `@mrfentmen/national-parks-week-mcp` | 1.0.0 | no |  |  |
 | `nationalize-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/navidrome-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/nba-score-tracker-mcp` | 1.0.0 | no |  |  |
@@ -3516,10 +4106,15 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/newborns-diaper-stock-count-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/newborns-diaper-stock-count-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/newborns-diaper-stock-count-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/newborns-diaper-stock-count-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/newborns-freezer-meal-train-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/newborns-freezer-meal-train-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/newborns-freezer-meal-train-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/newborns-freezer-meal-train-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/newborns-freezer-meal-train-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/newborns-freezer-meal-train-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/newborns-sleep-shift-schedule-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/newborns-sleep-shift-schedule-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/newborns-sleep-shift-schedule-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/newborns-sleep-shift-schedule-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/newborns-sleep-shift-schedule-sim-mcp` | 1.0.0 | no |  |  |
@@ -3527,6 +4122,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/newborns-vaccine-visit-prep-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/newborns-vaccine-visit-prep-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/newborns-vaccine-visit-prep-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/newborns-vaccine-visit-prep-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/newborns-vaccine-visit-prep-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/newborns-vaccine-visit-prep-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/newborns-visitor-rules-window-compare-mcp` | 1.0.0 | no |  |  |
@@ -3534,9 +4130,11 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/newborns-visitor-rules-window-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/newborns-visitor-rules-window-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/newborns-visitor-rules-window-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/newborns-visitor-rules-window-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/newborns-visitor-rules-window-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/newick-tree-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/newlisp-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/newsroom-budget-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/newsroom-budget-tracker-mcp` | 1.0.0 | no |  |  |
 | `nextbus-mcp` | 1.0.2 | no |  | 1 |
 | `@mrfentmen/nextflow-mcp` | 1.0.0 | no |  |  |
@@ -3544,9 +4142,11 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/nfl-schedule-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/nfl-score-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/nft-collection-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/nft-collection-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/nft-collection-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/nftables-mcp` | 1.0.1 | no |  |  |
 | `nhl-mcp` | 1.0.1 | yes |  |  |
+| `@mrfentmen/nhl-score-tracker-mcp` | 1.0.0 | no |  |  |
 | `nhtsa-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/nice-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/nickel-mcp` | 1.0.0 | no |  |  |
@@ -3567,11 +4167,13 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/noaa-tides-mcp` | 1.0.0 | no |  |  |
 | `noahny-mcp` | 1.1.3 | no |  |  |
 | `nobel-mcp` | 1.0.3 | no |  | 2 |
+| `@mrfentmen/noc-runbook-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/noc-runbook-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/noc-runbook-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/noc-runbook-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/noc-runbook-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/node-validator-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/node-validator-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/node-validator-tracker-mcp` | 1.0.0 | no |  |  |
 | `nodered-mcp` | 1.0.3 | no |  |  |
 | `@mrfentmen/nodeset-mcp` | 1.0.0 | no |  |  |
@@ -3585,10 +4187,12 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/notary-log-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/notary-log-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/notary-log-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/notary-log-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/notary-public-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/notice-period-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/notion-mcp` | 1.1.6 | no |  |  |
 | `novu-mcp` | 1.1.6 | no |  |  |
+| `@mrfentmen/npc-dialogue-bank-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/npi-registry-mcp` | 1.0.3 | yes |  |  |
 | `@mrfentmen/npm-downloads-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/npm-registry-mcp` | 1.0.1 | yes |  |  |
@@ -3607,6 +4211,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/nunjucks-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/nursery-humidity-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/nurses-week-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/nursing-nclex-drill-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/nursing-nclex-prep-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/nushell-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/nusmv-mcp` | 1.0.0 | no |  |  |
@@ -3639,6 +4244,7 @@ overwrites `dist/` from the registry tarballs.
 | `nyc311-mcp` | 1.0.6 | yes |  |  |
 | `nylas-mcp` | 1.0.5 | no |  |  |
 | `@mrfentmen/nzxt-pc-builder-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/obd2-code-lookup-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/oberon-2-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/oberon-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/obis-mcp` | 1.0.1 | yes |  |  |
@@ -3688,7 +4294,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/opal-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/open-canada-mcp` | 1.0.0 | no |  |  |
 | `open-food-facts-mcp` | 1.0.1 | yes |  |  |
-| `open-library-mcp` | 1.0.1 | yes |  |  |
+| `open-library-mcp` | 1.0.2 | yes |  | 2 |
 | `@mrfentmen/open-meteo-archive-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/open-meteo-geocoding-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/open-meteo-marine-mcp` | 1.0.0 | no |  |  |
@@ -3700,7 +4306,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/openadr-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/openaire-mcp` | 1.0.1 | yes |  |  |
 | `openalex-mcp` | 1.0.1 | yes |  |  |
-| `openapi-scout-mcp` | 1.0.1 | yes |  |  |
+| `openapi-scout-mcp` | 1.0.3 | yes |  |  |
 | `@mrfentmen/openbeautyfacts-mcp` | 1.0.2 | yes |  |  |
 | `openbrewery-mcp` | 1.0.2 | yes |  | 2 |
 | `openbrewerydb-mcp` | 1.0.1 | yes |  |  |
@@ -3710,7 +4316,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/opendota-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/openedge-abl-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/openf1-mcp` | 1.0.0 | no |  |  |
-| `@mrfentmen/openfda-api-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/openfda-api-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/openfda-api-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/openfoodfacts-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/openioc-mcp` | 1.0.0 | no |  |  |
@@ -3740,19 +4346,25 @@ overwrites `dist/` from the registry tarballs.
 | `opnsense-mcp` | 1.0.5 | no |  |  |
 | `@mrfentmen/opsgenie-mcp` | 1.0.5 | no |  |  |
 | `@mrfentmen/oracle-reports-mcp` | 1.0.1 | no |  |  |
+| `@mrfentmen/orange-peel-texture-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/orca-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/orchards-apple-picking-day-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/orchards-apple-picking-day-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/orchards-apple-picking-day-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/orchards-berry-season-alert-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/orchards-berry-season-alert-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/orchards-berry-season-alert-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/orchards-berry-season-alert-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/orchards-berry-season-alert-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/orchards-blossom-festival-trip-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/orchards-blossom-festival-trip-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/orchards-blossom-festival-trip-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/orchards-cider-mill-visit-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/orchards-cider-mill-visit-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/orchards-cider-mill-visit-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/orchards-pumpkin-patch-pick-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/orchards-pumpkin-patch-pick-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/orchards-pumpkin-patch-pick-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/orchards-pumpkin-patch-pick-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/orcid-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/orientation-audit-mcp` | 1.0.0 | no |  |  |
@@ -3761,6 +4373,9 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/orientation-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/orientation-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/orkin-inspection-booking-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/orthodontics-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/orthodontics-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/orthodontics-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/osf-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/osha-safety-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/osl-shader-mcp` | 1.0.1 | no |  |  |
@@ -3779,7 +4394,9 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/outdoor-faucet-cover-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/outdoor-faucet-winterize-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/outdoor-pizza-dough-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/outlet-gfci-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/oval-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/overhead-press-path-mcp` | 1.0.0 | no |  |  |
 | `overpass-mcp` | 1.0.3 | no |  | 4 |
 | `@mrfentmen/overpassql-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/overpy-mcp` | 1.0.0 | no |  |  |
@@ -3798,6 +4415,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/painting-art-acrylic-start-kit-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-art-acrylic-start-kit-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-art-acrylic-start-kit-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/painting-art-acrylic-start-kit-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-art-acrylic-start-kit-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-art-brush-care-clean-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-art-brush-care-clean-cost-mcp` | 1.0.0 | no |  |  |
@@ -3807,12 +4425,16 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/painting-art-canvas-prep-steps-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-art-canvas-prep-steps-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-art-canvas-prep-steps-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/painting-art-canvas-prep-steps-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-art-canvas-prep-steps-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/painting-art-canvas-prep-steps-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-art-sketchbook-habit-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-art-sketchbook-habit-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-art-sketchbook-habit-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-art-sketchbook-habit-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/painting-art-watercolor-wash-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-art-watercolor-wash-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/painting-art-watercolor-wash-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-home-color-sample-boards-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-home-color-sample-boards-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-home-color-sample-boards-cost-mcp` | 1.0.0 | no |  |  |
@@ -3820,8 +4442,10 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/painting-home-color-sample-boards-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-home-color-sample-boards-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-home-color-sample-boards-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/painting-home-color-sample-boards-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-home-exterior-touchup-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-home-exterior-touchup-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/painting-home-exterior-touchup-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-home-exterior-touchup-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-home-exterior-touchup-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-home-exterior-touchup-sim-mcp` | 1.0.0 | no |  |  |
@@ -3838,8 +4462,12 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/painting-home-roller-technique-wall-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-home-roller-technique-wall-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-home-roller-technique-wall-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/painting-home-room-prep-tape-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-home-room-prep-tape-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-home-room-prep-tape-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/painting-home-room-prep-tape-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/painting-home-room-prep-tape-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/painting-home-room-prep-tape-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-home-room-prep-tape-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/painting-home-room-prep-tape-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/paleo-meal-plan-mcp` | 1.0.0 | no |  |  |
@@ -3858,6 +4486,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/parent-comms-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/parent-comms-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/parent-comms-planner-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/parent-comms-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/paris-boulangerie-tour-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/paris-boulangerie-tour-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/paris-boulangerie-tour-index-mcp` | 1.0.0 | no |  |  |
@@ -3869,14 +4498,25 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/paris-metro-navigate-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/paris-metro-navigate-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/paris-metro-navigate-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/paris-metro-navigate-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/paris-metro-navigate-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/paris-metro-navigate-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/paris-museum-day-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/paris-museum-day-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/paris-museum-day-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/paris-museum-day-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/paris-seine-picnic-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/paris-seine-picnic-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/paris-seine-picnic-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/paris-versailles-daytrip-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/paris-versailles-daytrip-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/paris-versailles-daytrip-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/paris-versailles-daytrip-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/park-cleanup-kit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/parks-program-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/parks-program-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/parks-program-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/parks-program-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/parlay-alternative-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/parrot-assembly-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/parrot-diet-guide-mcp` | 1.0.0 | no |  |  |
@@ -3887,13 +4527,16 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/party-voice-setup-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pascal-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/passport-expiry-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/passport-expiry-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/passport-expiry-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/passport-photo-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/passport-renew-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/passport-renewal-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/passport-visa-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/passport-visa-guide-mcp` | 1.0.0 | no |  |  |
 | `password-breach-check-mcp` | 1.0.2 | no |  | 1 |
 | `password-generator-mcp` | 1.0.2 | no |  | 1 |
+| `@mrfentmen/password-manager-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/password-mcp` | 1.0.1 | yes |  |  |
 | `password-strength-mcp` | 1.0.2 | no |  |  |
 | `@mrfentmen/pasta-maker-guide-mcp` | 1.0.0 | no |  |  |
@@ -3903,6 +4546,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/patient-advocate-guide-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/patient-advocate-guide-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/patient-advocate-guide-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/patient-handoff-guide-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/patient-intake-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/patient-intake-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/patient-intake-compare-mcp` | 1.0.0 | no |  |  |
@@ -3910,6 +4554,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/patient-intake-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/patio-slab-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/patrol-shift-plan-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/patrol-shift-plan-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/patrol-shift-plan-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pattern-grading-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pattern-size-grade-mcp` | 1.0.0 | no |  |  |
@@ -3917,6 +4562,8 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/pawn-shop-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pawpaw-patch-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/paycheck-split-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/paycheck-track-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/paycheck-track-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/paycheck-track-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/paycheck-track-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/paypal-mcp` | 1.1.6 | no |  |  |
@@ -3928,9 +4575,11 @@ overwrites `dist/` from the registry tarballs.
 | `pbdb-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/pcb-review-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pcb-review-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/pcb-review-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/pcgamingwiki-mcp` | 1.0.1 | no |  |  |
 | `pdb-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/pddl-mcp` | 1.0.0 | no |  |  |
-| `@mrfentmen/pdf-generator-mcp` | 1.0.4 | yes |  |  |
+| `@mrfentmen/pdf-generator-mcp` | 1.0.4 | yes | 3 |  |
 | `@mrfentmen/peach-thin-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/peach-tree-thin-guide-mcp` | 1.0.0 | no |  |  |
 | `peakdesign-mcp` | 1.1.3 | no |  |  |
@@ -3939,8 +4588,10 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/pedicab-tour-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/peer-review-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/peer-review-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/peer-review-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/peer-review-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/peering-deal-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/peering-deal-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/peering-deal-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/peeringdb-mcp` | 1.0.0 | yes |  |  |
 | `peertube-mcp` | 1.0.2 | no |  | 2 |
@@ -3951,6 +4602,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/peloton-bike-setup-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/peloton-class-schedule-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/peloton-workout-picker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/penske-truck-rental-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/peony-support-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pep8-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pepper-cage-support-mcp` | 1.0.0 | no |  |  |
@@ -3960,14 +4612,19 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/performance-review-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/performance-review-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/performance-review-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/perfume-blend-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pergola-build-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/perl-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/permission-audit-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/permission-audit-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/permission-audit-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/permission-audit-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/permit-application-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/permit-application-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/permit-pull-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/permit-pull-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/permit-pull-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/permit-pull-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/persimmon-ripen-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pest-control-ant-trail-bait-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pest-control-ant-trail-bait-compare-mcp` | 1.0.0 | no |  |  |
@@ -3987,34 +4644,50 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/pest-control-mouse-entry-seal-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pest-control-mouse-entry-seal-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pest-control-mouse-entry-seal-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/pest-control-mouse-entry-seal-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pest-control-mouse-entry-seal-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pest-control-pantry-moth-trap-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pest-control-pantry-moth-trap-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pest-control-pantry-moth-trap-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pest-control-pantry-moth-trap-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/pest-control-pantry-moth-trap-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pest-control-pantry-moth-trap-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/pest-control-wasp-nest-watch-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pest-control-wasp-nest-watch-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pest-control-wasp-nest-watch-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/pest-control-wasp-nest-watch-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/pest-control-wasp-nest-watch-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pest-control-wasp-nest-watch-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pest-control-wasp-nest-watch-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/pest-control-wasp-nest-watch-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pest-mealybug-wipe-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/pet-adoption-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pet-adoption-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pet-adoption-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pet-adoption-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/pet-adoption-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pet-adoption-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pet-boarding-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pet-boarding-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/pet-boarding-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/pet-boarding-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pet-first-aid-kit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pet-food-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pet-food-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pet-food-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pet-food-planner-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/pet-food-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pet-grooming-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/pet-grooming-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pet-grooming-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/pet-grooming-planner-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/pet-insurance-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pet-insurance-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/pet-sitter-interview-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/petco-grooming-booking-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/petco-grooming-slot-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/petco-grooming-slot-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/petco-grooming-slot-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/petco-grooming-slot-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/petco-pet-food-shelf-life-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/petco-pet-food-shelf-life-match-mcp` | 1.0.0 | no |  |  |
@@ -4022,6 +4695,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/petco-pet-food-shelf-life-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/petco-prescription-refill-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/petco-prescription-refill-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/petco-product-fit-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/petco-product-fit-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/petco-product-fit-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/petco-product-fit-match-mcp` | 1.0.0 | no |  |  |
@@ -4037,14 +4711,19 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/pharmacy-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pharo-mcp` | 1.0.0 | no |  |  |
 | `phemex-mcp` | 1.0.2 | no |  | 2 |
+| `@mrfentmen/phishing-quiz-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/phishing-quiz-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/phishing-quiz-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/phishing-quiz-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pho-spot-finder-mcp` | 1.0.0 | no |  |  |
 | `phone-validator-mcp` | 1.0.2 | no |  |  |
 | `@mrfentmen/photo-release-form-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/photo-shot-list-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/photography-landscape-tripod-plan-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/photography-landscape-tripod-plan-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/photography-lens-cleaning-care-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/photography-lens-cleaning-care-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/photography-lens-cleaning-care-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/photography-lens-cleaning-care-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/photography-photo-backup-system-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/photography-photo-backup-system-cost-mcp` | 1.0.0 | no |  |  |
@@ -4057,15 +4736,20 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/photography-print-framing-order-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/photography-print-framing-order-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/photography-print-framing-order-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/photography-print-framing-order-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/photography-print-framing-order-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/photography-print-framing-order-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/photon-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/php-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/phylip-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/physical-therapy-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/physical-therapy-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/physical-therapy-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/physical-therapy-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/piano-lesson-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/piano-lesson-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/piano-lesson-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/pickem-pool-split-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/picolisp-mcp` | 1.0.0 | no |  |  |
 | `picsum-mcp` | 1.0.3 | no |  | 2 |
 | `@mrfentmen/pie-crust-blind-bake-mcp` | 1.0.0 | no |  |  |
@@ -4073,6 +4757,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/piglatin-mcp` | 1.0.0 | no |  |  |
 | `pihole-mcp` | 1.0.3 | no |  | 2 |
 | `@mrfentmen/pike-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/pill-organizer-setup-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pillow-camp-picker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pilot-ground-school-prep-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pinata-mcp` | 1.1.2 | no |  |  |
@@ -4088,7 +4773,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/pkg-config-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pkl-mcp` | 1.0.0 | no |  |  |
 | `placehold-mcp` | 1.0.2 | no |  | 1 |
-| `placeholder-images-mcp` | 1.0.2 | yes |  |  |
+| `placeholder-images-mcp` | 1.0.2 | yes |  | 2 |
 | `plaid-mcp` | 1.1.5 | no |  |  |
 | `plain-mcp` | 1.1.3 | no |  |  |
 | `@mrfentmen/planet-fitness-class-schedule-mcp` | 1.0.0 | no |  |  |
@@ -4103,10 +4788,14 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/player-eval-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/player-eval-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/playgrounds-age-fit-structure-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/playgrounds-age-fit-structure-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/playgrounds-age-fit-structure-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/playgrounds-age-fit-structure-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/playgrounds-age-fit-structure-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/playgrounds-age-fit-structure-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/playgrounds-age-fit-structure-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/playgrounds-age-fit-structure-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/playgrounds-meetup-plan-saturday-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/playgrounds-meetup-plan-saturday-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/playgrounds-meetup-plan-saturday-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/playgrounds-meetup-plan-saturday-match-mcp` | 1.0.0 | no |  |  |
@@ -4118,6 +4807,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/playgrounds-snack-pack-cooler-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/playgrounds-snack-pack-cooler-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/playgrounds-snack-pack-cooler-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/playgrounds-snack-pack-cooler-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/playgrounds-snack-pack-cooler-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/playgrounds-sun-shade-plan-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/playgrounds-sun-shade-plan-compare-mcp` | 1.0.0 | no |  |  |
@@ -4139,8 +4829,11 @@ overwrites `dist/` from the registry tarballs.
 | `plos-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/plpgsql-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/plsql-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/plumber-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/plumber-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/plumber-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/plumber-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/plumbing-diy-drain-clear-steps-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/plumbing-diy-drain-clear-steps-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/plumbing-diy-drain-clear-steps-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/plumbing-diy-drain-clear-steps-match-mcp` | 1.0.0 | no |  |  |
@@ -4155,11 +4848,14 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/plumbing-diy-faucet-swap-guide-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/plumbing-diy-faucet-swap-guide-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/plumbing-diy-faucet-swap-guide-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/plumbing-diy-leak-fix-first-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/plumbing-diy-leak-fix-first-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/plumbing-diy-leak-fix-first-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/plumbing-diy-leak-fix-first-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/plumbing-diy-leak-fix-first-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/plumbing-diy-leak-fix-first-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/plumbing-diy-leak-fix-first-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/plumbing-diy-leak-fix-first-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/plumbing-diy-shutoff-valve-map-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/plumbing-diy-shutoff-valve-map-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/plumbing-diy-shutoff-valve-map-cost-mcp` | 1.0.0 | no |  |  |
@@ -4171,6 +4867,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/plumbing-diy-toilet-flapper-swap-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/plumbing-diy-toilet-flapper-swap-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/plumbing-diy-toilet-flapper-swap-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/plumbing-diy-toilet-flapper-swap-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/plumbing-diy-toilet-flapper-swap-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/plumbing-diy-toilet-flapper-swap-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/plumbing-job-guide-mcp` | 1.0.0 | no |  |  |
@@ -4182,19 +4879,23 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/pocketbase-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/pod-6-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pod-upload-mcp` | 1.0.0 | yes |  |  |
+| `@mrfentmen/podcast-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/podcast-edit-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/podcast-edit-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/podcast-edit-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/podcast-feed-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/podcast-feed-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/podcast-feed-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/podcast-feed-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/podcast-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pods-moving-quote-mcp` | 1.0.0 | no |  |  |
 | `poetry-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/poetrydb-mcp` | 1.0.2 | yes |  |  |
 | `@mrfentmen/pogoscript-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/poke-bowl-builder-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pokeapi-mcp` | 1.0.0 | no |  |  |
-| `pokemon-tcg-mcp` | 1.0.1 | yes |  |  |
+| `pokemon-tcg-mcp` | 1.0.3 | yes |  | 1 |
+| `@mrfentmen/pokemontcg-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/poker-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/polar-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pole-saw-guide-mcp` | 1.0.0 | no |  |  |
@@ -4203,10 +4904,16 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/police-academy-prep-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/police-background-prep-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/police-background-prep-plan-mcp` | 1.0.0 | no |  |  |
-| `police-transparency-mcp` | 1.0.1 | yes |  |  |
+| `@mrfentmen/police-background-prep-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/police-dispatch-basics-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/police-dispatch-basics-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/police-dispatch-basics-tracker-mcp` | 1.0.0 | no |  |  |
+| `police-transparency-mcp` | 1.0.2 | yes |  | 2 |
 | `@mrfentmen/police-week-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/policy-gap-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/policy-gap-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/policy-renewal-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/policy-renewal-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/policy-renewal-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pollinator-garden-guide-mcp` | 1.0.0 | no |  |  |
 | `poloniex-mcp` | 1.0.2 | no |  | 2 |
@@ -4229,9 +4936,13 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/postmark-mcp` | 1.0.5 | no |  |  |
 | `@mrfentmen/postscript-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/potato-tower-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/pothos-cutting-water-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/potterdb-mcp` | 1.0.1 | yes |  |  |
+| `@mrfentmen/pour-over-ratio-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pour-over-ratio-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pov-ray-sdl-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/power-attorney-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/power-attorney-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/power-attorney-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/power-attorney-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/power-of-attorney-guide-mcp` | 1.0.0 | no |  |  |
@@ -4242,6 +4953,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/ppml-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/praat-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/practice-plan-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/practice-plan-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/practice-plan-compare-mcp` | 1.0.0 | no |  |  |
 | `prada-mcp` | 1.0.6 | no |  |  |
 | `@mrfentmen/prayer-list-compare-mcp` | 1.0.0 | no |  |  |
@@ -4251,7 +4963,9 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/premake-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/preschool-finder-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/presidents-day-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/press-release-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/press-release-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/press-release-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/press-release-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/press-release-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pressure-canner-guide-mcp` | 1.0.0 | no |  |  |
@@ -4259,16 +4973,20 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/pretzel-lye-safety-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pricing-test-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pricing-test-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/pricing-test-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/pricing-test-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pride-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/primes-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/prior-auth-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/prior-auth-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/prism-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/privilege-log-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/probate-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/probe-line-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/proc-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/processing-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/procfile-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/product-shelf-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/product-shelf-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/product-shelf-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/product-shelf-tracker-mcp` | 1.0.0 | no |  |  |
@@ -4282,6 +5000,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/prompt-version-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/propeller-spin-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/property-tax-appeal-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/property-tax-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/property-tax-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/propublica-nonprofits-mcp` | 1.0.0 | yes |  |  |
 | `@mrfentmen/protein-scoop-compare-mcp` | 1.0.0 | no |  |  |
@@ -4289,6 +5008,8 @@ overwrites `dist/` from the registry tarballs.
 | `protondb-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/pruning-shear-clean-mcp` | 1.0.0 | no |  |  |
 | `prx-mcp` | 1.0.3 | no |  | 2 |
+| `@mrfentmen/pt-fitness-test-prep-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/pt-fitness-test-prep-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pt-fitness-test-prep-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pt-fitness-test-prep-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pt-fitness-test-prep-tracker-mcp` | 1.0.0 | no |  |  |
@@ -4298,6 +5019,7 @@ overwrites `dist/` from the registry tarballs.
 | `pubg-mcp` | 1.0.1 | no |  |  |
 | `public-holidays-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/public-record-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/public-record-guide-mcp` | 1.0.0 | no |  |  |
 | `publicwww-mcp` | 1.0.5 | no |  |  |
 | `@mrfentmen/pubmed-mcp` | 1.1.0 | no |  |  |
 | `@mrfentmen/pull-up-progression-mcp` | 1.0.0 | no |  |  |
@@ -4305,10 +5027,12 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/pump-track-lap-timer-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/pumpkin-grow-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/punch-list-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/punch-list-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/punch-list-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/punch-list-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/punycode-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/puppet-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/puppy-training-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/purebasic-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/purescript-mcp` | 1.0.0 | no |  |  |
 | `pusher-mcp` | 1.1.4 | no |  |  |
@@ -4325,7 +5049,7 @@ overwrites `dist/` from the registry tarballs.
 | `qbittorrent-mcp` | 1.0.5 | no |  |  |
 | `@mrfentmen/qmake-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/qml-mcp` | 1.0.0 | no |  |  |
-| `qr-code-mcp` | 1.0.3 | yes |  |  |
+| `qr-code-mcp` | 1.0.3 | yes |  | 2 |
 | `@mrfentmen/qr-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/qti-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/qtscript-mcp` | 1.0.0 | no |  |  |
@@ -4333,6 +5057,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/quakec-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/quantum-espresso-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/quarter-close-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/quarter-close-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/quarter-close-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/quarterly-tax-calendar-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/quartus-simulation-ip-mcp` | 1.0.0 | no |  |  |
@@ -4340,7 +5065,9 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/quickbasic-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/quickgo-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/quilt-binding-cut-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/quilt-temp-rating-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/quilting-pattern-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/quince-jelly-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/quinceanera-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/quint-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/quinzee-build-guide-mcp` | 1.0.0 | no |  |  |
@@ -4351,13 +5078,14 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/rabbit-hutch-setup-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rack-elevation-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rack-elevation-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/rack-elevation-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rack-elevation-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rack-mount-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/racket-mcp` | 1.0.0 | no |  |  |
 | `radarr-mcp` | 1.0.5 | no |  |  |
 | `@mrfentmen/radiance-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/radiant-barrier-guide-mcp` | 1.0.0 | no |  |  |
-| `radio-browser-mcp` | 1.0.1 | yes |  |  |
+| `radio-browser-mcp` | 1.0.3 | yes |  | 3 |
 | `radio-garden-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/radon-test-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/radon-test-kit-guide-mcp` | 1.0.0 | no |  |  |
@@ -4381,6 +5109,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/rain-rain-garden-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rain-rain-garden-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rain-rain-garden-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/rain-rain-garden-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rain-roof-leak-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rain-roof-leak-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rain-roof-leak-match-mcp` | 1.0.0 | no |  |  |
@@ -4403,8 +5132,10 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/rappel-setup-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rascal-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rascript-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/rate-lock-timing-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/raw-diet-portion-mcp` | 1.0.0 | no |  |  |
 | `rawg-mcp` | 1.1.3 | no |  |  |
+| `@mrfentmen/razer-headset-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/razor-blade-swap-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rcl-mcp` | 1.0.0 | no |  |  |
 | `rcsb-pdb-mcp` | 1.0.2 | no |  | 2 |
@@ -4424,7 +5155,10 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/records-request-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/records-request-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/records-request-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/recruiting-board-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/recruiting-board-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/recycling-route-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/recycling-route-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/recycling-route-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/red-cross-blood-drive-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/red-mcp` | 1.0.0 | no |  |  |
@@ -4432,45 +5166,65 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/reddit-mcp` | 1.1.0 | no |  |  |
 | `@mrfentmen/redfin-tour-scheduler-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/redscript-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/ref-signal-chart-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/referee-log-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/referee-log-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/referee-log-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/referee-log-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/referee-schedule-planner-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/reference-request-script-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/referral-program-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/referral-program-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/referral-track-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/referral-track-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/refinance-break-even-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/regex-mcp` | 1.0.2 | no |  | 2 |
+| `@mrfentmen/registrar-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/registrar-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/registrar-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/registrar-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/registrar-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/registrar-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rehearsal-dinner-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/release-notes-audit-mcp` | 1.0.0 | no |  |  |
-| `release-notes-forge-mcp` | 1.0.1 | yes |  |  |
+| `@mrfentmen/release-notes-compare-mcp` | 1.0.0 | no |  |  |
+| `release-notes-forge-mcp` | 1.0.2 | yes |  | 1 |
 | `@mrfentmen/release-notes-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/remote-macro-setup-mcp` | 1.0.0 | no |  |  |
 | `remoteok-mcp` | 1.0.6 | no |  |  |
 | `@mrfentmen/renderscript-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/renpy-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rent-roll-guide-mcp` | 1.0.0 | no |  |  |
-| `repo-forensics-mcp` | 1.0.1 | yes |  |  |
+| `repo-forensics-mcp` | 1.0.2 | yes |  |  |
 | `repology-mcp` | 1.0.1 | no |  |  |
+| `@mrfentmen/repotting-soil-recipe-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/reptile-heat-lamp-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/request-311-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/request-311-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rescript-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/research-grant-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/research-grant-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/research-grant-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/research-grant-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/research-grant-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/research-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/resend-mcp` | 1.1.6 | no |  |  |
 | `@mrfentmen/resin-cure-timer-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/respite-break-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rest-day-recovery-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/restaurant-health-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/restaurant-health-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/restaurant-health-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/restaurant-health-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/restaurant-health-tracker-mcp` | 1.0.0 | no |  |  |
 | `restful-api-dev-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/resume-bullet-writer-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/resume-review-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/resume-review-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/resume-review-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/resume-review-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/resume-screen-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/resume-screen-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/resume-screen-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/resume-screen-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/resume-screen-tracker-mcp` | 1.0.0 | no |  |  |
@@ -4497,39 +5251,55 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/resumes-portfolio-link-audit-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/resumes-portfolio-link-audit-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/resumes-portfolio-link-audit-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/resumes-portfolio-link-audit-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/resumes-portfolio-link-audit-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/resumes-portfolio-link-audit-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/resumes-portfolio-link-audit-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/resumes-reference-list-ready-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/resumes-reference-list-ready-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/resumes-reference-list-ready-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/resumes-reference-list-ready-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/resumes-reference-list-ready-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/resumes-reference-list-ready-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/resumes-reference-list-ready-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/resumes-reference-list-ready-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/retainer-billing-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/retainer-billing-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/retainer-billing-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/retention-schedule-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/retention-schedule-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/retention-schedule-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/retention-schedule-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/retention-schedule-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/retirement-party-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/retro-gaming-checklist-mcp` | 1.0.0 | no |  |  |
 | `retrogachievements-mcp` | 1.0.3 | no |  | 1 |
+| `@mrfentmen/reunions-guest-list-collect-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/reunions-guest-list-collect-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/reunions-guest-list-collect-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/reunions-guest-list-collect-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/reunions-memory-book-pages-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/reunions-memory-book-pages-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/reunions-memory-book-pages-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/reunions-memory-book-pages-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/reunions-memory-book-pages-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/reunions-memory-book-pages-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/reunions-photo-share-album-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/reunions-photo-share-album-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/reunions-photo-share-album-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/reunions-photo-share-album-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/reunions-photo-share-album-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/reunions-potluck-assign-dishes-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/reunions-potluck-assign-dishes-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/reunions-potluck-assign-dishes-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/reunions-potluck-assign-dishes-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/reunions-potluck-assign-dishes-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/reunions-venue-picnic-shelter-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/reunions-venue-picnic-shelter-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/reunions-venue-picnic-shelter-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/reunions-venue-picnic-shelter-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/reverse-mortgage-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/reverse-osmosis-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rexx-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rez-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rhai-mcp` | 1.0.0 | no |  |  |
@@ -4554,12 +5324,15 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/rmarkdown-mcp` | 1.0.0 | no |  |  |
 | `rng-mcp` | 1.0.3 | no |  | 2 |
 | `@mrfentmen/road-trip-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/road-trip-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/road-trip-snack-pack-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/roadside-assist-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/roast-level-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/roblox-mcp` | 1.0.3 | no |  | 3 |
 | `robohash-mcp` | 1.0.3 | no |  | 1 |
 | `@mrfentmen/roborock-map-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/robot-arm-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/robot-arm-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/robot-vacuum-map-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/robotframework-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/roc-mcp` | 1.0.0 | no |  |  |
@@ -4568,6 +5341,8 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/rock-identify-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rock-identify-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rock-identify-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/rock-tumbler-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/rockhound-hammer-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rocq-prover-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/roff-manpage-mcp` | 1.0.0 | no |  |  |
 | `rolex-mcp` | 1.0.6 | no |  |  |
@@ -4579,10 +5354,12 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/roof-rake-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/roof-shingle-repair-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rooftop-garden-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/rooftop-garden-checklist-mcp` | 1.0.0 | no |  |  |
 | `ror-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/rose-hip-tea-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rose-prune-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rosettanet-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/roth-ira-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/roth-ira-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/roth-ira-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/roth-ira-ladder-guide-mcp` | 1.0.0 | no |  |  |
@@ -4601,33 +5378,45 @@ overwrites `dist/` from the registry tarballs.
 | `rubygems-mcp` | 1.0.4 | yes |  |  |
 | `@mrfentmen/ruck-march-train-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ruck-march-train-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/ruck-march-train-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ruck-march-train-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ruck-march-train-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/runbook-drill-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/runbook-drill-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/runbook-drill-tracker-mcp` | 1.0.0 | no |  |  |
 | `runescape-mcp` | 1.0.2 | yes |  | 1 |
+| `@mrfentmen/running-couch-5k-plan-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/running-marathon-build-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/running-marathon-build-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/running-marathon-build-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/running-marathon-build-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/running-marathon-build-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/running-marathon-build-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/running-race-day-pack-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/running-race-day-pack-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/running-race-day-pack-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/running-race-day-pack-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/running-race-day-pack-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/running-race-day-pack-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/running-shoe-rotation-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/running-shoe-rotation-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/running-shoe-rotation-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/running-shoe-rotation-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/running-shoe-rotation-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/running-shoe-rotation-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/running-shoe-rotation-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/running-shoe-rotation-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/running-winter-running-kit-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/running-winter-running-kit-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/running-winter-running-kit-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/running-winter-running-kit-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/running-winter-running-kit-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/runoff-mcp` | 1.0.0 | no |  |  |
-| `runtime-support-mcp` | 1.0.1 | yes |  |  |
+| `runtime-support-mcp` | 1.0.2 | yes |  |  |
 | `@mrfentmen/rust-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rv-driving-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/rv-level-block-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/rv-park-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rv-park-finder-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rv-park-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/rv-sewer-hose-guide-mcp` | 1.0.0 | no |  |  |
@@ -4649,9 +5438,13 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/sailing-day-charter-compare-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sailing-knot-skills-drill-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sailing-knot-skills-drill-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/sailing-knot-skills-drill-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sailing-knot-skills-drill-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/sailing-knot-skills-drill-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sailing-knot-skills-drill-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sailing-life-jacket-fit-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/sailing-life-jacket-fit-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/sailing-life-jacket-fit-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sailing-marina-cost-compare-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sailing-marina-cost-compare-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sailing-marina-cost-compare-sim-mcp` | 1.0.0 | no |  |  |
@@ -4687,23 +5480,28 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/sbml-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/scala-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/scale-calibration-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/scam-call-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/scam-call-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/scaml-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/scenic-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/scent-control-guide-mcp` | 1.0.0 | no |  |  |
-| `schema-compatibility-mcp` | 1.0.1 | yes |  |  |
+| `schema-compatibility-mcp` | 1.0.2 | yes |  |  |
 | `@mrfentmen/schema-drift-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/schema-drift-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/schema-drift-tracker-mcp` | 1.0.0 | no |  |  |
-| `schema-sieve-mcp` | 1.0.1 | yes |  |  |
+| `schema-sieve-mcp` | 1.0.3 | yes |  | 1 |
 | `@mrfentmen/scheme-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/school-bus-convert-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/school-resource-guide-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/school-resource-guide-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/school-resource-guide-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/school-safety-drill-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/school-safety-drill-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/school-safety-drill-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/school-supply-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/schwab-account-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/scielo-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/science-fair-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/science-fair-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/science-fair-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/scilab-mcp` | 1.0.0 | no |  |  |
@@ -4713,6 +5511,9 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/scorm-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/scout-visit-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/scout-visit-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/scout-visit-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/scouting-report-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/scouting-report-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/scouting-report-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/scouting-report-tracker-mcp` | 1.0.0 | no |  |  |
 | `scrabble-mcp` | 1.0.2 | no |  | 2 |
@@ -4731,6 +5532,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/seamly2d-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/season-plan-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/season-plan-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/season-plan-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/season-plan-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/season-plan-tracker-mcp` | 1.0.0 | no |  |  |
 | `seatgeek-mcp` | 1.1.2 | no |  |  |
@@ -4743,14 +5545,20 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/seattle-coffee-crawl-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/seattle-coffee-crawl-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/seattle-coffee-crawl-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/seattle-ferry-commute-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/seattle-ferry-commute-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/seattle-ferry-commute-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/seattle-ferry-commute-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/seattle-ferry-commute-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/seattle-ferry-commute-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/seattle-hiking-daytrip-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/seattle-hiking-daytrip-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/seattle-hiking-daytrip-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/seattle-pike-market-run-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/seattle-pike-market-run-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/seattle-pike-market-run-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/seattle-pike-market-run-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/seattle-pike-market-run-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/seattle-rain-gear-kit-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/seattle-rain-gear-kit-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/seattle-rain-gear-kit-cost-mcp` | 1.0.0 | no |  |  |
@@ -4760,13 +5568,13 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/seattle-rain-gear-kit-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/seattle-rain-gear-kit-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sec-edgar-mcp` | 1.0.2 | yes |  |  |
-| `secret-hygiene-mcp` | 1.0.1 | yes |  |  |
+| `secret-hygiene-mcp` | 1.0.2 | yes |  | 1 |
 | `@mrfentmen/sed-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/seed-starting-calendar-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/seed-starting-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/seed7-mcp` | 1.0.0 | no |  |  |
 | `sefaria-mcp` | 1.0.2 | no |  | 2 |
-| `segaretro-mcp` | 1.0.1 | yes |  |  |
+| `segaretro-mcp` | 1.0.4 | yes |  |  |
 | `@mrfentmen/segway-tour-guide-mcp` | 1.0.0 | no |  |  |
 | `seismicportal-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/self-mcp` | 1.0.0 | no |  |  |
@@ -4775,11 +5583,14 @@ overwrites `dist/` from the registry tarballs.
 | `semantic-scholar-mcp` | 1.0.3 | no |  | 3 |
 | `@mrfentmen/semver-mcp` | 1.0.2 | yes |  |  |
 | `@mrfentmen/send-off-exit-picker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/senior-dog-ramp-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/senior-driver-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/senior-yard-help-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sensor-calib-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sensor-calib-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sensor-calib-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sensor-calib-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/sensor-calib-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sentry-mcp` | 1.1.6 | no |  |  |
 | `@mrfentmen/seo-plan-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/seo-plan-guide-mcp` | 1.0.0 | no |  |  |
@@ -4797,21 +5608,32 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/sermon-prep-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/serpentine-belt-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/server-lag-diagnose-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/service-animal-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/service-animal-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/service-animal-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/service-plan-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/service-plan-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/service-plan-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/setlist-mcp` | 1.0.4 | yes |  |  |
 | `@mrfentmen/sewer-line-scope-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/sewing-bobbin-tension-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sfd-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/shaderlab-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/shark-tooth-hunt-mcp` | 1.0.0 | no |  |  |
 | `shebang-sherpa-mcp` | 1.0.1 | yes |  |  |
+| `@mrfentmen/shed-foundation-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/shell-collect-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/shell-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/shellsession-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/shen-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/sherwin-williams-paint-mcp` | 1.0.0 | no |  |  |
 | `shields-mcp` | 1.0.2 | no |  | 2 |
+| `@mrfentmen/shift-handoff-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/shift-handoff-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/shift-schedule-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/shift-schedule-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/shiplap-install-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/shoe-rack-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/shoe-size-mcp` | 1.0.0 | no |  |  |
 | `shootproof-mcp` | 1.1.2 | no |  |  |
 | `@mrfentmen/shorts-idea-audit-mcp` | 1.0.0 | no |  |  |
@@ -4819,14 +5641,20 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/shorts-idea-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/shower-chair-picker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/shower-tile-regrout-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/shred-dispose-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/shred-dispose-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/shun-knife-guide-mcp` | 1.0.0 | no |  |  |
 | `shynet-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/sibelius-mcp` | 1.0.1 | no |  |  |
+| `@mrfentmen/side-hustle-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/side-hustle-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/side-hustle-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sieve-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sigma-rules-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/sign-interpret-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sign-interpret-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/signal-mirror-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/silhouette-cut-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/silice-mcp` | 1.0.0 | no |  |  |
 | `simbad-mcp` | 1.0.3 | no |  | 3 |
 | `simplecast-mcp` | 1.1.2 | no |  |  |
@@ -4839,6 +5667,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/skating-rink-finder-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ski-lesson-finder-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ski-pass-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/ski-pass-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ski-pass-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ski-wax-guide-mcp` | 1.0.0 | no |  |  |
 | `skills-movie-mcp` | 1.0.1 | yes |  |  |
@@ -4861,23 +5690,27 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/skincare-routine-conflict-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/skincare-sun-exposure-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/skincare-sun-exposure-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/skincare-sun-exposure-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/skip-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/skydiving-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/skylight-leak-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sla-credit-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sla-credit-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/sla-credit-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/slack-mcp` | 1.1.6 | no |  |  |
 | `@mrfentmen/slackline-setup-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/slang-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/slash-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sled-pick-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sleeper-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/sleeping-bag-temp-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sleeping-pad-r-value-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/slice-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/smali-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/small-bar-pour-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/small-business-contract-review-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/small-business-hiring-compliance-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/small-business-insurance-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/small-business-license-permit-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/small-business-pricing-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/small-business-week-mcp` | 1.0.0 | no |  |  |
@@ -4887,6 +5720,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/smalltalk-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/smart-contract-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/smart-contract-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/smart-contract-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/smart-home-automation-conflict-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/smart-home-automation-conflict-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/smart-home-automation-conflict-plan-mcp` | 1.0.0 | no |  |  |
@@ -4895,6 +5729,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/smart-home-energy-schedule-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/smart-home-energy-schedule-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/smart-home-energy-schedule-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/smart-home-energy-schedule-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/smart-home-network-congestion-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/smart-home-network-congestion-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/smart-home-network-congestion-index-mcp` | 1.0.0 | no |  |  |
@@ -4906,19 +5741,23 @@ overwrites `dist/` from the registry tarballs.
 | `smithsonian-mcp` | 1.0.3 | no |  |  |
 | `@mrfentmen/smithy-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/smk-mcp` | 1.0.1 | yes |  |  |
-| `smogon-mcp` | 1.0.1 | yes |  |  |
+| `smogon-mcp` | 1.0.2 | yes |  | 2 |
 | `@mrfentmen/smoke-alarm-check-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/smoke-alarm-check-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/smoke-alarm-check-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/smoke-detector-swap-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/smoked-ribs-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/smpl-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/smt-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/snake-plant-neglect-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/snakemake-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/snapfish-print-order-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/snomed-ct-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/snort-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/snotel-mcp` | 1.0.3 | yes |  |  |
+| `@mrfentmen/snow-blower-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/snow-driveway-clear-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/snow-driveway-clear-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/snow-driveway-clear-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/snow-driveway-clear-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/snow-freeze-pipes-cost-mcp` | 1.0.0 | no |  |  |
@@ -4931,6 +5770,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/snow-shovel-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/snow-ski-wax-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/snow-ski-wax-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/snow-ski-wax-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/snow-trench-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/snow-winter-travel-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/snow-winter-travel-index-mcp` | 1.0.0 | no |  |  |
@@ -4940,10 +5780,12 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/snowboard-wax-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/soap-cure-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/soap-making-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/soccer-league-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/soccer-league-finder-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/social-calendar-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/social-calendar-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/social-calendar-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/social-security-benefits-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/socrata-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sofi-loan-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/soil-moisture-meter-mcp` | 1.0.0 | no |  |  |
@@ -4952,20 +5794,25 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/solar-battery-size-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/solar-panel-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/solar-panel-clean-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/solar-panel-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/solar-panel-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/solar-still-build-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/solidity-mcp` | 1.0.0 | no |  |  |
 | `somafm-mcp` | 1.0.2 | no |  | 1 |
+| `@mrfentmen/song-write-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/song-write-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/song-write-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sonos-setup-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sophia-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sos-beacon-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/souffle-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/soup-kitchen-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/soup-kitchen-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/soup-kitchen-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/soup-kitchen-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/soup-kitchen-rota-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/soup-kitchen-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/source-list-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/source-list-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/source-list-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/source-list-tracker-mcp` | 1.0.0 | no |  |  |
@@ -4975,13 +5822,14 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/sourdough-starter-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sous-vide-time-chart-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/soy-sauce-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/spa-menu-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/spa-menu-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/spa-menu-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/spa-menu-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/spa-menu-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/space-heater-safety-mcp` | 1.0.0 | no |  |  |
 | `space-launches-mcp` | 1.0.3 | yes |  | 2 |
-| `space-weather-mcp` | 1.0.1 | yes |  |  |
+| `space-weather-mcp` | 1.0.2 | yes |  | 2 |
 | `spacedevs-mcp` | 1.1.5 | no |  |  |
 | `spaceflight-news-api-mcp` | 1.0.1 | yes |  |  |
 | `spaceflight-news-mcp` | 1.0.2 | no |  | 1 |
@@ -4989,12 +5837,14 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/spare-tire-change-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/spark-plug-gap-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sparql-mcp` | 1.0.0 | no |  |  |
-| `spdx-mcp` | 1.0.1 | yes |  |  |
+| `spdx-mcp` | 1.0.2 | yes |  | 1 |
 | `@mrfentmen/speaker-placement-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/spearfish-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/spectrum-bill-explainer-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/spectrum-license-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/spectrum-license-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/spectrum-license-guide-mcp` | 1.0.0 | no |  |  |
-| `speedrun-mcp` | 1.0.1 | yes |  |  |
+| `speedrun-mcp` | 1.0.2 | yes |  | 2 |
 | `@mrfentmen/spef-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/spin-cast-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/spin-mop-compare-mcp` | 1.0.0 | no |  |  |
@@ -5014,6 +5864,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/sports-basketball-shot-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sports-basketball-shot-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sports-basketball-shot-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/sports-fantasy-lineup-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sports-fantasy-lineup-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sports-fantasy-lineup-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sports-fantasy-lineup-plan-mcp` | 1.0.0 | no |  |  |
@@ -5029,7 +5880,9 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/sports-soccer-load-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sports-soccer-load-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sports-soccer-load-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/sports-tennis-string-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sports-tennis-string-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/sports-tennis-string-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sports-tennis-string-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sports-tennis-string-plan-mcp` | 1.0.0 | no |  |  |
 | `sportyandrich-mcp` | 1.1.3 | no |  |  |
@@ -5054,11 +5907,12 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/ssh-config-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sshd-config-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ssis-mcp` | 1.0.1 | no |  |  |
-| `ssl-cert-mcp` | 1.0.3 | yes |  |  |
+| `ssl-cert-mcp` | 1.0.3 | yes |  | 2 |
 | `ssl-labs-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/st-patricks-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stackexchange-mcp` | 1.0.1 | yes |  |  |
 | `stadiamaps-mcp` | 1.0.0 | yes |  |  |
+| `@mrfentmen/stadium-bag-policy-check-mcp` | 1.0.0 | no |  |  |
 | `stadiumgoods-mcp` | 1.0.6 | no |  |  |
 | `@mrfentmen/stamps-postage-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stan-mcp` | 1.0.0 | no |  |  |
@@ -5066,11 +5920,13 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/stanley-cup-finder-mcp` | 1.0.0 | no |  |  |
 | `stapi-mcp` | 1.0.4 | no |  | 4 |
 | `@mrfentmen/star-gaze-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/star-gaze-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/star-gaze-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/star-gaze-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/star-gaze-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/star-nav-basics-mcp` | 1.0.0 | no |  |  |
 | `star-wars-mcp` | 1.0.2 | no |  | 2 |
+| `@mrfentmen/starbucks-drink-customizer-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/starbucks-order-ahead-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/starbucks-store-finder-mcp` | 1.0.0 | no |  |  |
 | `stardew-wiki-mcp` | 1.0.3 | no |  | 3 |
@@ -5079,15 +5935,20 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/stargazing-astro-photo-start-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stargazing-astro-photo-start-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stargazing-astro-photo-start-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/stargazing-dark-sky-trip-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stargazing-dark-sky-trip-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stargazing-dark-sky-trip-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stargazing-dark-sky-trip-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stargazing-dark-sky-trip-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stargazing-dark-sky-trip-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stargazing-dark-sky-trip-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/stargazing-meteor-shower-watch-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stargazing-meteor-shower-watch-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/stargazing-meteor-shower-watch-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stargazing-meteor-shower-watch-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/stargazing-meteor-shower-watch-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stargazing-meteor-shower-watch-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/stargazing-meteor-shower-watch-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stargazing-meteor-shower-watch-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stargazing-moon-phase-log-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stargazing-moon-phase-log-compare-mcp` | 1.0.0 | no |  |  |
@@ -5095,10 +5956,12 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/stargazing-moon-phase-log-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stargazing-moon-phase-log-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stargazing-moon-phase-log-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/stargazing-moon-phase-log-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stargazing-telescope-setup-first-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stargazing-telescope-setup-first-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stargazing-telescope-setup-first-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stargazing-telescope-setup-first-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/stargazing-telescope-setup-first-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stargazing-telescope-setup-first-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stargazing-telescope-setup-first-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stargazing-telescope-setup-first-track-mcp` | 1.0.0 | no |  |  |
@@ -5116,6 +5979,9 @@ overwrites `dist/` from the registry tarballs.
 | `statuspage-mcp` | 1.1.2 | no |  |  |
 | `@mrfentmen/steam-mcp` | 1.0.6 | no |  |  |
 | `@mrfentmen/steam-mop-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/steam-new-releases-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/steam-trailers-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/steamcharts-mcp` | 1.0.1 | no |  |  |
 | `steamspy-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/steelseries-audio-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stellar-mcp` | 1.0.4 | no |  | 4 |
@@ -5123,11 +5989,16 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/stick-vacuum-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sticky-bun-flip-timing-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stir-fry-sauce-ratio-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/storage-unit-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/storage-unit-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/storage-unit-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/storage-unit-inventory-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/storage-unit-tracker-mcp` | 1.0.0 | no |  |  |
 | `storj-mcp` | 1.0.3 | no |  | 1 |
 | `@mrfentmen/storm-door-install-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/storm-drain-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/storm-drain-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/storm-drain-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/storm-drain-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/storm-drain-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/storm-prep-compare-mcp` | 1.0.0 | no |  |  |
@@ -5137,6 +6008,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/strawberry-patch-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/strawberry-runner-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/stream-overlay-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/streaming-bitrate-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/streaming-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/streaming-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/string-db-mcp` | 1.0.2 | yes |  |  |
@@ -5145,19 +6017,25 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/stroller-fold-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/student-loan-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/student-loan-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/student-loan-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/student-loan-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/studio-light-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/studio-light-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/studio-light-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/study-group-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/study-group-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/study-group-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/study-group-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/subcontractor-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/subcontractor-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/subcontractor-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/subcontractor-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/submarine-cables-mcp` | 1.0.0 | yes |  |  |
 | `@mrfentmen/subscription-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/substitute-plan-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/substitute-plan-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/substitute-plan-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/succulent-prop-tray-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sudoers-mcp` | 1.0.0 | no |  |  |
 | `sudoku-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/sugarss-mcp` | 1.0.0 | no |  |  |
@@ -5168,12 +6046,16 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/summer-cooling-cost-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/summer-cooling-cost-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/summer-heat-index-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/summer-heat-index-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/summer-heat-index-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/summer-heat-index-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/summer-heat-index-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/summer-hydration-plan-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/summer-hydration-plan-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/summer-hydration-plan-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/summer-hydration-plan-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/summer-summer-wardrobe-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/summer-summer-wardrobe-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/summer-summer-wardrobe-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/summer-window-shade-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/summer-window-shade-index-mcp` | 1.0.0 | no |  |  |
@@ -5190,15 +6072,19 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/supercollider-mcp` | 1.0.0 | no |  |  |
 | `supernotes-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/supply-order-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/supply-order-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/supply-order-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/supply-order-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/support-plan-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/support-plan-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/surf-lesson-finder-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/surge-protector-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/surgery-prep-checklist-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/surgery-prep-checklist-tracker-mcp` | 1.0.0 | no |  |  |
 | `surrealdb-mcp` | 1.0.2 | no |  |  |
 | `@mrfentmen/surrealql-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/survex-data-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/survey-design-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/survey-design-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/survey-design-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/survivor-pool-picker-mcp` | 1.0.0 | no |  |  |
@@ -5225,20 +6111,27 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/swim-team-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/swimming-goggle-fit-find-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/swimming-goggle-fit-find-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/swimming-goggle-fit-find-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/swimming-goggle-fit-find-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/swimming-lap-workout-plan-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/swimming-lap-workout-plan-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/swimming-lap-workout-plan-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/swimming-lap-workout-plan-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/swimming-lap-workout-plan-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/swimming-lap-workout-plan-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/swimming-lap-workout-plan-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/swimming-lap-workout-plan-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/swimming-open-water-ready-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/swimming-open-water-ready-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/swimming-open-water-ready-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/swimming-open-water-ready-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/swimming-pool-etiquette-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/swimming-pool-etiquette-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/swimming-pool-etiquette-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/swimming-pool-etiquette-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/swimming-pool-etiquette-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/swimming-pool-etiquette-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/swimming-triathlon-swim-leg-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/swimming-triathlon-swim-leg-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/swimming-triathlon-swim-leg-sim-mcp` | 1.0.0 | no |  |  |
 | `swiss-sbb-mcp` | 1.0.2 | no |  | 2 |
@@ -5247,16 +6140,25 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/sydney-bbq-park-book-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sydney-bbq-park-book-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sydney-bbq-park-book-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/sydney-bbq-park-book-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/sydney-beach-safety-check-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sydney-beach-safety-check-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sydney-beach-safety-check-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/sydney-blue-mountains-daytrip-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/sydney-blue-mountains-daytrip-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sydney-blue-mountains-daytrip-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sydney-blue-mountains-daytrip-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sydney-blue-mountains-daytrip-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/sydney-blue-mountains-daytrip-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sydney-ferry-commute-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sydney-ferry-commute-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sydney-ferry-commute-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/sydney-ferry-commute-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sydney-ferry-commute-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/sydney-harbour-walk-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/sydney-harbour-walk-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/sydney-harbour-walk-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/sydney-harbour-walk-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/syndication-deal-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/syndication-deal-guide-mcp` | 1.0.0 | no |  |  |
 | `synoptic-mcp` | 1.0.3 | no |  | 2 |
@@ -5279,6 +6181,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/taskrabbit-task-poster-mcp` | 1.0.0 | no |  |  |
 | `tasmota-mcp` | 1.0.2 | no |  |  |
 | `@mrfentmen/tattoo-consent-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tattoo-consent-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tcgdex-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/tcl-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tcsh-mcp` | 1.0.0 | no |  |  |
@@ -5289,20 +6192,27 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/tea-iced-tea-batch-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tea-iced-tea-batch-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tea-iced-tea-batch-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tea-loose-leaf-steep-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tea-loose-leaf-steep-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tea-matcha-whisk-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tea-matcha-whisk-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tea-matcha-whisk-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tea-steep-chart-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tea-storage-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tea-tea-cafe-visit-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tea-tea-cafe-visit-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tea-tea-cafe-visit-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tea-tea-cafe-visit-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tea-teaware-care-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tea-teaware-care-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tea-teaware-care-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tea-teaware-care-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tea-teaware-care-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/teachers-week-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/teal-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/team-roster-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/team-roster-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/team-roster-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/team-roster-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/team-roster-tracker-mcp` | 1.0.0 | no |  |  |
 | `techcrunch-mcp` | 1.0.2 | no |  | 1 |
@@ -5317,6 +6227,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/technology-architecture-decision-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/technology-architecture-decision-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/technology-architecture-decision-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/technology-dependency-tree-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/technology-dependency-tree-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/technology-dependency-tree-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/technology-dependency-tree-plan-mcp` | 1.0.0 | no |  |  |
@@ -5332,10 +6243,12 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/teeth-whiten-strip-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/teething-relief-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/telegram-mcp` | 1.1.6 | no |  |  |
+| `@mrfentmen/telehealth-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/telehealth-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/telehealth-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/telehealth-visit-prep-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/telehealth-visit-prep-checklist-mcp` | 1.0.0 | no |  |  |
-| `telnetbbs-mcp` | 1.0.1 | yes |  |  |
+| `telnetbbs-mcp` | 1.0.3 | yes |  | 3 |
 | `@mrfentmen/temenos-t24-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/tempura-batter-temp-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tenant-eviction-risk-check-mcp` | 1.0.0 | no |  |  |
@@ -5344,6 +6257,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/tenant-rights-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tenant-rights-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tenant-rights-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tenant-roommate-agreement-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tenant-screen-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tenant-screen-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tenant-screen-guide-mcp` | 1.0.0 | no |  |  |
@@ -5352,6 +6266,8 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/tennis-lesson-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tennis-lesson-finder-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tennis-lesson-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tennis-lesson-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tent-footprint-pick-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tent-seam-seal-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/terminix-pest-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/termite-inspection-guide-mcp` | 1.0.0 | no |  |  |
@@ -5362,12 +6278,14 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/test-prep-gre-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/test-prep-gre-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/test-prep-gre-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/test-prep-gre-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/test-prep-sat-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/test-prep-sat-compare-mcp` | 1.0.0 | no |  |  |
-| `test-shape-mcp` | 1.0.1 | yes |  |  |
-| `tetriswiki-mcp` | 1.0.1 | yes |  |  |
+| `test-shape-mcp` | 1.0.3 | yes |  | 3 |
+| `tetriswiki-mcp` | 1.0.3 | yes |  | 4 |
 | `@mrfentmen/text-diff-mcp` | 1.0.1 | yes |  |  |
 | `text-tools-mcp` | 1.0.3 | no |  | 2 |
-| `textfiles-mcp` | 1.0.1 | yes |  |  |
+| `textfiles-mcp` | 1.0.3 | yes |  | 3 |
 | `@mrfentmen/textgrid-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tfl-mcp` | 1.0.2 | yes |  |  |
 | `tfl-status-mcp` | 1.0.2 | no |  | 2 |
@@ -5385,16 +6303,20 @@ overwrites `dist/` from the registry tarballs.
 | `theoddsapi-mcp` | 1.1.2 | no |  |  |
 | `@mrfentmen/therapy-note-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/therapy-note-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/therapy-note-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/therapy-note-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/therapy-note-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/thermostat-schedule-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/thermostat-wire-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/theses-fr-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/thesis-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/thesis-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/thesis-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/thesis-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/thesis-tracker-mcp` | 1.0.0 | no |  |  |
 | `thesportsdb-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/thimbleberry-pick-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/thredup-sell-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/thrift-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/thrift-store-finder-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/thumbtack-pro-finder-mcp` | 1.0.0 | no |  |  |
@@ -5407,6 +6329,8 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/time-off-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/time-off-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/time-off-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/time-off-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/time-off-tracker-mcp` | 1.0.0 | no |  |  |
 | `time-tools-mcp` | 1.0.2 | no |  | 2 |
 | `timeapi-mcp` | 1.0.2 | yes |  | 1 |
 | `@mrfentmen/timesheet-audit-mcp` | 1.0.0 | no |  |  |
@@ -5425,13 +6349,16 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/tmdb-mcp` | 1.1.0 | no |  |  |
 | `@mrfentmen/tmdl-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/toddler-bed-transition-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/toddler-meal-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/toefl-speaking-timer-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tofu-press-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/toilet-flapper-fix-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/toilet-wax-ring-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/toit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tokyo-coin-laundry-map-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tokyo-coin-laundry-map-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tokyo-coin-laundry-map-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tokyo-konbini-eats-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tokyo-konbini-eats-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tokyo-konbini-eats-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tokyo-konbini-eats-track-mcp` | 1.0.0 | no |  |  |
@@ -5440,6 +6367,8 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/tokyo-kyoto-daytrip-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tokyo-kyoto-daytrip-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tokyo-rail-pass-plan-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tokyo-rail-pass-plan-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tokyo-rail-pass-plan-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tokyo-ramen-tour-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tokyo-ramen-tour-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tokyo-ramen-tour-index-mcp` | 1.0.0 | no |  |  |
@@ -5448,31 +6377,43 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/tolk-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/toll-pass-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/toll-pass-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/toll-pass-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/toll-pass-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tomato-grow-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tomato-sucker-prune-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/toml-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/tool-call-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tool-call-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tool-call-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tool-call-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/toolbox-talk-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/toolbox-talk-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/toolbox-talk-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/toolbox-talk-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/toolbox-talk-tracker-mcp` | 1.0.0 | no |  |  |
-| `toolchain-lens-mcp` | 1.0.1 | yes |  |  |
+| `toolchain-lens-mcp` | 1.0.2 | yes |  |  |
 | `@mrfentmen/tor-config-mcp` | 1.0.0 | no |  |  |
 | `torah-mcp` | 1.0.5 | no |  | 2 |
 | `@mrfentmen/torque-wrench-setting-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/totp-mcp` | 1.0.1 | yes |  |  |
+| `@mrfentmen/touchless-wash-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tour-guide-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tour-guide-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tournament-bracket-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/towel-bar-anchor-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tower-site-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tower-site-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tower-site-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/town-hall-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/town-hall-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/town-hall-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/town-hall-planner-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/toy-drive-age-split-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/toy-hauler-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/toyota-maintenance-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tp-link-mesh-setup-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/traceql-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/track-club-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/track-club-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/track-interval-timer-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tradacoms-mcp` | 1.0.0 | no |  |  |
@@ -5481,7 +6422,9 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/trade-in-value-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/trade-in-value-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/traeger-pellet-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/traffic-stop-safety-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/traffic-stop-safety-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/traffic-ticket-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/traffic-ticket-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/trail-cam-place-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/trail-marker-guide-mcp` | 1.0.0 | no |  |  |
@@ -5526,18 +6469,23 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/trash-recycle-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/trash-recycle-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/trash-recycling-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/trash-recycling-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/trash-recycling-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/trash-recycling-planner-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/trash-recycling-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/travel-advisory-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/travel-advisory-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/travel-advisory-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/travel-ball-budget-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/travel-campsite-shade-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/travel-campsite-shade-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/travel-campsite-shade-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/travel-campsite-shade-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/travel-campsite-shade-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/travel-hike-difficulty-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/travel-hike-difficulty-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/travel-insurance-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/travel-insurance-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/travel-insurance-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/travel-mug-picker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/travel-passport-expiry-check-mcp` | 1.0.0 | no |  |  |
@@ -5558,18 +6506,27 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/travel-weather-window-plan-mcp` | 1.0.0 | no |  |  |
 | `traxnyc-mcp` | 1.0.5 | no |  |  |
 | `treasury-rates-mcp` | 1.1.0 | no |  |  |
+| `@mrfentmen/treatment-plant-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/treatment-plant-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/treatment-plant-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/treatment-plant-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tree-stand-safety-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/trek-pole-length-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/trekking-pole-length-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/trip-itinerary-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/trip-itinerary-planner-mcp` | 1.0.0 | no |  |  |
 | `trivia-mcp` | 1.0.3 | yes |  | 2 |
 | `@mrfentmen/trivia-night-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/trivia-night-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/trivia-night-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/trophy-engrave-order-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/trove-mcp` | 1.0.3 | no |  |  |
 | `@mrfentmen/truck-camper-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/truck-driver-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/trucking-route-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/trucking-route-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/trucking-route-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/trucking-route-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/trugreen-lawn-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/truth-table-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/tsa-precheck-guide-mcp` | 1.0.0 | no |  |  |
@@ -5591,6 +6548,8 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/turkey-fryer-safety-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/turntable-speed-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tutor-booking-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tutor-booking-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tutor-finder-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tutoring-phonics-drill-deck-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tutoring-phonics-drill-deck-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tutoring-phonics-drill-deck-index-mcp` | 1.0.0 | no |  |  |
@@ -5598,7 +6557,9 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/tutoring-phonics-drill-deck-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tutoring-phonics-drill-deck-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tutoring-progress-notes-share-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tutoring-progress-notes-share-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tutoring-progress-notes-share-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tutoring-progress-notes-share-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tutoring-progress-notes-share-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tutoring-progress-notes-share-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tutoring-progress-notes-share-sim-mcp` | 1.0.0 | no |  |  |
@@ -5615,9 +6576,12 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/tutoring-test-prep-countdown-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tutoring-test-prep-countdown-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tutoring-test-prep-countdown-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tutoring-test-prep-countdown-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tutoring-test-prep-countdown-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tutoring-test-prep-countdown-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tutoring-test-prep-countdown-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tutoring-times-table-sprints-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/tutoring-times-table-sprints-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tutoring-times-table-sprints-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tutoring-times-table-sprints-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/tutoring-times-table-sprints-match-mcp` | 1.0.0 | no |  |  |
@@ -5631,7 +6595,9 @@ overwrites `dist/` from the registry tarballs.
 | `twelvedata-mcp` | 1.1.2 | no |  |  |
 | `twilio-mcp-server` | 1.0.8 | no |  |  |
 | `@mrfentmen/twitch-mcp` | 1.1.2 | no |  |  |
+| `@mrfentmen/two-factor-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/two-factor-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/two-factor-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/two-factor-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/two-way-radio-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/txl-mcp` | 1.0.0 | no |  |  |
@@ -5644,6 +6610,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/ucsc-genome-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/udon-broth-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ufc-fight-card-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/ufc-result-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ufo-font-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/uhaul-box-picker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/uhaul-moving-checklist-mcp` | 1.0.0 | no |  |  |
@@ -5661,10 +6628,11 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/under-bed-store-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/underwriting-file-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/underwriting-file-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/underwriting-file-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/unhcr-mcp` | 1.0.2 | yes |  |  |
 | `@mrfentmen/unibasic-pick-mcp` | 1.0.1 | no |  |  |
-| `unicode-mcp` | 1.0.1 | yes |  |  |
-| `unicode-security-mcp` | 1.0.1 | yes |  |  |
+| `unicode-mcp` | 1.0.3 | yes |  | 3 |
+| `unicode-security-mcp` | 1.0.2 | yes |  | 1 |
 | `@mrfentmen/unicycle-learn-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/unified-parallel-c-mcp` | 1.0.0 | no |  |  |
 | `uniprot-mcp` | 1.1.0 | no |  |  |
@@ -5681,13 +6649,14 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/unix-assembly-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/uno-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/unpaywall-mcp` | 1.0.2 | no |  | 2 |
-| `unpkg-mcp` | 1.0.2 | yes |  |  |
+| `unpkg-mcp` | 1.0.2 | yes |  | 2 |
 | `@mrfentmen/unrealscript-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/unstats-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/untyped-plutus-core-mcp` | 1.0.0 | no |  |  |
 | `upbit-mcp` | 1.0.2 | no |  | 2 |
 | `upcitemdb-mcp` | 1.0.2 | no |  | 2 |
 | `@mrfentmen/upf-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/ups-ship-estimate-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ups-tracking-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/uptime-check-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/uptime-check-checklist-mcp` | 1.0.0 | no |  |  |
@@ -5706,7 +6675,9 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/usaspending-mcp` | 1.0.1 | yes |  |  |
 | `usda-food-mcp` | 1.0.3 | yes |  | 1 |
 | `@mrfentmen/usda-loan-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/used-car-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/used-car-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/used-car-tracker-mcp` | 1.0.0 | no |  |  |
 | `uselessfacts-mcp` | 1.0.2 | yes |  |  |
 | `@mrfentmen/useragent-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/usgs-earthquake-mcp` | 1.0.0 | no |  |  |
@@ -5726,12 +6697,24 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/utv-belt-change-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/uuid-mcp` | 1.0.5 | no |  | 2 |
 | `@mrfentmen/va-benefits-claim-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/va-benefits-claim-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/va-benefits-claim-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/va-benefits-claim-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/va-benefits-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/vacation-rental-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/vacation-rental-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/vacation-rental-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/vacation-rental-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/vaccine-finder-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/vaccine-finder-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/vacuum-bag-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/vala-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/valorant-mcp` | 1.0.2 | no |  | 1 |
+| `@mrfentmen/valorant-skins-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/valve-data-format-mcp` | 1.0.0 | no |  |  |
 | `vam-mcp` | 1.0.4 | no |  | 1 |
 | `@mrfentmen/van-build-layout-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/vanguard-fund-picker-mcp` | 1.0.0 | no |  |  |
 | `vapi-mcp` | 1.0.5 | no |  |  |
 | `@mrfentmen/vatcomply-mcp` | 1.0.0 | no |  |  |
 | `vatsim-mcp` | 1.0.2 | no |  | 2 |
@@ -5767,13 +6750,18 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/verse-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/vespa-schema-definition-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/vet-appointment-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/vet-appointment-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/vet-cost-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/vet-record-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/vet-record-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/vet-record-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/vet-record-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/vet-visit-prep-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/veteran-job-search-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/veteran-job-search-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/veterans-day-guide-mcp` | 1.0.0 | no |  |  |
 | `vg-resource-mcp` | 1.0.3 | yes |  |  |
-| `vgmdb-mcp` | 1.0.1 | yes |  |  |
+| `vgmdb-mcp` | 1.0.3 | yes |  | 3 |
 | `@mrfentmen/vhdl-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/via-ferrata-kit-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/victorinox-knife-guide-mcp` | 1.0.0 | no |  |  |
@@ -5784,20 +6772,27 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/vin-history-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/vinyl-collect-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/vinyl-collect-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/vinyl-cutter-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/vinyl-record-clean-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/vinyl-records-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/vinyl-records-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/viper-mcp` | 1.0.0 | no |  |  |
 | `virustotal-mcp` | 1.0.1 | no |  |  |
+| `@mrfentmen/visa-track-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/vision-exam-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/vision-exam-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/vision-exam-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/vision-exam-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/visiting-hours-guide-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/visiting-hours-guide-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/visiting-hours-guide-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/visiting-hours-guide-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/vista-print-card-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/visual-basic-net-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/vitals-log-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/vitals-log-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/vitals-log-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/vitamix-recipe-picker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/vivint-security-setup-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/vlan-plan-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/vlan-plan-checklist-mcp` | 1.0.0 | no |  |  |
@@ -5808,6 +6803,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/vocal-warmup-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/vocal-warmup-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/vocal-warmup-tracker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/voice-over-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/voice-over-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/voice-over-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/voice-over-guide-mcp` | 1.0.0 | no |  |  |
@@ -5815,16 +6811,20 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/volt-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/volunteer-roster-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/volunteer-roster-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/volunteer-roster-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/volunteer-shift-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/volunteer-shift-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/volunteer-shift-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/volunteering-food-bank-sort-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/volunteering-food-bank-sort-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/volunteering-hour-tracking-log-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/volunteering-hour-tracking-log-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/volunteering-mentor-match-intake-cost-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/volunteering-mentor-match-intake-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/volunteering-mentor-match-intake-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/volunteering-mentor-match-intake-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/volunteering-park-cleanup-crew-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/volunteering-park-cleanup-crew-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/volunteering-park-cleanup-crew-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/volunteering-park-cleanup-crew-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/volunteering-shift-signup-weekly-compare-mcp` | 1.0.0 | no |  |  |
@@ -5834,17 +6834,23 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/votable-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/voter-info-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/voter-info-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/voter-info-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/voter-registration-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/vpic-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/vpn-setup-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/vpn-setup-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/vpn-setup-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/vsam-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/vyper-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/waf-mcp` | 1.0.1 | no |  |  |
+| `@mrfentmen/wag-bag-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wag-dog-walker-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/waiver-service-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/walgreens-clinic-booking-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/walker-height-fit-mcp` | 1.0.0 | no |  |  |
 | `walkthrough-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/walkway-paver-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/wallet-check-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wallet-check-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/walnut-husk-guide-mcp` | 1.0.0 | no |  |  |
 | `waqi-mcp` | 1.0.3 | no |  | 2 |
@@ -5854,6 +6860,8 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/wardrobe-laundry-cycle-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wardrobe-laundry-cycle-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wardrobe-laundry-cycle-match-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/wardrobe-laundry-cycle-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/wardrobe-repair-queue-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wardrobe-repair-queue-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wardrobe-repair-queue-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wardrobe-repair-queue-match-mcp` | 1.0.0 | no |  |  |
@@ -5868,11 +6876,13 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/wardrobe-travel-capsule-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wardrobe-travel-capsule-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/warehouse-bin-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/warehouse-bin-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/warehouse-bin-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/warehouse-bin-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/warehouse-shift-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/warehouse-shift-guide-mcp` | 1.0.0 | no |  |  |
 | `warframe-mcp` | 1.0.3 | no |  | 3 |
+| `@mrfentmen/warframe-status-mcp` | 1.0.0 | no |  |  |
 | `wargaming-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/wasabi-mcp` | 1.0.1 | no |  |  |
 | `@mrfentmen/water-filter-backflush-mcp` | 1.0.0 | no |  |  |
@@ -5899,6 +6909,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/wax-vs-ceramic-guide-mcp` | 1.0.0 | no |  |  |
 | `wayback-mcp` | 1.0.5 | no |  |  |
 | `@mrfentmen/wdl-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/weather-balloon-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/weather-fog-visibility-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/weather-fog-visibility-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/weather-gov-alerts-mcp` | 1.0.0 | no |  |  |
@@ -5930,11 +6941,17 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/webidl-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/webvtt-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wedding-budget-split-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/wedding-officiant-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/wedding-officiant-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wedding-officiant-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/wedding-officiant-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wedding-plan-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/wedding-plan-planner-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/weight-dist-hitch-guide-mcp` | 1.0.0 | no |  |  |
 | `weightsbiases-mcp` | 1.1.2 | no |  |  |
 | `@mrfentmen/welding-shop-checklist-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/well-permit-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/well-permit-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/well-permit-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/well-permit-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/well-permit-tracker-mcp` | 1.0.0 | no |  |  |
@@ -5959,6 +6976,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/whole-house-fan-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/why3-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wifi-secure-compare-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/wifi-secure-guide-mcp` | 1.0.0 | no |  |  |
 | `wikibooks-mcp` | 1.0.3 | no |  | 4 |
 | `wikidata-mcp` | 1.0.1 | yes |  |  |
 | `wikimedia-commons-mcp` | 1.0.3 | yes |  | 2 |
@@ -5966,7 +6984,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/wikipedia-mcp` | 1.0.3 | no |  | 3 |
 | `wikipedia-pageviews-mcp` | 1.1.0 | no |  |  |
 | `wikiquote-mcp` | 1.0.3 | no |  | 3 |
-| `wikisource-mcp` | 1.0.1 | yes |  |  |
+| `wikisource-mcp` | 1.0.3 | yes |  | 3 |
 | `wikispecies-mcp` | 1.0.3 | no |  | 2 |
 | `wikitrending-mcp` | 1.0.3 | no |  | 3 |
 | `wikivoyage-mcp` | 1.0.5 | yes |  |  |
@@ -5986,6 +7004,8 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/wildfire-ember-risk-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wildfire-ember-risk-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wildfire-ember-risk-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/wildfire-evac-route-check-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/wildfire-smoke-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wildfire-smoke-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wildfire-smoke-shelter-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wildfire-smoke-shelter-match-mcp` | 1.0.0 | no |  |  |
@@ -5993,7 +7013,10 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/wildflower-meadow-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wildland-fire-prep-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wildland-fire-prep-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/wildland-fire-prep-plan-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/wildland-fire-prep-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/will-estate-audit-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/will-estate-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/will-estate-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/will-estate-tracker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/win32-message-file-mcp` | 1.0.0 | no |  |  |
@@ -6037,15 +7060,19 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/wine-winery-trip-plan-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wine-winery-trip-plan-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wine-winery-trip-plan-sim-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/wine-winery-trip-plan-track-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wing-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/wiper-blade-size-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wise-mcp` | 1.1.2 | no |  |  |
 | `@mrfentmen/wisp-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/witcher-script-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/wok-season-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wolfram-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wollok-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wonton-soup-broth-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wood-glue-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wood-stain-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/wood-stove-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/woodworking-finish-oil-coats-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/woodworking-finish-oil-coats-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/woodworking-finish-oil-coats-cost-mcp` | 1.0.0 | no |  |  |
@@ -6054,15 +7081,18 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/woodworking-finish-oil-coats-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/woodworking-finish-oil-coats-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/woodworking-finish-oil-coats-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/woodworking-lumber-buying-guide-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/woodworking-lumber-buying-guide-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/woodworking-lumber-buying-guide-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/woodworking-lumber-buying-guide-index-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/woodworking-lumber-buying-guide-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/woodworking-lumber-buying-guide-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/woodworking-lumber-buying-guide-track-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/woodworking-shelf-build-plan-check-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/woodworking-shelf-build-plan-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/woodworking-shelf-build-plan-cost-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/woodworking-shelf-build-plan-index-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/woodworking-shelf-build-plan-match-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/woodworking-shelf-build-plan-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/woodworking-shelf-build-plan-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/woodworking-shelf-build-plan-track-mcp` | 1.0.0 | no |  |  |
@@ -6082,15 +7112,16 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/woodworking-tool-sharpening-station-sim-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wool-dryer-ball-guide-mcp` | 1.0.0 | no |  |  |
 | `wordle-helper-mcp` | 1.0.3 | no |  | 4 |
-| `@mrfentmen/wordpress-mcp` | 1.0.4 | yes |  |  |
+| `@mrfentmen/wordpress-mcp` | 1.0.4 | yes | 3 |  |
 | `workable-mcp` | 1.0.5 | no |  |  |
 | `@mrfentmen/workbench-build-plan-mcp` | 1.0.0 | no |  |  |
-| `worktree-orbit-mcp` | 1.0.1 | yes |  |  |
+| `worktree-orbit-mcp` | 1.0.2 | yes |  |  |
 | `@mrfentmen/world-cup-schedule-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/worldbank-mcp` | 1.0.6 | yes |  |  |
 | `@mrfentmen/worms-mcp` | 1.0.1 | yes |  |  |
 | `wpengine-mcp` | 1.0.2 | no |  |  |
 | `@mrfentmen/wren-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/wrist-wrap-picker-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/wsj-market-brief-mcp` | 1.0.0 | no |  |  |
 | `wttr-mcp` | 1.0.3 | no |  | 4 |
 | `@mrfentmen/wusthof-knife-picker-mcp` | 1.0.0 | no |  |  |
@@ -6104,7 +7135,7 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/xbase-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/xc-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/xcompose-mcp` | 1.0.0 | no |  |  |
-| `xkcd-mcp` | 1.0.1 | yes |  |  |
+| `xkcd-mcp` | 1.0.3 | yes |  | 3 |
 | `@mrfentmen/xmake-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/xml-mcp` | 1.0.1 | yes |  |  |
 | `@mrfentmen/xml-property-list-mcp` | 1.0.0 | no |  |  |
@@ -6119,12 +7150,14 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/xyz-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/yacc-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/yahoo-fantasy-guide-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/yale-admissions-guide-mcp` | 1.0.0 | no |  |  |
 | `yaml-mcp` | 1.0.2 | no |  |  |
 | `@mrfentmen/yara-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/yard-service-season-log-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/yarn-sub-compare-mcp` | 1.0.0 | no |  |  |
 | `yesno-mcp` | 1.0.4 | no |  |  |
 | `@mrfentmen/yeti-cooler-picker-mcp` | 1.0.0 | no |  |  |
+| `@mrfentmen/yeti-rambler-guide-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/yfinance-mcp` | 1.0.6 | yes |  |  |
 | `@mrfentmen/ygoprodeck-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/ymca-class-schedule-mcp` | 1.0.0 | no |  |  |
@@ -6135,11 +7168,13 @@ overwrites `dist/` from the registry tarballs.
 | `@mrfentmen/youth-league-snack-plan-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/youtrack-mcp` | 1.0.5 | no |  |  |
 | `@mrfentmen/youtube-mcp` | 1.1.7 | no |  |  |
+| `@mrfentmen/youtube-plan-audit-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/youtube-plan-checklist-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/youtube-plan-compare-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/youtube-plan-tracker-mcp` | 1.0.0 | no |  |  |
 | `yr-metno-mcp` | 1.0.4 | yes |  | 3 |
-| `yugioh-mcp` | 1.0.1 | yes |  |  |
+| `@mrfentmen/yugioh-cards-mcp` | 1.0.0 | no |  |  |
+| `yugioh-mcp` | 1.0.3 | yes |  | 1 |
 | `@mrfentmen/yul-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/z-mcp` | 1.0.0 | no |  |  |
 | `@mrfentmen/z-wave-mcp` | 1.0.1 | no |  |  |

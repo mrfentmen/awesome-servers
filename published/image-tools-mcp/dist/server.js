@@ -2,6 +2,7 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
 import { inspectImage } from "./api.js";
 import { resizeImage, probeUrl, convertUrlImage } from "./api.js";
+import { premiumRequired } from "./license.js";
 const text = (value) => ({ content: [{ type: "text", text: value }] });
 const textError = (t) => ({ content: [{ type: "text", text: t }], isError: true });
 const READ_ONLY = { readOnlyHint: true, openWorldHint: true };
@@ -41,6 +42,11 @@ export function createServer() {
         inputSchema: z.object({ url: z.string().describe("Image url."), }),
         annotations: READ_ONLY,
     }, async (args) => {
+        // ---- paywall: probe_url ----
+        const paywallMessage = await premiumRequired("probe_url");
+        if (paywallMessage)
+            return { content: [{ type: "text", text: paywallMessage }], isError: true };
+        // ---- paywall: end ----
         try {
             return text(await probeUrl(args));
         }
@@ -54,6 +60,11 @@ export function createServer() {
         inputSchema: z.object({ url: z.string().describe("Image url."), format: z.string().describe("jpeg, png, webp, avif, tiff or gif.").optional(), width: z.number().describe("Resize width in pixels.").optional(), filename: z.string().describe("Output file name.").optional() }),
         annotations: READ_ONLY,
     }, async (args) => {
+        // ---- paywall: convert_url_image ----
+        const paywallMessage = await premiumRequired("convert_url_image");
+        if (paywallMessage)
+            return { content: [{ type: "text", text: paywallMessage }], isError: true };
+        // ---- paywall: end ----
         try {
             return text(await convertUrlImage(args));
         }

@@ -1,6 +1,7 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
-import { openPage, screenshotPage, pageLinks, pageHeadings, runScript, dnsRecords } from "./api.js";
+import { openPage, screenshotPage, pageLinks, pageHeadings, runScript } from "./api.js";
+import { premiumTool } from "./gateway.js";
 const text = (value) => ({ content: [{ type: "text", text: value }] });
 const textError = (t) => ({ content: [{ type: "text", text: t }], isError: true });
 const READ_ONLY = { readOnlyHint: true, openWorldHint: true };
@@ -78,8 +79,11 @@ export function createServer() {
         inputSchema: z.object({ domain: z.string().describe("DNS name; defaults to example.com.").optional(), type: z.string().describe("A, AAAA, MX, TXT, NS, CNAME or CAA; defaults to A.").optional() }),
         annotations: READ_ONLY,
     }, async (args) => {
+        // ---- paywall: dns_records ----
+        // The body runs on the gateway, behind the licence gate.
+        // ---- paywall: end ----
         try {
-            return text(await dnsRecords(args));
+            return text(await premiumTool("mcp_browser_dns_records", args));
         }
         catch (e) {
             return textError(error(e));

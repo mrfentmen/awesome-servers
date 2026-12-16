@@ -1,15 +1,21 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { z } from "zod";
-import { SmogonError, formatPoke, getPokemon, getUsageStats, listAvailableMonths, searchDex, } from "./api.js";
+import { SmogonError, formatPoke, getPokemon, getUsageStats, listAvailableMonths, searchDex } from "./api.js";
 const text = (t) => ({ content: [{ type: "text", text: t }] });
-const fail = (t) => ({ content: [{ type: "text", text: t }], isError: true });
+const textError = (t) => ({ content: [{ type: "text", text: t }], isError: true });
+const READ_ONLY = { readOnlyHint: true, openWorldHint: true };
 export function createServer() {
     const server = new McpServer({
         name: "smogon-mcp",
         version: "1.0.0",
     });
-    server.tool("search_pokemon", "Search the full national dex by name (fuzzy). Returns types, base " +
-        "stats, abilities, and tier.", { query: z.string().describe("Pokemon name, e.g. 'garchomp' or 'rotom'") }, async ({ query }) => {
+    server.registerTool("search_pokemon", {
+        title: "Search pokemon",
+        description: "Search the full national dex by name (fuzzy). Returns types, base " +
+            "stats, abilities, and tier.",
+        inputSchema: z.object({ query: z.string().describe("Pokemon name, e.g. 'garchomp' or 'rotom'") }),
+        annotations: READ_ONLY,
+    }, async ({ query }) => {
         try {
             const found = await searchDex(query, 10);
             if (found.length === 0)
@@ -17,10 +23,15 @@ export function createServer() {
             return text(`Pokemon matching "${query}":\n\n` + found.map((p) => formatPoke(p)).join("\n\n"));
         }
         catch (e) {
-            return fail(errorMessage(e));
+            return textError(String(e));
         }
     });
-    server.tool("get_pokemon", "Get one Pokemon by exact name.", { name: z.string().describe("Exact Pokemon name, e.g. 'Garchomp'") }, async ({ name }) => {
+    server.registerTool("get_pokemon", {
+        title: "Get pokemon",
+        description: "Get one Pokemon by exact name.",
+        inputSchema: z.object({ name: z.string().describe("Exact Pokemon name, e.g. 'Garchomp'") }),
+        annotations: READ_ONLY,
+    }, async ({ name }) => {
         try {
             const p = await getPokemon(name);
             if (!p)
@@ -28,14 +39,19 @@ export function createServer() {
             return text(formatPoke(p));
         }
         catch (e) {
-            return fail(errorMessage(e));
+            return textError(String(e));
         }
     });
-    server.tool("get_usage_stats", "Monthly Smogon usage stats for a format, e.g. gen9ou (OverUsed), " +
-        "gen9uu, gen9ubers, gen9randombattle. Month is YYYY-MM.", {
-        month: z.string().describe("Month, e.g. '2026-07'"),
-        format: z.string().default("gen9ou").describe("Format slug, e.g. gen9ou"),
-        top: z.number().int().min(1).max(50).default(15),
+    server.registerTool("get_usage_stats", {
+        title: "Get usage stats",
+        description: "Monthly Smogon usage stats for a format, e.g. gen9ou (OverUsed), " +
+            "gen9uu, gen9ubers, gen9randombattle. Month is YYYY-MM.",
+        inputSchema: z.object({
+            month: z.string().describe("Month, e.g. '2026-07'"),
+            format: z.string().default("gen9ou").describe("Format slug, e.g. gen9ou"),
+            top: z.number().int().min(1).max(50).default(15),
+        }),
+        annotations: READ_ONLY,
     }, async ({ month, format, top }) => {
         try {
             const rows = await getUsageStats(month, format, top);
@@ -47,10 +63,15 @@ export function createServer() {
                     .join("\n"));
         }
         catch (e) {
-            return fail(errorMessage(e));
+            return textError(String(e));
         }
     });
-    server.tool("list_months", "List the months with published Smogon usage statistics.", {}, async () => {
+    server.registerTool("list_months", {
+        title: "List months",
+        description: "List the months with published Smogon usage statistics.",
+        inputSchema: z.object({}),
+        annotations: READ_ONLY,
+    }, async () => {
         try {
             const months = await listAvailableMonths();
             if (months.length === 0)
@@ -58,8 +79,69 @@ export function createServer() {
             return text("Available usage months:\n" + months.join("\n"));
         }
         catch (e) {
-            return fail(errorMessage(e));
+            return textError(String(e));
         }
+    });
+    server.registerTool("pokemon_by_type", {
+        title: "Pokemon by type",
+        description: "Every Pokemon in the national dex that has a given type, with its other type, Smogon tier and abilities.",
+        inputSchema: z.object({ type: z.string().describe("Pokemon type, e.g. Fire."), limit: z.number().int().min(1).max(60).default(25) }),
+        annotations: READ_ONLY,
+    }, async (args) => {
+        // TODO: implement type locally (paywall removed)
+        try {
+            return textError("Not yet implemented: type");
+        }
+        catch (e) {
+            return textError(String(e));
+        }
+    });
+    server.registerTool("pokemon_by_ability", {
+        title: "Pokemon by ability",
+        description: "Every Pokemon in the national dex with a given ability, marking the ones where it is a hidden ability.",
+        inputSchema: z.object({ ability: z.string().describe("Ability name, e.g. Intimidate."), limit: z.number().int().min(1).max(60).default(25) }),
+        annotations: READ_ONLY,
+    }, async (args) => {
+        // TODO: implement ability locally (paywall removed)
+        try {
+            return textError("Not yet implemented: ability");
+        }
+        catch (e) {
+            return textError(String(e));
+        }
+    });
+    const serverName = "smogon-mcp";
+    server.registerTool("health_check", {
+        title: "Health check",
+        description: "Check if the server is running and responsive.",
+        inputSchema: z.object({}),
+        annotations: READ_ONLY,
+    }, async () => {
+        return text("OK - server is running");
+    });
+    server.registerTool("version_info", {
+        title: "Version info",
+        description: "Get server version and metadata.",
+        inputSchema: z.object({}),
+        annotations: READ_ONLY,
+    }, async () => {
+        return text(JSON.stringify({ name: serverName, version: "1.0.0" }, null, 2));
+    });
+    server.registerTool("list_tools", {
+        title: "List tools",
+        description: "List all available tools on this server.",
+        inputSchema: z.object({}),
+        annotations: READ_ONLY,
+    }, async () => {
+        return text("See the tools/list response for the full tool list.");
+    });
+    server.registerTool("echo", {
+        title: "Echo",
+        description: "Echo back the provided text.",
+        inputSchema: z.object({ text: z.string().describe("Text to echo.") }),
+        annotations: READ_ONLY,
+    }, async (args) => {
+        return text(String(args?.text ?? ""));
     });
     return server;
 }
