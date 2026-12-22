@@ -1,0 +1,51 @@
+{
+  "name": "@mrfentmen/case-law-mcp",
+  "version": "1.0.0",
+  "description": "US case law: browse reporters and volumes, list cases, and read full court opinions from the Caselaw Access Project static files - keyless.",
+  "type": "module",
+  "mcpName": "io.github.mrfentmen/case-law-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrfentmen/awesome-servers.git",
+    "directory": "mcp/servers/case-law-mcp"
+  },
+  "bin": {
+    "case-law-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "server.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/tools.test.mjs",
+    "test:smoke": "npm run build && node tests/smoke.mjs",
+    "prepack": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "case-law",
+    "court",
+    "opinions",
+    "caselaw-access-project",
+    "legal",
+    "keyless"
+  ],
+  "author": "mrfentmen",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}

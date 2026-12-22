@@ -650,3 +650,53 @@ full, but only the first lecture of the Âkârâṅga Sûtra from Sacred Books o
 volume 22; the remaining lectures are not yet transcribed there.
 
 No open religious-text gaps remain from the (4) list.
+
+## MCP gap research — 2026-12-21 (6)
+
+Built the 6 new category gaps plus the 2 adjacent data gaps. All 8 are keyless (no gate,
+env vars), have unit tests and live smoke tests, and are published on npm as
+`@mrfentmen/<name>@1.0.0`:
+
+- `case-law-mcp` — US case law from the Caselaw Access Project static files
+  (`static.case.law`): 401 reporters, volumes (e.g. `us` = U.S. Reports, 572 volumes),
+  cases in a volume, and full opinion text. Tools: `list_reporters`, `list_volumes`,
+  `list_cases`, `get_case`.
+- `lottery-mcp` — results for 6 games: Powerball and Mega Millions (New York State Open
+  Data Socrata), UK Lotto, EuroMillions, Thunderball and Set for Life (UK National
+  Lottery draw-history pages). Tools: `list_games`, `latest_draw`, `draw_history`,
+  `check_ticket`. US history goes back to 2010 (Powerball) / 2002 (Mega Millions); UK
+  pages carry the latest 50–100 draws.
+- `sea-level-mcp` — PSMSL tide gauges (1,653 stations): station search by name/country,
+  station summary, monthly/annual RLR records (mm), nearest stations by coordinates.
+  Tools: `list_stations`, `get_station`, `get_tide_gauge_data`, `nearby_stations`.
+- `bathymetry-mcp` — EMODnet Bathymetry WMS (`emodnet:mean`): depth/elevation at a
+  point, up to 12 points, or a 2–20 sample great-circle transect. Tools: `depth_at`,
+  `depth_at_many`, `depth_transect`. Coverage is European seas and nearby waters only;
+  outside the grid returns "no data". Global ocean profiles (Argo etc.) are left to the
+  existing ERDDAP-based server (`erddap.ifremer.fr`).
+- `college-scorecard-mcp` — US Department of Education College Scorecard: search by
+  name/state/ownership, school details, compare 2–5 schools. Tools: `search_schools`,
+  `get_school`, `compare_schools`. Uses data.gov `DEMO_KEY` by default; optional
+  `SCORECARD_API_KEY` env var for higher rate limits.
+- `recalls-mcp` — CPSC consumer product recalls (`saferproducts.gov` REST API): list by
+  date range, keyword search (local filter, all words), full recall details. Tools:
+  `list_recalls`, `search_recalls`, `get_recall`. CPSC returns a whole date range in one
+  response, so a query is capped at 366 days.
+- `callsign-mcp` — US amateur radio callsigns from FCC licence data via callook.info:
+  one callsign, 2–10 in a batch, and great-circle distance + bearing between two valid
+  callsigns. Tools: `lookup_callsign`, `lookup_callsigns`, `callsign_distance`.
+- `w3c-mcp` — W3C technical reports (`w3.org/TR`): list/filter 1,244 reports by text
+  and/or maturity status, read a report as clean text (shortname or URL), search inside
+  a report. Tools: `list_specs`, `get_spec`, `search_spec`. Note: the TR index now
+  labels W3C Recommendations as `Standard` (with a `maturity-level--highlighted` span).
+
+Npm note: all 8 scoped names already carried a `0.0.0-stage` placeholder version on the
+registry (so they were not free); `1.0.0` was published as `latest` next to it.
+
+Stub-package correction: wave 188 referred to "sixteen older snapshot packages", but
+the `published/INDEX.md` snapshot actually lists 435 packages whose `dist/server.js`
+returns `Not yet implemented` (60 scoped `@mrfentmen/*`, 375 plain; 78 ship a `src/`
+folder in the snapshot, 74 have a directory under `mcp/servers`, 20 have
+`mono/<slug>/src`, 344 have neither). Not fixed in this section — needs a scope
+decision (fix all 435 vs. the 20 with `mono` sources vs. only those with real API
+code to wire up).
