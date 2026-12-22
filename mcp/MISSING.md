@@ -515,3 +515,13 @@ Verified open gaps and why they are not all built:
 
 Built from that list: `nager-date-mcp` and `opencitations-mcp`. Both keyless,
 both covered by live smoke tests.
+
+## MCP gap research — 2026-12-21
+
+Religious-MCP gap report: the 5 gaps with live keyless data were built.
+
+Built: `hymnal-mcp` (Open Hymnal JSON, 300 hymns), `gurpurab-mcp`
+(api.gurpurab.com Sikh calendar), `worship-places-mcp` (OpenStreetMap Overpass
++ Nominatim), `zoroastrian-mcp` (avesta.org texts, 25 works),
+`religion-news-mcp` (RNS + Vatican News RSS). All keyless, unit tested and
+covered by live smoke tests.
