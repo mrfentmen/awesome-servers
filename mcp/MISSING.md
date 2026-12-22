@@ -525,3 +525,36 @@ Built: `hymnal-mcp` (Open Hymnal JSON, 300 hymns), `gurpurab-mcp`
 + Nominatim), `zoroastrian-mcp` (avesta.org texts, 25 works),
 `religion-news-mcp` (RNS + Vatican News RSS). All keyless, unit tested and
 covered by live smoke tests.
+
+## MCP gap research — 2026-12-21 (2)
+
+Scouted the four main religion areas — Islam, Judaism, Christianity, Catholicism —
+against the MCP registry, npm, GitHub and live keyless APIs. Five genuine gaps were
+built (all keyless, no gate, unit tested + live smoke):
+
+- `mass-readings-mcp` — Catholic Mass readings (Ordinary Form + 1962 Traditional),
+  liturgical day, holy days of obligation, 8 calendars (thedailymissal.com JSON + iCal).
+- `lectionary-mcp` — Revised Common Lectionary, Episcopal, Roman Catholic and BCP Daily
+  Office readings, church calendar and search (lectio-api.org).
+- `islamic-calendar-mcp` — Hijri/Gregorian conversion, Islamic holidays, Hijri month,
+  Qibla direction and the 99 Names of Allah (api.aladhan.com).
+- `catechism-mcp` — Catechism of the Catholic Church paragraphs 1–2865, ranges, full-text
+  search, table of contents and sections (vatican.va archive).
+- `saints-mcp` — Saint of the Day, saints on a date, biographies, feast-day calendar
+  (catholic.org) and name search (Vatican News saints RSS).
+
+Judaism needed no build: already covered on npm/registry/repo by `torah-mcp`,
+`sefaria-mcp`, `hebcal-mcp`, official `io.github.hebcal/hebcal`, `site.zmanim/zmanim`,
+`io.github.ariroffe72/zmanim-mcp-server`, `xyz.kolsgo.torah/torah-library`,
+`org.torahlm/torahlm`, `io.github.GoodTurnStudio/talmud`. Only siddur (prayer book) and
+kashrut (kosher) have no MCP and no clean keyless API — left alone.
+
+Islam's Quran, hadith, tafsir, prayer times and qibla were already covered
+(`quran-mcp`, `alquran-mcp`, `aladhan-mcp`, npm `hadith-mcp`, registry
+`tafsircenter/tafsir-mcp`, `ai.quran/mcp`, `app.awwab/qibla`, `com.asksakina/islamic-knowledge`);
+only the calendar/Hijri holidays side was missing.
+
+Christianity's Bible, hymnal and news were covered; lectionary had zero MCPs on npm or
+the registry. Catholicism had only narrow registry entries (Desert Road Catholic, Catholic
+Greatness, Catholic Library, liturgical-calendar-mcp); no npm MCP for Mass readings,
+Catechism or saints.

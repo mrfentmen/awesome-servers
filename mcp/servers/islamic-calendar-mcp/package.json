@@ -1,0 +1,52 @@
+{
+  "name": "@mrfentmen/islamic-calendar-mcp",
+  "version": "1.0.0",
+  "description": "Islamic Hijri calendar: date conversion, Islamic holidays, month view, Qibla direction and the 99 Names of Allah - keyless.",
+  "type": "module",
+  "mcpName": "io.github.mrfentmen/islamic-calendar-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrfentmen/awesome-servers.git",
+    "directory": "mcp/servers/islamic-calendar-mcp"
+  },
+  "bin": {
+    "islamic-calendar-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "server.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/tools.test.mjs",
+    "test:smoke": "npm run build && node tests/smoke.mjs",
+    "prepack": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "islam",
+    "hijri",
+    "islamic-calendar",
+    "holidays",
+    "qibla",
+    "99-names",
+    "keyless"
+  ],
+  "author": "mrfentmen",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
