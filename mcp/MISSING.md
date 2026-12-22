@@ -586,3 +586,37 @@ as `@mrfentmen/<name>@1.0.0`:
 
 Correction to the (2) note: siddur (prayer book) and kashrut (kosher) are now covered;
 Sefaria and Open Food Facts provide clean keyless data for both.
+
+## MCP gap research — 2026-12-21 (4)
+
+Filled 5 more gaps from the (3) report with keyless servers. All 5 are keyless (no gate,
+no env vars), have unit tests and live smoke tests, and are published on npm as
+`@mrfentmen/<name>@1.0.0`:
+
+- `buddhist-scripture-mcp` — Dhammapada (F. Max Müller, 26 chapters, search) from urantia.dev,
+  plus SuttaCentral sutta lists (`dn`, `mn`, `sn`, `an`, `kn`, `dhp`) and English suttas
+  by id in Bhikkhu Sujato's translation (urantia.dev + SuttaCentral API).
+- `book-of-mormon-mcp` — The Book of Mormon (1830 edition), all 15 books and 239 chapters,
+  with verse search (urantia.dev).
+- `ancient-scriptures-mcp` — Poetic Edda, Prose Edda, Egyptian Book of the Dead, Aztec
+  hymns (Rig Veda Americanus), Hesiod and the Homeric Hymns, with search (urantia.dev).
+- `hadith-tafsir-mcp` — 10 hadith collections in English (Bukhari, Muslim, Abu Dawud,
+  Tirmidhi, Nasai, Ibn Majah, Malik, Nawawi, Qudsi, Dehlawi) from the fawazahmed0
+  hadith-api CDN, plus English Quran tafsirs from quran.com API v4 (Ibn Kathir Abridged
+  default; 3 English tafsirs listed).
+- `hindu-epics-mcp` — Ramayana (Griffith, 6 books / 494 cantos) and Mahabharata
+  (Ganguli, 18 books with numbered sections) from the Wikisource API; browse books, list
+  cantos or sections, and read them.
+
+Still open from the (3) list, and why:
+- I Ching — no clean full English text API found: Wikisource has only hexagrams 1–32 of
+  Legge's translation (`Sacred Books of the East/Volume 16/Hexagram N`; pages 33–64 are
+  missing); sacred-texts.com answers 403 (Cloudflare); ctext.org API requires
+  registered-IP authentication.
+- Jain, Baháʼí, Eastern Orthodox — no clean keyless full-text API found. The Baháʼí
+  Reference Library offers per-work XHTML downloads, but internal heading structure is
+  inconsistent between works (some have no sections), so it was left alone rather than
+  half-built.
+- Sikh search — unchanged: gurbaninow.com search endpoints still return zero results or
+  HTTP 500; Japji is already inside Sri Guru Granth Sahib angs 1–8 in `gurbani-mcp`
+  (urantia.dev also carries a standalone `japji` work).

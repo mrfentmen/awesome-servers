@@ -1,0 +1,50 @@
+{
+  "name": "@mrfentmen/book-of-mormon-mcp",
+  "version": "1.0.0",
+  "description": "The Book of Mormon (1830 edition): read any chapter by book and chapter, and search all verses - keyless.",
+  "type": "module",
+  "mcpName": "io.github.mrfentmen/book-of-mormon-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrfentmen/awesome-servers.git",
+    "directory": "mcp/servers/book-of-mormon-mcp"
+  },
+  "bin": {
+    "book-of-mormon-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "server.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/tools.test.mjs",
+    "test:smoke": "npm run build && node tests/smoke.mjs",
+    "prepack": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "book-of-mormon",
+    "lds",
+    "restoration",
+    "scripture",
+    "keyless"
+  ],
+  "author": "mrfentmen",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}

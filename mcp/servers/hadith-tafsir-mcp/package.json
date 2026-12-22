@@ -1,0 +1,52 @@
+{
+  "name": "@mrfentmen/hadith-tafsir-mcp",
+  "version": "1.0.0",
+  "description": "Hadith collections in English and Quran tafsir (Ibn Kathir and more): read, search and look up verses - keyless.",
+  "type": "module",
+  "mcpName": "io.github.mrfentmen/hadith-tafsir-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrfentmen/awesome-servers.git",
+    "directory": "mcp/servers/hadith-tafsir-mcp"
+  },
+  "bin": {
+    "hadith-tafsir-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "server.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/tools.test.mjs",
+    "test:smoke": "npm run build && node tests/smoke.mjs",
+    "prepack": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "hadith",
+    "tafsir",
+    "quran",
+    "islam",
+    "bukhari",
+    "ibn-kathir",
+    "keyless"
+  ],
+  "author": "mrfentmen",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
