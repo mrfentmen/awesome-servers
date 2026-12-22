@@ -558,3 +558,31 @@ Christianity's Bible, hymnal and news were covered; lectionary had zero MCPs on 
 the registry. Catholicism had only narrow registry entries (Desert Road Catholic, Catholic
 Greatness, Catholic Library, liturgical-calendar-mcp); no npm MCP for Mass readings,
 Catechism or saints.
+
+## MCP gap research — 2026-12-21 (3)
+
+Filled the 8 remaining religious-text gaps from the (2) report. All 8 are keyless
+(no gate, no env vars), have unit tests and live smoke tests, and are published on npm
+as `@mrfentmen/<name>@1.0.0`:
+
+- `gurbani-mcp` — Sikh scripture: Sri Guru Granth Sahib and Dasam Granth angs, shabads,
+  lines and the daily Hukamnama (api.gurbaninow.com). No search tool: the upstream search
+  endpoints returned zero results or HTTP 500 during probes.
+- `vedic-scripture-mcp` — Hindu scripture: Bhagavad Gita chapters and verses with
+  translations, 108 Upanishads (vedicscriptures.github.io), Rig Veda hymns and scripture
+  search (urantia.dev).
+- `chinese-classics-mcp` — Taoist and Confucian classics: Tao Te Ching, Analects,
+  Chuang Tzu and the Book of Documents, with search (urantia.dev).
+- `shinto-mcp` — Kojiki and Shinto Oracles texts with search (urantia.dev), plus Shinto
+  shrine lookup by coordinates or place name (OpenStreetMap Overpass + Nominatim).
+- `siddur-mcp` — Jewish prayer book: Siddur Ashkenaz, Siddur Sefard and Siddur Edot
+  HaMizrach sections, title search and bilingual prayers (Sefaria index + texts).
+- `kashrut-mcp` — Jewish dietary law: Mishneh Torah Forbidden Foods (17 chapters) read
+  and search (Sefaria v3), plus food-label lookup by barcode (Open Food Facts).
+- `rosary-mcp` — Catholic rosary: mysteries by weekday, prayers and a full rosary guide
+  (static content, no network).
+- `canon-law-mcp` — Code of Canon Law (1983): 7 books, 43 sections and 1752 canons from
+  the Vatican archive; read one canon, a range (up to 25) or search the cached pages.
+
+Correction to the (2) note: siddur (prayer book) and kashrut (kosher) are now covered;
+Sefaria and Open Food Facts provide clean keyless data for both.

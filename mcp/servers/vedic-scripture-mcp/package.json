@@ -1,0 +1,52 @@
+{
+  "name": "@mrfentmen/vedic-scripture-mcp",
+  "version": "1.0.0",
+  "description": "Hindu scripture: Bhagavad Gita chapters and verses with translations, 108 Upanishads, Rig Veda hymns and scripture search - keyless.",
+  "type": "module",
+  "mcpName": "io.github.mrfentmen/vedic-scripture-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrfentmen/awesome-servers.git",
+    "directory": "mcp/servers/vedic-scripture-mcp"
+  },
+  "bin": {
+    "vedic-scripture-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "server.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/tools.test.mjs",
+    "test:smoke": "npm run build && node tests/smoke.mjs",
+    "prepack": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "hinduism",
+    "bhagavad-gita",
+    "upanishads",
+    "rig-veda",
+    "vedic",
+    "scripture",
+    "keyless"
+  ],
+  "author": "mrfentmen",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
