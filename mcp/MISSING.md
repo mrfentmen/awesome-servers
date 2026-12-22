@@ -700,3 +700,58 @@ folder in the snapshot, 74 have a directory under `mcp/servers`, 20 have
 `mono/<slug>/src`, 344 have neither). Not fixed in this section — needs a scope
 decision (fix all 435 vs. the 20 with `mono` sources vs. only those with real API
 code to wire up).
+
+## MCP gap research — 2026-12-22 (7)
+
+Built the next 8 keyless gaps (no API key, no env vars, no gate), each with unit tests
+and a live smoke test, published on npm as `@mrfentmen/<name>@1.0.0`:
+
+- `nwps-mcp` — NOAA National Water Prediction Service (NWPS) v1: river gauges in a
+  bounding box, gauge details (status, flood stages, historic crests), observed/forecast
+  stage and flow points, and upstream/downstream river links. Tools: `list_gauges`,
+  `get_gauge`, `get_stage_flow`, `get_river_links`. Rate limit is 10 requests / 5 minutes
+  per IP.
+- `earth-search-mcp` — Element 84 Earth Search STAC API (AWS open data): Sentinel-2,
+  Landsat C2 L2, Sentinel-1, NAIP and Copernicus DEM collections, scene search by
+  bbox/date/cloud cover, and one scene with its assets. Tools: `list_collections`,
+  `search_scenes`, `get_scene`.
+- `gwosc-mcp` — Gravitational Wave Open Science Center event API: 18 catalogs and 772
+  events with GPS time (UTC approx), masses, SNR, distance and redshift. Tools:
+  `list_catalogs`, `list_events`, `get_event`.
+- `openssf-scorecard-mcp` — OpenSSF Scorecard REST API for GitHub repos: overall score,
+  one check (loose name match, details and docs), and 2–5 repo comparison with weak
+  checks. Tools: `get_scorecard`, `get_check`, `compare_repos`.
+- `fsis-recalls-mcp` — USDA FSIS meat/poultry recall and public health alert API (about
+  2,000 records): list/filter by class, establishment, state and year; local keyword
+  search; full recall with cleaned summary, products and distribution. Tools:
+  `list_recalls`, `search_recalls`, `get_recall`.
+- `open-prices-mcp` — Open Prices (Open Food Facts) open price database: recent
+  prices filtered by product barcode, currency, location and page; one price; all prices
+  for a product (paginated). Tools: `search_prices`, `get_price`, `product_prices`.
+- `safecast-mcp` — Safecast radiation measurements: list by date range, device, unit
+  and page; recent readings with bogus future timestamps filtered; device list. Tools:
+  `list_measurements`, `recent_measurements`, `list_devices`.
+- `statcan-mcp` — Statistics Canada WDS API (8,269 tables): search cubes by title,
+  CANSIM ID or product id; cube metadata with dimensions and members; latest data points
+  for 1–10 vectors. Tools: `search_cubes`, `get_cube_metadata`, `get_series_data`.
+
+Remaining 3 verified gaps (absent from the repo, npm and the official MCP registry)
+left for the next batch:
+
+- NASA DSN Now (`eyes.nasa.gov/dsn/data/dsn.xml`) — live Deep Space Network antenna
+  and spacecraft status XML.
+- Mushroom Observer (`mushroomobserver.org/api2`) — fungal observations, names, images.
+- UK Office for National Statistics Beta API (`api.beta.ons.gov.uk/v1`) — UK datasets,
+  timeseries and release calendar.
+
+Checked this round and not added: keyed or blocked sources — Xeno-canto (API key, 401),
+FAOSTAT (401), HEPData (Cloudflare 403), NOAA geomag declination (key), BOLD (404),
+OpenPrescribing (Cloudflare 403), ReliefWeb (needs approved appname). Already covered by
+an existing server (skipped): Macrostrat, HDX, HathiTrust, Tatoeba, deps.dev, PVGIS,
+caniuse, Datamuse, World Bank, drought, OpenStates, CDC, lobbying, EU tenders,
+crystallography, Simbad, Homebrew, Bundlephobia, Tor Onionoo, FDSN, UNHCR, NASA POWER,
+avalanche, tsunami, MedlinePlus, FMCSA, FAA NAS, NCEI, FBI crime, Cricsheet, cricket,
+UNESCO, GDELT, Nobel, Spaceflight News, dev.to, Remotive, Wiktionary, Open Library,
+UK Land Registry (`uk-land-registry-mcp`). The 435 old stub packages were not touched.
+
+Npm note: all 8 scoped names were free (HTTP 404 before publish); no placeholder versions.
