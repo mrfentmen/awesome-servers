@@ -8,8 +8,10 @@
  *   https://api.gurbaninow.com/v2/line/:id
  *   https://api.gurbaninow.com/v2/hukamnama/today
  *   https://api.gurbaninow.com/v2/hukamnama/:year/:month/:day
+ *   https://api.banidb.com/v2/search/:query?searchtype=N&source=G&page=1&resultsPerPage=20
  */
 const BASE = "https://api.gurbaninow.com"
+const BANIDB = "https://api.banidb.com"
 const UA = "awesome-servers-mcp/1.0 (gurbani-mcp)"
 const MAX_TEXT = 20000
 
@@ -49,8 +51,8 @@ export function resetCache(): void {
   cache.clear()
 }
 
-async function getJson(path: string): Promise<Record<string, unknown>> {
-  const url = `${BASE}${path}`
+async function getJson(path: string, base = BASE, label = "GurbaniNow"): Promise<Record<string, unknown>> {
+  const url = `${base}${path}`
   const hit = cache.get(url)
   if (hit) return hit as Record<string, unknown>
   const ctrl = new AbortController()
@@ -60,29 +62,31 @@ async function getJson(path: string): Promise<Record<string, unknown>> {
       signal: ctrl.signal,
       headers: { accept: "application/json", "user-agent": UA },
     })
-    if (!res.ok) throw new GurbaniError(`GurbaniNow responded HTTP ${res.status}`)
+    if (!res.ok) throw new GurbaniError(`${label} responded HTTP ${res.status}`)
     let data: unknown
     try {
       data = await res.json()
     } catch {
-      throw new GurbaniError("GurbaniNow returned invalid JSON")
+      throw new GurbaniError(`${label} returned invalid JSON`)
     }
-    if (!data || typeof data !== "object") throw new GurbaniError("GurbaniNow returned an empty reply")
+    if (!data || typeof data !== "object") throw new GurbaniError(`${label} returned an empty reply`)
     const record = data as Record<string, unknown>
     const err = record.error
     if (err) {
       const message =
         typeof err === "object" && err !== null && "message" in err
           ? String((err as { message?: unknown }).message)
-          : String(err)
-      throw new GurbaniError(`GurbaniNow error: ${message}`)
+          : typeof err === "string"
+            ? err
+            : "request failed"
+      throw new GurbaniError(`${label} error: ${message}`)
     }
     cache.set(url, record)
     return record
   } catch (e) {
     if (e instanceof GurbaniError) throw e
-    if ((e as Error).name === "AbortError") throw new GurbaniError("GurbaniNow request timed out")
-    throw new GurbaniError(`GurbaniNow request failed: ${(e as Error).message}`)
+    if ((e as Error).name === "AbortError") throw new GurbaniError(`${label} request timed out`)
+    throw new GurbaniError(`${label} request failed: ${(e as Error).message}`)
   } finally {
     clearTimeout(timer)
   }
@@ -234,4 +238,111 @@ export async function dailyHukamnama(opts: { date?: string }): Promise<string> {
   const meta = [info.pageno ? `Ang ${info.pageno}` : "", info.writer?.english, info.raag?.english, info.source?.english].filter(Boolean)
   if (meta.length) header.push(meta.join(" · "))
   return [...header, "", formatLines(wraps)].join("\n")
+}
+
+export type SearchType =
+  | "english"
+  | "transliteration"
+  | "gurmukhi"
+  | "romanized_first_letter"
+  | "first_letter"
+  | "first_letter_start"
+  | "ang"
+
+const SEARCH_TYPES: Record<SearchType, { code: number; label: string }> = {
+  english: { code: 3, label: "English translation word" },
+  transliteration: { code: 4, label: "Romanized Gurmukhi word" },
+  gurmukhi: { code: 2, label: "Gurmukhi full word" },
+  romanized_first_letter: { code: 7, label: "Romanized first letter anywhere" },
+  first_letter: { code: 1, label: "Gurmukhi first letter anywhere" },
+  first_letter_start: { code: 0, label: "Gurmukhi first letter at word start" },
+  ang: { code: 5, label: "Ang number" },
+}
+
+interface BanidbVerse {
+  verseId?: number
+  shabadId?: number
+  verse?: { gurmukhi?: string; unicode?: string }
+  larivaar?: string
+  translation?: { en?: { ms?: string; bdb?: string; ssk?: string } }
+  transliteration?: { english?: string }
+  pageNo?: number
+  lineNo?: number
+  writer?: { english?: string }
+  source?: { english?: string }
+  raag?: { english?: string }
+}
+
+interface BanidbSearchResponse {
+  resultsInfo?: {
+    totalResults?: number
+    pageResults?: number
+    pages?: { page?: number; resultsPerPage?: number; totalPages?: number; nextPage?: string }
+  }
+  verses?: unknown
+}
+
+export async function searchGurbani(opts: {
+  query: string
+  searchType?: SearchType
+  source?: string
+  page?: number
+  limit?: number
+}): Promise<string> {
+  const query = (opts.query ?? "").trim()
+  if (!query) throw new GurbaniError("query must not be empty")
+  if (query.length > 100) throw new GurbaniError("query must be 100 characters or fewer")
+  const type = opts.searchType ?? "english"
+  const info = SEARCH_TYPES[type]
+  if (!info) throw new GurbaniError(`search_type must be one of: ${Object.keys(SEARCH_TYPES).join(", ")}`)
+  const source = validateSource(opts.source)
+  if (type === "ang") {
+    if (!/^\d{1,5}$/.test(query)) throw new GurbaniError("ang search needs a page number, e.g. 1")
+    const max = source === "G" ? 1430 : 10000
+    const ang = Number(query)
+    if (ang < 1 || ang > max) throw new GurbaniError(`ang must be between 1 and ${max} for source ${source}`)
+  }
+  const page = opts.page ?? 1
+  if (!Number.isInteger(page) || page < 1 || page > 1000) throw new GurbaniError("page must be an integer between 1 and 1000")
+  const limit = opts.limit ?? 10
+  if (!Number.isInteger(limit) || limit < 1 || limit > 20) throw new GurbaniError("limit must be an integer between 1 and 20")
+  const params = new URLSearchParams({
+    searchtype: String(info.code),
+    source,
+    page: String(page),
+    resultsPerPage: String(limit),
+  })
+  const path = `/v2/search/${encodeURIComponent(query)}?${params.toString()}`
+  const payload = (await getJson(path, BANIDB, "BaniDB")) as BanidbSearchResponse
+  const raw = payload.verses
+  const verses = Array.isArray(raw) ? (raw.filter((v) => v && typeof v === "object") as BanidbVerse[]) : []
+  const resultsInfo = payload.resultsInfo
+  const total = typeof resultsInfo?.totalResults === "number" ? resultsInfo.totalResults : verses.length
+  const totalPages = typeof resultsInfo?.pages?.totalPages === "number" ? resultsInfo.pages.totalPages : undefined
+  if (!verses.length) return `No Gurbani lines found for "${query}" (${info.label}). Try another word or search_type.`
+  const header = [`Search "${query}" — ${info.label} (${total} results${totalPages ? `, page ${page} of ${totalPages}` : ""})`, ""]
+  const blocks = verses.slice(0, limit).map((v, i) => {
+    const gurmukhi = cleanText(v.verse?.gurmukhi ?? v.verse?.unicode ?? v.larivaar)
+    const translit = cleanText(v.transliteration?.english)
+    const english = cleanText(v.translation?.en?.ms ?? v.translation?.en?.bdb ?? v.translation?.en?.ssk)
+    const meta = [
+      v.pageNo ? `Ang ${v.pageNo}` : "",
+      v.writer?.english,
+      v.raag?.english,
+      v.shabadId ? `Shabad ${v.shabadId}` : "",
+      v.lineNo !== undefined ? `Line ${v.lineNo}` : "",
+    ]
+      .filter(Boolean)
+      .join(" · ")
+    const lines = [`${i + 1}. ${gurmukhi || "(no Gurmukhi text)"}`]
+    if (translit) lines.push(`   Transliteration: ${translit}`)
+    if (english) lines.push(`   English: ${english}`)
+    if (meta) lines.push(`   ${meta}`)
+    return lines.join("\n")
+  })
+  const out = [...header, blocks.join("\n\n")].join("\n")
+  if (out.length > MAX_TEXT) {
+    return `${out.slice(0, MAX_TEXT)}\n\n… [truncated: ${out.length} characters total; use limit or another page]`
+  }
+  return out
 }

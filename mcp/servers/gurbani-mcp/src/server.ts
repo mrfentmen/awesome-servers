@@ -1,13 +1,13 @@
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js"
 import { z } from "zod"
-import { dailyHukamnama, getAng, getLine, getShabad } from "./api.js"
+import { dailyHukamnama, getAng, getLine, getShabad, searchGurbani } from "./api.js"
 
 const text = (t: string) => ({ content: [{ type: "text" as const, text: t }] })
 const fail = (t: string) => ({ content: [{ type: "text" as const, text: t }], isError: true })
 const errorMessage = (e: unknown): string => `Error: ${e instanceof Error ? e.message : String(e)}`
 
 export function createServer(): McpServer {
-  const server = new McpServer({ name: "gurbani-mcp", version: "1.0.0" })
+  const server = new McpServer({ name: "gurbani-mcp", version: "1.1.0" })
 
   server.tool(
     "get_ang",
@@ -71,6 +71,39 @@ export function createServer(): McpServer {
     async (a) => {
       try {
         return text(await dailyHukamnama({ date: a.date }))
+      } catch (e) {
+        return fail(errorMessage(e))
+      }
+    }
+  )
+
+  server.tool(
+    "search_gurbani",
+    "Search Gurbani lines across Sikh sources (default Sri Guru Granth Sahib Ji) by English word, romanized word, Gurmukhi word, first letter or Ang. Returns Gurmukhi, transliteration, English and Ang/shabad info for each line.",
+    {
+      query: z.string().min(1).max(100).describe("Word, phrase, first letter or Ang number to search for"),
+      search_type: z
+        .enum(["english", "transliteration", "gurmukhi", "romanized_first_letter", "first_letter", "first_letter_start", "ang"])
+        .default("english")
+        .describe("How to match: English translation word, romanized Gurmukhi word, Gurmukhi full word, romanized first letter anywhere, Gurmukhi first letter anywhere, Gurmukhi first letter at word start, or Ang number"),
+      source: z
+        .enum(["G", "D", "B", "N", "A", "U"])
+        .default("G")
+        .describe("Source: G Guru Granth Sahib Ji, D Sri Dasam Granth, B Bhai Gurdas Ji Vaaran, N Bhai Nand Lal Ji, A Amrit Keertan, U Uggardanti"),
+      page: z.number().int().min(1).max(1000).default(1).describe("Result page (default 1)"),
+      limit: z.number().int().min(1).max(20).default(10).describe("Results per page (default 10)"),
+    },
+    async (a) => {
+      try {
+        return text(
+          await searchGurbani({
+            query: a.query,
+            searchType: a.search_type,
+            source: a.source,
+            page: a.page,
+            limit: a.limit,
+          })
+        )
       } catch (e) {
         return fail(errorMessage(e))
       }

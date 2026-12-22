@@ -1,7 +1,7 @@
 {
   "name": "@mrfentmen/gurbani-mcp",
-  "version": "1.0.0",
-  "description": "Sikh scripture: read Guru Granth Sahib Angs, shabads and lines, and the daily Hukamnama from Darbar Sahib - keyless.",
+  "version": "1.1.0",
+  "description": "Sikh scripture: read Guru Granth Sahib Angs, shabads and lines, search Gurbani, and the daily Hukamnama from Darbar Sahib - keyless.",
   "type": "module",
   "mcpName": "io.github.mrfentmen/gurbani-mcp",
   "repository": {
@@ -33,6 +33,8 @@
     "guru-granth-sahib",
     "hukamnama",
     "shabad",
+    "search",
+    "banidb",
     "keyless"
   ],
   "author": "mrfentmen",

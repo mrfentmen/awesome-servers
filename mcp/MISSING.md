@@ -620,3 +620,33 @@ Still open from the (3) list, and why:
 - Sikh search — unchanged: gurbaninow.com search endpoints still return zero results or
   HTTP 500; Japji is already inside Sri Guru Granth Sahib angs 1–8 in `gurbani-mcp`
   (urantia.dev also carries a standalone `japji` work).
+
+## MCP gap research — 2026-12-21 (5)
+
+Closed all 5 remaining gaps from the (4) report with keyless servers. All are keyless (no
+gate, no env vars), have unit tests and live smoke tests, and are published on npm as
+`@mrfentmen/<name>@1.0.0` (plus `gurbani-mcp` bumped to 1.1.0):
+
+- `iching-mcp` — I Ching (Book of Changes): all 64 hexagrams in James Legge's 1882
+  translation (hexagram, judgment, image, lines, commentary) from a pinned jsDelivr copy of
+  the public-domain bibliomantic-mcp dataset; list, read one by number or name, search.
+- `jain-mcp` — Jain texts in English from the Wikisource API: Dravyasamgraha (complete),
+  Âkârâṅga Sûtra (Book 1, Lecture 1 — the portion transcribed on Wikisource), The Heart of
+  Jainism (17 sections) and Outlines of Jainism (15 sections); list texts, list sections,
+  read a section.
+- `bahai-mcp` — 32 Baháʼí works in English from the official Baháʼí Reference Library XHTML
+  downloads (Kitáb-i-Aqdas, Hidden Words, Gleanings, Kitáb-i-Íqán, Some Answered Questions,
+  Paris Talks, God Passes By, prayers, and more). Splits works at headings and numbered
+  Gleanings, splits long sections into parts; list works, list sections, read a section,
+  search a work. All 32 works validated live.
+- `orthodox-mcp` — Eastern Orthodox calendar, readings and saints from orthocal.info for
+  the gregorian, julian, greek-gregorian and greek-julian calendars; day, verse-text
+  readings, saints with lives, and a month overview.
+- `gurbani-mcp` 1.1.0 — adds `search_gurbani` via the BaniDB v2 search API (English word,
+  romanized word, Gurmukhi word, first-letter variants, Ang), with paging.
+
+Note on Jain coverage: Wikisource has the Dravyasamgraha and the two classic studies in
+full, but only the first lecture of the Âkârâṅga Sûtra from Sacred Books of the East
+volume 22; the remaining lectures are not yet transcribed there.
+
+No open religious-text gaps remain from the (4) list.

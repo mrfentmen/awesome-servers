@@ -3,7 +3,7 @@ import assert from "node:assert/strict"
 import { spawn } from "node:child_process"
 import { fileURLToPath } from "node:url"
 import { dirname, join } from "node:path"
-import { dailyHukamnama, getAng, getLine, getShabad, resetCache } from "../dist/api.js"
+import { dailyHukamnama, getAng, getLine, getShabad, resetCache, searchGurbani } from "../dist/api.js"
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..")
 
@@ -58,13 +58,54 @@ const HUK = {
   error: false,
 }
 
+const SEARCH = {
+  resultsInfo: { totalResults: 5262, pageResults: 20, pages: { page: 1, resultsPerPage: 20, totalPages: 527 } },
+  verses: [
+    {
+      verseId: 123,
+      shabadId: 456,
+      verse: { gurmukhi: "ਹਰਿ ਜਸੁ", unicode: "हरि जसु" },
+      translation: { en: { ms: "Praise of the Lord.", bdb: "Other translation", ssk: "Another" } },
+      transliteration: { english: "har jas" },
+      pageNo: 10,
+      lineNo: 3,
+      writer: { english: "Guru Nanak Dev Ji" },
+      source: { english: "Sri Guru Granth Sahib Ji" },
+      raag: { english: "Raag Sri" },
+    },
+    {
+      verseId: 124,
+      shabadId: 457,
+      verse: { gurmukhi: "ਦੂਜੀ ਪੰਕਤੀ" },
+      translation: { en: { bdb: "Second line." } },
+      transliteration: { english: "dooji panktee" },
+      pageNo: 11,
+      lineNo: 1,
+      writer: { english: "Guru Nanak Dev Ji" },
+      source: { english: "Sri Guru Granth Sahib Ji" },
+      raag: { english: "Raag Sri" },
+    },
+  ],
+  error: false,
+}
+
 let fetchCalls = 0
+let lastSearchUrl = ""
 function stubFetch() {
   fetchCalls = 0
+  lastSearchUrl = ""
   globalThis.fetch = async (rawUrl) => {
     fetchCalls += 1
     const u = String(rawUrl)
     const json = (body, status = 200) => new Response(JSON.stringify(body), { status, headers: { "content-type": "application/json" } })
+    if (u.startsWith("https://api.banidb.com/v2/search/")) {
+      lastSearchUrl = u
+      const query = decodeURIComponent(new URL(u).pathname.split("/").pop() ?? "")
+      if (query === "zzzzqqq") {
+        return json({ resultsInfo: { totalResults: 0, pageResults: 0, pages: { page: 1, resultsPerPage: 20, totalPages: 0 } }, verses: [], error: false })
+      }
+      return json(SEARCH)
+    }
     if (u.endsWith("/v2/ang/1")) return json(ANG)
     if (u.endsWith("/v2/ang/2/D")) return json({ pageno: 2, source: { english: "Sri Dasam Granth" }, page: [{ line: LINE2 }] })
     if (u.endsWith("/v2/ang/1/D")) return json({ error: { message: "Ang not found" } })
@@ -132,6 +173,54 @@ test("daily_hukamnama shows date, Nanakshahi date, Ang, Guru, Raag and lines", a
   await assert.rejects(() => dailyHukamnama({ date: "2001-12-30" }), /start on 2002-01-01/)
 })
 
+test("search_gurbani searches BaniDB and formats lines", async () => {
+  const out = await searchGurbani({ query: "love" })
+  assert.match(out, /^Search "love" — English translation word \(5262 results, page 1 of 527\)/m)
+  assert.match(out, /1\. ਹਰਿ ਜਸੁ/)
+  assert.match(out, /Transliteration: har jas/)
+  assert.match(out, /English: Praise of the Lord\./)
+  assert.match(out, /Ang 10 · Guru Nanak Dev Ji · Raag Sri · Shabad 456 · Line 3/)
+  assert.match(out, /2\. ਦੂਜੀ ਪੰਕਤੀ/)
+  assert.match(out, /English: Second line\./)
+  assert.match(out, /Ang 11 · Guru Nanak Dev Ji · Raag Sri · Shabad 457 · Line 1/)
+  assert.ok(lastSearchUrl.startsWith("https://api.banidb.com/v2/search/love?"))
+  assert.ok(lastSearchUrl.includes("searchtype=3"))
+  assert.ok(lastSearchUrl.includes("source=G"))
+  assert.ok(lastSearchUrl.includes("resultsPerPage=10"))
+
+  const one = await searchGurbani({ query: "love", limit: 1 })
+  assert.match(one, /1\. ਹਰਿ ਜਸੁ/)
+  assert.doesNotMatch(one, /2\. ਦੂਜੀ ਪੰਕਤੀ/)
+
+  const roman = await searchGurbani({ query: "har", searchType: "transliteration", page: 2, limit: 5 })
+  assert.match(roman, /^Search "har" — Romanized Gurmukhi word \(5262 results, page 2 of 527\)/m)
+  assert.ok(lastSearchUrl.includes("searchtype=4"))
+  assert.ok(lastSearchUrl.includes("page=2"))
+  assert.ok(lastSearchUrl.includes("resultsPerPage=5"))
+  assert.ok(lastSearchUrl.includes("source=G"))
+
+  const gurmukhi = await searchGurbani({ query: "ਸਤਿਗੁਰ", searchType: "gurmukhi", source: "D" })
+  assert.match(gurmukhi, /^Search "ਸਤਿਗੁਰ" — Gurmukhi full word/m)
+  assert.ok(lastSearchUrl.includes("searchtype=2"))
+  assert.ok(lastSearchUrl.includes("source=D"))
+
+  const ang = await searchGurbani({ query: "1", searchType: "ang" })
+  assert.match(ang, /^Search "1" — Ang number/m)
+  assert.ok(lastSearchUrl.includes("searchtype=5"))
+
+  const none = await searchGurbani({ query: "zzzzqqq" })
+  assert.match(none, /^No Gurbani lines found for "zzzzqqq" \(English translation word\)/)
+
+  await assert.rejects(() => searchGurbani({ query: "  " }), /must not be empty/)
+  await assert.rejects(() => searchGurbani({ query: "x".repeat(101) }), /100 characters or fewer/)
+  await assert.rejects(() => searchGurbani({ query: "love", searchType: "bogus" }), /search_type must be one of/)
+  await assert.rejects(() => searchGurbani({ query: "abc", searchType: "ang" }), /ang search needs a page number/)
+  await assert.rejects(() => searchGurbani({ query: "1431", searchType: "ang" }), /between 1 and 1430/)
+  await assert.rejects(() => searchGurbani({ query: "love", page: 0 }), /page must be an integer between 1 and 1000/)
+  await assert.rejects(() => searchGurbani({ query: "love", limit: 21 }), /limit must be an integer between 1 and 20/)
+  await assert.rejects(() => searchGurbani({ query: "love", source: "X" }), /source must be one of/)
+})
+
 test("caching and HTTP errors are handled", async () => {
   await getAng({ ang: 1 })
   const before = fetchCalls
@@ -182,11 +271,11 @@ function listTools() {
   })
 }
 
-test("server boots and registers its 4 tools with schemas", async () => {
+test("server boots and registers its 5 tools with schemas", async () => {
   const tools = await listTools()
-  assert.equal(tools.length, 4)
+  assert.equal(tools.length, 5)
   const names = new Set(tools.map((t) => t.name))
-  for (const required of ["get_ang", "get_shabad", "get_line", "daily_hukamnama"]) {
+  for (const required of ["get_ang", "get_shabad", "get_line", "search_gurbani", "daily_hukamnama"]) {
     assert.ok(names.has(required), `missing tool ${required}`)
   }
   for (const t of tools) {

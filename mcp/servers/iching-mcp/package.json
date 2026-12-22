@@ -1,0 +1,52 @@
+{
+  "name": "@mrfentmen/iching-mcp",
+  "version": "1.0.0",
+  "description": "The I Ching (Book of Changes): all 64 hexagrams in James Legge's translation with judgments, images and line texts - list, read and search, keyless.",
+  "type": "module",
+  "mcpName": "io.github.mrfentmen/iching-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrfentmen/awesome-servers.git",
+    "directory": "mcp/servers/iching-mcp"
+  },
+  "bin": {
+    "iching-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "server.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/tools.test.mjs",
+    "test:smoke": "npm run build && node tests/smoke.mjs",
+    "prepack": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "iching",
+    "i-ching",
+    "book-of-changes",
+    "yi-jing",
+    "hexagrams",
+    "legge",
+    "keyless"
+  ],
+  "author": "mrfentmen",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
