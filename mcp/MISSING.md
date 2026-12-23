@@ -808,3 +808,260 @@ and npm, so they are not gaps. The 435 old stub packages were not touched.
 
 Npm note: all 10 scoped names were free (HTTP 404 before publish); registry
 `dist-tags.latest` is `1.0.0` for each.
+
+## MCP gap research — 2026-12-22 (9) — marketplace sweep
+
+Swept 171 candidate domains (98 + 73) on 2026-12-22. Sources checked per candidate:
+npm search (and exact names), the official MCP Registry API, Glama, GitHub repo
+search, this repo's own `mcp/servers` + `published` trees, and 4 curated lists
+(punkpeye/awesome-mcp-servers, wong2/awesome-mcp-servers, modelcontextprotocol/servers,
+docker/mcp-registry = 327 server names).
+
+Not reachable from this machine: Smithery registry, PulseMCP (403), mcp.so (timeout).
+"Missing" below means not found in the sources above; an unchecked marketplace could
+still list one. Access notes are leads, not verified credentials.
+
+### Verified missing (27) — status after 2026-12-22 build wave
+
+| Domain | What it would wrap | Access lead (verify) | What was found | Status |
+|---|---|---|---|---|
+| PSMSL | global sea level records | keyless data/API | 0 hits | covered — `sea-level-mcp` already exists |
+| GreatSchools | US school ratings | partner API key | only a fictional hackathon demo agent (`HarryZ66/greatschools-guided-agent`); no real data server | not built — partner API key, no free access |
+| GEBCO | ocean bathymetry | keyless WMS / download | no MCP; `@basemaps/bathymetry` is a map style package | built — `gebco-mcp` |
+| Observation.org | biodiversity observations | API key | 0 hits | not built — API key required |
+| Motus | wildlife tracking network | API to verify | only unrelated motus names (notary, FMCSA, SDKs) | not built — no usable public endpoint |
+| Outdooractive | hiking and outdoor routes | partner API key | 0 hits | not built — partner API key |
+| Mindat | minerals and localities | API key | 0 hits | not built — API access blocked |
+| GLODAP | ocean carbon data | keyless data files | 0 hits | not built — no usable public endpoint |
+| IUCN Red List | species conservation status | API token | npm SDK `iucn-red-list` only, not MCP | dropped — v3 retired 2025-03; v4 returns 403 (Cloudflare), new account needed |
+| BioGRID | protein interactions | free API key | 0 hits | built — `biogrid-mcp` (needs `BIOGRID_API_KEY`) |
+| PurpleAir | air quality sensors | API key | Homebridge plugin only | built — `purpleair-mcp` (needs `PURPLEAIR_API_KEY`) |
+| Tronity | EV telemetry | OAuth client | `iobroker.tronity` only | not built — OAuth client, no public access |
+| evcc | EV charging control | local API (self-hosted) | npm libs and ioBroker only | not built — local self-hosted API only |
+| Resideo | thermostats | partner API | Homebridge plugins only | not built — partner API |
+| Realtor.com | US real estate listings | partner API | 0 hits | not built — partner API |
+| Met Éireann | Irish weather | keyless forecast API | 0 hits | built — `met-eireann-mcp` |
+| Eurocontrol | European air traffic | API/partner | 0 hits | not built — DNS did not resolve |
+| PatentsView | US patent data | free API key | 0 hits | not built — `search.patentsview.org` DNS did not resolve |
+| Geekbench | CPU benchmarks | no public API known | 0 hits | not built — no public API known |
+| 500px | photography community | API key | 0 hits | not built — API access blocked |
+| Case.law | Caselaw Access Project | keyless API | 0 hits (CourtListener MCP covers opinions separately) | covered — `case-law-mcp` already exists |
+| Icelandic Met Office | Iceland weather | keyless API | 0 hits | built — `iceland-met-mcp` |
+| Standard Ebooks | free ebooks | keyless data | 0 hits (Project Gutenberg MCP exists, different library) | built — `standard-ebooks-mcp` |
+| Sherpa Romeo | journal open-access policies | keyless API | 0 hits | not built — no working public API verified |
+| Toptal | freelance network | no public API known | only `@toptal/*` dev packages | not built — no public API known |
+| PayScale | salary data | no public API known | only `eslint-config-payscale` | not built — no public API known |
+| Levels.fyi | salary data | no public API known | 0 hits | not built — no public API known |
+
+Keyless/free-key build leads first: PSMSL, GEBCO, GLODAP, Standard Ebooks, Sherpa Romeo,
+Met Éireann, Icelandic Met Office, PatentsView, BioGRID, IUCN Red List, PurpleAir, Case.law.
+The last 3 rows have no known public API; keep them on the list but do not build yet.
+Built in the 2026-12-22 wave: `gebco-mcp`, `standard-ebooks-mcp`, `met-eireann-mcp`,
+`iceland-met-mcp`, `biogrid-mcp`, `purpleair-mcp`. PSMSL and Case.law were already covered.
+
+### Partial or adjacent only — dedicated server still missing
+
+- ThredUp — only `thredup-sell-guide-mcp` (selling guide, no listing data).
+- PassMark — no dedicated server; `filipemoritz/specmatch-mcp` mentions PassMark inside
+  a Brazilian hardware retail MCP.
+- FHFA — `callmeyz174a/figuredeck-mcp` covers 2026 conforming loan limits only;
+  `vestmap-mcp` is general real-estate data.
+- OMIM — `@pipeworx/mcp-mydisease` maps OMIM ids through MyDisease.info; no direct OMIM
+  gateway.
+
+### Checked and found — not gaps (do not rebuild)
+
+- Public data and IP: CDC WONDER (`hesscl/wonder-mcp`), NCES (`com.olyport/nces-education`),
+  IP Australia (`@pipeworx/mcp-ip-australia`), CIPO (`@pipeworx/mcp-cipo`), J-PlatPat
+  (`yamayued/j-platpat-mcp`), KIPRIS (`kipris-mcp-server`), Lens.org
+  (`@pipeworx/mcp-lens-org`), FBI Crime (`@cyanheads/fbi-crime-mcp-server`), FCC
+  Broadband (`@cyanheads/fcc-broadband-mcp-server`), FAA Aircraft Registry
+  (`@cyanheads/faa-aircraft-registry-mcp-server`).
+- Ocean, earth, biology: Argo floats + EMODnet (`AQUAVIEW-DAH/mcp`, hosted and keyless),
+  Movebank (`muffinfrost/elsewhere-mcp`), eBird (`@pipeworx/mcp-ebird`), Xeno-canto
+  (`woodcreeper/birding-buddy-mcp`), FishBase (`lundgrenalex/mcp-fishbase`),
+  Paleobiology (`@cyanheads/paleobiology-mcp-server`), Macrostrat (`macrostrat-mcp`),
+  PANGAEA, Dryad, WorldPop, Copernicus CDS (`@pipeworx/mcp-*`), Orphanet
+  (`berntpopp/orphanet-link`), JASPAR (`theluckystrike/jaspar-transcription-factors-mcp`),
+  GTEx (`@pipeworx/mcp-gtex`), BindingDB (`@pipeworx/mcp-bindingdb`), WikiPathways
+  (`@pipeworx/mcp-wikipathways`), WHO GHO, RxNorm, ICD-11.
+- Weather, air, transport, energy: MesoWest (covered by this repo's `published/synoptic-mcp`
+  via Synoptic), MeteoSwiss, ENTSO-E, CAISO, ERCOT, AEMO, MET Norway (`yr-metno-mcp`),
+  IPMA Portugal (`ipma-mcp`), Sensor.Community (Glama: `theluckystrike/sensor-community-air-quality-mcp`),
+  AirNow (`@pipeworx/mcp-airnow`), OpenChargeMap (`openchargemap-mcp`), NREL AFDC
+  (`stuchapin909/open-charge-finder`), FlightAware, MarineTraffic, ABRP
+  (`Casperjuel/abrp-mcp`), Copart + IAAI (`apiauto-space/apiauto-mcp`).
+- Money, law, state: BEA (`@pipeworx/mcp-bea-gov`), Bank of England (`@pipeworx/mcp-boe-uk`),
+  Bank of Japan (`@cyanheads/bank-of-japan-mcp-server`), RBA (`pipeworx-io/mcp-rba`),
+  OpenFIGI, SAM.gov, Grants.gov, legislation.gov.uk, EUR-Lex, CourtListener,
+  OpenCorporates, Companies House, UNESCO, IMF, OECD, UN Comtrade, USDA FoodData Central,
+  ReliefWeb, UCDP, GDELT, OpenFDA.
+- Consumer, home, culture, fun, dev: Zillow, Redfin, Rightmove, Glassdoor, Zoopla,
+  Idealista, Powerball, Mega Millions, UK Lotto + EuroMillions (`OAL-Logic/p4lottery`
+  MCP covers 222 games including United Kingdom Lotto and EuroMillions), Qobuz
+  (`@kud/mcp-qobuz`), Apple Music, Craigslist, Tapo (`io.github.mihai-dinculescu/tapo-mcp`),
+  Kasa (`@sandeepraju/kasa-mcp`), LG ThinQ (`thinq-connect/thinqconnect-mcp`), Roborock
+  (Glama: `Sathishkumar1805/roborock-mcp`), SimpliSafe (`chrischall/simplisafe-mcp`),
+  Vivint (`bradmb/vivint-mcp`), Ring (this repo), Wyze (`The-Wyze/MCP`), Eufy
+  (`thefiredev-cloud/eufy-camera-mcp`), BoardGameGeek (`boardgamegeek-mcp`), Discogs,
+  MusicBrainz, Project Gutenberg (`gutenberg-mcp`), Smithsonian, Europeana, DataCite,
+  Unpaywall, DOAJ, MITRE ATT&CK, Exploit-DB, PyPI, crates.io, Maven Central, CRAN,
+  NuGet, RubyGems, Packagist, Docker Hub, Stack Exchange, Hacker News, Open VSX,
+  Codeberg, deps.dev, CISA KEV, urlscan.io, RDAP, Open Trivia DB, TheMealDB, xkcd,
+  SWAPI, Trakt, Genius, OMDb, Codeforces, Chess.com, Kaggle, LeetCode, Overpass,
+  Product Hunt, Dribbble.
+
+## MCP gap research — 2026-12-22 (10) — industries and countries
+
+Second sweep on 2026-12-22: 147 more candidate domains (73 industry, weather and
+international bodies + 74 country statistics, central banks, exchanges, open-data
+portals, IP offices and national weather services). Same sources as section (9): npm,
+official MCP Registry, Glama, GitHub, this repo, the 4 curated lists and the Docker
+registry. Smithery, PulseMCP and mcp.so still did not answer from here. 318 domains
+swept in total so far.
+
+### Verified missing — industry and global (31) — status after 2026-12-22 build wave
+
+| Domain | Field | What it would wrap | Access lead (verify) | What was found | Status |
+|---|---|---|---|---|---|
+| FAO AQUASTAT | water and farming | global water and agriculture data | API to verify | 0 hits | not built — no working public API verified |
+| Census Building Permits | construction | US building permits | Census API key | 0 hits | built — `census-building-permits-mcp` (needs `CENSUS_API_KEY`; data comes from `resconst`) |
+| World Population Prospects | demography | UN population projections | keyless data files | 0 hits | built — `un-wpp-mcp` (data tools need `UN_POPULATION_TOKEN`) |
+| Corruption Perceptions Index | governance | country corruption scores | keyless data | 0 hits | built — `cpi-mcp` |
+| Human Development Report | development | UN human development data | keyless data | 0 hits | built — `hdr-mcp` |
+| NAIC | insurance | US insurance regulator data | API to verify | 0 hits | not built — no working public API verified |
+| Freightos | logistics | sea freight rates | API key | only JS/i18n packages, no MCP | not built — API key required |
+| UN/LOCODE | logistics | UN port and place codes | keyless data | 0 hits | built — `unlocode-mcp` |
+| CarQuery | automotive | car specifications | keyless API | 0 hits | not built — SSL errors made it unusable from here |
+| IMO ship number | maritime | ship identification numbers | API to verify | 0 hits (AIS tracking is covered) | not built — no working public API verified |
+| TikTok Creative Center | advertising | ad trends and creatives | unofficial API | only the `@apicity/tiktok-creative-center` provider | not built — unofficial API only |
+| IAEA PRIS | nuclear energy | power reactor data | API/data to verify | 0 hits | built — `iaea-pris-mcp` |
+| Baker Hughes rig count | oil and gas | drilling rig counts | data to verify | 0 hits | not built — Akamai denied requests (403) |
+| American Community Survey | demography | US demographic estimates | Census API key | 0 hits | built — `census-acs-mcp` (needs `CENSUS_API_KEY`) |
+| Bureau of Justice Statistics | justice | US crime and justice statistics | API to verify | 0 hits | not built — no public API found |
+| ADS-B Exchange | aviation | live flight tracking | paid API key | 0 hits (free ADS-B exists via `adsb-mcp`) | not built — paid API key |
+| OpenFlights | aviation | airline route data | keyless data | only data libraries, no MCP (airports covered by OurAirports MCP) | built — `openflights-mcp` |
+| INPI Brazil | patents | Brazil patents and trademarks | API to verify | 0 hits | not built — DNS did not resolve |
+| IP India | patents | India patents and trademarks | API to verify | 0 hits | not built — API blocked / unusable |
+| IPOS Singapore | patents | Singapore patents and trademarks | API to verify | 0 hits | not built — API blocked / unusable |
+| DMI Denmark | weather | Denmark weather | API to verify | 0 hits | built — `dmi-mcp` |
+| DHMZ Croatia | weather | Croatia weather | API to verify | 0 hits | built — `dhmz-mcp` |
+| RHMZ Serbia | weather | Serbia weather | API to verify | 0 hits | built — `rhmz-mcp` |
+| HNMS Greece | weather | Greece weather | API to verify | 0 hits | not built — no working public API verified |
+| Israel Meteorological Service | weather | Israel weather | API to verify | 0 hits | built — `israel-ims-mcp` |
+| MetMalaysia | weather | Malaysia weather | API to verify | 0 hits | not built — 503 / token required |
+| UAE National Center of Meteorology | weather | UAE weather | API to verify | 0 hits | not built — no working public API verified |
+| SAWS South Africa | weather | South Africa weather | API to verify | 0 hits | built — `saws-mcp` |
+| SMN Argentina | weather | Argentina weather | API to verify | 0 hits | not built — service returned 503 |
+| NCHMF Vietnam | weather | Vietnam weather | API to verify | 0 hits | built — `nchmf-mcp` |
+| PMD Pakistan | weather | Pakistan weather | API to verify | 0 hits | not built — no working public API verified |
+
+### Verified missing — countries and international bodies (19) — status after 2026-12-22 build wave
+
+| Body | Country / scope | What it would wrap | Access lead (verify) | What was found | Status |
+|---|---|---|---|---|---|
+| Stats SA | South Africa | national statistics | API to verify | 0 hits | not built — no working public API verified |
+| Nigeria NBS | Nigeria | national statistics | API to verify | 0 hits | not built — no working public API verified |
+| Central Bank of Kenya | Kenya | exchange rates and monetary data | API to verify | only an exchange-rate client library | not built — no working public API verified |
+| KNBS | Kenya | national statistics | API to verify | 0 hits | not built — no working public API verified |
+| KOSTAT | South Korea | national statistics | API to verify | 0 hits | not built — no working public API verified |
+| NBS China | China | national statistics | API to verify | 0 hits | not built — 403 blocked |
+| MAS Singapore | Singapore | central bank data | API to verify | only an exchange-rate client library | not built — maintenance page / no API |
+| ASX | Australia | stock exchange data | API to verify | 0 hits | built — `asx-mcp` (keyless directory CSV: 2,064 listed companies, search by name/code, GICS industry groups; quotes not included) |
+| TSX | Canada | stock exchange data | API to verify | 0 hits | not built — API blocked / unusable |
+| JSE South Africa | South Africa | stock exchange data | API to verify | 0 hits | not built — API blocked / unusable |
+| Bolsa Mexicana | Mexico | stock exchange data | API to verify | only the `bmv-stocks` scraper library | not built — API blocked / unusable |
+| dados.gov.br | Brazil | open-data portal | CKAN API to verify | 0 hits | not built — 401 / empty responses |
+| data.gov.tw | Taiwan | open-data portal | keyless API to verify | 0 hits | built — `data-gov-tw-mcp` |
+| India IMD | India | national weather | API key to verify | 0 hits | not built — 500 / IP whitelist |
+| World Justice Project | global | rule of law index | data to verify | 0 hits | built — `wjp-mcp` |
+| WTO | global | world trade statistics | API to verify | 0 hits | not built — 401, key required |
+| IEA | global | energy statistics | API to verify | only the `@international-energy-agency/vue-ui` package | built — `iea-mcp` |
+| OPEC | global | oil market data | API to verify | 0 hits | not built — no working public API verified |
+| ITU | global | telecom statistics | API to verify | only the `e118-iin-list` data package | not built — no response |
+
+Hunt priority (keyless or free key): World Population Prospects, Corruption Perceptions
+Index, Human Development Report, UN/LOCODE, Census Building Permits, American Community
+Survey, Bureau of Justice Statistics, Baker Hughes rig count, IAEA PRIS, DMI Denmark,
+SMN Argentina, DHMZ Croatia, dados.gov.br, data.gov.tw, India IMD, World Justice Project.
+Built from this list in the 2026-12-22 wave: World Population Prospects, CPI, HDR,
+UN/LOCODE, Census Building Permits, American Community Survey, IAEA PRIS, DMI Denmark,
+DHMZ Croatia, data.gov.tw, World Justice Project, IEA, plus RHMZ, Israel IMS, SAWS and
+NCHMF; also `openflights-mcp`.
+
+### Partial or adjacent only — dedicated server still missing
+
+- IDEAM (Colombia) — one 0-star prototype (`CristianCaro-portfolio/upstream-watch`)
+  exposes Cauca river gauges through MCP; no general IDEAM server.
+- WRI Aqueduct — `Mkatika37/climategpt-performance-enhancement` exposes Aqueduct 4.0
+  indicators as MCP tools in a research demo; no standalone water-risk server.
+- NFIP flood claims — covered by `@cyanheads/fema-mcp-server` (OpenFEMA).
+- ICAO / IATA — airport code data is covered by `@cyanheads/ourairports-mcp-server`
+  and `aircodes`; no dedicated agency data server.
+- CNIPA (China) — covered indirectly by `patsnap/patent-literature-search-mcp`.
+- PAGASA (Philippines) — weather tools are in `xmpuspus/ph-civic-data-mcp`.
+- MetService NZ — only CAP alerts (`j6js/metservice-cap-mcp`); no full forecast server.
+
+### Checked and found — not gaps (new, do not rebuild)
+
+- Industry, labor, politics, health and science: USDA NASS Quick Stats, FAOSTAT, OSHA,
+  MSHA, EEOC (`Nathaniel-Xu/eeoc-explore-mcp`), FEC (`@pipeworx/mcp-open-fec`),
+  OpenSecrets, ILOSTAT, UNICEF, HUD (`@pipeworx/mcp-hud`), US NRC ADAMS
+  (`hyeongkis/nrc-adams-mcp`), Global Forest Watch, NIH RePORTER, Meta Ad Library,
+  Google Ads Transparency, SIPRI, ACLED, FEMA/OpenFEMA, NFIP via FEMA.
+- Transport, weather and energy: vPIC, Flightradar24 (`@flightradar24/fr24api-mcp`),
+  VesselFinder (`@pipeworx/mcp-vesselfinder`), AISStream (`tools-mcp/vessel-traffic-mcp`),
+  Autobahn API (`@pipeworx/mcp-autobahn-de`), Indian Railways (`irctc-mcp`), JR East
+  delays (`tinjyuu/mcp-jr-east-delay`), China 12306, MTA/NYC subway
+  (`hardparking/nyc-subway-mcp-server`), RATP (`Paneed/ratp_mcp`), BVG Berlin
+  (`berlin-bvg-mcp`), NOTAM (`gsa-mcp-hackathon/notam-watch-mcp`), EDINET
+  (`japan-edinet-mcp`), INMET (`@pipeworx/mcp-inmet-br`), SMHI (`@pipeworx/mcp-smhi-se`),
+  JMA (`@pipeworx/mcp-jma`), CWA Taiwan (`lwsinclair/roc-cwa-mcp`), TMD Thailand
+  (`zartre/tmd-mcp-server`), SENAMHI Peru (`danyneyra/garua`), MetService CAP
+  (`j6js/metservice-cap-mcp`), PAGASA via `xmpuspus/ph-civic-data-mcp`.
+- Countries: ABS Australia (`@statsmcp/abs`), Stats NZ (`@pipeworx/mcp-stats-nz`),
+  IBGE, INEGI, Banco Central do Brasil (`bcb-br-mcp`), Banxico, INDEC (`indec-mcp`),
+  BCRA (`@pipeworx/mcp-bcra-ar`), SARB (`@pipeworx/mcp-sarb-za`), Central Bank of
+  Nigeria (`Zfinix/cbn_mcp`), e-Stat Japan (`@pipeworx/mcp-estat-japan`), SingStat,
+  data.gov.sg (`data-gov-sg-mcp`), HKMA, NBP Poland (`nbp-mcp`), CNB Czech (`cnb-mcp`),
+  MNB Hungary (`@pipeworx/mcp-mnb-hu`), Statistics Sweden (`@statsmcp/scb`),
+  Statistics Norway (`@statsmcp/ssb`), Statistics Finland (`@statsmcp/statfin`),
+  Statistics Denmark (`@statsmcp/dst`), Destatis (`@pipeworx/mcp-destatis`), INSEE
+  (`@pipeworx/mcp-insee`), ISTAT (`@pipeworx/mcp-istat-it`), INE Spain
+  (`@pipeworx/mcp-ine-es`), CBS Netherlands (`@statsmcp/cbs`), Statbel
+  (`@statsmcp/statbel`), Statistics Austria (`DV155/Statistik-Austria-MCP-Server`),
+  Statistics Poland (`@statsmcp/bdl`), TÜİK (`orhoncan/tuik-mcp`), Israel CBS
+  (`@pipeworx/mcp-cbs-il`), GASTAT (`@pipeworx/mcp-gastat`), MOSPI
+  (`@pipeworx/mcp-mospi-in`), RBI India (`@pipeworx/mcp-rbi-in`), NSE India
+  (`pipeworx-io/mcp-nse-india`), BSE India (`nse-bse-mcp`), SEBI
+  (`@pipeworx/mcp-in-sebi-orders`), NZX (`nzxplorer-mcp`), Tadawul
+  (`Eldakhmisi/tadawul_mcp`), data.gov.in, data.gov.uk, data.gouv.fr, data.gov.au,
+  data.govt.nz, datos.gob.es, open.canada.ca, data.gov.my, data.go.kr, dati.gov.it,
+  NHS England (`@pipeworx/mcp-nhs-ods-uk`), INPE (`theluckystrike/brazil-inpe-bdc-amazon-stac-mcp`),
+  UNDP (`paulvercoustre/undp-open-data-mcp`), UNdata (`JOSETRA44/UNdata-mcp`).
+
+## MCP gap research — 2026-12-23 (11) — keyless weather and open-data build wave
+
+Five keyless public-data servers built and live-smoke-tested on 2026-12-23:
+
+| Server | Source | Access | Tools |
+|---|---|---|---|
+| `twse-mcp` | Taiwan Stock Exchange OpenAPI | keyless | 15 — listed companies, quotes, history, valuation, indices, revenue, announcements, margin trading, new listings, holidays |
+| `meteo-lt-mcp` | Lithuanian Hydrometeorological Service (api.meteo.lt) | keyless | 9 — stations, latest and dated observations, forecast places, long-term forecast, hydrological stations and observations |
+| `hko-mcp` | Hong Kong Observatory Open Data API | keyless | 9 — local and 9-day forecast, current weather, warnings, warning details, special tips, daily mean/max/min temperature |
+| `imgw-mcp` | IMGW Poland public data | keyless | 7 — synoptic observations, meteo and hydro stations, weather and hydrology warnings |
+| `data-gov-ie-mcp` | data.gov.ie CKAN API | keyless | 7 — dataset search, dataset details, organizations, resource search, datastore query, portal status |
+
+Probed and skipped: Energi Data Service (429 rate limit), Estonia ilmateenistus (thin data),
+FMI (complex WFS), PatentsView, Eurocontrol, INPI Brazil, dados.gov.br, BJS, ITU (DNS failures),
+SMN Argentina and PMD Pakistan (503), Observation.org (bot wall), data.gov.il / data.gov.hk /
+CKAN duplicates.
+
+Re-probe of the 51 "not built" gap rows on 2026-12-23: only ASX had a working keyless
+source (public listed-companies CSV), now built as `asx-mcp`. The other 50 still have no
+usable keyless API: hosts dead or blocked (Eurocontrol, PatentsView, INPI Brazil, ITU,
+WTO API, GLODAP, Stats SA, SMN, PMD, JSE, Baker Hughes, NBS China, dados.gov.br), free
+registration key or token required (MetMalaysia, IMD India, KOSIS, Sherpa Romeo, Mindat,
+Observation.org, Freightos), partner or paid key (GreatSchools, Outdooractive, Resideo,
+Realtor.com, ADS-B Exchange, 500px), or no public API known (Toptal, PayScale,
+Levels.fyi, Geekbench, NAIC, IMO ship number, TikTok Creative Center, evcc).

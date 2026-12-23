@@ -1,0 +1,51 @@
+{
+  "name": "@mrfentmen/hko-mcp",
+  "version": "1.0.0",
+  "description": "Hong Kong Observatory open data: local and 9-day forecasts, current weather, warnings, weather tips and daily climate records - keyless.",
+  "type": "module",
+  "mcpName": "io.github.mrfentmen/hko-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrfentmen/awesome-servers.git",
+    "directory": "mcp/servers/hko-mcp"
+  },
+  "bin": {
+    "hko-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "server.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/tools.test.mjs",
+    "test:smoke": "npm run build && node tests/smoke.mjs",
+    "prepack": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "weather",
+    "hong-kong",
+    "hko",
+    "forecast",
+    "warnings",
+    "climate",
+    "keyless"
+  ],
+  "author": "mrfentmen",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}

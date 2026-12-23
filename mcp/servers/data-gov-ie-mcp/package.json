@@ -1,0 +1,50 @@
+{
+  "name": "@mrfentmen/data-gov-ie-mcp",
+  "version": "1.0.0",
+  "description": "Ireland open data portal (data.gov.ie) via CKAN: dataset search, dataset details, organizations, resources, datastore queries and portal status - keyless.",
+  "type": "module",
+  "mcpName": "io.github.mrfentmen/data-gov-ie-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrfentmen/awesome-servers.git",
+    "directory": "mcp/servers/data-gov-ie-mcp"
+  },
+  "bin": {
+    "data-gov-ie-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "server.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/tools.test.mjs",
+    "test:smoke": "npm run build && node tests/smoke.mjs",
+    "prepack": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "open-data",
+    "ireland",
+    "data-gov-ie",
+    "ckan",
+    "datasets",
+    "keyless"
+  ],
+  "author": "mrfentmen",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}

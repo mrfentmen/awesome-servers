@@ -1,0 +1,49 @@
+{
+  "name": "@mrfentmen/un-wpp-mcp",
+  "version": "1.0.0",
+  "description": "UN World Population Prospects (Data Portal API): indicators, locations and population data (free UN token for data) - key optional.",
+  "type": "module",
+  "mcpName": "io.github.mrfentmen/un-wpp-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrfentmen/awesome-servers.git",
+    "directory": "mcp/servers/un-wpp-mcp"
+  },
+  "bin": {
+    "un-wpp-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "server.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/tools.test.mjs",
+    "test:smoke": "npm run build && node tests/smoke.mjs",
+    "prepack": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "population",
+    "un",
+    "wpp",
+    "demography",
+    "statistics"
+  ],
+  "author": "mrfentmen",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}

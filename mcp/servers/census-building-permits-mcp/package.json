@@ -1,0 +1,49 @@
+{
+  "name": "@mrfentmen/census-building-permits-mcp",
+  "version": "1.0.0",
+  "description": "US Census EITS New Residential Construction (resconst): building permits, housing starts and completions (US level) - needs a free CENSUS_API_KEY.",
+  "type": "module",
+  "mcpName": "io.github.mrfentmen/census-building-permits-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrfentmen/awesome-servers.git",
+    "directory": "mcp/servers/census-building-permits-mcp"
+  },
+  "bin": {
+    "census-building-permits-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "server.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/tools.test.mjs",
+    "test:smoke": "npm run build && node tests/smoke.mjs",
+    "prepack": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "census",
+    "building-permits",
+    "construction",
+    "usa",
+    "statistics"
+  ],
+  "author": "mrfentmen",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}

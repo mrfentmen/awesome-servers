@@ -1,0 +1,49 @@
+{
+  "name": "@mrfentmen/census-acs-mcp",
+  "version": "1.0.0",
+  "description": "US Census American Community Survey (ACS): fetch data tables, search variables and state profiles - needs a free CENSUS_API_KEY.",
+  "type": "module",
+  "mcpName": "io.github.mrfentmen/census-acs-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrfentmen/awesome-servers.git",
+    "directory": "mcp/servers/census-acs-mcp"
+  },
+  "bin": {
+    "census-acs-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "server.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/tools.test.mjs",
+    "test:smoke": "npm run build && node tests/smoke.mjs",
+    "prepack": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "census",
+    "acs",
+    "demography",
+    "usa",
+    "statistics"
+  ],
+  "author": "mrfentmen",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}

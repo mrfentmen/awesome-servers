@@ -1,0 +1,51 @@
+{
+  "name": "@mrfentmen/asx-mcp",
+  "version": "1.0.0",
+  "description": "ASX listed companies directory: search Australian Securities Exchange companies by name or code, browse by GICS industry group - keyless.",
+  "type": "module",
+  "mcpName": "io.github.mrfentmen/asx-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrfentmen/awesome-servers.git",
+    "directory": "mcp/servers/asx-mcp"
+  },
+  "bin": {
+    "asx-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "server.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/tools.test.mjs",
+    "test:smoke": "npm run build && node tests/smoke.mjs",
+    "prepack": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "asx",
+    "australia",
+    "stocks",
+    "companies",
+    "listings",
+    "gics",
+    "keyless"
+  ],
+  "author": "mrfentmen",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
