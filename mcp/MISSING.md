@@ -755,3 +755,56 @@ UNESCO, GDELT, Nobel, Spaceflight News, dev.to, Remotive, Wiktionary, Open Libra
 UK Land Registry (`uk-land-registry-mcp`). The 435 old stub packages were not touched.
 
 Npm note: all 8 scoped names were free (HTTP 404 before publish); no placeholder versions.
+
+## MCP gap research — 2026-12-22 (8)
+
+Built the next 10 keyless gaps (no API key, no env vars, no gate), each with unit tests
+and a live smoke test, published on npm as `@mrfentmen/<name>@1.0.0`:
+
+- `nasa-dsn-mcp` — NASA Deep Space Network Now XML feed: stations and dishes with
+  tracking and rates, one dish with pointing and signals, tracked spacecraft and signal
+  details. Tools: `list_stations`, `get_dish`, `list_spacecraft`, `get_spacecraft`.
+- `noaa-gml-mcp` — NOAA Global Monitoring Laboratory greenhouse gas trends (CO2, CH4,
+  N2O, SF6): gas list, latest values with changes, recent monthly and annual series.
+  Tools: `list_gases`, `latest`, `monthly`, `annual`.
+- `iaea-livechart-mcp` — IAEA LiveChart of Nuclides CSV API: ground-state properties
+  and Q-values, energy levels, gamma transitions, decay radiation by type. Tools:
+  `get_ground_state`, `get_levels`, `get_gammas`, `get_decay_radiation`.
+- `metabolomics-workbench-mcp` — Metabolomics Workbench REST API: search studies, study
+  metadata and analysis, study metabolites, RefMet name lookup, compound lookup by
+  formula or regno. Tools: `search_studies`, `get_study`, `get_study_analysis`,
+  `get_study_metabolites`, `lookup_metabolite`, `lookup_compound`.
+- `nextstrain-mcp` — Nextstrain Charon API: list datasets, dataset metadata with tip
+  count, date range and colorings, list/filter tips by coloring value and decimal
+  years. Tools: `list_datasets`, `get_dataset`, `list_tips`.
+- `helioviewer-mcp` — Helioviewer API: data sources, instrument status, closest image
+  to a date, JP2 image header. Tools: `list_data_sources`, `get_status`,
+  `get_closest_image`, `get_image_header`.
+- `pdg-mcp` — Particle Data Group API: API info, built-in index of 36 common particles,
+  summaries, listings with measurement flags and related data. Tools: `get_info`,
+  `search_particles`, `get_summary`, `get_listing`.
+- `nist-constants-mcp` — NIST CODATA 2022 fundamental constants (355 rows from
+  `allascii.txt`): search, exact/substring lookup, paged listing. Tools:
+  `search_constants`, `get_constant`, `list_constants`.
+- `zooniverse-mcp` — Zooniverse API: search projects, project by id or slug, workflows,
+  subject sets. Tools: `search_projects`, `get_project`, `list_workflows`,
+  `list_subject_sets`.
+- `world-spider-catalog-mcp` — World Spider Catalog daily CSV export (54,412 entries,
+  139 families): search species by name, author, family or distribution; species record
+  by WSC id; family list with counts. Tools: `search_species`, `get_species`,
+  `list_families`. The public JSON API needs a login, so this uses the public CSV
+  export linked from `wsc.nmbe.ch/dataresources`.
+
+Skipped 4 gaps (not buildable keyless):
+
+- AlgaeBase — paid licence.
+- AmphibiaWeb — Cloudflare Turnstile.
+- The Reptile Database — no API and a no-scraping notice.
+- MycoBank — JS-only SPA with no API.
+
+Correction to section (7): Mushroom Observer (`@pondlog/mcp-mushroomobserver`) and the
+UK Office for National Statistics (`@pipeworx/mcp-uk-ons`) already exist in the repo
+and npm, so they are not gaps. The 435 old stub packages were not touched.
+
+Npm note: all 10 scoped names were free (HTTP 404 before publish); registry
+`dist-tags.latest` is `1.0.0` for each.

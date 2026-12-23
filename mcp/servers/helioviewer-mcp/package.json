@@ -1,0 +1,52 @@
+{
+  "name": "@mrfentmen/helioviewer-mcp",
+  "version": "1.0.0",
+  "description": "Helioviewer solar data API: list observatory data sources, instrument status, closest image to a time, and JP2/FITS image headers - keyless.",
+  "type": "module",
+  "mcpName": "io.github.mrfentmen/helioviewer-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrfentmen/awesome-servers.git",
+    "directory": "mcp/servers/helioviewer-mcp"
+  },
+  "bin": {
+    "helioviewer-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "server.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/tools.test.mjs",
+    "test:smoke": "npm run build && node tests/smoke.mjs",
+    "prepack": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "helioviewer",
+    "solar",
+    "sun",
+    "sdo",
+    "soho",
+    "fits",
+    "keyless"
+  ],
+  "author": "mrfentmen",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
