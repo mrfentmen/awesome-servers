@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.mrfentmen/mqtt-mcp",
-  "description": "MQTT 3.1.1 packet toolkit offline: encode and parse CONNECT, PUBLISH, SUBSCRIBE, UNSUBSCRIBE and ack packets, and match topic filters \u2014 no broker, no key.",
+  "description": "Offline MQTT 3.1.1 toolkit: encode and parse packets, match topic filters. No broker, no key.",
   "repository": {
     "url": "https://github.com/mrfentmen/awesome-servers",
     "source": "github"

@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.mrfentmen/protobuf-wire-mcp",
-  "description": "Protobuf wire-format toolkit offline: decode schema-less wire bytes, encode fields, and encode/decode varints and zigzag integers \u2014 no .proto file, no key.",
+  "description": "Offline Protobuf wire toolkit: decode and encode fields, varints, zigzag. No .proto file.",
   "repository": {
     "url": "https://github.com/mrfentmen/awesome-servers",
     "source": "github"

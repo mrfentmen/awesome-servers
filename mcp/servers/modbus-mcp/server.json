@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.mrfentmen/modbus-mcp",
-  "description": "Modbus RTU and TCP frame toolkit offline: build read/write requests, parse frames with CRC-16 and MBAP checks, decode and encode registers \u2014 no hardware, no key.",
+  "description": "Offline Modbus RTU/TCP toolkit: build and parse frames, CRC-16, registers. No hardware, no key.",
   "repository": {
     "url": "https://github.com/mrfentmen/awesome-servers",
     "source": "github"

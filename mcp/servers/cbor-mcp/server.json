@@ -1,7 +1,7 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.mrfentmen/cbor-mcp",
-  "description": "CBOR and MessagePack toolkit offline: decode and encode both formats from hex and convert values between them \u2014 no dependencies, no key.",
+  "description": "Offline CBOR and MessagePack toolkit: decode, encode and convert hex values. No key.",
   "repository": {
     "url": "https://github.com/mrfentmen/awesome-servers",
     "source": "github"
