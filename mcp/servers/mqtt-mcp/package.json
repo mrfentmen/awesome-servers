@@ -1,0 +1,49 @@
+{
+  "name": "@mrfentmen/mqtt-mcp",
+  "version": "1.0.0",
+  "description": "MQTT 3.1.1 packet toolkit offline: encode and parse CONNECT, PUBLISH, SUBSCRIBE, UNSUBSCRIBE and ack packets, and match topic filters \u2014 no broker, no key.",
+  "type": "module",
+  "mcpName": "io.github.mrfentmen/mqtt-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrfentmen/awesome-servers.git",
+    "directory": "mcp/servers/mqtt-mcp"
+  },
+  "bin": {
+    "mqtt-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "server.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/tools.test.mjs",
+    "test:smoke": "npm run build && node tests/smoke.mjs",
+    "prepack": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "mqtt",
+    "iot",
+    "packets",
+    "offline",
+    "keyless"
+  ],
+  "author": "mrfentmen",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}

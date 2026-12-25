@@ -3,7 +3,21 @@
 Living list of MCP servers that do **not** exist yet (verified against the MCP
 registry, npm, GitHub and the web), plus what was checked and skipped and why.
 
-Updated: 2026-10-27. Repo count at time of writing: 1088 published packages, 319 with source.
+Updated: 2026-12-24. Repo count at time of writing: 1088 published packages, 319 with source.
+
+Keyless research 2026-12-23: [IDEAS-2026-12-23.md](./IDEAS-2026-12-23.md) — 610 reachable unmatched candidates.
+
+Built 2026-12-23 from that research, a 128-server keyless wave (local `mcp/servers/`, not yet published; no gate, no key):
+`brasilapi-mcp` (8 tools), `camara-mcp` (8), `canada-holidays-mcp` (5), `uk-parliament-bills-mcp` (7), plus 124 Socrata open-data portal servers `socrata-<portal>-mcp` (5 tools each: `search_datasets`, `get_dataset`, `dataset_columns`, `dataset_info`, `query_rows`). All 128 build, pass unit tests and passed live smoke calls on 2026-12-23.
+
+Plus built 2026-12-23, a 65-server keyless CKAN open-data wave (local `mcp/servers/`, not yet published; no gate, no key):
+`ckan-<portal>-mcp` servers (65 live CKAN portals, e.g. `ckan-open-canada-ca-mcp`, `ckan-qld-gov-au-mcp`, `ckan-alberta-ca-mcp`, `ckan-comune-milano-it-mcp`, `ckan-gov-gr-mcp`), 5 tools each: `search_datasets`, `get_dataset`, `dataset_resources`, plus `query_rows` on 47 portals with a Datastore and one or two directory tools (`list_organizations`, `list_groups`, `list_tags`). All 65 build, pass unit tests and passed live smoke calls on 2026-12-23.
+
+Plus built 2026-12-23, a 13-server keyless public-API wave (local `mcp/servers/`, not yet published; no gate, no key):
+`boe-mcp` (7 tools), `bclaws-mcp` (5), `auregistre-mcp` (6), `senegal-221-mcp` (7), `calendrier-tempo-mcp` (5), `cyclecalcs-mcp` (6), `codecogs-mcp` (5), `opensensemap-mcp` (5), `fmi-open-data-mcp` (6), `squiggle-mcp` (5), `thenetworkery-mcp` (7), `vantaspec-mcp` (6), `healthyfastfood-mcp` (5). 75 tools total; all 13 build, pass unit tests (98 tests) and passed live smoke calls on 2026-12-23.
+
+Plus built 2026-12-24, a 9-server keyless offline wave (local `mcp/servers/`; no gate, no key):
+`modbus-mcp` (20 tools), `mqtt-mcp` (20), `nmea-mcp` (20), `bacnet-mcp` (20), `cbor-mcp` (20), `protobuf-wire-mcp` (20), `epub-mcp` (20), `exif-mcp` (20), `elf-pe-mcp` (20). Offline format and protocol toolkits: no network calls, local files or hex/JSON input only. 180 tools total; all 9 build, pass unit tests (74 tests) and passed local smoke calls on 2026-12-24.
 
 Plus built 2026-10-27, a 50-server keyless wave (all on npm and in `published/`, no gate, no key):
 `hgnc-mcp`, `cbioportal-mcp`, `gdc-mcp`, `ncbi-datasets-mcp`, `metabolights-mcp`, `emdb-mcp`, `jsonschema-mcp`, `ucsc-genome-mcp`, `pathway-commons-mcp`, `astronomy-mcp`, `ghcn-mcp`, `soilgrids-mcp`, `hashid-mcp`, `spaceweather-mcp`, `smk-mcp`, `tfl-mcp`, `f1-mcp`, `nasdaq-mcp`, `jsonc-mcp`, `osrs-ge-mcp`, `tcgdex-mcp`, `potterdb-mcp`, `dogceo-mcp`, `catfact-mcp`, `brewery-mcp`, `patch-mcp`, `ical-mcp`, `vcard-mcp`, `x509-mcp`, `iban-mcp`, `totp-mcp`, `unit-convert-mcp`, `timezone-mcp`, `jsondiff-mcp`, `sql-format-mcp`, `password-mcp`, `btc-address-mcp`, `ini-mcp`, `xml-mcp`, `hexdump-mcp`, `endian-mcp`, `base58-mcp`, `float-mcp`, `combinatorics-mcp`, `primes-mcp`, `dns-mcp`, `npm-registry-mcp`, `http-check-mcp`, `crc-mcp`, `qr-mcp`.

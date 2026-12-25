@@ -1,0 +1,49 @@
+{
+  "name": "@mrfentmen/bacnet-mcp",
+  "version": "1.0.0",
+  "description": "BACnet/IP packet toolkit offline: parse frames, encode and decode object ids and application values, build Who-Is requests \u2014 no UDP socket, no key.",
+  "type": "module",
+  "mcpName": "io.github.mrfentmen/bacnet-mcp",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mrfentmen/awesome-servers.git",
+    "directory": "mcp/servers/bacnet-mcp"
+  },
+  "bin": {
+    "bacnet-mcp": "./dist/index.js"
+  },
+  "main": "./dist/index.js",
+  "files": [
+    "dist",
+    "server.json",
+    "README.md"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test tests/tools.test.mjs",
+    "test:smoke": "npm run build && node tests/smoke.mjs",
+    "prepack": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "bacnet",
+    "building-automation",
+    "protocol",
+    "offline",
+    "keyless"
+  ],
+  "author": "mrfentmen",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.4",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
